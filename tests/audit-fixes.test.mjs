@@ -1,6 +1,6 @@
 // Regression tests for the December 2026 audit fixes.
 import assert from 'node:assert/strict';
-import {buildPlan, deriveProject, catalogArea} from '../src/core.js';
+import {buildPlan, deriveProject, catalogArea, getQuestions} from '../src/core.js';
 
 const prop = {resolvedAddress: '1 Test St', zoningDistrict: 'SR2', lotAreaSqFt: 10000, yearBuilt: 1950, historicDistrict: false, floodplain: false};
 const ids = p => new Set(p.results.map(r => r.id));
@@ -38,3 +38,17 @@ assert.ok(ids(buildPlan('deck', prop, {deckNew: 'yes', deckHeight: null})).has('
 assert.ok(!ids(buildPlan('deck', prop, {deckNew: 'yes', deckHeight: 0})).has('deck.elevated'));
 
 console.log('audit fix regression tests passed');
+
+// Live test, Dec 14: a deck owner who says no trees are affected should not be told to confirm a Tree Save Area,
+// and a deck with no demolition should not be asked about gutting the house.
+{
+  const base = { deckNew: 'yes', deckHeight: 4, structuralChanges: 'yes', demolition: 'no' };
+  const noTrees = deriveProject('deck', { ...base, treeImpact: 'no' }, {});
+  assert.equal(noTrees.treeSaveAreaUncertain, false);
+  const unsureTrees = deriveProject('deck', { ...base, treeImpact: 'unsure' }, {});
+  assert.equal(unsureTrees.treeSaveAreaUncertain, true);
+  const ids = getQuestions('deck', base).map(q => q.id);
+  assert.ok(!ids.includes('guttingExtent'));
+  assert.ok(getQuestions('deck', { ...base, demolition: 'yes' }).some(q => q.id === 'guttingExtent'));
+}
+console.log('live-test fixes passed');

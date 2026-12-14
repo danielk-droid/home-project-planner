@@ -809,7 +809,7 @@
       },
       {
         "id": "treeImpact",
-        "text": "Could construction affect trees or require work near trees?",
+        "text": "Could construction affect trees or happen near trees, including a neighbor's tree?",
         "kind": "choice",
         "options": [
           [
@@ -888,6 +888,12 @@
           [
             "unsure",
             "I'm not sure"
+          ]
+        ],
+        "showWhen": [
+          [
+            "demolition",
+            "yes"
           ]
         ]
       },
@@ -1046,7 +1052,7 @@
       },
       {
         "id": "treeImpact",
-        "text": "Could construction affect trees or require work near trees?",
+        "text": "Could construction affect trees or happen near trees, including a neighbor's tree?",
         "kind": "choice",
         "options": [
           [

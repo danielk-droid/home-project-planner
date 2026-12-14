@@ -466,7 +466,7 @@ export function deriveProject(projectType, answers = {}, property = {}) {
       !(Number.isFinite(a.landDisturbanceSqFt == null || a.landDisturbanceSqFt === '' ? NaN : Number(a.landDisturbanceSqFt)) &&
         Number.isFinite(a.newImperviousSqFt == null || a.newImperviousSqFt === '' ? NaN : Number(a.newImperviousSqFt))),
     treeSaveAreaUncertain: (projectType === 'addition' || projectType === 'deck' || a.exteriorChange === 'yes' || a.siteWork === 'yes') &&
-      a.treeSaveAreaKnown !== 'no',
+      a.treeSaveAreaKnown !== 'no' && a.treeImpact !== 'no',
     localLandmark: a.historicLocalLandmark === 'yes',
     preservationRestriction: a.historicPreservationRestriction === 'yes',
     nationalRegister: a.historicNationalRegister === 'yes',

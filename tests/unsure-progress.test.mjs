@@ -79,13 +79,13 @@ for (const f of flows) {
   }
 }
 
-// 2. Short path: deck with all "no" has exactly 10 steps; last step shows 10 of 10.
+// 2. Short path: deck with all "no" has exactly 9 steps (gutting is only asked after demolition).
 {
   const s = session('deck');
   const positions = walk(s, 'no');
-  assert.equal(positions.length, 10);
-  assert.equal(positions.at(-1).position, 10);
-  assert.equal(positions.at(-1).total, 10);
+  assert.equal(positions.length, 9);
+  assert.equal(positions.at(-1).position, 9);
+  assert.equal(positions.at(-1).total, 9);
 }
 
 // 3. Conditional questions: general project total grows honestly when exterior "yes" adds steps.

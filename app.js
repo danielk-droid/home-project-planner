@@ -1116,10 +1116,10 @@ function choiceControl(q,current,name,inferredAnswer = null,lockInferred = false
     '</div>';
 }
 function numberControl(q,current,id) {
-  return '<div class="number-wrap"><input id="questionNumber-' + escape(id) + '" type="number" min="' + (q.min ?? 0) + '" ' + (q.max != null ? 'max="' + q.max + '"' : '') + ' step="any" value="' + escape(current ?? '') + '" placeholder="Enter an estimate"><span>' + escape(q.unit || '') + '</span></div>';
+  return '<div class="number-wrap"><input id="questionNumber-' + escape(id) + '" type="number" aria-label="' + escape(q.text + (q.unit ? ' (' + q.unit + ')' : '')) + '" min="' + (q.min ?? 0) + '" ' + (q.max != null ? 'max="' + q.max + '"' : '') + ' step="any" value="' + escape(current ?? '') + '" placeholder="Enter an estimate"><span>' + escape(q.unit || '') + '</span></div>';
 }
 function textControl(q,current,id) {
-  return '<div class="text-wrap"><textarea id="questionText-' + escape(id) + '" rows="4" maxlength="500" placeholder="Describe it briefly">' + escape(current ?? '') + '</textarea></div>';
+  return '<div class="text-wrap"><textarea id="questionText-' + escape(id) + '" rows="4" maxlength="500" aria-label="' + escape(q.text) + '" placeholder="Describe it briefly">' + escape(current ?? '') + '</textarea></div>';
 }
 function readQuestionValue(q) {
   if (q.kind === 'choice') return document.querySelector('input[name="questionChoice-' + q.id + '"]:checked')?.value;
