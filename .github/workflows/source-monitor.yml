@@ -5,6 +5,7 @@ on:
     paths:
       - "scripts/monitor-sources.mjs"
       - "scripts/validate-monitor-output.mjs"
+      - "scripts/review-source-change.mjs"
       - "tests/source-monitor.test.mjs"
       - ".github/workflows/source-monitor.yml"
       - "data/sources.json"
@@ -50,14 +51,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source-monitor/state.json
+          git add data/source-monitor/
           if git diff --cached --quiet; then
             echo "No monitor-state changes."
           else
             git commit -m "chore: update source monitor state"
             git push
           fi
-      - name: Create review request for actionable changes
+      - name: Keep the review issue current
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,25 +66,37 @@ jobs:
           node - <<'NODE'
           const fs=require('fs');
           const r=JSON.parse(fs.readFileSync('source-monitor-output/monitor-results.json','utf8'));
-          const p=JSON.parse(fs.readFileSync('source-monitor-output/proposals.json','utf8'));
-          if(!p.proposals.length)process.exit(0);
+          const pending=JSON.parse(fs.readFileSync('source-monitor-output/pending-reviews.json','utf8')).items||[];
+          const broken=r.results.filter(x=>x.changeStatus==='source_unavailable'||x.changeStatus==='extraction_failure');
+          const clip=s=>String(s).slice(0,200);
           const body=[
-            'Automated HPP source monitoring detected changes requiring human review.',
+            'Daily HPP source check. This issue is rewritten on every run, so it always shows what is waiting now.',
             '',
             `Run: ${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`,
-            `Generated: ${r.generatedAt}`,
+            `Checked: ${r.generatedAt}`,
             '',
-            ...p.proposals.map(x=>`- **${x.sourceId}** — ${x.classification}; risk=${x.risk}; confidence=${x.confidence}; rules=${x.impactedRuleIds.join(', ')||'none'}`),
+            `## Changes waiting for a decision (${pending.length})`,
+            ...(pending.length?[]:['','None.']),
+            ...pending.flatMap(x=>['',`### ${x.title} (\`${x.sourceId}\`)`,`${x.url}`,`First seen ${x.firstDetectedAt.slice(0,10)}, last seen ${x.lastDetectedAt.slice(0,10)}; ${x.classification}; rules: ${x.impactedRuleIds.join(', ')||'none'}`,
+              ...(x.diffAvailable?[...x.removedLines.slice(0,8).map(l=>'- removed: '+clip(l)),...x.addedLines.slice(0,8).map(l=>'- added: '+clip(l))]:['- No earlier copy to compare; open the page to review.'])]),
             '',
-            'Safety gate: substantive regulatory rule/content changes are never auto-published by this workflow.'
+            `## Sources the check could not read this run (${broken.length})`,
+            ...(broken.length?broken.map(x=>`- \`${x.sourceId}\`: ${x.changeStatus} (${x.rationale})`):['None.']),
+            '',
+            'Record a decision with `node scripts/review-source-change.mjs --source <id> --decision approved|needs_fix|noise`.',
+            'Safety gate: this workflow never changes rules, questions or published content.'
           ].join('\n');
           fs.writeFileSync('/tmp/hpp-review-body.md',body);
-          fs.writeFileSync('/tmp/hpp-review-title.txt',`[HPP Regulatory Review] ${p.proposals.length} source change(s) detected`);
+          fs.writeFileSync('/tmp/hpp-review-title.txt',`[HPP Regulatory Review] ${pending.length} change(s) waiting, ${broken.length} source(s) unreadable`);
+          fs.writeFileSync('/tmp/hpp-review-needed.txt',(pending.length||broken.length)?'yes':'no');
           NODE
-          if [ "$(gh issue list --state open --search "[HPP Regulatory Review] in:title" --json number --jq 'length')" -eq 0 ]; then
+          existing="$(gh issue list --state open --search "[HPP Regulatory Review] in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --title "$(cat /tmp/hpp-review-title.txt)" --body-file /tmp/hpp-review-body.md
+          elif [ "$(cat /tmp/hpp-review-needed.txt)" = "yes" ]; then
             gh issue create --title "$(cat /tmp/hpp-review-title.txt)" --body-file /tmp/hpp-review-body.md
           else
-            echo "An open HPP regulatory review issue already exists; not creating a duplicate."
+            echo "Nothing waiting and no open review issue."
           fi
       - name: Report source health
         run: |

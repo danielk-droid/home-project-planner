@@ -9,6 +9,13 @@ const OUT_DIR = process.env.MONITOR_OUT || path.join(ROOT, 'source-monitor-outpu
 const args = new Set(process.argv.slice(2));
 const writeState = args.has('--write-state');
 const historyLimit = Number(process.env.MONITOR_HISTORY_LIMIT || 20);
+const MONITOR_DIR = path.dirname(STATE_PATH);
+const SNAPSHOT_DIR = process.env.MONITOR_SNAPSHOT_DIR || path.join(MONITOR_DIR, 'snapshots');
+const PENDING_PATH = process.env.MONITOR_PENDING_PATH || path.join(MONITOR_DIR, 'pending-reviews.json');
+// Bump when the way pages are turned into comparable text changes. A source whose
+// stored hash was made by another version gets a fresh baseline instead of a false "changed".
+const NORMALIZER_VERSION = 2;
+const MAX_DIFF_LINES = 40;
 const timeoutMs = Number(process.env.MONITOR_TIMEOUT_MS || 30000);
 
 function sha256(input) { return crypto.createHash('sha256').update(input).digest('hex'); }
@@ -17,24 +24,69 @@ function stable(value) {
   if (value && typeof value === 'object') return Object.fromEntries(Object.keys(value).sort().map(k => [k, stable(value[k])]));
   return value;
 }
+function decodeEntities(text) {
+  return text.replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"').replace(/&#39;|&apos;|&rsquo;|&lsquo;/gi, "'").replace(/&ldquo;|&rdquo;/gi, '"').replace(/&ndash;|&mdash;/gi, '-');
+}
+function tidyLines(text) {
+  return text.replace(/\b(?:last updated|updated)\s*:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b/gi, ' ')
+    .split('\n').map(line => line.replace(/[ \t]+/g, ' ').trim()).filter(Boolean).join('\n');
+}
+// Plain text, used for non-HTML text sources and kept for compatibility.
 function normalizeText(text) {
-  return text.replace(/\r\n?/g, '\n').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
-    .replace(/\b(?:last updated|updated)\s*:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b/gi, ' ')
-    .replace(/[ \t]+/g, ' ').replace(/\n\s+/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  return tidyLines(decodeEntities(text.replace(/\r\n?/g, '\n').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ')));
+}
+// HTML pages: compare only the page's own content. Site-wide menus, headers, footers,
+// sidebars and alerts change on every page at once and are not rule changes.
+function normalizeHtml(html) {
+  let text = String(html).replace(/\r\n?/g, '\n')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, ' ').replace(/<template[\s\S]*?<\/template>/gi, ' ');
+  const main = text.match(/<main\b[^>]*>([\s\S]*)<\/main>/i);
+  if (main) text = main[1];
+  else {
+    const body = text.match(/<body\b[^>]*>([\s\S]*)<\/body>/i);
+    if (body) text = body[1];
+  }
+  for (const tag of ['nav', 'header', 'footer', 'aside', 'form', 'button', 'select', 'iframe'])
+    text = text.replace(new RegExp(`<${tag}\\b[\\s\\S]*?<\\/${tag}>`, 'gi'), ' ');
+  text = text.replace(/<(?:br|hr)\b[^>]*>/gi, '\n')
+    .replace(/<\/(?:p|div|li|h[1-6]|tr|td|th|section|article|table|ul|ol|dt|dd|blockquote)>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ');
+  return tidyLines(decodeEntities(text));
+}
+// PDFs: compare the exact file bytes, and keep a short readable description for review.
+function describePdf(buffer) {
+  const head = buffer.toString('latin1');
+  const pick = key => { const m = head.match(new RegExp(`/${key}\\s*\\(([^)]{0,200})\\)`)); return m ? m[1].replace(/\\([()\\])/g, '$1').trim() : null; };
+  const pages = (head.match(/\/Type\s*\/Page\b/g) || []).length;
+  const lines = [`PDF file, ${buffer.length} bytes`];
+  if (pages) lines.push(`Pages found: ${pages}`);
+  for (const [key, label] of [['Title', 'Title'], ['ModDate', 'Modified'], ['CreationDate', 'Created']]) {
+    const value = pick(key);
+    if (value) lines.push(`${label}: ${value}`);
+  }
+  lines.push(`File fingerprint: ${sha256(buffer)}`);
+  return lines.join('\n');
 }
 function normalizeJson(body) { try { return JSON.stringify(stable(JSON.parse(body))); } catch { return null; } }
 function normalize(body, contentType, source) {
   const lower=(contentType||'').toLowerCase();
-  if (Buffer.isBuffer(body)) return {text:body,kind:'binary',extractionStatus:lower.includes('pdf')?'unsupported_pdf':'unsupported_binary'};
+  if (Buffer.isBuffer(body)) {
+    const isPdf = lower.includes('pdf') || body.subarray(0, 5).toString('latin1') === '%PDF-';
+    if (isPdf) return {text:body,snapshot:describePdf(body),kind:'pdf',extractionStatus:'ok'};
+    return {text:body,kind:'binary',extractionStatus:'unsupported_binary'};
+  }
   const raw=String(body),trimmed=raw.trim();
   if (lower.includes('json')||lower.includes('+json')||(source.sourceType==='official_gis'&&/^[{[]/.test(trimmed))) {
     const json=normalizeJson(raw);
-    if (json!==null) return {text:json,kind:'json',extractionStatus:'ok'};
+    if (json!==null) return {text:json,snapshot:JSON.stringify(stable(JSON.parse(raw)),null,1),kind:'json',extractionStatus:'ok'};
     if (source.sourceType==='official_gis') return {text:normalizeText(raw),kind:'text',extractionStatus:'json_parse_failed'};
   }
-  if (lower.includes('html')||lower.includes('text')||lower.includes('xml')||!lower) return {text:normalizeText(raw),kind:'text',extractionStatus:'ok'};
+  if (lower.includes('html')||(!lower&&/<html|<body|<main/i.test(raw))) return {text:normalizeHtml(raw),kind:'html',extractionStatus:'ok'};
+  if (lower.includes('text')||lower.includes('xml')||!lower) return {text:normalizeText(raw),kind:'text',extractionStatus:'ok'};
   return {text:raw,kind:'text',extractionStatus:'opaque'};
 }
 async function fetchSource(source) {
@@ -52,7 +104,8 @@ async function fetchSource(source) {
     const normalizedText = Buffer.isBuffer(normalized.text) ? normalized.text : String(normalized.text);
     return {ok:response.ok,status:response.status,finalUrl:response.url,contentType,bytes:buffer.length,
       normalizedBytes:Buffer.byteLength(normalizedText),hash:sha256(normalizedText),elapsedMs:Date.now()-started,body:buffer,
-      extractionStatus:normalized.extractionStatus};
+      extractionStatus:normalized.extractionStatus,kind:normalized.kind,
+      snapshot:normalized.snapshot ?? (Buffer.isBuffer(normalized.text) ? null : String(normalized.text))};
   } catch (error) {
     return {ok:false,status:null,finalUrl:source.url,contentType:'',bytes:0,normalizedBytes:0,hash:null,
       extractionStatus:'fetch_failed',elapsedMs:Date.now()-started, error:error?.name === 'AbortError' ? 'timeout' : String(error?.message || error)};
@@ -81,6 +134,20 @@ function buildMappings(sources,rules,questions){
   return [...map.values()].map(m=>({...m,ruleIds:[...new Set(m.ruleIds)],questionIds:[...new Set(m.questionIds)],projectTypes:[...new Set(m.projectTypes)]}));
 }
 
+function snapshotPath(id){return path.join(SNAPSHOT_DIR,id.replace(/[^A-Za-z0-9._-]/g,'_')+'.txt');}
+function readSnapshot(id){try{return fs.readFileSync(snapshotPath(id),'utf8');}catch{return null;}}
+function lineDiff(before,after){
+  if(before==null||after==null)return {removedLines:[],addedLines:[],diffAvailable:false};
+  const a=before.split('\n').filter(Boolean),b=after.split('\n').filter(Boolean),inA=new Set(a),inB=new Set(b);
+  const removedLines=a.filter(x=>!inB.has(x)),addedLines=b.filter(x=>!inA.has(x));
+  return {removedLines:removedLines.slice(0,MAX_DIFF_LINES),addedLines:addedLines.slice(0,MAX_DIFF_LINES),
+    removedCount:removedLines.length,addedCount:addedLines.length,diffAvailable:true};
+}
+function mergeLines(oldLines,newLines){return [...new Set([...(oldLines||[]),...(newLines||[])])].slice(0,MAX_DIFF_LINES);}
+const pending=loadJson(PENDING_PATH,{version:1,items:[]});
+if(!Array.isArray(pending.items))pending.items=[];
+const pendingBySource=new Map(pending.items.map(x=>[x.sourceId,x]));
+
 const mappings=buildMappings(sources,rules,questions);
 const mappingBySource=new Map(mappings.map(x=>[x.sourceId,x]));
 const results=[],nextSources={},proposals=[];
@@ -93,6 +160,8 @@ for(const source of sources){
   if(!result.ok){status='source_unavailable';risk='high';confidence='high';reviewRequired=true;rationale=result.error||`HTTP ${result.status}`;}
   else if(result.extractionStatus!=='ok'){status='extraction_failure';risk='high';confidence='low';reviewRequired=true;rationale=`Source extraction failed: ${result.extractionStatus}`;}
   else if(!previous?.hash){status='baseline_created';risk='low';confidence='high';reviewRequired=false;rationale='No prior normalized version exists.';}
+  else if((previous.normalizerVersion||1)!==NORMALIZER_VERSION){status='baseline_created';risk='low';confidence='high';reviewRequired=false;
+    rationale=`Comparison method updated (version ${previous.normalizerVersion||1} to ${NORMALIZER_VERSION}); new baseline recorded instead of reporting a change.`;}
   else if(result.hash===previous.hash){status='unchanged';risk='none';confidence='high';reviewRequired=false;rationale='Normalized source content is unchanged.';}
   else if(!mapping.ruleIds.length){status='changed_irrelevant';risk='low';confidence='high';reviewRequired=false;rationale='Source changed but no HPP rule currently cites it.';}
   else{
@@ -107,12 +176,28 @@ for(const source of sources){
     changed:/^changed_/.test(status),changeStatus:status,risk,confidence,reviewRequired,impactedRuleIds:mapping.ruleIds,
     potentiallyAffectedQuestionIds:mapping.questionIds,potentiallyAffectedProjectTypes:mapping.projectTypes,rationale,
     extractionStatus:result.extractionStatus||'unknown',elapsedMs:result.elapsedMs,error:result.error||null,automaticContentUpdate:false};
+  const isContentChange=/^changed_(known|high)_impact$/.test(status);
+  let diff=null;
+  if(isContentChange){
+    diff=lineDiff(readSnapshot(source.id),result.snapshot);
+    record.diff=diff;
+    const existing=pendingBySource.get(source.id);
+    const item={id:`${source.id}:${checkedAt}`,sourceId:source.id,title:source.title||source.id,url:source.url,
+      firstDetectedAt:existing?.firstDetectedAt||checkedAt,lastDetectedAt:checkedAt,detections:(existing?.detections||0)+1,
+      classification:status,risk,impactedRuleIds:mapping.ruleIds,reviewedHash:existing?.reviewedHash??previous?.hash??null,newHash:result.hash,
+      diffAvailable:diff.diffAvailable||!!existing?.diffAvailable,
+      removedLines:mergeLines(existing?.removedLines,diff.removedLines),addedLines:mergeLines(existing?.addedLines,diff.addedLines),
+      decision:'pending'};
+    if(existing)Object.assign(existing,item,{id:existing.id});else{pending.items.push(item);pendingBySource.set(source.id,item);}
+  }
   results.push(record);
   const version={checkedAt,hash:result.hash,status,contentType:result.contentType,bytes:result.bytes,normalizedBytes:result.normalizedBytes,finalUrl:result.finalUrl};
   const history=[...(previous?.history||[]),version].slice(-historyLimit);
-  nextSources[source.id]=writeState&&result.ok&&result.hash
-    ? {hash:result.hash,checkedAt,contentType:result.contentType,bytes:result.bytes,normalizedBytes:result.normalizedBytes,finalUrl:result.finalUrl,history}
+  const stateOk=writeState&&result.ok&&result.hash&&result.extractionStatus==='ok';
+  nextSources[source.id]=stateOk
+    ? {hash:result.hash,normalizerVersion:NORMALIZER_VERSION,checkedAt,contentType:result.contentType,bytes:result.bytes,normalizedBytes:result.normalizedBytes,finalUrl:result.finalUrl,history}
     : {...(previous||{}),history};
+  if(stateOk&&result.snapshot!=null){fs.mkdirSync(SNAPSHOT_DIR,{recursive:true});fs.writeFileSync(snapshotPath(source.id),result.snapshot.endsWith('\n')?result.snapshot:result.snapshot+'\n');}
   if(reviewRequired)proposals.push({proposalId:`${source.id}:${checkedAt}`,sourceId:source.id,sourceUrl:source.url,classification:status,risk,confidence,
     reviewRequired:true,impactedRuleIds:mapping.ruleIds,potentiallyAffectedQuestionIds:mapping.questionIds,potentiallyAffectedProjectTypes:mapping.projectTypes,
     proposedAction:status==='source_unavailable'?'Restore source availability, then rerun monitoring before considering any content update.':
@@ -124,15 +209,21 @@ for(const source of sources){
     fs.writeFileSync(path.join(OUT_DIR,source.id+'.'+ext),result.body);
   }
 }
+// A source that is gone from the registry can't be reviewed against anything; keep only live ones.
+const liveIds=new Set(sources.map(x=>x.id));
+pending.items=pending.items.filter(x=>liveIds.has(x.sourceId));
+pending.generatedAt=new Date().toISOString();
+fs.writeFileSync(path.join(OUT_DIR,'pending-reviews.json'),JSON.stringify(pending,null,2)+'\n');
+if(writeState){fs.mkdirSync(path.dirname(PENDING_PATH),{recursive:true});fs.writeFileSync(PENDING_PATH,JSON.stringify(pending,null,2)+'\n');}
 const summary={generatedAt:new Date().toISOString(),mode:writeState?'live-write-state':'live-review',sourceCount:results.length,
   healthy:results.filter(x=>x.health==='healthy').length,unreachable:results.filter(x=>x.health!=='healthy').length,changed:results.filter(x=>x.changed).length,
   firstSeen:results.filter(x=>x.firstSeen).length,unchanged:results.filter(x=>x.changeStatus==='unchanged').length,irrelevant:results.filter(x=>x.changeStatus==='changed_irrelevant').length,
   extractionFailures:results.filter(x=>x.changeStatus==='extraction_failure').length,highImpact:results.filter(x=>x.changeStatus==='changed_high_impact').length,
-  reviewRequired:results.filter(x=>x.reviewRequired).length,automaticContentUpdates:0,substantiveRulesNotModifiedByMonitor:true,mappings,
+  reviewRequired:results.filter(x=>x.reviewRequired).length,pendingReviews:pending.items.length,automaticContentUpdates:0,substantiveRulesNotModifiedByMonitor:true,mappings,
   mappingPolicy:'Deterministic sourceId and condition-field mapping; inferred impact never authorizes automatic regulatory interpretation.',results};
 fs.writeFileSync(path.join(OUT_DIR,'monitor-results.json'),JSON.stringify(summary,null,2)+'\n');
 fs.writeFileSync(path.join(OUT_DIR,'proposals.json'),JSON.stringify({generatedAt:summary.generatedAt,proposals},null,2)+'\n');
 fs.writeFileSync(path.join(OUT_DIR,'mappings.json'),JSON.stringify(mappings,null,2)+'\n');
 if(writeState){fs.mkdirSync(path.dirname(STATE_PATH),{recursive:true});fs.writeFileSync(STATE_PATH,JSON.stringify({version:2,generatedAt:summary.generatedAt,sources:nextSources},null,2)+'\n');}
 console.log(JSON.stringify({sourceCount:summary.sourceCount,healthy:summary.healthy,unreachable:summary.unreachable,changed:summary.changed,irrelevant:summary.irrelevant,
-  extractionFailures:summary.extractionFailures,highImpact:summary.highImpact,reviewRequired:summary.reviewRequired,automaticContentUpdates:0,stateWritten:writeState},null,2));
+  extractionFailures:summary.extractionFailures,highImpact:summary.highImpact,reviewRequired:summary.reviewRequired,pendingReviews:summary.pendingReviews,automaticContentUpdates:0,stateWritten:writeState},null,2));
