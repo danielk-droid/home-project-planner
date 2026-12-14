@@ -111,7 +111,7 @@ export function zoningScreen(property = {}, answers = {}, applies = true) {
       // 12/27/1922. When a garage project's house could predate that date
       // (year built 1922 or earlier, or not returned), an over-limit result
       // is not established.
-      const garageExemptionPossible = answers.projectCatalogId === 'garage' && garageExemptionMayApply(property?.yearBuilt);
+      const garageExemptionPossible = /^garage(-\d+)?$/.test(answers.projectCatalogId || '') && garageExemptionMayApply(property?.yearBuilt);
       if (status === 'exceeds' && garageExemptionPossible) {
         status = 'unknown';
         missing.push('whether the Sec. 1.5.2.D.2 garage exemption applies (house existing on 12/27/1922)');

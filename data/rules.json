@@ -139,7 +139,7 @@
   },
   {
     "id": "project.stormwater-minor-impervious",
-    "when": "project.newImperviousSqFtKnown == true && project.newImperviousSqFt >= 401 && project.newImperviousSqFt <= 1000",
+    "when": "project.newImperviousSqFtKnown == true && project.newImperviousSqFt > 400 && project.newImperviousSqFt <= 1000",
     "status": "required",
     "title": "Minor Stormwater Management Permit",
     "action": "The stated project scope creates 401–1,000 square feet of new impervious area, which is within Newton's verified Minor Stormwater category, subject to applicable exceptions or waivers.",

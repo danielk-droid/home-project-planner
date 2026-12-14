@@ -23,7 +23,7 @@ Critical rules: 21
 - **Sources:**
   - `newton-zoning-applications` https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** core.test.mjs, governance-enforcement.test.mjs, source-monitor.test.mjs, zoning-feasibility.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, governance-enforcement.test.mjs, source-monitor.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.zoningRelevant == true" correctly identify when "Zoning / land-use review" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
@@ -57,15 +57,15 @@ Critical rules: 21
 ## project.stormwater-minor-impervious — Minor Stormwater Management Permit
 
 - **Purpose / action shown to user:** The stated project scope creates 401–1,000 square feet of new impervious area, which is within Newton's verified Minor Stormwater category, subject to applicable exceptions or waivers.
-- **Trigger (deterministic):** `project.newImperviousSqFtKnown == true && project.newImperviousSqFt >= 401 && project.newImperviousSqFt <= 1000`
+- **Trigger (deterministic):** `project.newImperviousSqFtKnown == true && project.newImperviousSqFt > 400 && project.newImperviousSqFt <= 1000`
 - **Result status when triggered:** required (flagged for City review)
 - **Required facts:** `project.newImperviousSqFtKnown` (derived), `project.newImperviousSqFt` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `project.stormwater-uncertain` return needs-confirmation
 - **Sources:**
   - `newton-stormwater` https://www.newtonma.gov/government/public-works/engineering — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
-- **Representative / boundary tests:** core.test.mjs, stormwater-integration.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, stormwater-integration.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.newImperviousSqFtKnown == true && project.newImperviousSqFt >= 401 && project.newImperviousSqFt <= 1000" correctly identify when "Minor Stormwater Management Permit" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.newImperviousSqFtKnown == true && project.newImperviousSqFt > 400 && project.newImperviousSqFt <= 1000" correctly identify when "Minor Stormwater Management Permit" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## project.stormwater-major-impervious — Major Stormwater Management Permit
 
@@ -210,7 +210,7 @@ Critical rules: 21
 - **Sources:**
   - `newton-far` https://apps2.newtonma.gov/apps/far/ — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** core.test.mjs, reliability.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, reliability.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true" correctly identify when "FAR / zoning analysis" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
@@ -238,7 +238,7 @@ Critical rules: 21
 - **Sources:**
   - `newton-building-checklist` https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564 — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** core.test.mjs, zoning-feasibility.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true" correctly identify when "Setback verification" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 

@@ -148,7 +148,10 @@ for (const f of flows) {
       const t = session(f.id); Object.assign(t.answers, s.answers); t.index = s.index;
       const c = t.cluster();
       t.submit(['unsure', opt], c);
-      assert.ok(parentValues.includes(t.answers[q.id]), `${q.id}: "${opt}" records a definite answer`);
+      if (opt === 'unknown') {
+        assert.equal(t.answers[q.id], 'unsure', `${q.id}: "can't tell" keeps the answer unsure`);
+        assert.notEqual(t.all()[t.index]?.id, q.id, `${q.id}: "can't tell" still moves the flow forward`);
+      } else assert.ok(parentValues.includes(t.answers[q.id]), `${q.id}: "${opt}" records a definite answer`);
       for (const [k, val] of Object.entries(other)) if (k !== q.id && t.answers[k] !== undefined) assert.deepEqual(t.answers[k], val, `${q.id} overwrote ${k}`);
     }
     void answers;

@@ -53,7 +53,9 @@ assert.equal(get(p, DEMO), undefined);
 assert.equal(get(p, 'project.age-boundary-uncertain')?.status, 'needs_confirmation');
 // 6. < 50 + demolition -> not triggered.
 assert.equal(get(plan('general_project', Y - 20, demo), DEMO), undefined);
-assert.equal(get(plan('general_project', 1920, { ...demo, historicAgeKnown: 'no' }), DEMO), undefined, 'owner-confirmed under 50');
+assert.equal(get(plan('general_project', 1920, { ...demo, historicAgeKnown: 'no' }), DEMO)?.status, 'required', 'the City record wins over an owner guess');
+assert.equal(get(plan('general_project', null, { ...demo, historicAgeKnown: 'no' }), DEMO), undefined, 'owner-confirmed under 50 when the City has no year');
+assert.equal(get(plan('general_project', Y - 50, { ...demo, historicAgeKnown: 'no' }), 'project.age-boundary-uncertain')?.status, 'needs_confirmation', 'a boundary record still asks for confirmation');
 
 // 7. Missing year built + exterior work -> NEEDS_CONFIRMATION, never a silent no-result.
 for (const y of [null, undefined, '', 'unknown']) {

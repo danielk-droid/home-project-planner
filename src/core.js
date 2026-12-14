@@ -341,15 +341,23 @@ export function evaluationIssues(ruleList = rules) {
   return ruleList.filter(r => !parseCondition(r?.when)).map(r => ({ruleId: r?.id || null, problem: 'condition cannot be parsed'}));
 }
 
+// Library items have ids like "expansion-1" or "garage-0"; the common tiles use
+// the bare area ("garage"). Both map to the same area for the rules.
+export function catalogArea(id) {
+  return typeof id === 'string' && id ? id.replace(/-\d+$/, '') : null;
+}
+
 export function deriveProject(projectType, answers = {}, property = {}) {
   const a = answers;
+  const area = catalogArea(a.projectCatalogId);
+  const expansionWork = projectType === 'addition' || area === 'expansion' || a.primaryWorkArea === 'addition';
   const basementBathroom = a.bathroomAdded === 'yes' || a.bathroomIntent === 'yes';
   const basementPlumbing = a.plumbingWork === 'yes' || basementBathroom;
   const exteriorAnswer = [a.exteriorExpansion, a.newWindow, a.windowsOrDoors].includes('yes') ? 'yes' : ([a.exteriorExpansion, a.newWindow, a.windowsOrDoors, a.siteWork].includes('unsure') ? 'unsure' : 'no');
   const exteriorUncertain = [a.exteriorExpansion, a.newWindow, a.windowsOrDoors, a.siteWork].includes('unsure');
   return {
     buildingWork: projectType === 'addition' || projectType === 'deck' ||
-      ['garage','adu','exterior','roofing'].includes(a.projectCatalogId) ||
+      ['garage','adu','exterior','roofing','expansion','envelope'].includes(area) ||
       projectType === 'basement_finish' ||
       a.primaryWorkArea === 'interior' ||
       a.primaryWorkArea === 'bath' ||
@@ -362,7 +370,7 @@ export function deriveProject(projectType, answers = {}, property = {}) {
       a.footprintChange === 'yes',
     buildingWorkUncertain: projectType === 'general_project' && !(
       projectType === 'addition' || projectType === 'deck' ||
-      ['garage','adu','exterior','roofing'].includes(a.projectCatalogId) ||
+      ['garage','adu','exterior','roofing','expansion','envelope'].includes(area) ||
       a.primaryWorkArea === 'interior' || a.primaryWorkArea === 'bath' ||
       a.primaryWorkArea === 'addition' || a.primaryWorkArea === 'exterior' ||
       a.structuralChanges === 'yes' || a.demolition === 'yes' ||
@@ -393,7 +401,9 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     footprintChangeUncertain: a.footprintChange === 'unsure',
     deckNew: a.deckNew === 'yes',
     deckNewUncertain: a.deckNew === 'unsure',
-    deckHeightFt: Number(a.deckHeight || 0),
+    // An unknown or skipped height is treated as elevated so the structure
+    // review is still listed.
+    deckHeightFt: a.deckHeight === null || a.deckHeight === 'unsure' ? 1 : Number(a.deckHeight || 0),
     deckHeightUncertain: a.deckHeight === null || a.deckHeight === 'unsure',
     stairsOrGuard: a.stairsOrGuard === 'yes',
     stairsOrGuardUncertain: a.stairsOrGuard === 'unsure',
@@ -413,7 +423,7 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     structuralUncertain: a.structuralChanges === 'unsure',
     exteriorConstruction: projectType === 'deck' || projectType === 'addition' || exteriorAnswer === 'yes' || a.exteriorChange === 'yes' || ['structure','opening','surface'].includes(a.exteriorChangeDetail),
     exteriorUncertain,
-    expansion: projectType === 'addition' || a.exteriorExpansion === 'yes' || a.siteWork === 'yes',
+    expansion: expansionWork || a.exteriorExpansion === 'yes' || a.siteWork === 'yes',
     sleepingRoomAdded: a.sleepingRoomAdded === 'yes' || a.sleepingUse === 'sleeping',
     sleepingRoomUncertain: a.sleepingRoomAdded === 'unsure' || a.sleepingUse === 'unsure',
     bathroomAdded: basementBathroom,
@@ -430,7 +440,7 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     mechanicalUncertain: a.systemType === 'unsure' || (a.primaryWorkArea === 'systems' && !a.systemType && !['systems-0','systems-1','systems-2','systems-7','systems-8'].includes(a.projectCatalogId || '')),
     mechanicalExterior: a.mechanicalExterior === 'yes',
     zoningRelevant: projectType === 'addition' || projectType === 'deck' ||
-      ['garage','adu','exterior','roofing','site'].includes(a.projectCatalogId) ||
+      ['garage','adu','exterior','roofing','site','expansion','envelope'].includes(area) ||
       ['addition','exterior','site'].includes(a.primaryWorkArea) ||
       a.footprintChange === 'yes' || a.useChange === 'yes' || a.unitCountChange === 'yes' ||
       a.mechanicalExterior === 'yes',
@@ -448,9 +458,13 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     newImperviousSqFtKnown: Number.isFinite(a.newImperviousSqFt == null || a.newImperviousSqFt === '' ? NaN : Number(a.newImperviousSqFt)),
     newRetainingWall: a.retainingWallNew === 'yes',
     trenchDewatering: a.trenchDewatering === 'yes',
+    // Uncertain until both areas are measured, unless the homeowner said no
+    // land outside the house will be disturbed. A "no" to the retaining-wall or
+    // dewatering questions does not answer the area thresholds.
     stormwaterFactsUncertain: (projectType === 'addition' || projectType === 'deck' || a.siteWork === 'yes' || a.exteriorChange === 'yes') &&
-      a.landDisturbanceKnown !== 'no' && a.landDisturbanceSqFt == null && a.newImperviousSqFt == null &&
-      a.retainingWallNew !== 'no' && a.trenchDewatering !== 'no',
+      a.landDisturbanceKnown !== 'no' &&
+      !(Number.isFinite(a.landDisturbanceSqFt == null || a.landDisturbanceSqFt === '' ? NaN : Number(a.landDisturbanceSqFt)) &&
+        Number.isFinite(a.newImperviousSqFt == null || a.newImperviousSqFt === '' ? NaN : Number(a.newImperviousSqFt))),
     treeSaveAreaUncertain: (projectType === 'addition' || projectType === 'deck' || a.exteriorChange === 'yes' || a.siteWork === 'yes') &&
       a.treeSaveAreaKnown !== 'no',
     localLandmark: a.historicLocalLandmark === 'yes',
@@ -459,7 +473,7 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     ...historicAgeFacts(property, a),
     // Zoning dimensional screen (SR1-SR3, single-family detached). Applies to
     // work that adds floor area or changes the footprint.
-    ...zoningFacts(property, a, projectType === 'addition' || a.exteriorExpansion === 'yes' || a.footprintChange === 'yes'),
+    ...zoningFacts(property, a, expansionWork || a.exteriorExpansion === 'yes' || a.footprintChange === 'yes'),
     historicStatusUncertain: a.historicLocalLandmark === 'unsure' || a.historicPreservationRestriction === 'unsure' ||
       a.historicNationalRegister === 'unsure' || a.historicAgeKnown === 'unsure' ||
       (projectType !== 'general_project' && (projectType === 'addition' || projectType === 'deck') && property?.historicStatusUnknown === true),
@@ -488,12 +502,13 @@ export function historicAgeFacts(property, answers = {}, asOf = new Date()) {
   const answered = known === 'yes' || known === 'no';
   const minAge = yearKnown ? asOfYear - year - 1 : null;
   const maxAge = yearKnown ? asOfYear - year : null;
-  const byRecord = yearKnown && known == null;
+  // The City record wins over a homeowner's guess: an answer can add review
+  // (a "yes" for an old building) but never remove one the record shows.
   return {
     ageOver50: yearKnown && minAge > 50,
     ageOver50Boundary: yearKnown && minAge <= 50 && maxAge > 50,
-    ageAtLeast50: known === 'yes' || (byRecord && minAge >= 50),
-    ageBoundaryUncertain: byRecord && minAge < 50 && maxAge >= 50,
+    ageAtLeast50: known === 'yes' || (yearKnown && minAge >= 50),
+    ageBoundaryUncertain: yearKnown && known !== 'yes' && minAge < 50 && maxAge >= 50,
     ageUnknown: !yearKnown && !answered,
   };
 }

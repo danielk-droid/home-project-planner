@@ -483,7 +483,7 @@
       },
       {
         "id": "condoApproval",
-        "text": "If this is a condominium, do you know whether the association requires approval?",
+        "text": "Does the condominium association require approval for this work?",
         "kind": "choice",
         "showWhen": [
           [
@@ -712,7 +712,7 @@
       },
       {
         "id": "condoApproval",
-        "text": "If this is a condominium, do you know whether the association requires approval?",
+        "text": "Does the condominium association require approval for this work?",
         "kind": "choice",
         "showWhen": [
           [
@@ -1726,7 +1726,7 @@
       },
       {
         "id": "historicAgeKnown",
-        "text": "Do you know whether the building or structure is at least 50 years old?",
+        "text": "Is the building or structure at least 50 years old?",
         "kind": "choice",
         "options": [
           [
@@ -1943,7 +1943,7 @@
       },
       {
         "id": "treeSaveAreaKnown",
-        "text": "Do you know whether work will enter a protected tree's Tree Save Area, including an adjoining-property tree?",
+        "text": "Will the work enter a protected tree's Tree Save Area, including a tree on a neighboring property?",
         "kind": "choice",
         "options": [
           [
