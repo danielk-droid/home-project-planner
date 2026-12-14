@@ -285,7 +285,7 @@ def head(title, desc, path, ogtype, ld):
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{json.dumps(ld, separators=(',', ':'))}</script>
-<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/experiment.css"><link rel="stylesheet" href="/guides.css"><link rel="stylesheet" href="/studio.css"><script src="/ui-theme.js"></script><script src="/analytics.js" defer></script>
+<link rel="stylesheet" href="/site.css"><script src="/ui-theme.js"></script><script src="/analytics.js" defer></script>
 </head><body class="guide-page">{HEADER}<main id="main">"""
 
 CTA = """<aside class="guide-cta"><div class="eyebrow">FOR NEWTON, MA PROPERTIES</div><h2>Check this for your own Newton property.</h2><p>HPP looks up the property through City of Newton GIS, asks only the questions that can change your project, and separates what applies from what still needs City confirmation. It's free and needs no account, and your answers stay in your browser.</p><a class="primary-link" href="/#plan">Start a project <span>→</span></a></aside>"""
@@ -327,6 +327,18 @@ def index():
 <p class="guide-lede">Answers to the questions homeowners ask before an addition, deck, renovation or site project: which permits apply, how zoning limits what you can build, and when historic or stormwater review comes in. Each guide explains the general question first, then how it works in Newton, Massachusetts, where HPP can check it for a specific property.</p>
 <ul class="guide-list">{cards}</ul>{CTA}{NOTE}</article></main>{FOOTER}</body></html>
 """)
+
+# Search titles and descriptions tuned on Nov 19, 2026. Kept here so a rebuild keeps them.
+SEO = {
+    "building-permit-vs-zoning-approval": ("Building Permit vs. Zoning in Newton, MA [2026]", "Compare Newton ISD building permits with City Council special permits and ZBA variances. Learn which approval your project needs before you build."),
+    "do-i-need-a-permit-for-a-deck": ("Newton Deck Permit: Height & Setback Rules [2026]", "Learn when a deck needs a Newton building permit and how deck height, location, and yard setbacks affect what you can build or replace."),
+    "do-i-need-a-permit-for-an-addition": ("Newton, MA Addition Permits: What's Required?", "Find out when a Newton home addition needs a building permit, zoning review, setback checks, or dimensional relief before you design or build."),
+    "historic-home-renovation": ("Newton Historic Home Renovation: [2026] Rules", "Planning work on a Newton home over 50 years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval."),
+    "how-much-can-i-build-on-my-lot": ("How Much Can I Build on My Newton Lot? [2026]", "Check Newton lot coverage, floor area ratio (FAR), and open-space rules. Learn which measurements affect your buildable area before planning an addition."),
+}
+for g in GUIDES:
+    if g["slug"] in SEO:
+        g["title"], g["desc"] = SEO[g["slug"]]
 
 os.makedirs("guides", exist_ok=True)
 open("guides/index.html", "w").write(index())
