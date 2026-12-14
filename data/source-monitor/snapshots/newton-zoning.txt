@@ -1,0 +1,240 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": false,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "3.3.0",
+ "copyrightText": "City of Newton GIS",
+ "currentVersion": 11.3,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "Official zoning layer for the City of Newton",
+ "displayField": "Zoning",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     232,
+     190,
+     255,
+     255
+    ],
+    "outline": {
+     "color": [
+      110,
+      110,
+      110,
+      255
+     ],
+     "style": "esriSLSSolid",
+     "type": "esriSLS",
+     "width": 0.7
+    },
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 748944.4748097211,
+  "xmin": 718278.7553013861,
+  "ymax": 2959211.8131329836,
+  "ymin": 2928300.78571631
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "Zoning",
+   "domain": null,
+   "length": 12,
+   "name": "Zoning",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Polygon Type",
+   "domain": null,
+   "length": 15,
+   "name": "POLY_TYPE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "LastEdit",
+   "domain": null,
+   "length": 8,
+   "name": "LastEdit",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "SHAPE",
+   "domain": null,
+   "name": "SHAPE",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "SHAPE_Length",
+   "domain": null,
+   "name": "SHAPE_Length",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "SHAPE_Area",
+   "domain": null,
+   "name": "SHAPE_Area",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "mapUnits": {
+   "uwkid": 9003
+  },
+  "shapeAreaFieldName": "SHAPE_Area",
+  "shapeLengthFieldName": "SHAPE_Length",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 24,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_OBJECTID"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_SHAPE"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_GlobalID"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Zoning",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "447fb3207aad4927b7793f8c285e1d16",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -119851500,
+  "falseY": -94498200,
+  "falseZ": 0,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.003280833333333333,
+  "xyUnits": 3048.0060960121928,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

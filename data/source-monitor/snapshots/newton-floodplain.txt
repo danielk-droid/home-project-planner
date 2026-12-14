@@ -1,0 +1,259 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": false,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "3.3.0",
+ "copyrightText": "",
+ "currentVersion": 11.3,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "Floodplains in Newton, Massachusetts. The floodplains support Newton's Floodplain Ordinance of 2010. The ordinance defines floodways as the 100 year floodplain as defined in FEMA's Flood Insurance Rate (FIRM) Maps. These correspond to Zone AE on those maps. In addition, the oridinance lists most streams, not studied on the FIRM's by name and established as 30 foot corridor or buffer around each one.",
+ "displayField": "Name",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     181,
+     195,
+     252,
+     255
+    ],
+    "outline": {
+     "color": [
+      110,
+      110,
+      110,
+      255
+     ],
+     "style": "esriSLSSolid",
+     "type": "esriSLS",
+     "width": 0.7
+    },
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 745866.9530776888,
+  "xmin": 722227.1890055537,
+  "ymax": 2958011.978049904,
+  "ymin": 2930417.2135700583
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "Name",
+   "domain": null,
+   "length": 36,
+   "name": "Name",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Type",
+   "domain": null,
+   "length": 30,
+   "name": "Type",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Ordinance Category",
+   "domain": null,
+   "name": "OrdinanceCat",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "Ordinance Section",
+   "domain": null,
+   "length": 12,
+   "name": "OrdSection",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Boundary Source",
+   "domain": null,
+   "length": 30,
+   "name": "BoundarySource",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Display",
+   "domain": null,
+   "name": "Display",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "Shape",
+   "domain": null,
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "Shape_Length",
+   "domain": null,
+   "name": "Shape_Length",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Shape_Area",
+   "domain": null,
+   "name": "Shape_Area",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "Shape",
+  "name": "Shape",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "mapUnits": {
+   "uwkid": 9003
+  },
+  "shapeAreaFieldName": "Shape_Area",
+  "shapeLengthFieldName": "Shape_Length",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 41,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_OBJECTID"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_Shape"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_GlobalID"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Floodplains",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "447fb3207aad4927b7793f8c285e1d16",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -119851500,
+  "falseY": -94498200,
+  "falseZ": 0,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.0032808333333333335,
+  "xyUnits": 37371882.68774937,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

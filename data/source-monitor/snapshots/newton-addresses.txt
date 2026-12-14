@@ -1,0 +1,557 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": false,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "3.3.0",
+ "copyrightText": "City of Newton GIS",
+ "currentVersion": 11.3,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "Address points for the City of Newton",
+ "displayField": "StreetName",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "angle": 0,
+    "color": [
+     255,
+     0,
+     0,
+     255
+    ],
+    "outline": {
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "width": 0
+    },
+    "size": 3,
+    "style": "esriSMSCircle",
+    "type": "esriSMS",
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 748740.0027777255,
+  "xmin": 719070.5381666422,
+  "ymax": 2958748.8655680567,
+  "ymin": 2930164.693733886
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "SBL_ID",
+   "domain": null,
+   "length": 12,
+   "name": "SBL_ID",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Number",
+   "domain": null,
+   "name": "Number",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "Number Suffix",
+   "domain": null,
+   "length": 4,
+   "name": "NumberSuffix",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Prefix Directional",
+   "domain": null,
+   "length": 1,
+   "name": "PreDirectional",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Street Name",
+   "domain": null,
+   "length": 24,
+   "name": "StreetName",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Street Type",
+   "domain": null,
+   "length": 4,
+   "name": "PostType",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Post Directional",
+   "domain": null,
+   "length": 1,
+   "name": "PostDirectional",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Unit",
+   "domain": null,
+   "length": 12,
+   "name": "Unit",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Village",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "AUBURNDALE",
+      "name": "AUBURNDALE"
+     },
+     {
+      "code": "BRIGHTON",
+      "name": "BRIGHTON"
+     },
+     {
+      "code": "CHESTNUT HILL",
+      "name": "CHESTNUT HILL"
+     },
+     {
+      "code": "NEWTON",
+      "name": "NEWTON"
+     },
+     {
+      "code": "NEWTON CENTRE",
+      "name": "NEWTON CENTRE"
+     },
+     {
+      "code": "NEWTON HIGHLANDS",
+      "name": "NEWTON HIGHLANDS"
+     },
+     {
+      "code": "NEWTON LOWER FALLS",
+      "name": "NEWTON LOWER FALLS"
+     },
+     {
+      "code": "NEWTON UPPER FALLS",
+      "name": "NEWTON UPPER FALLS"
+     },
+     {
+      "code": "NEWTONVILLE",
+      "name": "NEWTONVILLE"
+     },
+     {
+      "code": "WABAN",
+      "name": "WABAN"
+     },
+     {
+      "code": "WEST NEWTON",
+      "name": "WEST NEWTON"
+     },
+     {
+      "code": "WALTHAM",
+      "name": "WALTHAM"
+     },
+     {
+      "code": "WATERTOWN",
+      "name": "WATERTOWN"
+     }
+    ],
+    "description": "Postal Village Designation",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "WS2_Addr_PostalVillage",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "length": 24,
+   "name": "City",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Zip Code",
+   "domain": null,
+   "length": 10,
+   "name": "ZipCode",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Type of Address",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Residential",
+      "name": "Residential"
+     },
+     {
+      "code": "Commercial",
+      "name": "Commercial"
+     },
+     {
+      "code": "Apartment",
+      "name": "Apartment unit"
+     },
+     {
+      "code": "Historic",
+      "name": "Historic or retired address"
+     },
+     {
+      "code": "Station",
+      "name": "Stationing point"
+     },
+     {
+      "code": "Asset",
+      "name": "Asset/Infrastructure"
+     },
+     {
+      "code": "Institution",
+      "name": "Institutional"
+     },
+     {
+      "code": "OpenSpace",
+      "name": "Open Space"
+     },
+     {
+      "code": "Misspelled",
+      "name": "Incorrect spelling"
+     },
+     {
+      "code": "Mixed",
+      "name": "Mixed Use"
+     },
+     {
+      "code": "SiteName",
+      "name": "Named site"
+     }
+    ],
+    "description": "Address Type",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "WS2_Addr_Type",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "length": 12,
+   "name": "AddressType",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Source",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Assessing",
+      "name": "Assessor's Database"
+     },
+     {
+      "code": "BldgPer",
+      "name": "Building Permit"
+     },
+     {
+      "code": "Commercial",
+      "name": "Commercial Property Lists"
+     },
+     {
+      "code": "Census",
+      "name": "City or US Census"
+     },
+     {
+      "code": "Engineering",
+      "name": "Engineering Address List"
+     },
+     {
+      "code": "Other",
+      "name": "Other Sources"
+     },
+     {
+      "code": "PublicWorks",
+      "name": "Asset Management Databases"
+     },
+     {
+      "code": "Range",
+      "name": "Within an address range"
+     },
+     {
+      "code": "Schools",
+      "name": "School Student Lists"
+     },
+     {
+      "code": "Site",
+      "name": "Site visit or inspection"
+     }
+    ],
+    "description": "Source of an Address",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "WS2_Addr_Source",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "length": 12,
+   "name": "Source",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Status",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Legal",
+      "name": "Legally assigned"
+     },
+     {
+      "code": "NotLegal",
+      "name": "Not legal"
+     },
+     {
+      "code": "Inactive",
+      "name": "Inactive"
+     },
+     {
+      "code": "Retired",
+      "name": "Historic or retired"
+     },
+     {
+      "code": "Vacant",
+      "name": "Vacant-long term"
+     },
+     {
+      "code": "Out",
+      "name": "In a neighboring community"
+     },
+     {
+      "code": "Questionable",
+      "name": "Questionable"
+     }
+    ],
+    "description": "Address Status",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "WS2_Addr_Status",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "length": 14,
+   "name": "Status",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Location Type",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Station",
+      "name": "Stationing point on street"
+     },
+     {
+      "code": "Uncertain",
+      "name": "Location uncertain"
+     },
+     {
+      "code": "Asset",
+      "name": "Asset location"
+     },
+     {
+      "code": "Entrance",
+      "name": "Building entrance"
+     },
+     {
+      "code": "Unit",
+      "name": "Apartment, condo or commercial unit"
+     },
+     {
+      "code": "Building",
+      "name": "Building"
+     },
+     {
+      "code": "Parcel",
+      "name": "Parcel"
+     }
+    ],
+    "description": "Address Location Type",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "WS2_Addr_LocType",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "length": 10,
+   "name": "LocationType",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Full Street Name",
+   "domain": null,
+   "length": 40,
+   "name": "FullStName",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Full Address",
+   "domain": null,
+   "length": 60,
+   "name": "Address",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Address ID",
+   "domain": null,
+   "length": 20,
+   "name": "AddressID",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "SHAPE",
+   "domain": null,
+   "name": "SHAPE",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryType": "esriGeometryPoint",
+ "hasAttachments": false,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 12,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_OBJECTID"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_SHAPE"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_GlobalID"
+  },
+  {
+   "description": "",
+   "fields": "SBL_ID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "SBL_ID"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Addresses",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "447fb3207aad4927b7793f8c285e1d16",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -119851500,
+  "falseY": -94498200,
+  "falseZ": 0,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.003280833333333333,
+  "xyUnits": 3048.0060960121928,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

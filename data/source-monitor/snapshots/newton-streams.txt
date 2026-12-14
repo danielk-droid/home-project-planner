@@ -1,0 +1,223 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": false,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "3.3.0",
+ "copyrightText": "City of Newton, MA",
+ "currentVersion": 11.3,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "This data layer contains streams in Newton. Streams are generally narrow enough bodies of water to be represented as single lines at most mapping scales. Most streams in Newton run through underground drainage pipes for much of their length. The underground segments are represented as culverts and mostly have corresponding drainage pipes in the Storm Drainage layer. The Charles River is wide enough to be represented as a polygon feature at most common mapping scales so it is part of the Surface Water layer. ",
+ "displayField": "NAME",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     0,
+     92,
+     230,
+     255
+    ],
+    "style": "esriSLSSolid",
+    "type": "esriSLS",
+    "width": 1
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 746355.5488852262,
+  "xmin": 722212.1890355498,
+  "ymax": 2959052.683858067,
+  "ymin": 2927931.2500380576
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "TYPE",
+   "domain": null,
+   "length": 12,
+   "name": "TYPE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "NAME",
+   "domain": null,
+   "length": 35,
+   "name": "NAME",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Flow",
+   "domain": null,
+   "length": 12,
+   "name": "Flow",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "SHAPE",
+   "domain": null,
+   "name": "SHAPE",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "SHAPE_Length",
+   "domain": null,
+   "name": "SHAPE_Length",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "mapUnits": {
+   "uwkid": 9003
+  },
+  "shapeLengthFieldName": "SHAPE_Length",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolyline",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 16,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_OBJECTID"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_SHAPE"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_GlobalID"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Streams",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "447fb3207aad4927b7793f8c285e1d16",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -119851500,
+  "falseY": -94498200,
+  "falseZ": 0,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.003280833333333333,
+  "xyUnits": 3048.0060960121928,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

@@ -32,7 +32,14 @@ They need `GOOGLE_SERVICE_ACCOUNT_EMAIL`, `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY` a
 
 ## Source monitoring
 
-`.github/workflows/source-monitor.yml` runs daily, checks the City pages and GIS layers the rules depend on, records the result in `data/source-monitor/state.json`, and opens an issue when a source changes.
+`.github/workflows/source-monitor.yml` runs daily and checks the City pages, PDFs and GIS layers the rules depend on (`data/sources.json`).
+
+- **What counts as a change:** only a page's main text. Menus, headers, footers, banners and "updated on" dates are ignored. PDFs are compared by file fingerprint, page count and dates.
+- **Before and after:** each source's text is saved in `data/source-monitor/snapshots/`, so a change shows exactly which lines were removed and added.
+- **Waiting for a decision:** a change to a source that rules cite goes into `data/source-monitor/pending-reviews.json`. Nothing in the planner changes on its own.
+- **Recording a decision:** `node scripts/review-source-change.mjs --source <id> --decision approved|needs_fix|noise --note "..."` moves the item to `data/source-monitor/review-log.json`.
+- **GitHub issue:** one "[HPP Regulatory Review]" issue is kept up to date with what is waiting and any source that couldn't be read, instead of going quiet after the first one.
+- **Limit:** if the City posts a new ordinance PDF at a new address, the old address keeps passing; `data/sources.json` needs the new address.
 
 ## Run and test
 
