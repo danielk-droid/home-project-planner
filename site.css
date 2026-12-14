@@ -1773,3 +1773,76 @@ html.theme-dark body.theme-dark{background:var(--paper)!important;color:var(--in
 
 /* ===== Print: include every plan view, even the one not open on screen. ===== */
 @media print{#result .plan-view.hidden{display:block!important}}
+
+/* ===== Dec 2026 visual pass: fixes for the 28 issues found on the live site ===== */
+/* 1. "Personalized project path" box: light text on the dark box */
+.home-how-tech .how-tech-graphic em{background:var(--olive-dark)!important;color:#f3f0e7!important}
+html.theme-dark .home-how-tech .how-tech-graphic em{background:var(--olive-soft)!important;color:var(--ink)!important}
+/* 12. "Property facts + Project answers": plain outlined labels, no white strips */
+.home-how-tech .how-flow span{background:transparent!important;border:1px solid var(--strong)!important;padding:10px 18px;line-height:1.3}
+/* 2. Mission step labels readable */
+.mission-visual .mission-node b{color:var(--brass)!important}
+.mission-visual .mission-node span{color:var(--ink)!important;font-size:10px}
+/* 21. Mission card: no heavy shadow */
+.mission-main-card{box-shadow:none!important;border-color:var(--line)!important}
+/* 3 + 22. Feedback choices: empty boxes until picked, normal case text */
+.feedback-choice-card .feedback-card-check{background:transparent!important;color:transparent!important;border:1px solid var(--strong)!important}
+.feedback-choice-card:has(input:checked) .feedback-card-check{background:var(--olive-dark)!important;color:var(--brass-ink)!important;border-color:var(--olive-dark)!important}
+.feedback-field label.feedback-choice-card{text-transform:none;letter-spacing:normal;font-size:inherit;font-weight:inherit;color:var(--ink)}
+/* 4. Project record drawing: only the first two boxes are ticked */
+.home-control-panel .record-checks b{background:transparent!important;border:1px solid var(--strong);color:transparent!important;font-size:11px;line-height:15px;text-align:center}
+.home-control-panel .record-checks b:nth-child(1),.home-control-panel .record-checks b:nth-child(2){background:var(--olive-dark)!important;color:var(--brass-ink)!important;border-color:var(--olive-dark)}
+.home-control-panel .record-checks b:after{display:none!important}
+/* 6. Plan buttons sit at the end of the plan instead of floating over it */
+.result-actions{position:static!important;margin:28px auto 40px}
+.result-actions .result-actions-toggle{display:none!important}
+.result-actions.minimized button:not(.result-actions-toggle){display:inline-flex!important}
+/* 7. No stray page numbers on About, How, Mission, Feedback */
+.info-page .editorial-index{display:none!important}
+.editorial-hero{grid-template-columns:minmax(0,1fr) minmax(300px,430px)}
+.mission-hero{grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr)}
+.feedback-hero{grid-template-columns:1fr 180px}
+@media(max-width:850px){.editorial-hero,.mission-hero,.feedback-hero{grid-template-columns:1fr}}
+/* 9 + 10. Field guide heading stacked on the left, grid closed on every side */
+.project-gallery .gallery-intro{display:block;max-width:760px;margin:0 0 24px}
+.project-gallery .gallery-intro h2{margin:8px 0 10px}
+.project-gallery .gallery-intro p{max-width:620px}
+.gallery-grid{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* 11. Columns and cards with consistent edges */
+.planning-guide-grid{gap:32px}
+.planning-guide-grid article,.planning-guide-grid article:first-child{border-right:0!important;padding:18px 0 0}
+.about-principles article,.about-principles article:last-child{border-right:0!important;border-bottom:0!important;border-top:1px solid var(--strong)!important;padding:24px 0}
+.about-principles{gap:32px}
+.how-detail-grid{border:0!important}
+.how-detail-grid article{border-left:0!important;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.how-detail-grid article:nth-child(odd){border-left:1px solid var(--line)!important}
+.how-detail-grid article:nth-child(-n+2){border-top:1px solid var(--line)!important}
+@media(max-width:650px){.how-detail-grid article,.how-detail-grid article:nth-child(even){border-left:1px solid var(--line)!important}.how-detail-grid article:nth-child(2){border-top:0!important}}
+/* 13. Saved projects line up with the rest of the page */
+.resume-section{padding-left:32px!important;padding-right:32px!important}
+.resume-section .resume-inner{max-width:none;margin:0}
+.resume-card{grid-template-columns:minmax(0,1fr) auto!important}
+/* 14. Picked project is obvious; "Different project" no longer looks picked */
+.project-picker button.selected,.project-picker button.selected:hover:not(:disabled){background:var(--olive-dark)!important;border-color:var(--olive-dark)!important;color:var(--brass-ink)!important}
+.project-picker button.selected b,.project-picker button.selected small,.project-picker button.selected span{color:var(--brass-ink)!important}
+.project-picker .picker-different,.project-picker .picker-different:hover:not(:disabled){background:transparent!important;border-style:dashed!important}
+/* 15. Address placeholder reads as a hint */
+#address::placeholder{color:var(--muted);opacity:.75;font-weight:400}
+/* 16. Footer name on one line, no stray dot before the small print */
+.footer-brand{white-space:nowrap;flex-shrink:0}
+.footer-meta .footer-legal{flex-basis:100%}
+.footer-meta span.footer-legal:before{display:none!important}
+/* 17. Question list stays short: it scrolls inside the side column */
+.dossier-index ol{max-height:min(60vh,520px);overflow-y:auto}
+/* 23. Phone: appearance button sits next to Menu */
+@media(max-width:850px){.site-header-inner .theme-toggle{margin-left:auto}.site-header-inner .menu-toggle{margin-left:0}}
+/* 24. Dark mode: dim the light drawings */
+html.theme-dark .architectural-photo img{filter:brightness(.78) contrast(.95)}
+html.theme-dark .home-control-panel .record-window,html.theme-dark .home-control-panel .record-top{background:var(--surface)!important}
+html.theme-dark .home-control-panel .control-graphic{background:var(--warm)!important}
+/* 25. Guide pages use the same header as the main site */
+.guide-page .brand-copy span{display:block}
+.guide-nav a,.guide-nav a:hover{border-radius:0}
+.guide-nav a:not(.guide-nav-cta){display:flex}
+.guide-nav .guide-nav-cta,.guide-nav .guide-nav-cta:hover{background:var(--olive-dark);color:var(--brass-ink);opacity:1}
+@media(max-width:440px){.guide-nav a:not(.guide-nav-cta){display:none}}
