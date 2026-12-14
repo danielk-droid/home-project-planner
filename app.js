@@ -180,7 +180,6 @@ function renderSavedProjects() {
         const total = (p.steps || []).length || 0;
         const key = projectSaveKeyFor(p);
         return '<div class="resume-card">' +
-          '<span>' + escape(String(index + 1).padStart(2,'0')) + '</span>' +
           '<button type="button" class="resume-open" data-resume-key="' + escape(key) + '">' +
             '<b>' + escape(projectLabel(p.type, p)) + '</b>' +
             '<strong>' + escape(p.property.resolvedAddress) + '</strong>' +
@@ -819,7 +818,7 @@ function renderQuestions() {
 
 function propertyHeader() {
   return `<div class="eyebrow">PROPERTY FOUND</div>
-    <h2>${escape(property.resolvedAddress)}</h2>
+    <h2>${escape(property.resolvedAddress)}</h2>${nonResidentialNote(property)}
     <div class="notice"><b>We ask only what can change the plan.</b> If you do not know an answer, choose “I'm not sure.” We will ask clarifying questions instead of making you guess.</div>`;
 }
 
@@ -838,7 +837,7 @@ function propertyFactsMarkup(property) {
   const visible = visiblePropertyEvidence(property);
   if (!visible.length) return '';
   return '<div class="facts compact-facts">' + visible.map(x =>
-    '<span><b>' + escape(x.label) + '</b><strong>' + escape(String(x.value)) + '</strong></span>'
+    '<span><b>' + escape(x.label) + '</b><strong>' + escape(/zoning/i.test(x.label) && String(x.value) === String(property.zoningDistrict) ? zoningLabel(x.value) : String(x.value)) + '</strong></span>'
   ).join('') + '</div>';
 }
 
@@ -920,7 +919,10 @@ function renderQuestionCard({animate=false, keepActive=false} = {}) {
   activeQuestionId = all[questionIndex]?.id || null;
   if (questionIndex >= all.length) { renderReview(all); return; }
   const dossierIndex = $('dossierIndex');
-  if (dossierIndex) dossierIndex.innerHTML = '<div class="eyebrow">PROJECT DOSSIER</div><strong class="dossier-project">' + escape(projectLabel(type)) + '</strong><ol>' + all.filter(q => !q.parentId).map(q => '<li class="' + (q.id === activeQuestionId ? 'dossier-active' : '') + '"' + (q.id === activeQuestionId ? ' aria-current="step"' : '') + '><span>' + escape(q.text) + '</span><b aria-label="' + (answers[q.id] === 'unsure' ? 'Needs confirmation' : answers[q.id] !== undefined ? 'Answered' : 'Not answered') + '">' + (answers[q.id] === 'unsure' ? '?' : answers[q.id] !== undefined ? '✓' : '—') + '</b></li>').join('') + '</ol>';
+  if (dossierIndex) dossierIndex.innerHTML = '<div class="eyebrow">PROJECT DOSSIER</div><strong class="dossier-project">' + escape(projectLabel(type)) + '</strong><p class="small dossier-count">' + all.filter(q => !q.parentId && answers[q.id] !== undefined).length + ' of ' + all.filter(q => !q.parentId).length + ' questions answered</p><ol>' + all.filter(q => !q.parentId).map(q => '<li class="' + (q.id === activeQuestionId ? 'dossier-active' : '') + '"' + (q.id === activeQuestionId ? ' aria-current="step"' : '') + '><span>' + escape(q.text) + '</span><b aria-label="' + (answers[q.id] === 'unsure' ? 'Needs confirmation' : answers[q.id] !== undefined ? 'Answered' : 'Not answered') + '">' + (answers[q.id] === 'unsure' ? '?' : answers[q.id] !== undefined ? '✓' : '—') + '</b></li>').join('') + '</ol>';
+  const dossierList = dossierIndex?.querySelector('ol');
+  const dossierActive = dossierList?.querySelector('.dossier-active');
+  if (dossierList && dossierActive) dossierList.scrollTop = Math.max(0, dossierActive.offsetTop - dossierList.offsetTop - 60);
   const cluster = questionCluster(all, questionIndex);
   const stepProgress = flow.progressFor(all, questionIndex, flowContext(), visitHistory);
   const progress = stepProgress.percent;
@@ -1226,6 +1228,7 @@ const sourceById = id => ({
   'newton-gis':'https://www.newtonma.gov/government/information-technology/gis',
   'newton-zoning':'https://www.newtonma.gov/about/city-maps-available-for-download',
   'newton-planning':'https://www.newtonma.gov/government/planning',
+  'newton-zoning-applications':'https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures',
   'newton-newgov':'https://newtonma.viewpointcloud.com/',
   'newton-fire':'https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews',
   'newton-tree':'https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance',
@@ -1237,9 +1240,27 @@ const sourceById = id => ({
   'newton-isd':'https://www.newtonma.gov/government/inspectional-services'
 }[id]);
 
+const ZONING_PREFIXES = [['SR','Single Residence'],['MR','Multi-Residence'],['BU','Business'],['MU','Mixed Use'],['MAN','Manufacturing'],['PUB','Public Use'],['OS','Open Space']];
+function zoningLabel(code) {
+  if (!code) return 'Zoning not resolved';
+  const c = String(code).trim().toUpperCase();
+  const hit = ZONING_PREFIXES.find(([p]) => c.startsWith(p));
+  if (!hit) return 'Zoning ' + code;
+  const num = c.slice(hit[0].length).trim();
+  return code + ' (' + hit[1] + (num ? ' ' + num : '') + ' district)';
+}
+function isNonResidentialZoning(code) {
+  if (!code) return false;
+  const c = String(code).trim().toUpperCase();
+  return !c.startsWith('SR') && !c.startsWith('MR');
+}
+function nonResidentialNote(property) {
+  if (!isNonResidentialZoning(property?.zoningDistrict)) return '';
+  return '<p class="notice plan-zoning-note"><strong>This property is not in a residential zoning district.</strong> HPP is built for homes in Newton\'s residential districts. Check the address, and confirm what applies with the City before relying on this plan.</p>';
+}
 function guidanceForRequirement(x) {
   const t = (x.title + ' ' + x.action + ' ' + (x.explanation || '')).toLowerCase();
-  if (t.includes('fire')) return {sourceId:'newton-fire', where:'On the Fire Department Plan Reviews page, use the Residential Plan Review (1–6 dwelling units) section and the NewGov submission link. Residential building permit applications are reviewed by Newton Fire.'};  if (t.includes('zoning') || t.includes('setback') || t.includes('far') || t.includes('lot coverage')) return {sourceId:'newton-zoning', where:'On Planning & Development, use the zoning resources and the Zoning review application. The City’s interactive zoning map is also linked from its map resources.'};
+  if (t.includes('fire')) return {sourceId:'newton-fire', where:'On the Fire Department Plan Reviews page, use the Residential Plan Review (1–6 dwelling units) section and the NewGov submission link. Residential building permit applications are reviewed by Newton Fire.'};  if (t.includes('zoning') || t.includes('setback') || t.includes('far') || t.includes('lot coverage')) return {sourceId:'newton-zoning-applications', where:'On Planning & Development, use the zoning resources and the Zoning review application. The City’s interactive zoning map is also linked from its map resources.'};
   if (t.includes('tree')) return {sourceId:'newton-tree', where:'On the Tree Preservation Ordinance page, look for Tree Permit Application – Construction and the Tree Save Area requirements. Exterior construction can require a Tree Permit even when no tree is being removed.'};
   if (t.includes('historic')) return {sourceId:'newton-historic', where:'On Historic Preservation, use Submit an Application to determine whether the property follows the Historic District Commission or Newton Historical Commission track.'};
   if (t.includes('conservation') || t.includes('wetland') || t.includes('floodplain') || t.includes('stream')) return {sourceId:'newton-conservation', where:'On Wetlands Permitting Info, review the regulated-area thresholds and the examples/resources for properties near wetlands, streams, or floodplains.'};
@@ -1284,7 +1305,7 @@ function renderResult(plan, options = {}) {
 
   r.innerHTML = `
     <section class="plan-hero report-title-block">
-      <div><div class="eyebrow">PROJECT PLAN</div><h1>${escape(plan.project.projectCatalogLabel || PROJECTS[type]?.label || 'Project plan')}</h1><p>${escape(property.resolvedAddress)} · ${escape(property.zoningDistrict || 'Zoning not resolved')}</p>${plan.project.projectDescription ? '<p class="plan-note">Project note: ' + escape(plan.project.projectDescription) + '</p>' : ''}</div>
+      <div><div class="eyebrow">PROJECT PLAN</div><h1>${escape(plan.project.projectCatalogLabel || PROJECTS[type]?.label || 'Project plan')}</h1><p>${escape(property.resolvedAddress)} · ${escape(zoningLabel(property.zoningDistrict))}</p>${nonResidentialNote(property)}${plan.project.projectDescription ? '<p class="plan-note">Project note: ' + escape(plan.project.projectDescription) + '</p>' : ''}</div>
       <div class="plan-hero-index">HPP<br><span>PROJECT PLAN</span></div>
     </section>
 
@@ -1468,10 +1489,11 @@ function checklistSection(plan) {
       <span>It means you have worked through the planner's current steps. Requirements can depend on details the planner cannot establish from the available information. Before beginning work, confirm the applicable requirements, approvals, inspections, and property-specific conditions with the appropriate Newton department and qualified professionals.</span>
     </div>
     <ol class="steps">${plan.steps.map((s,i) => {
+      const deps = (s.dependsOn || []).map(id => plan.steps.findIndex(x => x.id === id)).filter(n => n >= 0).map(n => 'step ' + (n + 1) + ' (' + plan.steps[n].title + ')');
       const g = stepGuidance[s.id] || stepGuidance.scope;
       const url = sourceById(g.sourceId);
       return `<li class="step-item"><label class="stepcheck"><input data-step="${i}" type="checkbox" ${s.status === 'complete' ? 'checked' : ''}> <b>${i+1}. ${escape(s.title)}</b></label>
-        <div class="step-extra"><span class="step-depends">Depends on: ${s.dependsOn.length ? s.dependsOn.join(', ') : 'project scope'}</span>
+        <div class="step-extra"><span class="step-depends">${deps.length ? 'Do after: ' + escape(deps.join(', ')) : 'Start here: nothing needs to come first'}</span>
         <div class="step-guidance"><div class="step-guidance-label">HOW TO COMPLETE THIS STEP</div><p>${escape(g.description)}</p><p class="step-where"><strong>Where to go:</strong> ${escape(g.where)}</p>${url ? '<a class="guidance-button" href="' + escape(url) + '" target="_blank" rel="noreferrer">Open official guidance ↗</a>' : ''}</div></div>
       </li>`;
     }).join('')}</ol>
@@ -1526,7 +1548,7 @@ function sectionFor(title, results, statusClass) {
   ${results.map(x => {
     const tailored = guidanceForRequirement(x);
     const url = tailored ? sourceById(tailored.sourceId) : null;
-    return `<article class="result ${statusClass(x.status)}"><div class="result-main"><span class="badge">${x.status.replaceAll('_',' ')}</span><h3>${escape(x.title)}</h3><p>${escape(actionForResult(x))}</p><p class="small">${escape(x.explanation || '')}</p>
+    return `<article class="result ${statusClass(x.status)}"><div class="result-main"><span class="badge">${x.status.replaceAll('_',' ')}</span><h3>${escape(x.title)}</h3><p>${escape(actionForResult(x))}</p>${x.explanation ? '<p class="small">' + escape(x.explanation) + '</p>' : ''}
       ${x.indeterminateFacts?.length ? '<p class="small">' + escape('Newton GIS did not return ' + x.indeterminateFacts.map(factLabel).join(', ') + ' for this property, so this item could not be ruled out. Confirm it with the City.') + '</p>' : ''}
       ${tailored && url ? '<div class="result-guidance"><span>Where to start</span><p class="small">' + escape(tailored.where) + '</p><a class="guidance-button" href="' + escape(url) + '" target="_blank" rel="noreferrer">Open the relevant City page ↗</a></div>' : ''}
     </div></article>`;

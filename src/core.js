@@ -89,7 +89,7 @@ export async function resolveProperty(addressInput) {
 
   if (!addressFeature) {
     const parsed = parseStreetAddress(address);
-    if (!parsed) throw new Error('Enter an address such as 130 Wheeler Road.');
+    if (!parsed) throw new Error('Enter a Newton street address, including the house number.');
     const where = `Number=${parsed.number} AND UPPER(FullStName)=UPPER('${parsed.street.replace(/'/g,"''")}')`;
     const fallback = await query(12, {where, outFields:'*', returnGeometry:true, resultRecordCount:10});
     addressFeature = fallback.features?.[0];
