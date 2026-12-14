@@ -79,13 +79,13 @@ for (const f of flows) {
   }
 }
 
-// 2. Short path: deck with all "no" has exactly 10 steps; last step shows 10 of 10.
+// 2. Short path: deck with all "no" has exactly 9 steps (gutting is only asked after demolition).
 {
   const s = session('deck');
   const positions = walk(s, 'no');
-  assert.equal(positions.length, 10);
-  assert.equal(positions.at(-1).position, 10);
-  assert.equal(positions.at(-1).total, 10);
+  assert.equal(positions.length, 9);
+  assert.equal(positions.at(-1).position, 9);
+  assert.equal(positions.at(-1).total, 9);
 }
 
 // 3. Conditional questions: general project total grows honestly when exterior "yes" adds steps.
@@ -148,7 +148,10 @@ for (const f of flows) {
       const t = session(f.id); Object.assign(t.answers, s.answers); t.index = s.index;
       const c = t.cluster();
       t.submit(['unsure', opt], c);
-      assert.ok(parentValues.includes(t.answers[q.id]), `${q.id}: "${opt}" records a definite answer`);
+      if (opt === 'unknown') {
+        assert.equal(t.answers[q.id], 'unsure', `${q.id}: "can't tell" keeps the answer unsure`);
+        assert.notEqual(t.all()[t.index]?.id, q.id, `${q.id}: "can't tell" still moves the flow forward`);
+      } else assert.ok(parentValues.includes(t.answers[q.id]), `${q.id}: "${opt}" records a definite answer`);
       for (const [k, val] of Object.entries(other)) if (k !== q.id && t.answers[k] !== undefined) assert.deepEqual(t.answers[k], val, `${q.id} overwrote ${k}`);
     }
     void answers;

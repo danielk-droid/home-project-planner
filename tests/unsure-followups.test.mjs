@@ -20,7 +20,10 @@ for (const [id, q] of parents) {
   const allowed = new Set(q.options.map(([v]) => v).filter(v => v !== 'unsure'));
   for (const [v] of fu.options) {
     const r = resolveFollowUps(id, {[fu.id]: v});
-    assert.ok(allowed.has(r), `${id}: "${v}" records a definite answer (${r})`);
+    // "unknown" is the honest "I can't tell" answer on record/deed questions:
+    // it keeps the original question unsure so the plan asks for confirmation.
+    if (v === 'unknown') assert.equal(r, 'unsure', `${id}: "unknown" keeps the answer unsure`);
+    else assert.ok(allowed.has(r), `${id}: "${v}" records a definite answer (${r})`);
   }
   assert.equal(resolveFollowUps(id, {}), null, `${id}: unanswered follow-up records nothing`);
 }
@@ -36,6 +39,14 @@ assert.equal(pick('exteriorChange', 'opening'), 'yes');
 assert.equal(pick('deckNew', 'none'), 'yes');
 assert.equal(pick('deckNew', 'existing'), 'no');
 assert.equal(pick('zoningLotEra', 'before'), 'before_1953');
+assert.equal(pick('zoningLotEra', 'unknown'), 'unsure');
+assert.equal(pick('historicAgeKnown', 'older'), 'yes');
+assert.equal(pick('historicAgeKnown', 'newer'), 'no');
+assert.equal(pick('historicAgeKnown', 'unknown'), 'unsure');
+assert.equal(pick('condoApproval', 'no'), 'no');
+assert.equal(pick('condoApproval', 'unknown'), 'unsure');
+const KEEPS_UNSURE = Object.entries(FOLLOW_UPS).filter(([, [, opts]]) => opts.some(([v]) => v === 'unknown')).map(([id]) => id).sort();
+assert.deepEqual(KEEPS_UNSURE, ['condoApproval', 'historicAgeKnown', 'historicLocalLandmark', 'historicNationalRegister', 'historicPreservationRestriction', 'zoningLotEra'], 'only record and deed questions keep an honest "can\'t tell"');
 
 // Acceptance flow on real project data.
 const ctx = s => ({answers: s.answers, clarifierState: s.clarifierState, clarificationMeta: s.clarificationMeta, flowQuestions: flows.find(f => f.id === 'bathroom')?.questions || []});

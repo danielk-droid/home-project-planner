@@ -60,7 +60,7 @@ console.log('data integrity: PASS ('+rules.length+' rules, '+sources.length+' so
 
 const indexHtml=fs.readFileSync(new URL('../index.html', import.meta.url),'utf8');
 const appJs=fs.readFileSync(new URL('../app.js', import.meta.url),'utf8');
-const stylesCss=fs.readFileSync(new URL('../styles.css', import.meta.url),'utf8');
+const stylesCss=fs.readFileSync(new URL('../site.css', import.meta.url),'utf8');
 
 assert.equal((indexHtml.match(/data-page-link="privacy"/g)||[]).length,1,'privacy should only be linked from the footer');
 assert.equal((indexHtml.match(/data-page-link="terms"/g)||[]).length,1,'terms should only be linked from the footer');

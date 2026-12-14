@@ -200,7 +200,7 @@ function renderSavedProjects() {
       const saved = JSON.parse(storage.get(key) || 'null');
       if (!saved) return;
       const name = projectLabel(saved.type, saved) + ' · ' + saved.property.resolvedAddress;
-      if (!window.confirm('Delete this saved project?\\n\\n' + name)) return;
+      if (!window.confirm('Delete this saved project?\n\n' + name)) return;
       storage.remove(key);
       if (projectSaveKey() === key) startNewProjectState();
       renderSavedProjects();
@@ -790,7 +790,10 @@ $('resolve').onclick = async () => {
       ? {projectCatalogId:catalogId, projectCatalogLabel:projectCatalogItem(catalogId)?.label || null}
       : {};
     // Keep the id created when this project was started; never derive it from inputs.
-    state.id = activeProjectId || newProjectId();
+    // Reuse the id only for a project that has not been saved yet; a new
+    // address lookup after a saved plan starts a new project, so the saved
+    // plan is never overwritten.
+    state.id = activeProjectId && !storage.get(storageKeyForId(activeProjectId)) ? activeProjectId : newProjectId();
     applyProjectState(state);
     history.pushState(null,'','#plan');
     renderQuestions();
@@ -927,7 +930,9 @@ function renderQuestionCard({animate=false, keepActive=false} = {}) {
     const inference = i === 0 ? Object.values(clarificationMeta).find(meta => meta.parentId === q.id) : null;
     const meta = q.parentId && !q.followUpGroup ? clarificationMeta[q.id] : null;
     const groupMeta = i === 0 ? clarificationMeta['__followups_' + q.id] : null;
-    const groupNotice = groupMeta
+    const groupNotice = groupMeta?.inferredAnswer === 'unsure'
+      ? '<div class="clarifier-inference followup-selected" role="status"><span class="clarifier-inference-icon" aria-hidden="true">✓</span><div><strong>We kept “I’m not sure.”</strong> Your plan will list this under what still needs to be confirmed. You can still change it.</div></div>'
+      : groupMeta
       ? '<div class="clarifier-inference followup-selected" role="status"><span class="clarifier-inference-icon" aria-hidden="true">✓</span><div><strong>We selected “' + escape(optionLabel(q, groupMeta.inferredAnswer)) + '” for you</strong> based on your answer to the follow-up. You can still change it.</div></div>'
       : '';
     const inferenceNotice = i > 0 && meta
@@ -1111,10 +1116,10 @@ function choiceControl(q,current,name,inferredAnswer = null,lockInferred = false
     '</div>';
 }
 function numberControl(q,current,id) {
-  return '<div class="number-wrap"><input id="questionNumber-' + escape(id) + '" type="number" min="' + (q.min ?? 0) + '" ' + (q.max != null ? 'max="' + q.max + '"' : '') + ' step="any" value="' + (current ?? '') + '" placeholder="Enter an estimate"><span>' + escape(q.unit || '') + '</span></div>';
+  return '<div class="number-wrap"><input id="questionNumber-' + escape(id) + '" type="number" aria-label="' + escape(q.text + (q.unit ? ' (' + q.unit + ')' : '')) + '" min="' + (q.min ?? 0) + '" ' + (q.max != null ? 'max="' + q.max + '"' : '') + ' step="any" value="' + escape(current ?? '') + '" placeholder="Enter an estimate"><span>' + escape(q.unit || '') + '</span></div>';
 }
 function textControl(q,current,id) {
-  return '<div class="text-wrap"><textarea id="questionText-' + escape(id) + '" rows="4" maxlength="500" placeholder="Describe it briefly">' + escape(current ?? '') + '</textarea></div>';
+  return '<div class="text-wrap"><textarea id="questionText-' + escape(id) + '" rows="4" maxlength="500" aria-label="' + escape(q.text) + '" placeholder="Describe it briefly">' + escape(current ?? '') + '</textarea></div>';
 }
 function readQuestionValue(q) {
   if (q.kind === 'choice') return document.querySelector('input[name="questionChoice-' + q.id + '"]:checked')?.value;
@@ -1279,7 +1284,7 @@ function renderResult(plan, options = {}) {
 
   r.innerHTML = `
     <section class="plan-hero report-title-block">
-      <div><div class="eyebrow">PROJECT PLAN</div><h1>${escape(plan.project.projectCatalogLabel || PROJECTS[type].label)}</h1><p>${escape(property.resolvedAddress)} · ${escape(property.zoningDistrict || 'Zoning not resolved')}</p>${plan.project.projectDescription ? '<p class="plan-note">Project note: ' + escape(plan.project.projectDescription) + '</p>' : ''}</div>
+      <div><div class="eyebrow">PROJECT PLAN</div><h1>${escape(plan.project.projectCatalogLabel || PROJECTS[type]?.label || 'Project plan')}</h1><p>${escape(property.resolvedAddress)} · ${escape(property.zoningDistrict || 'Zoning not resolved')}</p>${plan.project.projectDescription ? '<p class="plan-note">Project note: ' + escape(plan.project.projectDescription) + '</p>' : ''}</div>
       <div class="plan-hero-index">HPP<br><span>PROJECT PLAN</span></div>
     </section>
 

@@ -4,7 +4,7 @@
 
 Structured inventory created for TECH consumption. No frontend/application rules/questions were modified.
 
-- Inventory: `data/regulatory_rule_inventory_2026-09-23.json`
+- Inventory: `docs/archive/regulatory_rule_inventory_2026-09-23.json`
 - Rules: **54**
 - Deterministic rules: **45**
 - Rules requiring confirmation/unknown-state handling: **49**

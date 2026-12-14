@@ -20,6 +20,12 @@ The Newton GIS services are ArcGIS services. HPP displays attribution in the web
 
 HPP does not bundle or redistribute the ArcGIS software itself.
 
+## Images
+
+The front-page drawing (`assets/newton-colonial.svg`) is an original vector drawing made for HPP. It is not a photo or a record of any real property, it was not made with an image generator, and it carries no third-party license.
+
 ## Other services
+
+Answers sent through the feedback form, and anonymous usage counts, are saved to a Google Sheet that the site owner controls, through the Google Sheets API (`api/feedback.js`, `api/track.js`). Google's terms apply to that storage: https://developers.google.com/terms
 
 Google Analytics and Vercel Analytics are not currently enabled in the repository. If either is added, the implementation, privacy disclosures, and applicable terms will be reviewed before activation.
