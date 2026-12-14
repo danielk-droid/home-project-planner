@@ -1804,7 +1804,7 @@ html.theme-dark .home-how-tech .how-tech-graphic em{background:var(--olive-soft)
 .feedback-hero{grid-template-columns:1fr 180px}
 @media(max-width:850px){.editorial-hero,.mission-hero,.feedback-hero{grid-template-columns:1fr}}
 /* 9 + 10. Field guide heading stacked on the left, grid closed on every side */
-.project-gallery .gallery-intro{display:block;max-width:760px}
+.project-gallery .gallery-intro{display:block;max-width:760px;margin:0 0 24px}
 .project-gallery .gallery-intro h2{margin:8px 0 10px}
 .project-gallery .gallery-intro p{max-width:620px}
 .gallery-grid{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -1813,8 +1813,11 @@ html.theme-dark .home-how-tech .how-tech-graphic em{background:var(--olive-soft)
 .planning-guide-grid article,.planning-guide-grid article:first-child{border-right:0!important;padding:18px 0 0}
 .about-principles article,.about-principles article:last-child{border-right:0!important;border-bottom:0!important;border-top:1px solid var(--strong)!important;padding:24px 0}
 .about-principles{gap:32px}
-.how-detail-grid{border-left:1px solid var(--line)}
-.how-detail-grid article:nth-child(even){border-left:0!important}
+.how-detail-grid{border:0!important}
+.how-detail-grid article{border-left:0!important;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.how-detail-grid article:nth-child(odd){border-left:1px solid var(--line)!important}
+.how-detail-grid article:nth-child(-n+2){border-top:1px solid var(--line)!important}
+@media(max-width:650px){.how-detail-grid article,.how-detail-grid article:nth-child(even){border-left:1px solid var(--line)!important}.how-detail-grid article:nth-child(2){border-top:0!important}}
 /* 13. Saved projects line up with the rest of the page */
 .resume-section{padding-left:32px!important;padding-right:32px!important}
 .resume-section .resume-inner{max-width:none;margin:0}
