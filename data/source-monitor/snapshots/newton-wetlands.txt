@@ -1,0 +1,230 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": false,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "3.3.0",
+ "copyrightText": "",
+ "currentVersion": 11.3,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "This layer shows wetlands in Newton. These were originally mapped by the state Department of Environmental Protection (DEP). Some of the wetlands have been updated after site visits and where wetlands have been marked with flags, the boundaries have been adjusted.The wetlands shown in this data layer are for planning purposes only. Wetlands boundary determination for other purposes, such as the Wetlands Protection Act MA Act M.G.L. c. 131 or local  by-laws, must use the relevant procedures and criteria.",
+ "displayField": "Name",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     115,
+     178,
+     255,
+     255
+    ],
+    "outline": null,
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 748483.0115373284,
+  "xmin": 718201.9561778381,
+  "ymax": 2961321.5869140476,
+  "ymin": 2923766.9134880453
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "Boundary Source",
+   "domain": null,
+   "length": 10,
+   "name": "BoundarySource",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Name",
+   "domain": null,
+   "length": 50,
+   "name": "Name",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Type",
+   "domain": null,
+   "length": 10,
+   "name": "Type",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Shape",
+   "domain": null,
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "Shape_Length",
+   "domain": null,
+   "name": "Shape_Length",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Shape_Area",
+   "domain": null,
+   "name": "Shape_Area",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "Shape",
+  "name": "Shape",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "mapUnits": {
+   "uwkid": 9003
+  },
+  "shapeAreaFieldName": "Shape_Area",
+  "shapeLengthFieldName": "Shape_Length",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 27,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_OBJECTID"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_Shape"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "FDO_GlobalID"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Wetlands",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "447fb3207aad4927b7793f8c285e1d16",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -36530900,
+  "falseY": -28803200,
+  "falseZ": 0,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.001,
+  "xyUnits": 122610652.81195112,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}
