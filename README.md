@@ -55,6 +55,6 @@ Run all tests with `npm test`. It also checks that `docs/professional-review-pac
 
 ## Launch status
 
-The engineering release gate passes. Public launch stays blocked until the owner closes REV-002 (professional review of the rules) and REV-006 (owner's live test). See `docs/governance.md` and `docs/live-validation-rev-006.md`.
+The engineering release gate passes. Public launch stays blocked until REV-002 (professional review of the rules) is done. The owner's live test (REV-006) passed and was closed on 2026-12-16. See `docs/governance.md` and `docs/live-validation-rev-006.md`.
 
 Older research notes are in `docs/archive/`.

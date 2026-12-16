@@ -18,7 +18,7 @@ HPP's trust chain: official source → source registry (tier, version) → rule 
 Adding or changing a rule requires: official tier 0–1 source, registry entry, uncertainty behavior, boundary/missing-data tests, and a passing release gate. Substantive interpretations go through the review queue before merge; passing tests alone does not authorize them.
 
 ## Limitations
-Legacy rules are marked `legacy_unreviewed` pending professional review (REV-002). Source versions other than the zoning ordinance are tracked by verification date only. Live GIS and Feedback delivery must be verified by the owner (REV-006).
+Legacy rules are marked `legacy_unreviewed` pending professional review (REV-002). Source versions other than the zoning ordinance are tracked by verification date only. Live GIS and Feedback delivery were verified by the owner on 2026-12-16 (REV-006, closed).
 
 ## Enforced invariants (release gate)
 
@@ -34,7 +34,7 @@ Limitations: risk class affects fallback requirements, release enforcement and t
 
 ## Review states and launch blockers
 
-`review_index.json` states: `open`, `owner_decided`, `professionally_reviewed`, `closed`. REV-002 (professional review of critical rules) and REV-006 (one live Newton lookup + one live Feedback submission) are `open` and `releaseBlocking`; the gate rejects closing or owner-deciding them, rejects any rule marked `professionally_reviewed` while REV-002 is not professionally reviewed, and prints them as public-launch blockers on every run. Automated tests are never professional or real-world validation. REV-003/004/005/007/008 are `owner_decided` (keep front-setback referral, keep facade-width limitation, keep GIS-only flood/wetland approach, accept historical public copies, keep minimal public metadata).
+`review_index.json` states: `open`, `owner_decided`, `professionally_reviewed`, `closed`. REV-002 (professional review of critical rules) is `open` and `releaseBlocking`; REV-006 (one live Newton lookup + one live Feedback submission) was closed by the owner on 2026-12-16 after the live test. The gate rejects closing or owner-deciding any item still marked `releaseBlocking`, rejects any rule marked `professionally_reviewed` while REV-002 is not professionally reviewed, and prints remaining blockers as public-launch blockers on every run. Automated tests are never professional or real-world validation. REV-003/004/005/007/008 are `owner_decided` (keep front-setback referral, keep facade-width limitation, keep GIS-only flood/wetland approach, accept historical public copies, keep minimal public metadata).
 
 ## External validation materials
 

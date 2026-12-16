@@ -28,8 +28,8 @@
     },
     {
       "id": "REV-006",
-      "status": "open",
-      "releaseBlocking": true
+      "status": "closed",
+      "releaseBlocking": false
     },
     {
       "id": "REV-007",
