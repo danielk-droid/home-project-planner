@@ -1,6 +1,6 @@
 # Final live test (REV-006)
 
-REV-006 stays **open** until the owner completes both tests below on the deployed site and records the result in the private review repository. Automation never closes it.
+**Closed 2026-12-16.** The owner ran both tests below on the production site: a real Newton house lookup returned parcel facts and led to a plan, and one Feedback submission arrived as a new row in the feedback Sheet. The result is recorded in the private review repository. Automation never closes it.
 
 Site: the current Production deployment of `main` (Vercel project `home-project-planner`, e.g. https://home-project-planner-5onycgphw-daniel-projects16.vercel.app or the production domain).
 
