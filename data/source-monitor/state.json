@@ -1,25 +1,16 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T17:17:07.649Z",
+  "generatedAt": "2026-12-17T13:11:08.307Z",
   "sources": {
     "newton-gis": {
       "hash": "121d3f75e1a5d462547d4e91cc13f1b2e43eb6af4ac789c0c9f40e22486407a1",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:56.851Z",
+      "checkedAt": "2026-12-17T13:11:02.332Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 168103,
+      "bytes": 168107,
       "normalizedBytes": 1591,
       "finalUrl": "https://www.newtonma.gov/government/information-technology/gis",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.129Z",
-          "hash": "a250f5f16343757dfa7df506afc749e6bbe3875ab636c7dd75daf24faf7f057e",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 167656,
-          "normalizedBytes": 11068,
-          "finalUrl": "https://www.newtonma.gov/government/information-technology/gis"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.302Z",
           "hash": "5b9ba89919d3fc7a12eb12e30bd14ae66b7d124c7674c7a07fe2fa40b22b8602",
@@ -190,27 +181,27 @@
           "bytes": 168103,
           "normalizedBytes": 1591,
           "finalUrl": "https://www.newtonma.gov/government/information-technology/gis"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.332Z",
+          "hash": "121d3f75e1a5d462547d4e91cc13f1b2e43eb6af4ac789c0c9f40e22486407a1",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 168107,
+          "normalizedBytes": 1591,
+          "finalUrl": "https://www.newtonma.gov/government/information-technology/gis"
         }
       ]
     },
     "newton-addresses": {
       "hash": "c014a76685a232a273ee78984aa92f309a696a68b139eb82fa0fe82b1d622d45",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.003Z",
+      "checkedAt": "2026-12-17T13:11:02.655Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 11422,
       "normalizedBytes": 8518,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/12?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.314Z",
-          "hash": "c014a76685a232a273ee78984aa92f309a696a68b139eb82fa0fe82b1d622d45",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 11422,
-          "normalizedBytes": 8518,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/12?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.396Z",
           "hash": "c014a76685a232a273ee78984aa92f309a696a68b139eb82fa0fe82b1d622d45",
@@ -381,27 +372,27 @@
           "bytes": 11422,
           "normalizedBytes": 8518,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/12?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.655Z",
+          "hash": "c014a76685a232a273ee78984aa92f309a696a68b139eb82fa0fe82b1d622d45",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 11422,
+          "normalizedBytes": 8518,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/12?f=pjson"
         }
       ]
     },
     "newton-parcels": {
       "hash": "db88eec0570cd9711af7152de6ea3a0fa987f597bb512cb813ae422851173ab5",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.037Z",
+      "checkedAt": "2026-12-17T13:11:02.729Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 8832,
       "normalizedBytes": 7088,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.354Z",
-          "hash": "db88eec0570cd9711af7152de6ea3a0fa987f597bb512cb813ae422851173ab5",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 8832,
-          "normalizedBytes": 7088,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.420Z",
           "hash": "db88eec0570cd9711af7152de6ea3a0fa987f597bb512cb813ae422851173ab5",
@@ -572,27 +563,27 @@
           "bytes": 8832,
           "normalizedBytes": 7088,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.729Z",
+          "hash": "db88eec0570cd9711af7152de6ea3a0fa987f597bb512cb813ae422851173ab5",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 8832,
+          "normalizedBytes": 7088,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47?f=pjson"
         }
       ]
     },
     "newton-zoning": {
       "hash": "d6c53573d6d7a37762da23306949e3f104232485bf61f7ff3ad2125ddb6e6ecd",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.069Z",
+      "checkedAt": "2026-12-17T13:11:02.802Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 5331,
       "normalizedBytes": 4389,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/24?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.393Z",
-          "hash": "d6c53573d6d7a37762da23306949e3f104232485bf61f7ff3ad2125ddb6e6ecd",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 5331,
-          "normalizedBytes": 4389,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/24?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.443Z",
           "hash": "d6c53573d6d7a37762da23306949e3f104232485bf61f7ff3ad2125ddb6e6ecd",
@@ -763,27 +754,27 @@
           "bytes": 5331,
           "normalizedBytes": 4389,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/24?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.802Z",
+          "hash": "d6c53573d6d7a37762da23306949e3f104232485bf61f7ff3ad2125ddb6e6ecd",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 5331,
+          "normalizedBytes": 4389,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/24?f=pjson"
         }
       ]
     },
     "newton-historic-districts": {
       "hash": "21eb672a08ed00f15bbd363ecc3b263ca21e830037ab086df2504a7c5d0e3bfe",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.102Z",
+      "checkedAt": "2026-12-17T13:11:02.874Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 5203,
       "normalizedBytes": 4292,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.433Z",
-          "hash": "21eb672a08ed00f15bbd363ecc3b263ca21e830037ab086df2504a7c5d0e3bfe",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 5203,
-          "normalizedBytes": 4292,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.466Z",
           "hash": "21eb672a08ed00f15bbd363ecc3b263ca21e830037ab086df2504a7c5d0e3bfe",
@@ -954,27 +945,27 @@
           "bytes": 5203,
           "normalizedBytes": 4292,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.874Z",
+          "hash": "21eb672a08ed00f15bbd363ecc3b263ca21e830037ab086df2504a7c5d0e3bfe",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 5203,
+          "normalizedBytes": 4292,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39?f=pjson"
         }
       ]
     },
     "newton-floodplain": {
       "hash": "d6decb01fcf7e366915cbb181a439367c32e0e95800baa435782591148a14252",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.134Z",
+      "checkedAt": "2026-12-17T13:11:02.945Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 6052,
       "normalizedBytes": 5025,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:39.472Z",
-          "hash": "d6decb01fcf7e366915cbb181a439367c32e0e95800baa435782591148a14252",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 6052,
-          "normalizedBytes": 5025,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:18.489Z",
           "hash": "d6decb01fcf7e366915cbb181a439367c32e0e95800baa435782591148a14252",
@@ -1145,27 +1136,27 @@
           "bytes": 6052,
           "normalizedBytes": 5025,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:02.945Z",
+          "hash": "d6decb01fcf7e366915cbb181a439367c32e0e95800baa435782591148a14252",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 6052,
+          "normalizedBytes": 5025,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41?f=pjson"
         }
       ]
     },
     "newton-planning": {
       "hash": "627dedca1276bebaff8fa02407ad3cd70cf927c5a2974070449a5090122437c5",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:57.761Z",
+      "checkedAt": "2026-12-17T13:11:03.074Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 226874,
+      "bytes": 226878,
       "normalizedBytes": 5887,
       "finalUrl": "https://www.newtonma.gov/government/planning",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:40.371Z",
-          "hash": "a26cb49da8a256655bc72bac6e5ccfbd66b0f795cbc0fbd5fbc170da1b2f0bdc",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 225128,
-          "normalizedBytes": 17620,
-          "finalUrl": "https://www.newtonma.gov/government/planning"
-        },
         {
           "checkedAt": "2026-12-02T02:40:19.216Z",
           "hash": "dac28939c0ffbafb9b3c120225ea69ed9afb7562d32a50ec839cafd20ddefcf6",
@@ -1336,27 +1327,27 @@
           "bytes": 226874,
           "normalizedBytes": 5887,
           "finalUrl": "https://www.newtonma.gov/government/planning"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:03.074Z",
+          "hash": "627dedca1276bebaff8fa02407ad3cd70cf927c5a2974070449a5090122437c5",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 226878,
+          "normalizedBytes": 5887,
+          "finalUrl": "https://www.newtonma.gov/government/planning"
         }
       ]
     },
     "newton-electrical-plumbing-gas": {
       "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:58.350Z",
+      "checkedAt": "2026-12-17T13:11:03.182Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 175382,
+      "bytes": 175386,
       "normalizedBytes": 2011,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:40.530Z",
-          "hash": "a2883bb8cb19512319f933ccf9cc1bc9058ec0dd0326cde4671bde7dfdfce774",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 174935,
-          "normalizedBytes": 11389,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
-        },
         {
           "checkedAt": "2026-12-02T02:40:19.838Z",
           "hash": "0d4a5694bbd9d2cd267b3951cbb58b97cd1959af46954ccc7a3b046ff9c1417e",
@@ -1527,27 +1518,27 @@
           "bytes": 175382,
           "normalizedBytes": 2011,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:03.182Z",
+          "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 175386,
+          "normalizedBytes": 2011,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
         }
       ]
     },
     "newton-fire": {
       "hash": "71319bb18e93383c2951317f04781b3b72f02432b346ff55f8aeb71e085143fe",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:59.140Z",
+      "checkedAt": "2026-12-17T13:11:03.782Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 171101,
+      "bytes": 171105,
       "normalizedBytes": 4904,
       "finalUrl": "https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:41.143Z",
-          "hash": "c005302128484077e388be2d18f096cd6392b73a8e191be2ea11313981987c96",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 170654,
-          "normalizedBytes": 14412,
-          "finalUrl": "https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews"
-        },
         {
           "checkedAt": "2026-12-02T02:40:20.528Z",
           "hash": "53fe617e167a59b1f7f0471eae4c96e6f3e528c6b9fb0e8c3acac4fdaad25775",
@@ -1718,27 +1709,27 @@
           "bytes": 171101,
           "normalizedBytes": 4904,
           "finalUrl": "https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:03.782Z",
+          "hash": "71319bb18e93383c2951317f04781b3b72f02432b346ff55f8aeb71e085143fe",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 171105,
+          "normalizedBytes": 4904,
+          "finalUrl": "https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews"
         }
       ]
     },
     "newton-tree": {
       "hash": "dc70823806f2b6f78f6fa2a106e05a6beee7bc641e257447efb08d0f842be4e2",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:16:59.736Z",
+      "checkedAt": "2026-12-17T13:11:04.396Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 186940,
+      "bytes": 186944,
       "normalizedBytes": 8117,
       "finalUrl": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:41.709Z",
-          "hash": "8d101156c6bff8ec41138dffe74ec4420ce43904f2b9cfd006b5e7bfabf2e9ff",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 185962,
-          "normalizedBytes": 18330,
-          "finalUrl": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
-        },
         {
           "checkedAt": "2026-12-02T02:40:21.094Z",
           "hash": "609390cae8e9b3cda2aff745b91e586180728a988753a7187b2634c6f6333363",
@@ -1909,27 +1900,27 @@
           "bytes": 186940,
           "normalizedBytes": 8117,
           "finalUrl": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:04.396Z",
+          "hash": "dc70823806f2b6f78f6fa2a106e05a6beee7bc641e257447efb08d0f842be4e2",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 186944,
+          "normalizedBytes": 8117,
+          "finalUrl": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
         }
       ]
     },
     "newton-conservation": {
       "hash": "df2b6b90f1e47797706bc54c94ccc4111327d0d8e4276d72191adfbdd484db86",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:00.296Z",
+      "checkedAt": "2026-12-17T13:11:04.543Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 280943,
+      "bytes": 280947,
       "normalizedBytes": 9595,
       "finalUrl": "https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:42.317Z",
-          "hash": "7158a4598cfca75e4222245c49bd08582afebb2f1e6871b740a3dca189455572",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 280806,
-          "normalizedBytes": 22201,
-          "finalUrl": "https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev"
-        },
         {
           "checkedAt": "2026-12-02T02:40:21.769Z",
           "hash": "9eccf0e5ac1ed92fcbe4c9fef86d2544d3b4f3207f5a379c39335d30e5c933fc",
@@ -2100,27 +2091,27 @@
           "bytes": 280943,
           "normalizedBytes": 9595,
           "finalUrl": "https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:04.543Z",
+          "hash": "df2b6b90f1e47797706bc54c94ccc4111327d0d8e4276d72191adfbdd484db86",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 280947,
+          "normalizedBytes": 9595,
+          "finalUrl": "https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev"
         }
       ]
     },
     "newton-historic": {
       "hash": "c3069d279b6a05bd84b2c90cfb6997d2ffe53077314f14cfafe09ea8c9fb85b6",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:01.062Z",
+      "checkedAt": "2026-12-17T13:11:04.670Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 266449,
+      "bytes": 266453,
       "normalizedBytes": 8497,
       "finalUrl": "https://www.newtonma.gov/government/planning/historic-preservation",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:43.121Z",
-          "hash": "540a281a208baacec288ae8e5d8d94dafe25fd4e3231aaf414e9a0a301817ea3",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 266312,
-          "normalizedBytes": 21120,
-          "finalUrl": "https://www.newtonma.gov/government/planning/historic-preservation"
-        },
         {
           "checkedAt": "2026-12-02T02:40:22.310Z",
           "hash": "6e92a454295c0cb60f72f694fa429783a897e445c6544687be461e945be257a0",
@@ -2291,27 +2282,27 @@
           "bytes": 266449,
           "normalizedBytes": 8497,
           "finalUrl": "https://www.newtonma.gov/government/planning/historic-preservation"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:04.670Z",
+          "hash": "c3069d279b6a05bd84b2c90cfb6997d2ffe53077314f14cfafe09ea8c9fb85b6",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 266453,
+          "normalizedBytes": 8497,
+          "finalUrl": "https://www.newtonma.gov/government/planning/historic-preservation"
         }
       ]
     },
     "newton-far": {
       "hash": "b4aab579bb62183c061389edb891c4d5f88e5b81aea46d9effd7787ee0bd08fd",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:01.204Z",
+      "checkedAt": "2026-12-17T13:11:04.932Z",
       "contentType": "text/html; charset=UTF-8",
       "bytes": 5572,
       "normalizedBytes": 1673,
       "finalUrl": "https://apps2.newtonma.gov/apps/far/",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:43.291Z",
-          "hash": "02949bcbdb84b4013a648dd91da5b8d17053724556ec26dd03764e81a4158127",
-          "status": "unchanged",
-          "contentType": "text/html; charset=UTF-8",
-          "bytes": 5572,
-          "normalizedBytes": 1757,
-          "finalUrl": "https://apps2.newtonma.gov/apps/far/"
-        },
         {
           "checkedAt": "2026-12-02T02:40:22.356Z",
           "hash": "02949bcbdb84b4013a648dd91da5b8d17053724556ec26dd03764e81a4158127",
@@ -2482,27 +2473,27 @@
           "bytes": 5572,
           "normalizedBytes": 1673,
           "finalUrl": "https://apps2.newtonma.gov/apps/far/"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:04.932Z",
+          "hash": "b4aab579bb62183c061389edb891c4d5f88e5b81aea46d9effd7787ee0bd08fd",
+          "status": "unchanged",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5572,
+          "normalizedBytes": 1673,
+          "finalUrl": "https://apps2.newtonma.gov/apps/far/"
         }
       ]
     },
     "newton-inspections": {
       "hash": "46ed8a78a530ece2704e0f6b0fbd7969d5e938b91c5f8862d78e23a7eb061efd",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:01.794Z",
+      "checkedAt": "2026-12-17T13:11:05.481Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 174640,
+      "bytes": 174644,
       "normalizedBytes": 3099,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:43.742Z",
-          "hash": "7663a9b7b5e2ea3e11fafcfc173fba80a435c3f3988d0ee2843783bffe4015c8",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 174193,
-          "normalizedBytes": 12448,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376"
-        },
         {
           "checkedAt": "2026-12-02T02:40:23.210Z",
           "hash": "78c99501a52555487782849b7e2f766c833be3a3df1ee3feb9dea14384ae145d",
@@ -2673,27 +2664,27 @@
           "bytes": 174640,
           "normalizedBytes": 3099,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:05.481Z",
+          "hash": "46ed8a78a530ece2704e0f6b0fbd7969d5e938b91c5f8862d78e23a7eb061efd",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 174644,
+          "normalizedBytes": 3099,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376"
         }
       ]
     },
     "newton-closeout": {
       "hash": "ca961230938987aa9a9716b95ca8f442e1c3340f1fc3195bbe8459c1d0f9eaac",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:02.409Z",
+      "checkedAt": "2026-12-17T13:11:05.958Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 164356,
+      "bytes": 164360,
       "normalizedBytes": 2974,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:44.235Z",
-          "hash": "1aedd3df0cec8c2c2b6e09ad13405f4f316ac0434bad970ed23748e31bcb5880",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 163909,
-          "normalizedBytes": 12303,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits"
-        },
         {
           "checkedAt": "2026-12-02T02:40:24.394Z",
           "hash": "9e57741ed406a517b3b72d1c0bbfcbd2cb74c78bdaead83c4bd75847b13ae3ac",
@@ -2864,27 +2855,27 @@
           "bytes": 164356,
           "normalizedBytes": 2974,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:05.958Z",
+          "hash": "ca961230938987aa9a9716b95ca8f442e1c3340f1fc3195bbe8459c1d0f9eaac",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 164360,
+          "normalizedBytes": 2974,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits"
         }
       ]
     },
     "ma-building-code": {
       "hash": "46b96871e5e80136bd44f1999fdeaa4f43dd9deba5d6099c576c3e24121d2b3f",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:02.504Z",
+      "checkedAt": "2026-12-17T13:11:06.104Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 192103,
       "normalizedBytes": 1907,
       "finalUrl": "https://www.mass.gov/massachusetts-state-building-code-780-cmr",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:44.449Z",
-          "hash": "a8002accfb896433d8e143bbd5317ff164990be5517846a3f3e6fccaf2e6deeb",
-          "status": "unchanged",
-          "contentType": "text/html; charset=UTF-8",
-          "bytes": 192103,
-          "normalizedBytes": 7535,
-          "finalUrl": "https://www.mass.gov/massachusetts-state-building-code-780-cmr"
-        },
         {
           "checkedAt": "2026-12-02T02:40:24.753Z",
           "hash": "a8002accfb896433d8e143bbd5317ff164990be5517846a3f3e6fccaf2e6deeb",
@@ -3055,27 +3046,27 @@
           "bytes": 192103,
           "normalizedBytes": 1907,
           "finalUrl": "https://www.mass.gov/massachusetts-state-building-code-780-cmr"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:06.104Z",
+          "hash": "46b96871e5e80136bd44f1999fdeaa4f43dd9deba5d6099c576c3e24121d2b3f",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 192103,
+          "normalizedBytes": 1907,
+          "finalUrl": "https://www.mass.gov/massachusetts-state-building-code-780-cmr"
         }
       ]
     },
     "newton-building-checklist": {
       "hash": "50a19bbb859e69416b15a8fbe05e14aeff04bfddcdd4580fc942562f2c76458e",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:02.743Z",
+      "checkedAt": "2026-12-17T13:11:06.489Z",
       "contentType": "application/pdf",
       "bytes": 173340,
       "normalizedBytes": 173340,
       "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:44.692Z",
-          "hash": "50a19bbb859e69416b15a8fbe05e14aeff04bfddcdd4580fc942562f2c76458e",
-          "status": "extraction_failure",
-          "contentType": "application/pdf",
-          "bytes": 173340,
-          "normalizedBytes": 173340,
-          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564"
-        },
         {
           "checkedAt": "2026-12-02T02:40:24.954Z",
           "hash": "50a19bbb859e69416b15a8fbe05e14aeff04bfddcdd4580fc942562f2c76458e",
@@ -3246,27 +3237,27 @@
           "bytes": 173340,
           "normalizedBytes": 173340,
           "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:06.489Z",
+          "hash": "50a19bbb859e69416b15a8fbe05e14aeff04bfddcdd4580fc942562f2c76458e",
+          "status": "unchanged",
+          "contentType": "application/pdf",
+          "bytes": 173340,
+          "normalizedBytes": 173340,
+          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564"
         }
       ]
     },
     "newton-energy-code": {
       "hash": "afc0cf431b39832c432cf781716f334e1241ac7ca107bc2efce446c1ee3f3fa4",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:03.406Z",
+      "checkedAt": "2026-12-17T13:11:06.584Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 165011,
+      "bytes": 165014,
       "normalizedBytes": 2887,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services/energy-code",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:45.419Z",
-          "hash": "72d8645a962268229b8a22576d0a9c22fb68061ea60e8869ebbbe800e34960bf",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 164560,
-          "normalizedBytes": 12245,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/energy-code"
-        },
         {
           "checkedAt": "2026-12-02T02:40:25.700Z",
           "hash": "ee06e32511cb9141840c94a12dcb47e049b696023cdf93a16a0b2d24e27361f8",
@@ -3437,27 +3428,27 @@
           "bytes": 165011,
           "normalizedBytes": 2887,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services/energy-code"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:06.584Z",
+          "hash": "afc0cf431b39832c432cf781716f334e1241ac7ca107bc2efce446c1ee3f3fa4",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 165014,
+          "normalizedBytes": 2887,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services/energy-code"
         }
       ]
     },
     "newton-newgov": {
       "hash": "9de78860a881b16c722cab197e2f257cdbee09934a1828eaafc57446d43ef405",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:04.100Z",
+      "checkedAt": "2026-12-17T13:11:06.678Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 200620,
+      "bytes": 200624,
       "normalizedBytes": 1686,
       "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:45.903Z",
-          "hash": "fcc95b0764676a509bc2e86ac776d5c7850c06eba67d6bef20f7955a44260f9d",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 200483,
-          "normalizedBytes": 14182,
-          "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
-        },
         {
           "checkedAt": "2026-12-02T02:40:26.371Z",
           "hash": "8510e46eee8565b9820d85a101fcb6c0a0bd9106a8991c081386f15395184cc8",
@@ -3628,27 +3619,27 @@
           "bytes": 200620,
           "normalizedBytes": 1686,
           "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:06.678Z",
+          "hash": "9de78860a881b16c722cab197e2f257cdbee09934a1828eaafc57446d43ef405",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 200624,
+          "normalizedBytes": 1686,
+          "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
         }
       ]
     },
     "newton-final-checklist": {
       "hash": "7bcc5203d5d9d6cca936e1e5b1732330bf80cda080e8b9076650d8c6f15b140f",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:04.450Z",
+      "checkedAt": "2026-12-17T13:11:06.967Z",
       "contentType": "application/pdf",
       "bytes": 219992,
       "normalizedBytes": 219992,
       "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29413/639029479026700000",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:46.135Z",
-          "hash": "7bcc5203d5d9d6cca936e1e5b1732330bf80cda080e8b9076650d8c6f15b140f",
-          "status": "extraction_failure",
-          "contentType": "application/pdf",
-          "bytes": 219992,
-          "normalizedBytes": 219992,
-          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29413/639029479026700000"
-        },
         {
           "checkedAt": "2026-12-02T02:40:26.629Z",
           "hash": "7bcc5203d5d9d6cca936e1e5b1732330bf80cda080e8b9076650d8c6f15b140f",
@@ -3819,27 +3810,27 @@
           "bytes": 219992,
           "normalizedBytes": 219992,
           "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29413/639029479026700000"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:06.967Z",
+          "hash": "7bcc5203d5d9d6cca936e1e5b1732330bf80cda080e8b9076650d8c6f15b140f",
+          "status": "unchanged",
+          "contentType": "application/pdf",
+          "bytes": 219992,
+          "normalizedBytes": 219992,
+          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29413/639029479026700000"
         }
       ]
     },
     "newton-wetlands": {
       "hash": "7a47c762183210f305c8c3514eb6a19e8a240bdfcdb151a2de549d7e11a9ea29",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:04.587Z",
+      "checkedAt": "2026-12-17T13:11:07.266Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 5622,
       "normalizedBytes": 4745,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/27?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:46.305Z",
-          "hash": "7a47c762183210f305c8c3514eb6a19e8a240bdfcdb151a2de549d7e11a9ea29",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 5622,
-          "normalizedBytes": 4745,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/27?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:26.727Z",
           "hash": "7a47c762183210f305c8c3514eb6a19e8a240bdfcdb151a2de549d7e11a9ea29",
@@ -4010,27 +4001,27 @@
           "bytes": 5622,
           "normalizedBytes": 4745,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/27?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.266Z",
+          "hash": "7a47c762183210f305c8c3514eb6a19e8a240bdfcdb151a2de549d7e11a9ea29",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 5622,
+          "normalizedBytes": 4745,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/27?f=pjson"
         }
       ]
     },
     "newton-streams": {
       "hash": "56955a68ca905fbec9a18bb1c5037723786614970fb6fe415e02fc070f370527",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:04.618Z",
+      "checkedAt": "2026-12-17T13:11:07.339Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 5479,
       "normalizedBytes": 4634,
       "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/16?f=pjson",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:46.343Z",
-          "hash": "56955a68ca905fbec9a18bb1c5037723786614970fb6fe415e02fc070f370527",
-          "status": "unchanged",
-          "contentType": "text/plain; charset=UTF-8",
-          "bytes": 5479,
-          "normalizedBytes": 4634,
-          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/16?f=pjson"
-        },
         {
           "checkedAt": "2026-12-02T02:40:26.751Z",
           "hash": "56955a68ca905fbec9a18bb1c5037723786614970fb6fe415e02fc070f370527",
@@ -4201,27 +4192,27 @@
           "bytes": 5479,
           "normalizedBytes": 4634,
           "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/16?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.339Z",
+          "hash": "56955a68ca905fbec9a18bb1c5037723786614970fb6fe415e02fc070f370527",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 5479,
+          "normalizedBytes": 4634,
+          "finalUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/16?f=pjson"
         }
       ]
     },
     "newton-mechanical": {
       "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:04.705Z",
+      "checkedAt": "2026-12-17T13:11:07.384Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 175382,
+      "bytes": 175386,
       "normalizedBytes": 2011,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:46.400Z",
-          "hash": "a2883bb8cb19512319f933ccf9cc1bc9058ec0dd0326cde4671bde7dfdfce774",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 174935,
-          "normalizedBytes": 11389,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
-        },
         {
           "checkedAt": "2026-12-02T02:40:26.880Z",
           "hash": "0d4a5694bbd9d2cd267b3951cbb58b97cd1959af46954ccc7a3b046ff9c1417e",
@@ -4392,27 +4383,27 @@
           "bytes": 175382,
           "normalizedBytes": 2011,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.384Z",
+          "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 175386,
+          "normalizedBytes": 2011,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
         }
       ]
     },
     "newton-stormwater": {
       "hash": "c878d154e0b62207eb0b05683904629c4c5420ae274eaa68c18f299e864c781b",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:05.507Z",
+      "checkedAt": "2026-12-17T13:11:07.466Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 193813,
+      "bytes": 193817,
       "normalizedBytes": 8301,
       "finalUrl": "https://www.newtonma.gov/government/public-works/engineering",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:47.079Z",
-          "hash": "8f2e87cdaab8bfe5be70a4063ced42cd8e0ad2090906820ffc47ab1e932af996",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 193166,
-          "normalizedBytes": 18662,
-          "finalUrl": "https://www.newtonma.gov/government/public-works/engineering"
-        },
         {
           "checkedAt": "2026-12-02T02:40:27.465Z",
           "hash": "3a8d6d12e690e2fea7651b0f23f62933ea19e5e79de5da503c74a87fac250c36",
@@ -4583,27 +4574,27 @@
           "bytes": 193813,
           "normalizedBytes": 8301,
           "finalUrl": "https://www.newtonma.gov/government/public-works/engineering"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.466Z",
+          "hash": "c878d154e0b62207eb0b05683904629c4c5420ae274eaa68c18f299e864c781b",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 193817,
+          "normalizedBytes": 8301,
+          "finalUrl": "https://www.newtonma.gov/government/public-works/engineering"
         }
       ]
     },
     "newton-historic-applications": {
       "hash": "1968536ad5561a9726e8bca31ae94986e08e2dbc10f1e4b83c3a7384c8a290b6",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:06.182Z",
+      "checkedAt": "2026-12-17T13:11:07.551Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 306018,
+      "bytes": 306022,
       "normalizedBytes": 20434,
       "finalUrl": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:47.772Z",
-          "hash": "ac3a34904f0cbd28781c2b52e61eec18a263d411f526d890938cc2b9572b457a",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 305881,
-          "normalizedBytes": 33262,
-          "finalUrl": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
-        },
         {
           "checkedAt": "2026-12-02T02:40:28.416Z",
           "hash": "6e0ecbf2fd060db4886d528e5be50eadc6eea43b4665aae3799bac43bbb110fa",
@@ -4774,27 +4765,27 @@
           "bytes": 306018,
           "normalizedBytes": 20434,
           "finalUrl": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.551Z",
+          "hash": "1968536ad5561a9726e8bca31ae94986e08e2dbc10f1e4b83c3a7384c8a290b6",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 306022,
+          "normalizedBytes": 20434,
+          "finalUrl": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
         }
       ]
     },
     "newton-zoning-applications": {
       "hash": "9de78860a881b16c722cab197e2f257cdbee09934a1828eaafc57446d43ef405",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:06.231Z",
+      "checkedAt": "2026-12-17T13:11:07.589Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 200620,
+      "bytes": 200624,
       "normalizedBytes": 1686,
       "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:47.822Z",
-          "hash": "fcc95b0764676a509bc2e86ac776d5c7850c06eba67d6bef20f7955a44260f9d",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 200483,
-          "normalizedBytes": 14182,
-          "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
-        },
         {
           "checkedAt": "2026-12-02T02:40:28.470Z",
           "hash": "8510e46eee8565b9820d85a101fcb6c0a0bd9106a8991c081386f15395184cc8",
@@ -4965,27 +4956,27 @@
           "bytes": 200620,
           "normalizedBytes": 1686,
           "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.589Z",
+          "hash": "9de78860a881b16c722cab197e2f257cdbee09934a1828eaafc57446d43ef405",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 200624,
+          "normalizedBytes": 1686,
+          "finalUrl": "https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures"
         }
       ]
     },
     "newton-isd": {
       "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:06.275Z",
+      "checkedAt": "2026-12-17T13:11:07.630Z",
       "contentType": "text/html; charset=utf-8",
-      "bytes": 175382,
+      "bytes": 175386,
       "normalizedBytes": 2011,
       "finalUrl": "https://www.newtonma.gov/government/inspectional-services",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:47.865Z",
-          "hash": "a2883bb8cb19512319f933ccf9cc1bc9058ec0dd0326cde4671bde7dfdfce774",
-          "status": "unchanged",
-          "contentType": "text/html; charset=utf-8",
-          "bytes": 174935,
-          "normalizedBytes": 11389,
-          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
-        },
         {
           "checkedAt": "2026-12-02T02:40:28.564Z",
           "hash": "0d4a5694bbd9d2cd267b3951cbb58b97cd1959af46954ccc7a3b046ff9c1417e",
@@ -5156,27 +5147,27 @@
           "bytes": 175382,
           "normalizedBytes": 2011,
           "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.630Z",
+          "hash": "8a112bbc06046ebe247da0195ef31f4ffc8c04e3ee9169e3b167582bfe2bc769",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 175386,
+          "normalizedBytes": 2011,
+          "finalUrl": "https://www.newtonma.gov/government/inspectional-services"
         }
       ]
     },
     "newton-newgov-portal": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:06.452Z",
+      "checkedAt": "2026-12-17T13:11:07.846Z",
       "contentType": "text/html",
-      "bytes": 12894,
+      "bytes": 12895,
       "normalizedBytes": 0,
       "finalUrl": "https://newtonma.portal.opengov.com/",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:48.085Z",
-          "hash": "6028d2eea5aa12b6bdd1aea0e33585cc604a68fee21ce1a620b180f7894fa589",
-          "status": "unchanged",
-          "contentType": "text/html",
-          "bytes": 12888,
-          "normalizedBytes": 7,
-          "finalUrl": "https://newtonma.portal.opengov.com/"
-        },
         {
           "checkedAt": "2026-12-02T02:40:29.082Z",
           "hash": "1d0e08b76aee3a24376cd301c5e1674521241b4957de35abf490e7c87ab01a82",
@@ -5347,27 +5338,27 @@
           "bytes": 12894,
           "normalizedBytes": 0,
           "finalUrl": "https://newtonma.portal.opengov.com/"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:07.846Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "unchanged",
+          "contentType": "text/html",
+          "bytes": 12895,
+          "normalizedBytes": 0,
+          "finalUrl": "https://newtonma.portal.opengov.com/"
         }
       ]
     },
     "newton-zoning-ordinance": {
       "hash": "d9d828610567bdd446bd0a4f060924a8e373aa8205e8e0b6ca741776d7a31c43",
       "normalizerVersion": 2,
-      "checkedAt": "2026-12-16T17:17:07.649Z",
+      "checkedAt": "2026-12-17T13:11:08.306Z",
       "contentType": "application/pdf",
       "bytes": 8786814,
       "normalizedBytes": 8786814,
       "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000",
       "history": [
-        {
-          "checkedAt": "2026-11-30T19:18:50.209Z",
-          "hash": "d9d828610567bdd446bd0a4f060924a8e373aa8205e8e0b6ca741776d7a31c43",
-          "status": "extraction_failure",
-          "contentType": "application/pdf",
-          "bytes": 8786814,
-          "normalizedBytes": 8786814,
-          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
-        },
         {
           "checkedAt": "2026-12-02T02:40:30.021Z",
           "hash": "d9d828610567bdd446bd0a4f060924a8e373aa8205e8e0b6ca741776d7a31c43",
@@ -5532,6 +5523,15 @@
         },
         {
           "checkedAt": "2026-12-16T17:17:07.649Z",
+          "hash": "d9d828610567bdd446bd0a4f060924a8e373aa8205e8e0b6ca741776d7a31c43",
+          "status": "unchanged",
+          "contentType": "application/pdf",
+          "bytes": 8786814,
+          "normalizedBytes": 8786814,
+          "finalUrl": "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
+        },
+        {
+          "checkedAt": "2026-12-17T13:11:08.306Z",
           "hash": "d9d828610567bdd446bd0a4f060924a8e373aa8205e8e0b6ca741776d7a31c43",
           "status": "unchanged",
           "contentType": "application/pdf",
