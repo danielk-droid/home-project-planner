@@ -50,6 +50,48 @@
         "Monday, January 11th 2027 | 7:00 p.m. | Rm 204 | Zoom Link",
         "Building upon the Council's efforts to reduce teardowns, the Zoning and Planning Committee is proposing several policy and housekeeping revisions of the demolition delay ordinance (Section 22-50 through 22-59) to promote preservation and improve the process. In achieving preservation, the goal is to first prevent demolition, then encourage partial over total demolition for those still seeking demolition, and – lastly – encourage historically-compatible design in the case of partial demolition."
       ]
+    },
+    {
+      "sourceId": "newton-planning",
+      "title": "Planning & Development",
+      "url": "https://www.newtonma.gov/government/planning",
+      "decision": "noise",
+      "note": "Reworded intro of the notice about PROPOSED demolition delay revisions (Sec. 22-50 to 22-59), hearing Jan 11 2027. Nothing in force changed; none of the 22 linked rules depends on it.",
+      "decidedBy": "Dan",
+      "decidedAt": "2026-12-22T13:24:17.225Z",
+      "firstDetectedAt": "2026-12-21T15:29:38.388Z",
+      "lastDetectedAt": "2026-12-21T15:29:38.388Z",
+      "reviewedHash": "b374adeaf9af051409d382389730e1adbe526a2e8243bfbd8b177739af6165c7",
+      "impactedRuleIds": [
+        "property.zoning",
+        "project.zoning-uncertain",
+        "project.structural",
+        "project.far",
+        "project.exterior-uncertain",
+        "project.ventilation",
+        "project.ventilation-uncertain",
+        "project.window",
+        "project.window-uncertain",
+        "project.engineering",
+        "project.water-sewer",
+        "addition.stories",
+        "addition.footprint",
+        "addition.footprint-uncertain",
+        "addition.setback",
+        "zoning.setback-exceeds",
+        "zoning.lot-coverage-exceeds",
+        "zoning.height-exceeds",
+        "zoning.far-exceeds",
+        "zoning.screen-incomplete",
+        "zoning.district-unsupported",
+        "zoning.district-unknown"
+      ],
+      "removedLines": [
+        "Building upon the Council's efforts to reduce teardowns, the Zoning and Planning Committee is proposing several policy and housekeeping revisions of the demolition delay ordinance (Section 22-50 through 22-59) to promote preservation and improve the process. In achieving preservation, the goal is to first prevent demolition, then encourage partial over total demolition for those still seeking demolition, and – lastly – encourage historically-compatible design in the case of partial demolition."
+      ],
+      "addedLines": [
+        "In response to the high rate of demolitions, particularly the replacement of smaller single-family homes with larger single-family homes, the Zoning and Planning Committee is proposing several policy and housekeeping revisions of the demolition delay ordinance (Section 22-50 through 22-59) to promote preservation and improve the process. In achieving preservation, the goal is to first prevent demolition, then encourage partial over total demolition for those still seeking demolition, and – lastly – encourage historically-compatible design in the case of partial demolition."
+      ]
     }
   ]
 }

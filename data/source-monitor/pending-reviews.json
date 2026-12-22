@@ -1,51 +1,5 @@
 {
   "version": 1,
-  "items": [
-    {
-      "id": "newton-planning:2026-12-21T15:29:38.388Z",
-      "sourceId": "newton-planning",
-      "title": "Planning & Development",
-      "url": "https://www.newtonma.gov/government/planning",
-      "firstDetectedAt": "2026-12-21T15:29:38.388Z",
-      "lastDetectedAt": "2026-12-21T15:29:38.388Z",
-      "detections": 1,
-      "classification": "changed_known_impact",
-      "risk": "medium",
-      "impactedRuleIds": [
-        "property.zoning",
-        "project.zoning-uncertain",
-        "project.structural",
-        "project.far",
-        "project.exterior-uncertain",
-        "project.ventilation",
-        "project.ventilation-uncertain",
-        "project.window",
-        "project.window-uncertain",
-        "project.engineering",
-        "project.water-sewer",
-        "addition.stories",
-        "addition.footprint",
-        "addition.footprint-uncertain",
-        "addition.setback",
-        "zoning.setback-exceeds",
-        "zoning.lot-coverage-exceeds",
-        "zoning.height-exceeds",
-        "zoning.far-exceeds",
-        "zoning.screen-incomplete",
-        "zoning.district-unsupported",
-        "zoning.district-unknown"
-      ],
-      "reviewedHash": "78db720acbcb4d1b783284776c2c803b8e1b1d74104057e8f97ecb988f506e3e",
-      "newHash": "b374adeaf9af051409d382389730e1adbe526a2e8243bfbd8b177739af6165c7",
-      "diffAvailable": true,
-      "removedLines": [
-        "Building upon the Council's efforts to reduce teardowns, the Zoning and Planning Committee is proposing several policy and housekeeping revisions of the demolition delay ordinance (Section 22-50 through 22-59) to promote preservation and improve the process. In achieving preservation, the goal is to first prevent demolition, then encourage partial over total demolition for those still seeking demolition, and – lastly – encourage historically-compatible design in the case of partial demolition."
-      ],
-      "addedLines": [
-        "In response to the high rate of demolitions, particularly the replacement of smaller single-family homes with larger single-family homes, the Zoning and Planning Committee is proposing several policy and housekeeping revisions of the demolition delay ordinance (Section 22-50 through 22-59) to promote preservation and improve the process. In achieving preservation, the goal is to first prevent demolition, then encourage partial over total demolition for those still seeking demolition, and – lastly – encourage historically-compatible design in the case of partial demolition."
-      ],
-      "decision": "pending"
-    }
-  ],
+  "items": [],
   "generatedAt": "2026-12-21T15:29:57.477Z"
 }
