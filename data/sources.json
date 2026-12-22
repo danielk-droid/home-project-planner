@@ -60,7 +60,19 @@
     "url": "https://www.newtonma.gov/government/planning",
     "authority": "official_guidance",
     "lastVerified": "2026-09-19",
-    "sourceType": "official_guidance"
+    "sourceType": "official_guidance",
+    "ignoreSections": [
+      {
+        "from": "^What We Do$",
+        "to": "^Click on the image to go to the page$",
+        "reason": "Intro and rotating announcements (grant rounds, public hearings)"
+      },
+      {
+        "from": "^SCAM ALERT",
+        "to": "^Connect with Us$",
+        "reason": "Scam alert notice"
+      }
+    ]
   },
   {
     "id": "newton-electrical-plumbing-gas",
