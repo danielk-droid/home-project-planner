@@ -101,6 +101,7 @@ async function fetchSource(source) {
     const buffer = Buffer.from(await response.arrayBuffer());
     const contentType = response.headers.get('content-type') || '';
     const normalized = normalize(contentType.includes('text') || contentType.includes('json') || contentType.includes('xml') ? buffer.toString('utf8') : buffer, contentType, source);
+    if (normalized.kind === 'html' || normalized.kind === 'text') normalized.text = applyIgnoreSections(normalized.text, source.ignoreSections);
     const normalizedText = Buffer.isBuffer(normalized.text) ? normalized.text : String(normalized.text);
     return {ok:response.ok,status:response.status,finalUrl:response.url,contentType,bytes:buffer.length,
       normalizedBytes:Buffer.byteLength(normalizedText),hash:sha256(normalizedText),elapsedMs:Date.now()-started,body:buffer,
@@ -110,6 +111,33 @@ async function fetchSource(source) {
     return {ok:false,status:null,finalUrl:source.url,contentType:'',bytes:0,normalizedBytes:0,hash:null,
       extractionStatus:'fetch_failed',elapsedMs:Date.now()-started, error:error?.name === 'AbortError' ? 'timeout' : String(error?.message || error)};
   } finally { clearTimeout(timer); }
+}
+// Some City pages carry rotating notices (grant rounds, hearing dates, scam alerts) that are not rules.
+// A source can list ignoreSections in data/sources.json: each removes the lines from the first line matching
+// `from` up to, but not including, the next line matching `to` (or to the end when `to` is left out).
+// If a marker is missing the section is left in, so a page redesign shows up as a change instead of hiding one.
+function applyIgnoreSections(text, sections) {
+  if (!Array.isArray(sections) || !sections.length || typeof text !== 'string') return text;
+  let lines = text.split('\n');
+  for (const section of sections) {
+    if (!section || !section.from) continue;
+    const from = new RegExp(section.from, 'i');
+    const start = lines.findIndex(line => from.test(line));
+    if (start < 0) continue;
+    let end = lines.length;
+    if (section.to) {
+      const to = new RegExp(section.to, 'i');
+      const rel = lines.slice(start + 1).findIndex(line => to.test(line));
+      if (rel < 0) continue;
+      end = start + 1 + rel;
+    }
+    lines = [...lines.slice(0, start), ...lines.slice(end)];
+  }
+  return lines.join('\n');
+}
+function ignoreKey(source) {
+  return Array.isArray(source.ignoreSections) && source.ignoreSections.length
+    ? sha256(JSON.stringify(source.ignoreSections.map(x => [x.from, x.to || null]))).slice(0, 16) : null;
 }
 function loadJson(file, fallback) { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } }
 
@@ -162,6 +190,8 @@ for(const source of sources){
   else if(!previous?.hash){status='baseline_created';risk='low';confidence='high';reviewRequired=false;rationale='No prior normalized version exists.';}
   else if((previous.normalizerVersion||1)!==NORMALIZER_VERSION){status='baseline_created';risk='low';confidence='high';reviewRequired=false;
     rationale=`Comparison method updated (version ${previous.normalizerVersion||1} to ${NORMALIZER_VERSION}); new baseline recorded instead of reporting a change.`;}
+  else if((previous.ignoreKey||null)!==ignoreKey(source)){status='baseline_created';risk='low';confidence='high';reviewRequired=false;
+    rationale='Skipped sections for this source changed; new baseline recorded instead of reporting a change.';}
   else if(result.hash===previous.hash){status='unchanged';risk='none';confidence='high';reviewRequired=false;rationale='Normalized source content is unchanged.';}
   else if(!mapping.ruleIds.length){status='changed_irrelevant';risk='low';confidence='high';reviewRequired=false;rationale='Source changed but no HPP rule currently cites it.';}
   else{
@@ -195,7 +225,7 @@ for(const source of sources){
   const history=[...(previous?.history||[]),version].slice(-historyLimit);
   const stateOk=writeState&&result.ok&&result.hash&&result.extractionStatus==='ok';
   nextSources[source.id]=stateOk
-    ? {hash:result.hash,normalizerVersion:NORMALIZER_VERSION,checkedAt,contentType:result.contentType,bytes:result.bytes,normalizedBytes:result.normalizedBytes,finalUrl:result.finalUrl,history}
+    ? {hash:result.hash,normalizerVersion:NORMALIZER_VERSION,ignoreKey:ignoreKey(source),checkedAt,contentType:result.contentType,bytes:result.bytes,normalizedBytes:result.normalizedBytes,finalUrl:result.finalUrl,history}
     : {...(previous||{}),history};
   if(stateOk&&result.snapshot!=null){fs.mkdirSync(SNAPSHOT_DIR,{recursive:true});fs.writeFileSync(snapshotPath(source.id),result.snapshot.endsWith('\n')?result.snapshot:result.snapshot+'\n');}
   if(reviewRequired)proposals.push({proposalId:`${source.id}:${checkedAt}`,sourceId:source.id,sourceUrl:source.url,classification:status,risk,confidence,
