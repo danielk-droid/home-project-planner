@@ -1,6 +1,6 @@
 # What are the rules for sheds and garages in Brookline, MA?
 
-> Keep it out of the required front yard and at least 6 feet from the side and rear lot lines. It can be up to 15 feet tall in a required side or rear yard. A one-story shed up to 200 square feet doesn’t need a state building permit, but zoning still applies.
+> Keep it out of the required front yard. In the rear yard, stay at least 6 feet from the lot lines. In a side yard, stay back half the required side setback, which is 6 to 10 feet depending on your district, and the full setback near the street. It can be up to 15 feet tall in a required side or rear yard. A one-story shed up to 200 square feet doesn’t need a state building permit, but zoning still applies.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/brookline/brookline-sheds-garages/
 - Topic: Projects
@@ -13,7 +13,7 @@ Official source: [Brookline Zoning By-Law §5.53, Accessory buildings in front y
 
 - Not in the required front yard (§5.53). (Source: [Brookline Zoning By-Law §5.53, Accessory buildings in front yards](https://ecode360.com/36312296))
 - Not in the required side yard if it’s within 75 feet of the street, or within three-quarters of the lot depth if that’s less (§5.63). (Source: [Brookline Zoning By-Law §5.63, Accessory buildings in side yards](https://ecode360.com/36312308))
-- Farther back, it can use half of the side setback, but never closer than 6 feet to the line (§5.63). (Source: [Brookline Zoning By-Law §5.63, Accessory buildings in side yards](https://ecode360.com/36312308))
+- Farther back, it can use half of the side setback, but never closer than 6 feet to the line (§5.63). That works out to 10 feet in S-40 and S-25, 7.5 feet in S-15 and S-0.5P, and 6 feet in the other S, SC and T districts for a single-family house. (Source: [Brookline Zoning By-Law §5.63, Accessory buildings in side yards](https://ecode360.com/36312308); [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - In the rear yard: at least 6 feet from side and rear lines and 6 feet from the house. Accessory buildings can cover up to 25% of the required rear yard (§5.72). (Source: [Brookline Zoning By-Law §5.72, Accessory buildings in rear yards](https://ecode360.com/36312312))
 
 ## Size
@@ -35,7 +35,7 @@ Official source: [Brookline Zoning By-Law §5.53, Accessory buildings in front y
 
 ### Can I put a shed right on the property line?
 
-No. The closest is 6 feet, unless the rear line meets an alley, where the state building code sets the distance. (Source: [Brookline Zoning By-Law §5.72, Accessory buildings in rear yards](https://ecode360.com/36312312))
+No. The closest is 6 feet, and side yards on larger lots need more. If the rear line meets an alley, the state building code sets the distance. (Source: [Brookline Zoning By-Law §5.72, Accessory buildings in rear yards](https://ecode360.com/36312312); [Brookline Zoning By-Law §5.63, Accessory buildings in side yards](https://ecode360.com/36312308))
 
 ## What to confirm with the Town
 
@@ -50,8 +50,8 @@ No. The closest is 6 feet, unless the rear line meets an alley, where the state 
 - [Brookline Zoning By-Law §5.63, Accessory buildings in side yards](https://ecode360.com/36312308) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §5.72, Accessory buildings in rear yards](https://ecode360.com/36312312) — checked Dec 28, 2026
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
-- [Brookline Zoning By-Law §2.07, Gross floor area](https://ecode360.com/36311288) — checked Dec 28, 2026
 - [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797) — checked Dec 28, 2026
+- [Brookline Zoning By-Law §2.07, Gross floor area](https://ecode360.com/36311288) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §6.04, Design of off-street parking](https://ecode360.com/36312386) — checked Dec 28, 2026
 - [Brookline demolition review and permits](https://www.brooklinema.gov/911/Demolition) — checked Dec 28, 2026
 - [Brookline Building Department](https://www.brooklinema.gov/172/Building-Department) — checked Dec 28, 2026

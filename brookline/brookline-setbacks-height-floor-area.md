@@ -14,10 +14,11 @@ Official source: [Brookline Zoning By-Law, Article V and Table 5.01](https://eco
 - S-40: 30 / 20 / 50 ft, ratio 0.15, lot 40,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - S-25: 30 / 20 / 50 ft, ratio 0.20, lot 25,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - S-15: 25 / 15 / 40 ft, ratio 0.25, lot 15,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
+- S-0.5P: 25 / 15 / 40 ft, ratio 0.25, lot 15,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - S-10: 20 / 10 / 30 ft, ratio 0.30, lot 10,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
-- S-7: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
+- S-7 and S-0.75P: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - S-4: 15 / 7.5 / 30 ft, ratio 1.0, lot 4,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
-- SC-7 and SC-10: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 or 10,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
+- SC-7 and SC-10: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 or 10,000 sq ft. The ratio is 0.50 for some converted homes. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - T-6: 15 / 7.5 / 30 ft, ratio 0.75, lot 5,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - T-5 and F-1.0: 15 / 7.5 / 30 ft, ratio 1.0, lot 4,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 
@@ -25,6 +26,7 @@ Official source: [Brookline Zoning By-Law, Article V and Table 5.01](https://eco
 
 - T-6: 15 / 10 / 30 ft, ratio 0.75, lot 6,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 - T-5 and F-1.0: 15 / 10 / 30 ft, ratio 1.0, lot 5,000 sq ft. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
+- Not covered here: M (apartment) districts, attached row houses, and special districts such as T-5(NH), which has its own massing rules. (Source: [Brookline Zoning By-Law, Article V and Table 5.01](https://ecode360.com/36311797))
 
 ## Rules that change the numbers
 
@@ -50,7 +52,7 @@ Sometimes. The Board of Appeals can allow a different setback by special permit 
 - Your zoning district
 - Your front setback under the averaging rule
 - How your current floor area is counted
-- Whether your lot is in an overlay or cluster district
+- Whether your lot is in an overlay, cluster or neighborhood conservation district
 - Contact: [Brookline Building Department](https://www.brooklinema.gov/172/Building-Department)
 
 ## Sources

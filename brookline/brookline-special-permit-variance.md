@@ -1,6 +1,6 @@
 # How do special permits and variances work in Brookline, MA?
 
-> You start by getting a denial letter from the Building Department. Then you apply to the Zoning Board of Appeals. The Planning Board reviews first, and approval by the appeals board must be unanimous. Plan on $350, plus $1,064 for the newspaper notice, plus $50 per 1,000 net square feet.
+> You start by getting a denial letter from the Building Department. Then you apply to the Zoning Board of Appeals. The Planning Board reviews first, and the Town says approval by the three-member appeals board must be unanimous. Plan on $350, plus $1,064 for the newspaper notice, plus $50 per 1,000 net square feet.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/brookline/brookline-special-permit-variance/
 - Topic: Zoning
@@ -39,7 +39,7 @@ Official source: [Brookline guide to the special permit and variance process](ht
 
 ### Can one board member block my project?
 
-Yes. Three members hear the case and approval must be unanimous. (Source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl))
+For most home projects, yes. Three members hear the case and approval must be unanimous. State law sets a simple majority for some housing projects. (Source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl); [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
 
 ### Should I talk to my neighbors first?
 
@@ -60,6 +60,7 @@ The Town recommends it. Both boards consider what neighbors say. (Source: [Brook
 - [Brookline Zoning By-Law §9.07, Time limits](https://ecode360.com/36312651) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §8.02, Alteration or extension](https://ecode360.com/36312590) — checked Dec 28, 2026
 - [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6) — checked Dec 28, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do special permits and variances work in Brookline, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/brookline/brookline-special-permit-variance/

@@ -23,7 +23,8 @@ Official source: [Brookline Zoning By-Law §5.52, Fences and terraces in front y
 ## Permits
 
 - The state residential code doesn’t require a building permit for a fence up to 7 feet. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
-- In a local historic district, a fence you can see from the street needs a certificate from the Preservation Commission first. (Source: [Brookline General By-Laws, Article 5.6 (historic districts) and Article 8.15 (noise)](https://www.brooklinema.gov/DocumentCenter/View/25283); [Brookline Local Historic Districts](https://www.brooklinema.gov/907/Local-Historic-Districts))
+- In a local historic district, a fence you can see from the street needs a certificate from the Preservation Commission first. (Source: [Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)](https://www.brooklinema.gov/DocumentCenter/View/25283); [Brookline Local Historic Districts](https://www.brooklinema.gov/907/Local-Historic-Districts))
+- Two neighborhood conservation districts, Greater Toxteth and Hancock Village, have separate review rules. Check before building a front fence over 4 feet there. (Source: [Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)](https://www.brooklinema.gov/DocumentCenter/View/25283))
 
 ## Questions and answers
 
@@ -45,7 +46,7 @@ Not a building permit under the state code. Zoning height limits still apply, an
 - [Brookline Zoning By-Law §5.74, Fences and terraces in rear yards](https://ecode360.com/36312316) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §5.45, Visibility at corners](https://ecode360.com/36312287) — checked Dec 28, 2026
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
-- [Brookline General By-Laws, Article 5.6 (historic districts) and Article 8.15 (noise)](https://www.brooklinema.gov/DocumentCenter/View/25283) — checked Dec 28, 2026
+- [Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)](https://www.brooklinema.gov/DocumentCenter/View/25283) — checked Dec 28, 2026
 - [Brookline Local Historic Districts](https://www.brooklinema.gov/907/Local-Historic-Districts) — checked Dec 28, 2026
 - [Brookline Building Department](https://www.brooklinema.gov/172/Building-Department) — checked Dec 28, 2026
 

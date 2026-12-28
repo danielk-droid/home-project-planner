@@ -132,6 +132,7 @@
  "confirm": {
   "items": [
    "Whether your drawings stay under the 25% test",
+   "Whether you’re in a neighborhood conservation district, which has its own review",
    "Whether your home is on or eligible for the National Register"
   ],
   "office": "demo"

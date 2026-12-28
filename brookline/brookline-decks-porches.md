@@ -38,7 +38,7 @@ Yes. The state exemption doesn’t cover decks attached to the house. (Source: [
 
 - Your exact setbacks
 - How the Town treats a roof or screen added later
-- Whether the property is in a local historic district
+- Whether the property is in a local historic or neighborhood conservation district
 - Contact: [Brookline Building Department](https://www.brooklinema.gov/172/Building-Department)
 
 ## Sources

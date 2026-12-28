@@ -4,8 +4,8 @@
  "eyebrow": "SHEDS & GARAGES",
  "h1": "What are the rules for sheds and garages in Brookline, MA?",
  "title": "Brookline Shed & Garage Rules: Setbacks and Height",
- "description": "Brookline sheds and garages: up to 15 feet tall in a required side or rear yard, at least 6 feet from the lot line, and never in the required front yard.",
- "short_answer": "Keep it out of the required front yard and at least 6 feet from the side and rear lot lines. It can be up to 15 feet tall in a required side or rear yard. A one-story shed up to 200 square feet doesn’t need a state building permit, but zoning still applies.",
+ "description": "Brookline sheds and garages: 15-foot height limit in required yards, 6 feet from the rear line, and 6 to 10 feet from the side line depending on your district.",
+ "short_answer": "Keep it out of the required front yard. In the rear yard, stay at least 6 feet from the lot lines. In a side yard, stay back half the required side setback, which is 6 to 10 feet depending on your district, and the full setback near the street. It can be up to 15 feet tall in a required side or rear yard. A one-story shed up to 200 square feet doesn’t need a state building permit, but zoning still applies.",
  "short_answer_sources": [
   "front-acc",
   "side-acc",
@@ -29,9 +29,10 @@
      ]
     },
     {
-     "text": "Farther back, it can use half of the side setback, but never closer than 6 feet to the line (§5.63).",
+     "text": "Farther back, it can use half of the side setback, but never closer than 6 feet to the line (§5.63). That works out to 10 feet in S-40 and S-25, 7.5 feet in S-15 and S-0.5P, and 6 feet in the other S, SC and T districts for a single-family house.",
      "sources": [
-      "side-acc"
+      "side-acc",
+      "table"
      ]
     },
     {
@@ -98,9 +99,10 @@
  "qa": [
   {
    "q": "Can I put a shed right on the property line?",
-   "a": "No. The closest is 6 feet, unless the rear line meets an alley, where the state building code sets the distance.",
+   "a": "No. The closest is 6 feet, and side yards on larger lots need more. If the rear line meets an alley, the state building code sets the distance.",
    "sources": [
-    "rear-acc"
+    "rear-acc",
+    "side-acc"
    ]
   }
  ],

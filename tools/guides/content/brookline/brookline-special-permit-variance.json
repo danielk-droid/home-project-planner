@@ -5,7 +5,7 @@
  "h1": "How do special permits and variances work in Brookline, MA?",
  "title": "Brookline Special Permits & Variances: Steps, Cost",
  "description": "Start with a denial letter, then go to the Planning Board and Zoning Board of Appeals. See Brookline’s fees, the 20-day appeal period and 2026 state changes.",
- "short_answer": "You start by getting a denial letter from the Building Department. Then you apply to the Zoning Board of Appeals. The Planning Board reviews first, and approval by the appeals board must be unanimous. Plan on $350, plus $1,064 for the newspaper notice, plus $50 per 1,000 net square feet.",
+ "short_answer": "You start by getting a denial letter from the Building Department. Then you apply to the Zoning Board of Appeals. The Planning Board reviews first, and the Town says approval by the three-member appeals board must be unanimous. Plan on $350, plus $1,064 for the newspaper notice, plus $50 per 1,000 net square feet.",
  "short_answer_sources": [
   "sp-guide"
  ],
@@ -120,9 +120,10 @@
  "qa": [
   {
    "q": "Can one board member block my project?",
-   "a": "Yes. Three members hear the case and approval must be unanimous.",
+   "a": "For most home projects, yes. Three members hear the case and approval must be unanimous. State law sets a simple majority for some housing projects.",
    "sources": [
-    "sp-guide"
+    "sp-guide",
+    "mgl9"
    ]
   },
   {

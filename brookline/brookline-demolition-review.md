@@ -43,6 +43,7 @@ Usually yes. A sale of a significant building restarts the review, with an excep
 ## What to confirm with the Town
 
 - Whether your drawings stay under the 25% test
+- Whether you’re in a neighborhood conservation district, which has its own review
 - Whether your home is on or eligible for the National Register
 - Contact: [Brookline demolition review and permits](https://www.brooklinema.gov/911/Demolition)
 

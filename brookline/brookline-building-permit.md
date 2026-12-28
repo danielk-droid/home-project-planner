@@ -36,7 +36,7 @@ No. The state residential code lists small jobs that don’t need one, such as a
 
 ### What happens if I start without a permit?
 
-The Town’s posted schedule charges $50 per $1,000 of construction value for work started without permits. (Source: [Brookline Building Dept. Permit & Fee Schedule](https://www.brooklinema.gov/183/Permit-Fee-Schedule))
+The Town’s posted schedule, dated 2022, charges $50 per $1,000 of construction value for work started without permits. Ask whether that rate still stands. (Source: [Brookline Building Dept. Permit & Fee Schedule](https://www.brooklinema.gov/183/Permit-Fee-Schedule))
 
 ## What to confirm with the Town
 

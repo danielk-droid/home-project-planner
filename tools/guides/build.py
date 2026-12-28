@@ -338,6 +338,7 @@ if not NEWTON:
     for name, text in pages.items():
         # Catches Newton rules or wording leaking into another town. The switcher is the one place Newton belongs.
         if "newton" in text.replace(HEADER, "").lower(): fail(f"brookline/{name} mentions Newton")
+        if re.search(r"\b(the|with the|of the) City\b", text): fail(f"brookline/{name} says City; Brookline is a Town")
         f = out / name; f.parent.mkdir(exist_ok=True); f.write_text(text)
     print(f"built {n} Brookline guides; sources {len(SOURCES)}"); sys.exit()
 

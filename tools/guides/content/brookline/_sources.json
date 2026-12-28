@@ -240,7 +240,7 @@
   "checked": "Dec 28, 2026"
  },
  "bylaws": {
-  "title": "Brookline General By-Laws, Article 5.6 (historic districts) and Article 8.15 (noise)",
+  "title": "Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)",
   "url": "https://www.brooklinema.gov/DocumentCenter/View/25283",
   "short": "General By-Laws",
   "checked": "Dec 28, 2026"
@@ -285,6 +285,12 @@
   "title": "Brookline Building Department",
   "url": "https://www.brooklinema.gov/172/Building-Department",
   "short": "Building Department",
+  "checked": "Dec 28, 2026"
+ },
+ "mgl9": {
+  "title": "Massachusetts General Laws, Chapter 40A, Section 9",
+  "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9",
+  "short": "c.40A §9",
   "checked": "Dec 28, 2026"
  },
  "ma-r105-2": {
