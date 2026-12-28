@@ -1,0 +1,140 @@
+{
+ "slug": "brookline-unregistered-cars",
+ "cluster": "Noise, snow & streets",
+ "eyebrow": "JUNK CARS",
+ "h1": "Can you keep a car that doesn't run in a Brookline driveway?",
+ "title": "Junk Cars in Brookline Driveways: The 10-Day Notice",
+ "description": "Brookline can give 10 days' notice to remove a junk or nonworking car from your property, unless it is in a garage or out of view. See the exceptions.",
+ "short_answer": "Only until the Town sends written notice. Then you have 10 days to remove it, unless it is inside a building or out of sight of the public and your neighbors.",
+ "short_answer_sources": [
+  "junk"
+ ],
+ "sections": [
+  {
+   "heading": "What the rule covers",
+   "facts": [
+    {
+     "text": "Vehicles that are partly taken apart, wrecked, junked, not working or thrown away (§7.11).",
+     "sources": [
+      "junk"
+     ],
+     "evidence": [
+      {
+       "source": "junk",
+       "quote": "No person in charge or control of any property in the Town, whether as owner, occupant, lessee or otherwise, shall allow"
+      }
+     ]
+    },
+    {
+     "text": "It applies to owners, tenants and anyone else in charge of the property.",
+     "sources": [
+      "junk"
+     ]
+    },
+    {
+     "text": "The text is about condition, not license plates. A car that runs but has no plates isn't named.",
+     "sources": [
+      "junk"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The exceptions",
+   "facts": [
+    {
+     "text": "In an enclosed building.",
+     "sources": [
+      "junk"
+     ]
+    },
+    {
+     "text": "In a spot the public and abutters can't see.",
+     "sources": [
+      "junk"
+     ],
+     "evidence": [
+      {
+       "source": "junk",
+       "quote": "A vehicle which is in an enclosed building or in an area unexposed to the view of the public or any abutter;B. A vehicle on the premises of a business enterprise operated in a lawful place and manner when necessary to the operation of such business enterprises;C. A vehicle in an appropriate storage place or depository maintained by the Town or with the consent of the Town;D. Or a vehicle upon property covered by a Class 3 license, duly in effect under MGL c. 140, § 58."
+      }
+     ]
+    },
+    {
+     "text": "At a lawful business that needs it there.",
+     "sources": [
+      "junk"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "A car cover",
+   "facts": [
+    {
+     "text": "The exception is for an area out of view. A tarp hides the car but the area is still in view, so don't count on it.",
+     "sources": [
+      "junk"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "On the street",
+   "facts": [
+    {
+     "text": "No storing or repairing a vehicle on any street, apart from an emergency repair (§7.5.15).",
+     "sources": [
+      "street-use"
+     ]
+    },
+    {
+     "text": "A vehicle that looks abandoned can be removed under state law.",
+     "sources": [
+      "junk"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Parking limits count too",
+   "facts": [
+    {
+     "text": "A project car takes up a parking space, and zoning caps those by home.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is the fine?",
+   "a": "The fines table has no amount for this chapter, so the default is $50 per offense, and each day is a new one.",
+   "sources": [
+    "fines"
+   ]
+  },
+  {
+   "q": "Someone left a car on my land.",
+   "a": "Leaving a junk vehicle on property without the owner's permission is barred too. Call the police.",
+   "sources": [
+    "junk"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "How the Town wants to hear about a neighbor's vehicle."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-max-cars-per-home",
+  "brookline-boat-camper-commercial-vehicle",
+  "brookline-zoning-complaint",
+  "brookline-town-fines"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "brookline-rebuild-after-fire",
+ "cluster": "Zoning",
+ "eyebrow": "AFTER A FIRE",
+ "h1": "Can you rebuild a nonconforming Brookline house after a fire?",
+ "title": "Rebuilding After a Fire in Brookline: 2-Year Deadline",
+ "description": "Brookline lets you rebuild a nonconforming home after a fire if you apply for a building permit within two years. Insurance and court time do not count.",
+ "short_answer": "Yes, as big as it was, if you apply for a building permit within two years of the damage and do not make it more nonconforming. Some historic buildings need a special permit.",
+ "short_answer_sources": [
+  "noncon-fire"
+ ],
+ "sections": [
+  {
+   "heading": "The three conditions",
+   "facts": [
+    {
+     "text": "The rebuilt house cannot be more nonconforming in any respect (§8.03.1.a).",
+     "sources": [
+      "noncon-fire"
+     ],
+     "evidence": [
+      {
+       "source": "noncon-fire",
+       "quote": "the non-conforming nature of the repaired or rebuilt building is not increased in any respect;"
+      }
+     ]
+    },
+    {
+     "text": "It has to be used the same way as before, or in another way the district allows.",
+     "sources": [
+      "noncon-fire"
+     ]
+    },
+    {
+     "text": "You apply for the permit within two years. You do not have to finish in two years.",
+     "sources": [
+      "noncon-fire"
+     ],
+     "evidence": [
+      {
+       "source": "noncon-fire",
+       "quote": "permit for the repair or rebuilding shall be applied for within two years from the date of damage or destruction;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stopping the clock",
+   "facts": [
+    {
+     "text": "Time spent on an insurance claim, an appeal or a court case is left out of the two years.",
+     "sources": [
+      "noncon-fire"
+     ]
+    },
+    {
+     "text": "The Zoning Board of Appeals can extend the deadline for good cause.",
+     "sources": [
+      "noncon-fire"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Historic buildings",
+   "facts": [
+    {
+     "text": "A special permit is needed if the building is nonconforming, is on the National or State Register or in a local historic district, and rebuilding would cost half or more of its replacement value (§8.03.2).",
+     "sources": [
+      "noncon-fire"
+     ]
+    },
+    {
+     "text": "The Building Commissioner makes that estimate.",
+     "sources": [
+      "noncon-fire"
+     ]
+    },
+    {
+     "text": "There is an exception for local historic district buildings whose rebuilding is exempt from Preservation Commission review. That exemption has a one-year start date.",
+     "sources": [
+      "noncon-fire",
+      "historic-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does this cover a tree falling on the house?",
+   "a": "The rule says fire, explosion or other catastrophe. Ask the Building Department to confirm a storm counts before you rely on it.",
+   "sources": [
+    "noncon-fire"
+   ]
+  },
+  {
+   "q": "Can I rebuild bigger?",
+   "a": "You can apply, but only within today's rules or with relief. This section protects what you had.",
+   "sources": [
+    "noncon-fire"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The date of damage, in writing, from the fire report.",
+   "Survey and photos of the old building, since they prove its size."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-nonconforming-addition",
+  "brookline-historic-district-rebuild",
+  "brookline-demolition-review",
+  "brookline-building-permit"
+ ],
+ "date": "2026-12-28"
+}

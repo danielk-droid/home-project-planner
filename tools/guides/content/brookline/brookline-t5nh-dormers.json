@@ -1,0 +1,127 @@
+{
+ "slug": "brookline-t5nh-dormers",
+ "cluster": "Size & height",
+ "eyebrow": "DORMERS",
+ "h1": "What are the dormer rules in Brookline's T-5(NH) district?",
+ "title": "Brookline T-5(NH) Dormer Rules: Width, Ridge, Eaves",
+ "description": "In Brookline's T-5(NH) district, dormers can take up no more than half the eave length and must sit back from the ridge and wall. See each dimension.",
+ "short_answer": "All dormers together can be no wider than half the length of the eave. Each needs a face at least 3.5 feet wide, 1 foot of space below the ridge and 1 foot in from the wall. Flat dormer roofs are not allowed.",
+ "short_answer_sources": [
+  "t5nh"
+ ],
+ "sections": [
+  {
+   "heading": "Width",
+   "facts": [
+    {
+     "text": "The 50 percent cap adds up every dormer, single or joined. A 40-foot eave allows 20 feet of dormer.",
+     "sources": [
+      "t5nh"
+     ],
+     "evidence": [
+      {
+       "source": "t5nh",
+       "quote": "The cumulative width of a single, multiple, or attached combinations of dormers shall not exceed 50% of the eave length of the roof."
+      }
+     ]
+    },
+    {
+     "text": "The face wall of a dormer is at least 3.5 feet wide.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "The table also limits the gap between dormers to 50 percent of the width of the largest one. It labels that figure a maximum.",
+     "sources": [
+      "t5nh"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Position",
+   "facts": [
+    {
+     "text": "Keep at least 1 foot below the ridge and 1 foot back from the wall below.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "A dormer can run right to the ridge if it sits 3 feet back from the wall.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "The face of a gable dormer cannot stick out past the house wall or cut through the eaves.",
+     "sources": [
+      "t5nh"
+     ],
+     "evidence": [
+      {
+       "source": "t5nh",
+       "quote": "The face wall of a gable dormer shall not project beyond the exterior wall of the building and may not interrupt the eaves of the roof."
+      }
+     ]
+    },
+    {
+     "text": "Centering and even spacing are encouraged, not required.",
+     "sources": [
+      "t5nh"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The roof on it",
+   "facts": [
+    {
+     "text": "A roof under 10 degrees is a flat roof, and flat is out. A shed roof steeper than that is defined separately.",
+     "sources": [
+      "t5nh"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do these apply to my T-5 house?",
+   "a": "Only in the T-5(NH) district. Plain T-5 lots do not have this section. Check the zoning map for the letters NH.",
+   "sources": [
+    "t5nh"
+   ]
+  },
+  {
+   "q": "Does a dormer add floor area?",
+   "a": "If people can use the space, yes. The T-5 floor area ratio is 1.0 for a one- or two-family house.",
+   "sources": [
+    "gfa",
+    "table"
+   ]
+  },
+  {
+   "q": "What do these rules apply to?",
+   "a": "Principal structures. The section is titled for the main house, not for sheds or garages.",
+   "sources": [
+    "t5nh"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your eave length on the side where the dormer goes.",
+   "With the Building Department, how it reads the spacing line in the table."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-t5nh-building-depth",
+  "brookline-zoning-district-comparison",
+  "brookline-what-counts-as-floor-area",
+  "brookline-attic-basement-floor-area"
+ ],
+ "date": "2026-12-28"
+}

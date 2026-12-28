@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-hancock-village-district",
+ "cluster": "Historic & trees",
+ "eyebrow": "HANCOCK VILLAGE",
+ "h1": "What are the Hancock Village conservation district rules in Brookline?",
+ "title": "Hancock Village District Rules: Height, Roofs, Trees",
+ "description": "Brookline's Hancock Village district caps new buildings at 2.5 stories, limits flat roofs and protects rock outcrops, paths and the green buffer.",
+ "short_answer": "New work has to fit the 1940s garden-village design: no building over two and a half stories, building coverage of 20 percent at most, and the paths, ledge and green buffer kept.",
+ "short_answer_sources": [
+  "ncd-law"
+ ],
+ "sections": [
+  {
+   "heading": "Buildings",
+   "facts": [
+    {
+     "text": "2.5 stories at most, measured from the highest finished grade of each unit (§5.10.3).",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Each home needs its own outside entrance.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Flat roofs on no more than 25 percent of all buildings in the district.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "buildings with flat or approximately flat roofs will not exceed 25% of the total number of buildings in the entire NCD. [5] Streetscape, topography and landscape."
+      }
+     ]
+    },
+    {
+     "text": "Windows and doors need to be compatible, not copies.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Land",
+   "facts": [
+    {
+     "text": "No removing rock outcrops of over 200 square feet.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "No changing the grade by more than three feet.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "No new paving or roof within 100 feet of neighbors' land, including the Hoar Sanctuary.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "Addition of new impervious surfaces within 100 feet of abutting properties, including the Hoar Sanctuary or single-family homes;"
+      }
+     ]
+    },
+    {
+     "text": "Paths that keep walkers away from cars must stay.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why these rules exist",
+   "facts": [
+    {
+     "text": "It was built between 1946 and 1949 with 789 two-story townhouses, partly in Boston.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "The landscape is by Olmsted Associates, a Brookline firm.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "More is reviewed here than in Greater Toxteth",
+   "facts": [
+    {
+     "text": "The full by-law list applies: windows, paving, trees over 8 inches, and ledge at least a foot high.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I rent there. Does this affect me?",
+   "a": "Not for work inside. It matters when the owner builds, paves or removes trees.",
+   "sources": [
+    "ncd-law"
+   ]
+  },
+  {
+   "q": "Does it cover the Boston side?",
+   "a": "No. It is a Brookline by-law. The map on file with the Town Clerk shows the line.",
+   "sources": [
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Any approved project plans that already cover part of the site."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-conservation-district-timeline",
+  "brookline-conservation-district-exemptions",
+  "brookline-greater-toxteth-district",
+  "brookline-tree-removal-permit"
+ ],
+ "date": "2026-12-28"
+}

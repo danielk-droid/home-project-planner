@@ -1,0 +1,120 @@
+{
+ "slug": "brookline-backup-generator",
+ "cluster": "Home uses",
+ "eyebrow": "GENERATORS",
+ "h1": "Where can you put a backup generator in Brookline?",
+ "title": "Brookline Generator Rules: Setbacks and Testing Hours",
+ "description": "A home generator in Brookline follows shed setbacks, not the 2-foot heat pump rule. Outage use is exempt from the noise by-law. Test it in daylight.",
+ "short_answer": "In a side or rear yard, following the setbacks for sheds. Running it in a power outage is exempt from the noise by-law, and testing must be done in daylight.",
+ "short_answer_sources": [
+  "elec",
+  "noise-law"
+ ],
+ "sections": [
+  {
+   "heading": "Location",
+   "facts": [
+    {
+     "text": "Generators are carved out of the easier rule for heat pumps and EV chargers (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "In a required rear yard, that means at least six feet from any side or rear lot line (§5.72).",
+     "sources": [
+      "rear-acc"
+     ]
+    },
+    {
+     "text": "In a required side yard, the spot also has to be back from the street: 75 feet, or three-fourths of the lot depth if that is less (§5.63).",
+     "sources": [
+      "side-acc"
+     ],
+     "evidence": [
+      {
+       "source": "side-acc",
+       "quote": "no part of any accessory building or structure situated within 75 feet of the street line, or within a distance equal to three-fourths of the lot depth if that be less, shall extend within any required side yard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Noise",
+   "facts": [
+    {
+     "text": "Emergency generators used in outages or for testing are exempt.",
+     "sources": [
+      "noise-law"
+     ],
+     "evidence": [
+      {
+       "source": "noise-law",
+       "quote": "Emergency generators used for power outages or testing are exempt from this by-law. However, generator testing must be done during daylight hours.(3) Noncommercial public speaking and public assembly activities as guaranteed by state and federal constitutions shall be exempt from the operation of this by-law.(4) Noise regulations concerning leaf blowers are found in Chapter 8."
+      }
+     ]
+    },
+    {
+     "text": "Test runs have to happen in daylight hours. Set the weekly self-test for midday.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Any other use has limits. A generator used for construction is capped at 80 dBA at 50 feet.",
+     "sources": [
+      "noise-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Home batteries",
+   "facts": [
+    {
+     "text": "Energy storage systems may also sit in side and rear yards, using the same shed setbacks.",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "Energy Storage Systems (ESS), as defined, regulated, and permitted under the National Fire Protection Association (NFPA) standards, may be located in required Side and Rear Yards pursuant to the setback requirements in Sections 5.63 and 5.72 . c) Below-grade energy systems, such as ground-source or geothermal heat pump installations, are exempt from Section 5.75 and may fully encroach into required Yard setbacks, subject to compliance with applicable statutes and regulations including but not limited to: i) M.G.L. c. 131, sec."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can it go in front of the house?",
+   "a": "Plan on no. Accessory structures cannot be in a required front yard.",
+   "sources": [
+    "front-acc"
+   ]
+  },
+  {
+   "q": "Can I ask for a closer spot?",
+   "a": "You can ask the Board of Appeals for setback relief. It takes a special permit and usually something in return, such as planting.",
+   "sources": [
+    "yard-sp"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Gas and electrical permits, plus the maker's distance from windows and doors."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-ac-heat-pump-noise",
+  "brookline-heat-pump-ev-charger",
+  "brookline-setback-relief",
+  "brookline-fossil-fuel-free-construction",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28"
+}

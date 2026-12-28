@@ -1,0 +1,153 @@
+{
+ "slug": "brookline-erosion-control-plan",
+ "cluster": "Water & drainage",
+ "eyebrow": "EROSION CONTROL",
+ "h1": "What goes in a Brookline erosion control plan?",
+ "title": "Brookline Erosion Control Plan: Contents, Inspections",
+ "description": "Small Brookline digs need a plan with trees, drains and silt controls. Bigger ones need contours and phasing. See the 30-day review and inspections.",
+ "short_answer": "Property lines, buildings, drains, every tree 8 inches or wider, and how you will keep soil on the site. Public Works has 30 calendar days to answer, and no answer means you can go ahead as filed.",
+ "short_answer_sources": [
+  "storm-law"
+ ],
+ "sections": [
+  {
+   "heading": "Minor or significant?",
+   "facts": [
+    {
+     "text": "Minor: a site under 20,000 square feet, or 100 to 1,300 cubic yards of stored soil (§8.26.2).",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "shall be deemed a project of minor significance and will require that the following information to be included on the erosion and sediment control plan: (a) Name, address and telephone number of owner, civil engineer and person responsible for implementation of the plan."
+      }
+     ]
+    },
+    {
+     "text": "Significant: clearing or regrading over 20,000 square feet, or storing more than 1,300 cubic yards.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "A minor plan shows",
+   "facts": [
+    {
+     "text": "The owner, the engineer and the person in charge, with phone numbers.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Buildings, paving, pipes and drains, both now and after.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Each tree 8 inches or wider, with its species, trunk size and canopy, marked as saved or removed.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Silt fences and other controls, with drawings.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "A significant plan adds",
+   "facts": [
+    {
+     "text": "Contours, wetlands and a schedule of each stage of the work.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Inspections",
+   "facts": [
+    {
+     "text": "Call Public Works at least two working days ahead.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Minor projects call once, when the controls go in. Larger ones call at six stages, from controls to final landscaping.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Keep the stamped plans on site.",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "shall be maintained at the site during the progress of the work. To obtain inspections, the permittee shall notify the Department of Public Works at least two working days before the following: (a) Installation of sediment and erosion control measures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "No permit does not mean no plan",
+   "facts": [
+    {
+     "text": "If your work passes the limits but needs no other Town permit, go straight to Public Works.",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "that do not require a permit from any Town department are not exempt from this provision. In this situation, the applicant must seek erosion and sediment control review directly from the Department of Public Works."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Who can prepare it?",
+   "a": "A registered engineer, a certified erosion control professional or someone similar with the right registration.",
+   "sources": [
+    "storm-law"
+   ]
+  },
+  {
+   "q": "What if mud reaches the neighbor's yard?",
+   "a": "Public Works can suspend the work until it is corrected.",
+   "sources": [
+    "storm-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether you also need a stormwater plan. That is separate and made by an engineer."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-stormwater-site-plan",
+  "brookline-tree-save-area",
+  "brookline-wetlands-buffer",
+  "brookline-retaining-walls",
+  "brookline-driveway-slope"
+ ],
+ "date": "2026-12-28"
+}

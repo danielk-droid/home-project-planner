@@ -1,0 +1,127 @@
+{
+ "slug": "brookline-nonconforming-use",
+ "cluster": "Zoning",
+ "eyebrow": "OLD USES",
+ "h1": "When does an old nonconforming use end in Brookline, MA?",
+ "title": "Brookline Nonconforming Uses: The 2-Year Rule",
+ "description": "A Brookline use that no longer fits its zone ends if it stops for two years. Growth is capped at 25 percent for life. See what counts as abandonment.",
+ "short_answer": "When it has stopped for two years. It also ends if the equipment and furnishings for it are removed and not replaced within two years. After that, the use cannot come back.",
+ "short_answer_sources": [
+  "abandon"
+ ],
+ "sections": [
+  {
+   "heading": "Losing it",
+   "facts": [
+    {
+     "text": "Discontinued for two years means abandoned (§8.04).",
+     "sources": [
+      "abandon"
+     ],
+     "evidence": [
+      {
+       "source": "abandon",
+       "quote": "A nonconforming use shall be considered abandoned when said use has been discontinued for a period of two years, or when the characteristic equipment and the furnishing of the nonconforming use have been removed from the premises and have not been replaced by similar equipment within two years."
+      }
+     ]
+    },
+    {
+     "text": "The equipment test can apply even if an owner says they mean to reopen.",
+     "sources": [
+      "abandon"
+     ]
+    },
+    {
+     "text": "Changing to a use the zone allows also ends it. You cannot switch back (§8.01).",
+     "sources": [
+      "noncon"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Growing it",
+   "facts": [
+    {
+     "text": "Any enlargement or alteration needs a special permit (§8.02.1.a).",
+     "sources": [
+      "noncon"
+     ]
+    },
+    {
+     "text": "All increases together cannot pass 25 percent over the life of the use.",
+     "sources": [
+      "noncon"
+     ],
+     "evidence": [
+      {
+       "source": "noncon",
+       "quote": "shall not exceed an aggregate of more than 25 percent during the life of the nonconformity."
+      }
+     ]
+    },
+    {
+     "text": "It can grow only on the same lot, or on an adjoining lot that had the same owner when the use became nonconforming.",
+     "sources": [
+      "noncon"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Swapping it",
+   "facts": [
+    {
+     "text": "A special permit can allow a different use if it will be less objectionable in noise, traffic and similar effects. It must be allowed in the same districts where the old one is allowed (§8.05).",
+     "sources": [
+      "subst"
+     ],
+     "evidence": [
+      {
+       "source": "subst",
+       "quote": "the new use will be less objectionable in terms of noise, traffic, or other characteristics than the prior use, except as specified in Section 8."
+      }
+     ]
+    },
+    {
+     "text": "In the Harvard Street Main Street districts, uses that are not allowed there cannot be altered, expanded or swapped for one another.",
+     "sources": [
+      "noncon",
+      "subst"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is an extra apartment in my house a nonconforming use?",
+   "a": "Only if it was legal when it began. An unpermitted unit is not protected by age alone.",
+   "sources": [
+    "noncon"
+   ]
+  },
+  {
+   "q": "My house is too close to the lot line. Is this my rule?",
+   "a": "No. That is a nonconforming structure. It does not end after two years empty under this section. See our guide on adding to one.",
+   "sources": [
+    "abandon",
+    "noncon"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Leases, utility bills or licenses that prove the use did not stop.",
+   "When the zoning changed for your lot."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-nonconforming-addition",
+  "brookline-rebuild-after-fire",
+  "brookline-special-permit-variance",
+  "brookline-zoning-complaint"
+ ],
+ "date": "2026-12-28"
+}

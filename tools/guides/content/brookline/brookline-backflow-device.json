@@ -1,0 +1,136 @@
+{
+ "slug": "brookline-backflow-device",
+ "cluster": "Water & drainage",
+ "eyebrow": "BACKFLOW",
+ "h1": "Does your Brookline home need a backflow preventer?",
+ "title": "Brookline Backflow Preventer Rules: 60 Days and Testing",
+ "description": "If Brookline's Water Division finds a cross-connection, you have 60 days to install a backflow device. See who tests it, how often and who pays.",
+ "short_answer": "If the Water Division finds one is needed, you must install it within 60 days at your own cost or risk losing water service. Tell the Division about any cross-connection you have or plan.",
+ "short_answer_sources": [
+  "backflow"
+ ],
+ "sections": [
+  {
+   "heading": "What a cross-connection is",
+   "facts": [
+    {
+     "text": "Any actual or possible link between drinking water pipes and a pipe with water that isn't safe to drink.",
+     "sources": [
+      "backflow"
+     ],
+     "evidence": [
+      {
+       "source": "backflow",
+       "quote": "Any actual or potential connection between a distribution pipe of potable water"
+      }
+     ]
+    },
+    {
+     "text": "Ask about lawn irrigation, boilers and pool fill lines before you add them.",
+     "sources": [
+      "backflow"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Your duties (§8.25.5)",
+   "facts": [
+    {
+     "text": "Get the approvals and permits, and renew each permit every year.",
+     "sources": [
+      "backflow"
+     ],
+     "evidence": [
+      {
+       "source": "backflow",
+       "quote": "applying annually for the renewal of each permit.(3) The owner shall have any device that fails an inspection or test repaired by a licensed plumber.(4) The owner shall inform the Division of any proposed or modified cross-connection and also any existing cross-connections of which the owner is aware but has not been found by the Division.(5) The owner shall not install bypass around any backflow preventer unless there is a backflow preventer of the same type on the bypass."
+      }
+     ]
+    },
+    {
+     "text": "Don't add a bypass around the device, unless the bypass has its own.",
+     "sources": [
+      "backflow"
+     ]
+    },
+    {
+     "text": "Use a licensed plumber for repairs.",
+     "sources": [
+      "backflow"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Testing",
+   "facts": [
+    {
+     "text": "The Town tests reduced-pressure and double-check devices at least twice a year. You pay.",
+     "sources": [
+      "backflow"
+     ]
+    },
+    {
+     "text": "You also get your own certified test once a year.",
+     "sources": [
+      "backflow"
+     ],
+     "evidence": [
+      {
+       "source": "backflow",
+       "quote": "must be tested annually by the owner, independent of the semiannual test by the water supplier, and said test must be conducted by a certified tester.(3) Any backflow preventer which fails during a periodic test must be repaired or replaced by a licensed plumber."
+      }
+     ]
+    },
+    {
+     "text": "A failed device is fixed right away if the hazard is high. Otherwise you get no more than 14 days.",
+     "sources": [
+      "backflow"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you don't",
+   "facts": [
+    {
+     "text": "Water service can be shut off, and the listed fine is $100.",
+     "sources": [
+      "backflow",
+      "fines"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Will my water be off during a test?",
+   "a": "It can be. The by-law strongly recommends two devices side by side if you need water the whole time.",
+   "sources": [
+    "backflow"
+   ]
+  },
+  {
+   "q": "I bought a house with a device already in it.",
+   "a": "The duties are the owner's, so ask the Water Division for the permit and the last test date.",
+   "sources": [
+    "backflow"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your irrigation system or boiler needs a device that gets tested."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-swimming-pool-rules",
+  "brookline-pool-draining-sump-pump",
+  "brookline-building-permit",
+  "brookline-town-fines"
+ ],
+ "date": "2026-12-28"
+}

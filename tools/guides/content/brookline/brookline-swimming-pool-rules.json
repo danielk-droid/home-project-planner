@@ -1,0 +1,115 @@
+{
+ "slug": "brookline-swimming-pool-rules",
+ "cluster": "Home uses",
+ "eyebrow": "POOLS",
+ "h1": "What are the zoning rules for a swimming pool in Brookline?",
+ "title": "Brookline Swimming Pool Rules: Yards, Hedges, Permits",
+ "description": "A Brookline pool cannot go in the front yard setback. In a side or rear setback, a 4-foot planted hedge strip can save you a special permit.",
+ "short_answer": "A pool is allowed in every district, but never in the required front yard. In a required side or rear yard you need either a dense planted screen or a special permit.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "The hedge option",
+   "facts": [
+    {
+     "text": "Leave a strip at least four feet wide along the side and rear lot lines, densely planted with shrubs or trees (Use 62).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "it is screened from side or rear lot lines by a strip of land at least four feet wide, densely planted with shrubs or trees which are of a type that may be expected to form a year-round dense screen at least six feet high for swimming pools and at least 10 feet high for tennis courts within three years."
+      }
+     ]
+    },
+    {
+     "text": "The plants must be a type expected to form a year-round screen six feet high within three years. A tennis court needs ten feet.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "No room for the strip? A special permit is the other way.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Equipment and water",
+   "facts": [
+    {
+     "text": "A pool heater follows the setbacks for sheds, not the 2-foot heat pump rule (§5.75).",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "The location of backup generators and pool and spa heaters are subject to Sections 5.63 and 5.72 , accessory structures in side and rear yards."
+      }
+     ]
+    },
+    {
+     "text": "Pool water can go down a storm drain only if it has under one part per million of chlorine and stood for a week (§8.26).",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Digging counts toward the erosion plan limit: 2,500 square feet of grade change or 25 percent of the lot, whichever is smaller.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Pools in historic areas",
+   "facts": [
+    {
+     "text": "In a local historic district, a pool counts as a structure, so a visible one is reviewed (§5.6).",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does an indoor or enclosed pool follow this rule?",
+   "a": "A pool inside a building brings in the building's setbacks and floor area too. Ask for a zoning review first.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "Is a pool fence required?",
+   "a": "The zoning line covers the planted screen, not safety barriers. Those come from the state building code, so ask the Building Department.",
+   "sources": [
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The barrier, alarm and electrical rules for your pool type.",
+   "Whether an above-ground pool is treated the same way."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-pool-draining-sump-pump",
+  "brookline-sheds-garages",
+  "brookline-erosion-control-plan",
+  "brookline-fence-rules",
+  "brookline-backup-generator",
+  "brookline-tents-temporary-structures"
+ ],
+ "date": "2026-12-28"
+}

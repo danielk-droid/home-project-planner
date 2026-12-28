@@ -1,0 +1,112 @@
+{
+ "slug": "brookline-keep-bees",
+ "cluster": "Home uses",
+ "eyebrow": "BEEKEEPING",
+ "h1": "What are the rules for keeping bees in Brookline, MA?",
+ "title": "Brookline Beekeeping Rules: Permit and Hive Distances",
+ "description": "Brookline allows honey bee hives by right with a Public Health permit. Hives need 20 feet from neighbors' windows and 6 feet from every lot line.",
+ "short_answer": "Honey bees are allowed in every zoning district, but you need a current permit from the Director of Public Health before a hive goes on the lot.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Where a hive can sit",
+   "facts": [
+    {
+     "text": "At least 20 feet from any window, door or other opening in a building on someone else's lot (Use 57A).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "no hive may be less than 20 feet from any window, door, or other opening in any structure on any other lot;"
+      }
+     ]
+    },
+    {
+     "text": "Not within six feet of any lot line.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "Not where it can be seen from the street.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The permit",
+   "facts": [
+    {
+     "text": "It has to be current. A hive cannot be placed on a lot, or stay there, without it.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "No beehive shall be placed upon a lot nor retained on a lot without a current permit provided by the Director of Public Health of the Town of Brookline."
+      }
+     ]
+    },
+    {
+     "text": "Public Health can set how many hives you have, where they go and how big the enclosures are.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How bees differ from hens",
+   "facts": [
+    {
+     "text": "Bees get their own line in the use table. The 100-foot distance for coops and stables is in a separate line for animals and poultry.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "The permission names one species, Apis mellifera, the western honey bee.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can hives go on a flat roof?",
+   "a": "The rule does not mention roofs. The 20-foot, six-foot and street-view tests would still apply, so ask Public Health first.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "Do I need my neighbor's permission?",
+   "a": "The zoning text does not ask for it. It protects neighbors with the distances and the permit instead.",
+   "sources": [
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The permit application, fee and hive limit, from Public Health."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-keep-chickens-animals",
+  "brookline-sheds-garages",
+  "brookline-fence-rules",
+  "brookline-setbacks-height-floor-area"
+ ],
+ "date": "2026-12-28"
+}

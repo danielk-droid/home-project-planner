@@ -1,0 +1,162 @@
+{
+ "slug": "brookline-town-fines",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "FINES",
+ "h1": "How much are Brookline fines for home and yard violations?",
+ "title": "Brookline Home and Yard Fines: What Each One Costs",
+ "description": "Trees $300 a day, snow $50 to $250, noise $50 to $200, zoning up to $300 a day. See the Brookline fines homeowners run into most.",
+ "short_answer": "From $15 for a first dog ticket to $300 a day for cutting a protected tree or breaking zoning. Many fines repeat every day until the problem is fixed.",
+ "short_answer_sources": [
+  "fines",
+  "zpenalty"
+ ],
+ "sections": [
+  {
+   "heading": "Building and land",
+   "facts": [
+    {
+     "text": "Zoning: up to $300 a day.",
+     "sources": [
+      "zpenalty"
+     ]
+    },
+    {
+     "text": "Cutting a protected tree with no permit: $300 per tree, per day.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Stormwater rules: $100, $200, then $300.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Wetlands: up to $300 a day.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Condo conversion filing: up to $50 per unit, per day.",
+     "sources": [
+      "condo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Street and sidewalk",
+   "facts": [
+    {
+     "text": "Snow not cleared from the sidewalk, homes with up to four units: $50, then $100.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Throwing snow into the street: $250.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Parking in a snow ban: $100.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Branches or hedges blocking the sidewalk: $100, $200, then $300.",
+     "sources": [
+      "street-use"
+     ]
+    },
+    {
+     "text": "Cutting a street tree $100. Driving on a grass strip $75.",
+     "sources": [
+      "fines"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Living next door",
+   "facts": [
+    {
+     "text": "Noise: $50, $100, then $200.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Leaf blower rules: a warning, then $50, $100 and $150.",
+     "sources": [
+      "leaf"
+     ]
+    },
+    {
+     "text": "Too many false burglar alarms: $100 each.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Trash rules for one to three units: $25, $50, then $150.",
+     "sources": [
+      "fines"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If no amount is listed",
+   "facts": [
+    {
+     "text": "The default is $50 per offense, and each day is a new one (§10.3).",
+     "sources": [
+      "fines"
+     ],
+     "evidence": [
+      {
+       "source": "fines",
+       "quote": "each violation shall be subject to a specific penalty of $50 for each offense, unless a different penalty is provided in the specific by-law, rule or regulation provision being enforced."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do unpaid fines matter later?",
+   "a": "They can. The Town may refuse a permit to someone on its unpaid list, after notice and a hearing (§4.7).",
+   "sources": [
+    "tax-law"
+   ]
+  },
+  {
+   "q": "The dog fines don't match.",
+   "a": "Right. Chapter 8.6 lists $25, $50 and $75, while the fines table lists $15, $25 and $50. Go by what the ticket says and ask the Town Clerk.",
+   "sources": [
+    "dogs",
+    "fines"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The amount on your actual ticket, and how to contest it."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-zoning-complaint",
+  "brookline-unpaid-taxes-permits",
+  "brookline-snow-sidewalk",
+  "brookline-hedges-over-sidewalk",
+  "brookline-leaf-blowers"
+ ],
+ "date": "2026-12-28"
+}

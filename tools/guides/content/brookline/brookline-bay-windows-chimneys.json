@@ -1,0 +1,116 @@
+{
+ "slug": "brookline-bay-windows-chimneys",
+ "cluster": "Yards & open space",
+ "eyebrow": "PROJECTIONS",
+ "h1": "Can a bay window or chimney stick into a Brookline setback?",
+ "title": "Brookline Bay Windows, Eaves and Chimneys in Setbacks",
+ "description": "Brookline lets bays, chimneys, gutters and trim reach into a required yard by set amounts. See the front, side and rear limits in one place.",
+ "short_answer": "Yes, by set amounts. In front, a bay can project 3.5 feet and a chimney 1 foot. At the side, both can go up to one-third of the yard, 4 feet at most. Gutters get 2 feet.",
+ "short_answer_sources": [
+  "front-proj",
+  "side-proj"
+ ],
+ "sections": [
+  {
+   "heading": "Front yard",
+   "facts": [
+    {
+     "text": "Bays and porches can reach in 3.5 feet if they cover no more than half the front wall (§5.51).",
+     "sources": [
+      "front-proj"
+     ],
+     "evidence": [
+      {
+       "source": "front-proj",
+       "quote": "Bays and porches not over half the length of the front wall may project into any front yard three and one-half feet."
+      }
+     ]
+    },
+    {
+     "text": "Chimneys, flues, columns, sills and trim: 1 foot. Cornices and gutters: 2 feet.",
+     "sources": [
+      "front-proj"
+     ]
+    },
+    {
+     "text": "Nothing comes within 5 feet of the front lot line.",
+     "sources": [
+      "front-proj"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Side yard",
+   "facts": [
+    {
+     "text": "Bays, porches, balconies, open fire escapes and chimneys can cover up to one-third of the side wall's length (§5.61).",
+     "sources": [
+      "side-proj"
+     ]
+    },
+    {
+     "text": "They can use one-third of the yard's width and never more than 4 feet. In S-7 that is 2.5 feet, and in S-15 it is 4 rather than 5.",
+     "sources": [
+      "side-proj",
+      "table"
+     ]
+    },
+    {
+     "text": "Nothing comes within 3 feet of the side lot line.",
+     "sources": [
+      "side-proj"
+     ],
+     "evidence": [
+      {
+       "source": "side-proj",
+       "quote": "In no case shall any such projection come within three feet of any side lot line."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Rear yard",
+   "facts": [
+    {
+     "text": "You get the same number of feet as at the side, but must stay 10 feet from the rear line and 8 feet from an accessory building (§5.71).",
+     "sources": [
+      "rear-proj"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a bay window add floor area?",
+   "a": "A bay with a floor inside it is part of that floor's area, measured to the outside of the walls.",
+   "sources": [
+    "gfa"
+   ]
+  },
+  {
+   "q": "Can a whole bumped-out room use this?",
+   "a": "No. The allowance is for listed features. A room addition has to meet the full setback.",
+   "sources": [
+    "side-proj"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The length of the wall, to work out your half or one-third.",
+   "Building code limits on windows close to a lot line."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-decks-porches",
+  "brookline-angled-wall-setback",
+  "brookline-front-yard-averaging",
+  "brookline-what-counts-as-floor-area"
+ ],
+ "date": "2026-12-28"
+}

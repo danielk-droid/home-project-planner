@@ -1,0 +1,121 @@
+{
+ "slug": "brookline-ten-year-rule",
+ "cluster": "Size & height",
+ "eyebrow": "TEN-YEAR RULE",
+ "h1": "What is Brookline's 10-year rule for adding floor area?",
+ "title": "Brookline's 10-Year Rule for Extra Floor Area",
+ "description": "Brookline gives extra floor area only to homes at least 10 years old, and tearing off a roof or wall can restart the clock. See what counts.",
+ "short_answer": "Extra floor area under §5.22 is only for homes occupied at least ten years. If you tear off a side, the roof, or 25 percent of the building, the ten years start again.",
+ "short_answer_sources": [
+  "far-ex"
+ ],
+ "sections": [
+  {
+   "heading": "The clock",
+   "facts": [
+    {
+     "text": "It starts with the certificate of occupancy for the original construction. Other proof of lawful occupancy for ten years also works (§5.22.1.c).",
+     "sources": [
+      "far-ex"
+     ],
+     "evidence": [
+      {
+       "source": "far-ex",
+       "quote": "only if the Certificate of Occupancy for the original construction was granted at least ten years prior to the date of the application for additional gross floor area under this section or if there is other evidence of lawful occupancy at least ten years prior to the date of such application."
+      }
+     ]
+    },
+    {
+     "text": "The ten years are counted back from the date you apply for the extra area.",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What restarts it",
+   "facts": [
+    {
+     "text": "Substantial demolition: removing one or more sides, the roof, or 25 percent or more of the structure.",
+     "sources": [
+      "far-ex"
+     ],
+     "evidence": [
+      {
+       "source": "far-ex",
+       "quote": "\"substantial demolition\" shall mean the act of pulling down, destroying, removing or razing a structure or a significant portion thereof, by removing one or more sides of the structure, or removing the roof, or removing 25% or more of the structure."
+      }
+     ]
+    },
+    {
+     "text": "Adding units. A conversion from one home to two sets a new date.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "After either one, the clock runs from the new certificate of occupancy.",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What this means for a gut job",
+   "facts": [
+    {
+     "text": "A full second-story project often takes the roof off. Doing that first and asking for extra area later could mean a ten-year wait.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "The rule covers extra area only. Floor area within your normal Table 5.01 limit does not depend on the home's age.",
+     "sources": [
+      "far-ex",
+      "table"
+     ]
+    },
+    {
+     "text": "It also covers finishing an attic or basement past the normal limit, since that right comes from the same section (§5.22.2).",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is this the same as demolition delay?",
+   "a": "No. That is a historic review with its own 25 percent test, under a different by-law. One project can trigger both.",
+   "sources": [
+    "far-ex",
+    "demo-law"
+   ]
+  },
+  {
+   "q": "Does the ADU rule use ten years?",
+   "a": "We did not find the ten-year test in the ADU section. Read our ADU guide for the rules that apply there.",
+   "sources": [
+    "adu-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The date on your certificate of occupancy, from the Building Department.",
+   "The demolition percentage on your drawings, before work starts."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-exterior-addition-over-limit",
+  "brookline-attic-basement-floor-area",
+  "brookline-demolition-review",
+  "brookline-adu-rules"
+ ],
+ "date": "2026-12-28"
+}

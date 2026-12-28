@@ -1,0 +1,113 @@
+{
+ "slug": "brookline-driveway-slope",
+ "cluster": "Parking & driveways",
+ "eyebrow": "DRIVEWAYS",
+ "h1": "How steep can a driveway be in Brookline, MA?",
+ "title": "Brookline Driveway Slope: 10% Limit Near the Street",
+ "description": "Brookline limits driveway slope to 10 percent within 20 feet of the property line and requires a clear view of the sidewalk. What that means for a sloped lot.",
+ "short_answer": "No steeper than 10 percent within 20 feet of your property line, when the driveway serves required parking. Drivers leaving must also have a clear view of the street and sidewalk.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "The slope limit",
+   "facts": [
+    {
+     "text": "The 10 percent cap covers the part of the driveway within 20 feet of the property line (§6.04.4.e).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "in no case shall the grade of the driveway within 20 feet of the property line be greater than 10 percent."
+      }
+     ]
+    },
+    {
+     "text": "Ten percent means the driveway can rise or fall no more than 2 feet over those 20 feet.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "The by-law sets no number for the slope farther in. We did not find a separate limit for the rest of the driveway.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The view limit",
+   "facts": [
+    {
+     "text": "The grade and design together must give a driver a clear view of cars on the street and people on the sidewalk. A driveway under 10 percent can still fail if a wall or hedge blocks the view.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "On special permit projects, the boards can ask for a clear view of the sidewalk 5 feet to each side of the drive. They measure it from 6 feet behind the property line, along the driveway's center (§6.04.4.f).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "Adequate sight distance so that exiting vehicles have a clear view of any pedestrian on the sidewalk within a minimum of five (5) feet to either side of the entrance or exit drive measured from six (6) feet behind the property line and along the centerline of the driveway;"
+      }
+     ]
+    },
+    {
+     "text": "They can also ask for textured pavement, cut-back planting, a building setback at the exit, or a warning light or sound.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Surface and drainage",
+   "facts": [
+    {
+     "text": "The driveway has to be graded, surfaced with asphalt or another suitable material, and drained so it does not send dust, soil or too much water across the public way (§6.04.9.b).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does the slope rule cover every driveway?",
+   "a": "The text covers a driveway that leads to a required parking facility. For a house, that is usually the only driveway. Ask the Building Department if yours serves extra parking only.",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "Can I heat a steep driveway instead?",
+   "a": "We found nothing in §6.04 that trades the slope limit for a snow-melt system.",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Spot grades at the property line and 20 feet in, on your survey or site plan.",
+   "Whether a wall, fence or hedge near the exit has to be lowered."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-driveway-width",
+  "brookline-front-yard-parking",
+  "brookline-corner-lot-yards",
+  "brookline-stormwater-site-plan"
+ ],
+ "date": "2026-12-28"
+}

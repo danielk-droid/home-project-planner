@@ -1,0 +1,113 @@
+{
+ "slug": "brookline-shared-driveway",
+ "cluster": "Parking & driveways",
+ "eyebrow": "SHARED DRIVEWAYS",
+ "h1": "Can neighbors share a driveway in Brookline, MA?",
+ "title": "Brookline Shared Driveways: Permit and Easement Rules",
+ "description": "Brookline allows neighbors to build a common driveway across the lot line, but it takes a special permit and an easement recorded before it takes effect.",
+ "short_answer": "Yes, with a special permit. The Board of Appeals can let owners of adjoining lots create a common driveway, but the permit does nothing until the easement is recorded.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "What the Town requires",
+   "facts": [
+    {
+     "text": "The rule covers adjoining properties in every district (§6.04.5.e).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "the Board of Appeals may by special permit authorize the owners of adjoining properties to establish common driveways under mutual easements provided that any such special permit shall not become effective until the easement has been recorded, notwithstanding the provisions of paragraphs b. and c. above.Figure 6.01 - Dimensions for Parking Layout (See Paragraphs 2 through 5 for alternative dimensions)6."
+      }
+     ]
+    },
+    {
+     "text": "The easements must be mutual. Each owner gives the other a right over their land.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Order matters: record the easement first, then the special permit takes effect.",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "any such special permit shall not become effective until the easement has been recorded, notwithstanding the provisions of paragraphs b. and c. above.Figure 6.01 - Dimensions for Parking Layout (See Paragraphs 2 through 5 for alternative dimensions)6."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why you need the permit at all",
+   "facts": [
+    {
+     "text": "A normal driveway has to stay 5 feet, or one-third of its width, off the side lot line in the house districts. A driveway on the line breaks that rule (§6.04.5.c.2).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "The common driveway permit sets those setback rules aside for the shared drive.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "The other driveway rules are not waived by that sentence, including the 20-foot width cap at the street (§6.04.4.c).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Put it in writing",
+   "facts": [
+    {
+     "text": "The Town rule stops at the easement. It does not say who plows, repaves or pays. Have a lawyer put that in the document.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "We already share an old driveway. Do we need this?",
+   "a": "An existing shared drive may rest on an old easement or long use. Check both deeds at the Norfolk County Registry of Deeds before you rebuild it. The by-law section is about establishing a new one.",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "Can my neighbor cancel later?",
+   "a": "That depends on the recorded easement, not on zoning. Ask a real estate lawyer.",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Both deeds, for any easement already on record.",
+   "Whether both owners need to sign the special permit application."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-front-yard-parking",
+  "brookline-driveway-width",
+  "brookline-special-permit-timeline",
+  "brookline-street-curb-cut-permits"
+ ],
+ "date": "2026-12-28"
+}

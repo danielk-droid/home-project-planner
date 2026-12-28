@@ -1,0 +1,114 @@
+{
+ "slug": "brookline-rooftop-structures-height",
+ "cluster": "Size & height",
+ "eyebrow": "ROOFTOPS",
+ "h1": "What can go above the height limit on a Brookline roof?",
+ "title": "Brookline Height Limit Exceptions: Chimneys to Cupolas",
+ "description": "Chimneys, cupolas, flagpoles and rooftop equipment can go above Brookline's height limit. Bulky ones stop at 10 feet over unless a special permit allows more.",
+ "short_answer": "Things normally built above a roof and not used by people, such as chimneys, cupolas, flagpoles and antennas. Substantial structures can go no more than 10 feet over without a special permit.",
+ "short_answer_sources": [
+  "height-ex"
+ ],
+ "sections": [
+  {
+   "heading": "What is exempt",
+   "facts": [
+    {
+     "text": "The list includes chimneys, cupolas, domes, flagpoles, masts, aerials, water tanks and elevator penthouses (§5.31.1).",
+     "sources": [
+      "height-ex"
+     ],
+     "evidence": [
+      {
+       "source": "height-ex",
+       "quote": "The provisions of § 5.30 shall not apply to church spires, belfries, cupolas, domes, monuments, water towers, observation towers, transmission towers, windmills, chimneys, smokestacks, silos, derricks, conveyors, flag poles, masts, aerials, elevator penthouses, water tanks, monitors, or other structures normally built above the roof and not devoted to human occupancy."
+      }
+     ]
+    },
+    {
+     "text": "The test for anything else is whether it is normally built above the roof and not devoted to human occupancy. A finished room in a cupola fails it.",
+     "sources": [
+      "height-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The strings attached",
+   "facts": [
+    {
+     "text": "Each one can be only as tall and as wide as its job needs, and it has to suit the building's facade.",
+     "sources": [
+      "height-ex"
+     ],
+     "evidence": [
+      {
+       "source": "height-ex",
+       "quote": "shall be erected only to such heights and of such areas as are necessary to accomplish the purpose they are normally intended to serve, and shall harmonize with the facade of the building."
+      }
+     ]
+    },
+    {
+     "text": "Observation towers, elevator penthouses and mechanical equipment count as substantial. They stop at 10 feet above the limit.",
+     "sources": [
+      "height-ex"
+     ]
+    },
+    {
+     "text": "Mechanical and electrical structures must be hidden from public view as far as feasible and must meet the noise by-law.",
+     "sources": [
+      "height-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Heat pumps on a roof",
+   "facts": [
+    {
+     "text": "Roof-mounted electrification equipment has its own rule. With its base and screen, it can be no more than 10 feet high without a special permit, and the screen has to be at least as tall as the unit (§5.75.3).",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "The height of roof-mounted Electrification Equipment including supporting bases and associated screening shall not exceed 10 feet unless a Special Permit is granted by the Board of Appeals under Section 5.31 . 4) Noise a) Electrification Equipment shall comply with the Town's Noise By-law."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a roof deck exempt?",
+   "a": "It is not on the list, and it is used by people. Do not count on the exemption for a deck railing or a stair bulkhead without asking the Building Department.",
+   "sources": [
+    "height-ex"
+   ]
+  },
+  {
+   "q": "Does a cupola add floor area?",
+   "a": "It can. A usable cupola added under §5.22 is treated as exterior construction that adds floor area.",
+   "sources": [
+    "far-ex"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether the building is in a local historic district, where rooftop changes are reviewed.",
+   "The sound rating of any rooftop unit."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-height-on-sloped-lot",
+  "brookline-heat-pump-ev-charger",
+  "brookline-ac-heat-pump-noise",
+  "brookline-usable-open-space",
+  "brookline-historic-district-roof-solar"
+ ],
+ "date": "2026-12-28"
+}

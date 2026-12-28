@@ -1,0 +1,135 @@
+{
+ "slug": "brookline-tree-save-area",
+ "cluster": "Historic & trees",
+ "eyebrow": "TREE PROTECTION",
+ "h1": "How do you protect trees during construction in Brookline?",
+ "title": "Brookline Tree Save Area: Fence Size and Paperwork",
+ "description": "Building within 30 feet of a Brookline tree 6 inches or wider? Fence off 1.5 feet per inch of trunk, or the drip line if larger. See the proof you need.",
+ "short_answer": "Fence off each protected tree within 30 feet of the work before anything starts. The fence goes 1.5 feet out for every inch of trunk width, or at the edge of the branches if that is farther.",
+ "short_answer_sources": [
+  "tree-law"
+ ],
+ "sections": [
+  {
+   "heading": "Size of the fence",
+   "facts": [
+    {
+     "text": "A 12-inch tree needs an 18-foot radius.",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "defined as the radius around the tree of 1.5 feet per inch of DBH, or the tree's drip line (the outermost circumference of the tree's canopy) if greater, unless a smaller area is authorized by a reviewing agent due to the property's unique layout or space constraints."
+      }
+     ]
+    },
+    {
+     "text": "A wide canopy makes it bigger.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "The Town can approve less when the lot is tight, so ask if the fence would block the only way in.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What sets off the rule",
+   "facts": [
+    {
+     "text": "Demolition, a new structure that needs digging, or work that changes a building's footprint.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Digging counts from 12 inches deep.",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "The removal of 12 or more inches of earth, soil or rock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Proof before work starts",
+   "facts": [
+    {
+     "text": "An arborist, surveyor or architect signs dated photos and a statement that the fence is up as planned.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "The fence stays until work is done, apart from final landscaping.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "The scaled plan shows the trees, the work and each save area.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The clock on your plan",
+   "facts": [
+    {
+     "text": "Start within 12 months or file an amended application. If work isn't done 24 months after the first inspection, ask for an extension.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "A tree you kept must still be healthy 24 months after the final inspection, or you owe for it as if you had removed it.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can we park or store lumber inside the fence?",
+   "a": "No. The area must be left undisturbed.",
+   "sources": [
+    "tree-law"
+   ]
+  },
+  {
+   "q": "Does a tree on my neighbor's lot count?",
+   "a": "The by-law measures 30 feet from the work to a protected tree. It doesn't limit that to trees you own, so show neighbors' trees near the work too.",
+   "sources": [
+    "tree-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether a smaller save area is possible, before the plans are final."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-tree-removal-permit",
+  "brookline-tree-replanting",
+  "brookline-erosion-control-plan",
+  "brookline-demolition-review"
+ ],
+ "date": "2026-12-28"
+}

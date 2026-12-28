@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-facade-alterations-main-streets",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "MAIN STREETS",
+ "h1": "Do new windows need approval on Brookline main streets like Beacon?",
+ "title": "Windows and Facades on Brookline's Main Streets: Review",
+ "description": "On six Brookline main streets, new windows, doors, fences or driveways can need Planning Board design review. See who is covered and who isn't.",
+ "short_answer": "They can. On six main streets, changing window or door style on a residential building needs design review, unless the lot is in an S, SC or T district or the new one matches exactly.",
+ "short_answer_sources": [
+  "signs"
+ ],
+ "sections": [
+  {
+   "heading": "Which buildings",
+   "facts": [
+    {
+     "text": "Homes with frontage on Beacon, Boylston, Harvard or Washington Street, or on Brookline or Commonwealth Avenue.",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "residential building facades on lots with frontage on Beacon Street, Boylston Street, Brookline Avenue, Commonwealth Avenue, Harvard Street, or Washington Street, with the exception of buildings on lots located in S, SC, and T districts."
+      }
+     ]
+    },
+    {
+     "text": "Homes in S, SC and T districts are left out, even on those streets.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "Commercial buildings are covered everywhere in town.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What counts as a change",
+   "facts": [
+    {
+     "text": "Any permanent change to how the facade looks, including window or door style (§7.00).",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "Adding a fence, wall or driveway.",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "A regulated alteration shall also include installation of a fence, wall or driveway. A regulated facade alteration shall include:i. commercial building facades in all districts;"
+      }
+     ]
+    },
+    {
+     "text": "Not an exact copy in size, color, location and detail.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The process (§7.08)",
+   "facts": [
+    {
+     "text": "File plans and photos with the Planning Department.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "The Planning Board looks at it at a public meeting, with seven days' notice to nearby Town Meeting Members.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "If 30 days pass with no report, the Building Commissioner may go ahead with the permit.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "You can appeal to the Board of Appeals within 30 days.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Harvard Street",
+   "facts": [
+    {
+     "text": "The Harvard Street main street districts use their own article (Article XI) for signs. Ask which rules cover your building.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I'm replacing windows with a different brand.",
+   "a": "If the look changes, plan on review. If size, color, location and detail are the same, it is not a regulated change.",
+   "sources": [
+    "signs"
+   ]
+  },
+  {
+   "q": "I own a condo on Beacon Street.",
+   "a": "The rule follows the building, so your unit's windows count too. Check with your association as well.",
+   "sources": [
+    "signs"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your zoning district. It decides whether you are exempt."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-design-review",
+  "brookline-residential-signs",
+  "brookline-local-historic-districts",
+  "brookline-building-permit"
+ ],
+ "date": "2026-12-28"
+}

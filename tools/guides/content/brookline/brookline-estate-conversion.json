@@ -1,0 +1,127 @@
+{
+ "slug": "brookline-estate-conversion",
+ "cluster": "Zoning",
+ "eyebrow": "ESTATE CONVERSION",
+ "h1": "Can a Brookline estate be converted into several homes?",
+ "title": "Brookline Estate Conversion: Acreage and Unit Limits",
+ "description": "Brookline can allow a pre-1962 estate house to become several homes. The lot must be 1 to 5 acres by district and a building at least 5,000 square feet.",
+ "short_answer": "Yes, by special permit in S and SC districts. The building must predate July 27, 1962, one building must have at least 5,000 square feet, and the lot must reach the district's acreage.",
+ "short_answer_sources": [
+  "estate"
+ ],
+ "sections": [
+  {
+   "heading": "The acreage",
+   "facts": [
+    {
+     "text": "S-40 needs 5 acres. S-25 needs 3. S-15, S-10 and S-7 need 2. SC-10 and SC-7 need 1 (§5.11.3.a).",
+     "sources": [
+      "estate"
+     ]
+    },
+    {
+     "text": "Lots next to each other can be combined to get there.",
+     "sources": [
+      "estate"
+     ],
+     "evidence": [
+      {
+       "source": "estate",
+       "quote": "contiguous lots may be combined to satisfy the acreage requirements of this paragraph;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How many homes",
+   "facts": [
+    {
+     "text": "Divide the lot area by the district's minimum lot size. That is the base number (§5.11.3.c).",
+     "sources": [
+      "estate"
+     ]
+    },
+    {
+     "text": "It can rise to 125 percent if over half of the homes are in existing buildings, and over half of the old floor area is kept and fixed up.",
+     "sources": [
+      "estate"
+     ]
+    },
+    {
+     "text": "Example: 2 acres is 87,120 square feet. In S-15, dividing by 15,000 gives 5.8, which rounds to 6.",
+     "sources": [
+      "estate",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Conditions that stay with the land",
+   "facts": [
+    {
+     "text": "The lot stays in one ownership and is run as a whole, though homes and private yards can be sold individually (§5.11.3.e).",
+     "sources": [
+      "estate"
+     ]
+    },
+    {
+     "text": "Shared open space is locked in by a deed or covenant.",
+     "sources": [
+      "estate"
+     ],
+     "evidence": [
+      {
+       "source": "estate",
+       "quote": "shall be restricted by deed or covenant to be used primarily for recreational, park, conservation or other open space uses, and shall be conveyed to the Town and accepted by it for park or open space use, or to a non-profit organization the principal purpose of which is the conservation of open space, or to a corporation or trust owned or to be owned by the owners of the dwelling units."
+      }
+     ]
+    },
+    {
+     "text": "The Board can also ask for a facade or open space easement to protect the historic character (§5.11.3.j).",
+     "sources": [
+      "estate"
+     ]
+    },
+    {
+     "text": "Design review under §5.09 applies.",
+     "sources": [
+      "estate"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does the 5,000 square feet have to be finished?",
+   "a": "No. Space that could be made livable without adding floor area outside also counts.",
+   "sources": [
+    "estate"
+   ]
+  },
+  {
+   "q": "Can new houses be added too?",
+   "a": "The rules let an owner combine the options in §5.11, and new buildings can then be only attached or detached dwellings.",
+   "sources": [
+    "estate"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Wetlands on the lot, which can limit the land you count.",
+   "Affordable housing rules, since four or more homes brings in §4.08."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-affordable-housing-rule",
+  "brookline-design-review",
+  "brookline-one-to-two-family",
+  "brookline-special-permit-timeline",
+  "brookline-second-house-on-lot"
+ ],
+ "date": "2026-12-28"
+}

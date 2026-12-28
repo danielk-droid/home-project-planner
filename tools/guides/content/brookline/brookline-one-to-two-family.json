@@ -1,0 +1,114 @@
+{
+ "slug": "brookline-one-to-two-family",
+ "cluster": "Zoning",
+ "eyebrow": "CONVERSIONS",
+ "h1": "Can you convert a house to a two-family in Brookline, MA?",
+ "title": "Convert a Brookline House to a Two-Family: By District",
+ "description": "Brookline allows two-family conversions in SC, T, F and M districts, not in S. See the 2,400-square-foot rule, the 0.50 ratio and parking.",
+ "short_answer": "Yes in SC, T, F and M districts, if the house was built as a single-family before the zoning by-law took effect and has at least 2,400 square feet. In S districts, no.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "The use rule",
+   "facts": [
+    {
+     "text": "Use 2 is the easy path: an older single-family house of at least 2,400 square feet, with no outside sign that two families live there.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "provided there is no external evidence of occupancy by more than one family. No Yes Yes Yes Yes Yes No Yes No 3."
+      }
+     ]
+    },
+    {
+     "text": "If a code forces a visible change, such as an outside stair, it becomes Use 3. In SC districts that needs a special permit. T, F and M allow it by right.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "A new two-family house, not a conversion, is allowed by right in T and F districts but not in S or SC.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The size rule",
+   "facts": [
+    {
+     "text": "The converted building must meet every dimension in Table 5.01. The Board of Appeals can waive one, if no existing problem gets worse (§5.05).",
+     "sources": [
+      "convert"
+     ],
+     "evidence": [
+      {
+       "source": "convert",
+       "quote": "the structure shall conform to all dimensional requirements specified in § 5.01 . However, the Board of Appeals by special permit may waive any of said dimensional requirements, provided that no previously existing nonconformity to such requirements is increased and provided that all other requirements of this By-law for such conversions are met."
+      }
+     ]
+    },
+    {
+     "text": "SC districts reward conversion. The floor area ratio goes from 0.35 to 0.50 for a converted house.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "In T-5, a two-family needs 5,000 square feet of lot and 10-foot side yards, against 4,000 and 7.5 feet for a one-family.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Parking",
+   "facts": [
+    {
+     "text": "If the new unit raises the parking requirement, the whole building must meet today's number. The Board can reduce it by special permit (§6.01.2.a).",
+     "sources": [
+      "park-gen"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I am in an S district. What can I do?",
+   "a": "Look at an accessory dwelling unit. That is the route the Town allows in single-family districts.",
+   "sources": [
+    "adu-law"
+   ]
+  },
+  {
+   "q": "Does conversion affect later additions?",
+   "a": "Yes. Adding a unit restarts the ten-year clock for extra floor area (§5.22.1.c).",
+   "sources": [
+    "far-ex"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Proof the house was built as a single-family, and when.",
+   "Building code upgrades between units, which can cost more than the zoning step."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-adu-rules",
+  "brookline-zoning-district-comparison",
+  "brookline-required-parking-spaces",
+  "brookline-ten-year-rule",
+  "brookline-condo-conversion"
+ ],
+ "date": "2026-12-28"
+}

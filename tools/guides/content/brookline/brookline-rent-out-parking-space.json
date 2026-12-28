@@ -1,0 +1,138 @@
+{
+ "slug": "brookline-rent-out-parking-space",
+ "cluster": "Parking & driveways",
+ "eyebrow": "RENTING PARKING",
+ "h1": "Can you rent out your parking space in Brookline, MA?",
+ "title": "Can You Rent Out a Parking Space in Brookline?",
+ "description": "Brookline bars renting out a parking space your building is required to have. Extra spaces and car-share spots follow separate rules. Here is the difference.",
+ "short_answer": "Not if zoning requires that space for your own building. Required spaces cannot be rented so that the people they serve lose them. Extra spaces are a separate zoning question.",
+ "short_answer_sources": [
+  "park-gen"
+ ],
+ "sections": [
+  {
+   "heading": "Required spaces",
+   "facts": [
+    {
+     "text": "A required space must stay available to the residents it was built for (§6.01.4).",
+     "sources": [
+      "park-gen"
+     ],
+     "evidence": [
+      {
+       "source": "park-gen",
+       "quote": "nor rented or leased so as to render them in effect unavailable to the persons whom the facilities are designed to serve, except as described below in § 6."
+      }
+     ]
+    },
+    {
+     "text": "A space can be required even if your home has none to spare today. Count what §6.02 asks for before you list one online.",
+     "sources": [
+      "park-req",
+      "park-gen"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Extra spaces",
+   "facts": [
+    {
+     "text": "The accessory parking lines in the use table are for vehicles of people who live on or use the lot. A stranger's car is outside that wording.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "belonging to occupants or users of the lot than permitted in Use 54."
+      }
+     ]
+    },
+    {
+     "text": "Storing cars for residents of other lots within 1,400 feet is its own use, number 22. In T, F and M districts it is by right for five or fewer spaces and needs a special permit beyond that.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "solely for the storage of cars of residents of other lots located within 1,400 feet."
+      }
+     ]
+    },
+    {
+     "text": "In S and SC districts the table says no, but with the same footnote mark. Ask the Building Department to confirm how it reads the five-space note there.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Car-share spaces",
+   "facts": [
+    {
+     "text": "A one-, two- or three-family property can host one car-share space, by special permit only (Use 22A).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "one CSO parking space may be allowed by special permit only. For other uses, up to 10% of parking spaces on a lot are allowed by right for CSO vehicles, and an additional 2 CSO spaces are allowed by special permit beyond the 10% cap, but in no case shall there by a total of more than 4 CSO vehicles allowed."
+      }
+     ]
+    },
+    {
+     "text": "Other properties can lease up to 10 percent of their spaces to a car-share company by right, with a cap of 4 vehicles in any case.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "Those spaces must be reachable without moving another car, and the lot must post a small sign with a contact name and phone number (§6.01.5).",
+     "sources": [
+      "park-gen"
+     ],
+     "evidence": [
+      {
+       "source": "park-gen",
+       "quote": "Parking spaces that do not require the moving of any motor vehicle to access such spaces may be rented or leased to a CSO per Use 22A of § 4."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I rent my spot to another tenant in my building?",
+   "a": "That keeps the space with the people it serves, but the by-law also says required spaces should not be assigned so others lose them. Check your lease or condo documents too.",
+   "sources": [
+    "park-gen"
+   ]
+  },
+  {
+   "q": "Can a tenant's lease include a parking space?",
+   "a": "The rule targets making required spaces unavailable to the residents. A space used by a resident stays in use for the building.",
+   "sources": [
+    "park-gen"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "How many spaces your property is required to have.",
+   "How Use 22 and its five-space note apply in your district."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-required-parking-spaces",
+  "brookline-max-cars-per-home",
+  "brookline-use-of-home-for-lodgers",
+  "brookline-short-term-rental-registration"
+ ],
+ "date": "2026-12-28"
+}

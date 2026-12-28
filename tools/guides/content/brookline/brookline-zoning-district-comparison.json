@@ -1,0 +1,122 @@
+{
+ "slug": "brookline-zoning-district-comparison",
+ "cluster": "Zoning",
+ "eyebrow": "ZONING DISTRICTS",
+ "h1": "What do S-7, S-10, SC-7 and T-5 mean in Brookline zoning?",
+ "title": "Brookline Zoning Districts: S-7, S-10, SC-7, T-5 Compared",
+ "description": "Compare Brookline's house districts side by side: minimum lot size, floor area ratio, and front, side and rear yards from S-40 down to T-5.",
+ "short_answer": "The letters are the building type and the number is a size. S is single-family, SC allows converted two-family homes, and T allows two-family. In S-10, for example, a new lot needs 10,000 square feet.",
+ "short_answer_sources": [
+  "table",
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Single-family districts",
+   "facts": [
+    {
+     "text": "S-40: 40,000-square-foot lot, 0.15 floor area ratio, yards of 30 feet front, 20 side and 50 rear.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-25: 25,000-square-foot lot, 0.20 ratio, and the same yards as S-40.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-15: 15,000-square-foot lot, 0.25 ratio, yards of 25, 15 and 40 feet.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-10: 10,000-square-foot lot, 0.30 ratio, yards of 20, 10 and 30 feet.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-7: 7,000-square-foot lot, 0.35 ratio, yards of 20, 7.5 and 30 feet.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-4: 4,000-square-foot lot, 1.0 ratio, yards of 15, 7.5 and 30 feet.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Districts that allow two homes",
+   "facts": [
+    {
+     "text": "SC-7 and SC-10 look like S districts at 0.35, but a converted house gets 0.50 (Table 5.01).",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "T-6: a two-family needs a 6,000-square-foot lot and a 0.75 ratio, with 10-foot side yards.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "T-5: a two-family needs a 5,000-square-foot lot and a 1.0 ratio, also with 10-foot side yards.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "In T-5(NH), extra roof and depth rules sit on top of the T-5 numbers (§5.93).",
+     "sources": [
+      "t5nh"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is the height limit?",
+   "a": "It is 35 feet for a single-family home in all of the S and SC districts above.",
+   "sources": [
+    "table"
+   ]
+  },
+  {
+   "q": "Which district am I in?",
+   "a": "Use the Town zoning map or our address check. The number on a listing is often out of date.",
+   "sources": [
+    "building"
+   ]
+  },
+  {
+   "q": "Does the number after T mean the lot size?",
+   "a": "Roughly, in thousands of square feet for a two-family. A one-family in T-5 needs 4,000.",
+   "sources": [
+    "table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether an overlay district or special district also covers your lot."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-buildable-lot",
+  "brookline-one-to-two-family",
+  "brookline-t5nh-dormers",
+  "brookline-undersized-lot"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-special-permit-timeline",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "SPECIAL PERMIT STEPS",
+ "h1": "How long does a Brookline special permit take?",
+ "title": "Brookline Special Permit Timeline: Day-by-Day Limits",
+ "description": "The by-law gives the Town 30 days for your denial letter, 14 to check your papers and 20 for the Planning Board report. See each clock and who runs it.",
+ "short_answer": "The by-law's own clocks add up to about two months before the hearing: 30 days for the denial letter, 14 for a completeness check and 20 for the Planning Board report. The hearing and decision come after that.",
+ "short_answer_sources": [
+  "sp-proc"
+ ],
+ "sections": [
+  {
+   "heading": "The clocks, in order",
+   "facts": [
+    {
+     "text": "30 days: the Building Commissioner issues a denial letter once your plan review application is complete (§9.04).",
+     "sources": [
+      "sp-proc"
+     ],
+     "evidence": [
+      {
+       "source": "sp-proc",
+       "quote": "The Building Commissioner shall issue the Denial Letter within thirty (30) days after the application for Plan Review is complete."
+      }
+     ]
+    },
+    {
+     "text": "14 days: the Zoning Administrator says whether your application is complete. With no letter in that time, it counts as complete.",
+     "sources": [
+      "sp-proc"
+     ],
+     "evidence": [
+      {
+       "source": "sp-proc",
+       "quote": "If the Zoning Administrator does not issue a letter within the fourteen day period, the application shall be deemed complete and the Town Clerk shall then proceed to schedule a hearing before the Board of Appeals."
+      }
+     ]
+    },
+    {
+     "text": "20 days: the Planning Board sends its report after a public meeting.",
+     "sources": [
+      "sp-proc"
+     ]
+    },
+    {
+     "text": "After the report, or once the 20 days run out, the Board of Appeals can hold its hearing and decide.",
+     "sources": [
+      "sp-proc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What slows it down",
+   "facts": [
+    {
+     "text": "You can ask for more time for the Planning Board report. The board votes on that at a public meeting.",
+     "sources": [
+      "sp-proc"
+     ]
+    },
+    {
+     "text": "Asking to postpone after the legal notice is published also needs a public meeting.",
+     "sources": [
+      "sp-proc"
+     ]
+    },
+    {
+     "text": "Old conditions. The Town checks whether your property still meets its past zoning decisions, and the denial letter says so.",
+     "sources": [
+      "sp-proc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How to lose less time",
+   "facts": [
+    {
+     "text": "Meet the Zoning Administrator before you file. The by-law encourages it.",
+     "sources": [
+      "sp-proc"
+     ],
+     "evidence": [
+      {
+       "source": "sp-proc",
+       "quote": "Applicants are encouraged to meet with the Zoning Administrator prior to filing"
+      }
+     ]
+    },
+    {
+     "text": "Bring every sheet the denial letter was based on. That list goes in the letter.",
+     "sources": [
+      "sp-proc"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do weekends count?",
+   "a": "These are written as days, not business days. Some historic review clocks use business days, so don't mix them up.",
+   "sources": [
+    "sp-proc"
+   ]
+  },
+  {
+   "q": "Is a denial letter bad news?",
+   "a": "No. It is the normal first step, and it lists each section you need relief from.",
+   "sources": [
+    "sp-proc"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The next Board of Appeals dates with open slots."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-variance",
+  "brookline-special-permit-expiry",
+  "brookline-zoning-hearing-notice",
+  "brookline-design-review"
+ ],
+ "date": "2026-12-28"
+}

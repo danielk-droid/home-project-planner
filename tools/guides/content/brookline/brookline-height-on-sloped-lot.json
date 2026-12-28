@@ -1,0 +1,127 @@
+{
+ "slug": "brookline-height-on-sloped-lot",
+ "cluster": "Size & height",
+ "eyebrow": "BUILDING HEIGHT",
+ "h1": "How is building height measured on a sloped lot in Brookline?",
+ "title": "Brookline Building Height on a Sloped Lot: How It Works",
+ "description": "Brookline measures house height from the street, not the ground beside the house. See how a slope changes the 35-foot limit and when natural grade counts.",
+ "short_answer": "From the street, not from the ground at your wall. Height starts at the street's record grade opposite the middle of your frontage, up to the roof ridge. Higher natural ground can sometimes be used instead.",
+ "short_answer_sources": [
+  "height",
+  "height-def"
+ ],
+ "sections": [
+  {
+   "heading": "Where you start",
+   "facts": [
+    {
+     "text": "The base point is the record grade of the street opposite the midpoint of your street frontage (§5.30.1.a).",
+     "sources": [
+      "height"
+     ],
+     "evidence": [
+      {
+       "source": "height",
+       "quote": "Height shall be measured from the record grade of the street opposite the midpoint of the street frontage of the lot, or, if a corner lot, of the street frontage having the lower record grade."
+      }
+     ]
+    },
+    {
+     "text": "On a corner lot, use the frontage with the lower street grade. That gives you the lower starting point.",
+     "sources": [
+      "height"
+     ]
+    },
+    {
+     "text": "If the natural ground at the house is higher than the street, you may measure from its average level. You cannot if that average is higher than a neighbor's average ground at the lot line (§5.30.1.b).",
+     "sources": [
+      "height"
+     ],
+     "evidence": [
+      {
+       "source": "height",
+       "quote": "height may be measured from the mean grade of said natural grade, except if said mean grade is higher than the mean natural grade of any abutting lot at the lot line."
+      }
+     ]
+    },
+    {
+     "text": "When your ground is higher than both the street and a neighbor's lot, a formula adds back part of the difference. It goes by one-fourth of the distance to that neighbor's line (§5.30.1.c).",
+     "sources": [
+      "height"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where you stop",
+   "facts": [
+    {
+     "text": "For a sloped roof, height is taken at the top of the rafters at the ridge. For a flat roof, it is the highest point of the roof beams (§2.08).",
+     "sources": [
+      "height-def"
+     ]
+    },
+    {
+     "text": "Single-family homes in the S, SC and S-4 districts have a 35-foot limit in Table 5.01.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What a slope does to you",
+   "facts": [
+    {
+     "text": "Lot sits below the street: the measurement starts higher than your ground, so the house can be taller on its downhill side.",
+     "sources": [
+      "height"
+     ]
+    },
+    {
+     "text": "Lot sits above the street: part of your 35 feet may be used up by the hill, unless natural grade is allowed.",
+     "sources": [
+      "height"
+     ]
+    },
+    {
+     "text": "A lot running between two streets is split halfway. Each half uses its own street (§5.30.3).",
+     "sources": [
+      "height"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I raise the ground to gain height?",
+   "a": "The rule uses natural ground contiguous to the building, so new fill is not a way to raise the base.",
+   "sources": [
+    "height"
+   ]
+  },
+  {
+   "q": "What if my lot does not fit the rules?",
+   "a": "For an odd shape or topography, the Board of Appeals can set the height by special permit (§5.31.2).",
+   "sources": [
+    "height-ex"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The street's record grade, from the Engineering Division or a surveyor.",
+   "Natural grade at the house and along each lot line, before any digging."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-rooftop-structures-height",
+  "brookline-driveway-slope",
+  "brookline-two-street-frontages",
+  "brookline-attic-basement-floor-area"
+ ],
+ "date": "2026-12-28"
+}

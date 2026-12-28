@@ -1,0 +1,124 @@
+{
+ "slug": "brookline-retaining-walls",
+ "cluster": "Yards & open space",
+ "eyebrow": "RETAINING WALLS",
+ "h1": "What are the rules for a retaining wall in Brookline, MA?",
+ "title": "Brookline Retaining Walls: Height, Yard and Review Rules",
+ "description": "Brookline zoning counts a retaining wall as a structure. In required yards, walls stay at 6 feet in front and 7 at the sides and rear. See what else applies.",
+ "short_answer": "Zoning lists a retaining wall as a structure. In a required yard, a wall can be up to 6 feet high in front and 7 feet at the sides and rear, measured from natural grade.",
+ "short_answer_sources": [
+  "def-s",
+  "front-fence",
+  "side-fence"
+ ],
+ "sections": [
+  {
+   "heading": "Zoning",
+   "facts": [
+    {
+     "text": "The definition of structure names retaining walls along with fences, tanks and platforms (§2.19.9).",
+     "sources": [
+      "def-s"
+     ],
+     "evidence": [
+      {
+       "source": "def-s",
+       "quote": "such as a building, bridge, trestle, tower, framework, retaining wall, tank, tunnel, tent, stadium, reviewing stand, platform, bin, fence, sign, flagpole or the like."
+      }
+     ]
+    },
+    {
+     "text": "The yard exceptions cover walls by height above natural grade. Fill you bring in does not raise the starting point.",
+     "sources": [
+      "front-fence",
+      "side-fence"
+     ]
+    },
+    {
+     "text": "A side or rear wall over 7 feet needs a special permit, for reasons such as noise or safety (§§5.62 and 5.74).",
+     "sources": [
+      "side-fence",
+      "rear-fence"
+     ],
+     "evidence": [
+      {
+       "source": "side-fence",
+       "quote": "Fences or walls over seven feet high above the natural grade may be allowed by special permit in cases where the Board of Appeals determines that it is warranted to mitigate noise or other detrimental impact or provide greater safety, such as when a property is bounded by active train tracks."
+      }
+     ]
+    },
+    {
+     "text": "At a corner, the 25-foot sight triangle limits walls too (§5.45).",
+     "sources": [
+      "corner"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Moving earth",
+   "facts": [
+    {
+     "text": "Changing the grade over more than 2,500 square feet or 25 percent of the lot, whichever is smaller, needs an erosion control plan (§8.26.2).",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "Any change of existing grade of more than 2,500 square feet or 25% of the lot, whichever is smaller."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Historic areas",
+   "facts": [
+    {
+     "text": "In a local historic district, a wall is a structure under Chapter 5.6. New ones visible from a public way need a certificate.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "In a neighborhood conservation district, structures include retaining walls, and grade changes over 3 feet can be reviewed.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do I need a building permit?",
+   "a": "The state building code decides that, mostly by wall height and what it holds up. Ask the Building Department before you order block.",
+   "sources": [
+    "building"
+   ]
+  },
+  {
+   "q": "Can the wall sit on the lot line?",
+   "a": "The yard sections do not set a distance for walls within the height limits. Your neighbor's land, drainage and the footing still matter.",
+   "sources": [
+    "side-fence",
+    "rear-fence"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "An engineer's design for any wall holding back a driveway or a slope.",
+   "Where the water behind the wall will drain."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-fence-rules",
+  "brookline-erosion-control-plan",
+  "brookline-corner-lot-yards",
+  "brookline-stormwater-site-plan"
+ ],
+ "date": "2026-12-28"
+}

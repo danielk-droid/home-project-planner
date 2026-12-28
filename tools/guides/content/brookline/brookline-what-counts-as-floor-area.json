@@ -1,0 +1,134 @@
+{
+ "slug": "brookline-what-counts-as-floor-area",
+ "cluster": "Size & height",
+ "eyebrow": "FLOOR AREA",
+ "h1": "What counts as gross floor area in Brookline, MA?",
+ "title": "What Counts as Gross Floor Area in Brookline Zoning",
+ "description": "Brookline counts enclosed porches, stairwells and accessory buildings as floor area. Required garage space, unfinished basements and small sheds do not count.",
+ "short_answer": "Every floor of every building on the lot, measured to the outside of the walls. You can leave out unfinished basements and attics, required garage space, and up to 150 square feet of shed.",
+ "short_answer_sources": [
+  "gfa"
+ ],
+ "sections": [
+  {
+   "heading": "What counts",
+   "facts": [
+    {
+     "text": "All floors of the main house and accessory buildings, habitable or not, unless the by-law excludes them (§2.07.1).",
+     "sources": [
+      "gfa"
+     ],
+     "evidence": [
+      {
+       "source": "gfa",
+       "quote": "The sum of the areas of all floors of all principal and accessory buildings whether or not habitable except as excluded."
+      }
+     ]
+    },
+    {
+     "text": "Enclosed porches, and the stairwell at each floor it passes through.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "Rooms with ceilings over 12 feet count extra in one-, two- and three-family homes.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "Space that was once livable and then closed off. The by-law calls this decommissioned space, and it stays in the total.",
+     "sources": [
+      "gfa"
+     ],
+     "evidence": [
+      {
+       "source": "gfa",
+       "quote": "Space that has been decommissioned shall be included in the gross floor area of a building."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What does not",
+   "facts": [
+    {
+     "text": "Parts of basements, cellars and attics that are not habitable.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "Garage space that meets your parking requirement, up to 360 square feet for each required space in a one- or two-family home. Two required spaces make 720.",
+     "sources": [
+      "gfa"
+     ],
+     "evidence": [
+      {
+       "source": "gfa",
+       "quote": "shall not exceed 360 square feet per required parking space; (c) elevator penthouses and mechanical equipment enclosures located above the roof, if not habitable;"
+      }
+     ]
+    },
+    {
+     "text": "Mechanical space the basement needs, bicycle parking, and up to 150 square feet in a structure such as a garden shed.",
+     "sources": [
+      "gfa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "facts": [
+    {
+     "text": "Floor area divided by lot size is your floor area ratio, and each district caps it. A 2,450-square-foot house on a 7,000-square-foot S-7 lot is right at the 0.35 limit.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a screened porch count?",
+   "a": "No, if it is closed in only by screens. Glass or walls make it an enclosed porch, which counts.",
+   "sources": [
+    "def-p",
+    "gfa"
+   ]
+  },
+  {
+   "q": "Are bathrooms and closets counted?",
+   "a": "Yes. For habitable space, the by-law says these cannot be left out just because the building code treats them differently.",
+   "sources": [
+    "height-def"
+   ]
+  },
+  {
+   "q": "If I tear out finished basement rooms, does my floor area drop?",
+   "a": "No. Stripping out the finishes is decommissioning. Only full, permanent demolition that shrinks the outside of the building reduces the total.",
+   "sources": [
+    "gfa"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The Assessor's living area, which is not the same as zoning floor area.",
+   "Your architect's floor area sheet, before you design an addition."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-high-ceilings-floor-area",
+  "brookline-attic-basement-floor-area",
+  "brookline-enclose-a-porch",
+  "brookline-zoning-district-comparison",
+  "brookline-exterior-addition-over-limit"
+ ],
+ "date": "2026-12-28"
+}

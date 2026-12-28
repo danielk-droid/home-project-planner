@@ -1,0 +1,112 @@
+{
+ "slug": "brookline-nonconforming-addition",
+ "cluster": "Zoning",
+ "eyebrow": "NONCONFORMING HOMES",
+ "h1": "Can you add onto a nonconforming house in Brookline, MA?",
+ "title": "Adding to a Nonconforming House in Brookline",
+ "description": "Brookline lets you repair, alter or enlarge a house that breaks today's setbacks, as long as you do not make the problem bigger. See how that works.",
+ "short_answer": "Usually yes. A house that was legal when built can be altered, repaired or enlarged, but you cannot increase what is nonconforming unless another section of the by-law allows it.",
+ "short_answer_sources": [
+  "noncon"
+ ],
+ "sections": [
+  {
+   "heading": "The basic rule",
+   "facts": [
+    {
+     "text": "A legal old building can stay as it is. If you bring it into line, you cannot go back (§8.01).",
+     "sources": [
+      "noncon"
+     ]
+    },
+    {
+     "text": "For yards, height and lot size, the test is whether the nonconforming condition grows (§8.02.2).",
+     "sources": [
+      "noncon"
+     ],
+     "evidence": [
+      {
+       "source": "noncon",
+       "quote": "any nonconforming condition may not be increased unless specifically provided for in a section of this By-law other than paragraph 1., subparagraph a. above."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What that looks like",
+   "facts": [
+    {
+     "text": "House 4 feet from the side line in a 7.5-foot yard: an addition at the back that keeps the full 7.5 feet does not add to the problem.",
+     "sources": [
+      "noncon",
+      "table"
+     ]
+    },
+    {
+     "text": "The same house with a wall extended along the 4-foot line puts more building in the yard. Expect to need relief.",
+     "sources": [
+      "noncon",
+      "table"
+     ]
+    },
+    {
+     "text": "An addition up to the full 7.5 feet can still fail on floor area. Each rule is checked separately.",
+     "sources": [
+      "noncon",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where relief comes from",
+   "facts": [
+    {
+     "text": "State law, G.L. c. 40A §6, has its own test for changes to older one- and two-family homes. The Board of Appeals applies it along with the by-law.",
+     "sources": [
+      "mgl-section6"
+     ]
+    },
+    {
+     "text": "The Board can approve different setbacks if you add something that balances the loss (§5.43).",
+     "sources": [
+      "yard-sp"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is my house nonconforming?",
+   "a": "Many older Brookline homes are, on lot size, side yards or floor area. A plot plan with setbacks will tell you.",
+   "sources": [
+    "table"
+   ]
+  },
+  {
+   "q": "Do repairs need a zoning permit?",
+   "a": "Repair is allowed under §8.02.2. You may still need a building permit for the work.",
+   "sources": [
+    "noncon",
+    "building"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Proof that the house was legal when built, such as an old permit.",
+   "Setbacks measured by a surveyor, not from a fence."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setback-relief",
+  "brookline-rebuild-after-fire",
+  "brookline-setbacks-height-floor-area",
+  "brookline-special-permit-variance",
+  "brookline-undersized-lot"
+ ],
+ "date": "2026-12-28"
+}

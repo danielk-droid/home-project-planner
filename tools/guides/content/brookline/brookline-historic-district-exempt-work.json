@@ -1,0 +1,137 @@
+{
+ "slug": "brookline-historic-district-exempt-work",
+ "cluster": "Historic & trees",
+ "eyebrow": "NO REVIEW NEEDED",
+ "h1": "What can you do without review in a Brookline historic district?",
+ "title": "Brookline Historic Districts: Work That Skips Review",
+ "description": "In Brookline's local historic districts paint color, storm windows, window AC units and ground-level paths skip review. See the limits on each.",
+ "short_answer": "Paint, storm windows and doors, screens, window air conditioners, ground-level paths and one small home business sign. Anything that can't be seen from a public place is also outside the review.",
+ "short_answer_sources": [
+  "historic-law"
+ ],
+ "sections": [
+  {
+   "heading": "The exempt list (§5.6.7)",
+   "facts": [
+    {
+     "text": "Color of paint.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "Color of paint.E. Signs used for residential occupation or professional purposes which are not more than one foot square in area, provided that:(1) Only one sign is displayed for each building or structure;(2) The sign consists of letters painted on wood without a symbol or trademark;"
+      }
+     ]
+    },
+    {
+     "text": "Storm windows and doors, screens, window air conditioners and antennas.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "Terraces, walks and driveways at ground level, if they don't park more than four vehicles.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "Temporary signs and structures that follow zoning.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The sign exemption is narrow",
+   "facts": [
+    {
+     "text": "One sign, up to one square foot, with letters painted on wood and no logo. Any light must be indirect.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "The sign consists of letters painted on wood without a symbol or trademark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The view test",
+   "facts": [
+    {
+     "text": "Only outside features you can see from a public street, way, park or water body are reviewed.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "The authority of the Commission is limited to the exterior architectural features within the district which are visible from one or more designated public streets, public ways, public parks or public water bodies."
+      }
+     ]
+    },
+    {
+     "text": "Winter counts. A hedge may hide a wall in July and not in January, so ask staff.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Easy to get wrong",
+   "facts": [
+    {
+     "text": "Freestanding light fixtures are reviewed, even though antennas are not.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "Replacement windows are not storm windows. They are reviewed if they can be seen.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "If it's exempt, do I need any paper?",
+   "a": "A certificate of nonapplicability shows the Building Department that review isn't needed. Ask for one if your work needs a building permit.",
+   "sources": [
+    "historic-law",
+    "lhd"
+   ]
+  },
+  {
+   "q": "Is a fence exempt?",
+   "a": "No. Fences and walls count as structures.",
+   "sources": [
+    "historic-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your side or rear wall can be seen from a public way."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-local-historic-districts",
+  "brookline-historic-district-driveway-parking",
+  "brookline-historic-district-roof-solar",
+  "brookline-residential-signs",
+  "brookline-conservation-district-exemptions"
+ ],
+ "date": "2026-12-28"
+}

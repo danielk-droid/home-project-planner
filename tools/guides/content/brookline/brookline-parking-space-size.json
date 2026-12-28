@@ -1,0 +1,129 @@
+{
+ "slug": "brookline-parking-space-size",
+ "cluster": "Parking & driveways",
+ "eyebrow": "PARKING LAYOUT",
+ "h1": "What size is a legal parking space in Brookline, MA?",
+ "title": "Brookline Parking Space Size, Aisles and Tandem Rules",
+ "description": "A standard Brookline parking space is 8.5 by 18 feet, with an exception for lots of six cars or fewer. See the compact, aisle and tandem rules.",
+ "short_answer": "A standard space is 8.5 feet wide and 18 feet deep. Parking areas for six vehicles or fewer are exempt from the size, aisle and tandem rules.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "Stall size",
+   "facts": [
+    {
+     "text": "Parallel spaces are 21 feet long. Compact spaces are 7.5 by 16 feet, or 18 feet long when parallel (§6.04.2).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Up to 2 feet of the landscaped setback in front of or behind a space can count as bumper overhang.",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "Such dimensions may include no more than two feet of any landscaped setback area adjacent to the front or rear of a stall used for bumper overhang."
+      }
+     ]
+    },
+    {
+     "text": "No more than 25 percent of the spaces can be compact only. A special permit can raise that to 50 percent if you add extra spaces.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Aisles",
+   "facts": [
+    {
+     "text": "Right-angle parking with standard spaces needs a 23-foot aisle. At 60 degrees it is 17 feet, and at 45 degrees it is 13 (Table 6.01).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Two-way aisles are at least 20 feet.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Tandem and backing out",
+   "facts": [
+    {
+     "text": "Each car has to be able to leave without moving another car, unless the Board allows otherwise under full-time attendants (§6.04.3).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "Parking facilities shall be designed so that each motor vehicle may proceed to and from the parking space provided for it without requiring the moving of any other motor vehicle."
+      }
+     ]
+    },
+    {
+     "text": "A lot cannot be laid out so cars back into the street (§6.04.2.f).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The small-lot exception",
+   "facts": [
+    {
+     "text": "For six vehicles or fewer, those paragraphs drop away, along with the minimum driveway widths and the 10-foot distance from windows (§6.04.11).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "That is why a house can stack cars in a driveway, while a seven-car lot cannot. The setback and screening rules still apply to both.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do my two required spaces have to be side by side?",
+   "a": "Not under §6.04.3, if your lot is for six vehicles or fewer.",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "Does a garage bay have to be 8.5 feet wide?",
+   "a": "The size rule is waived for small lots, but a bay too tight to park in may not be accepted as a required space. Ask before you shrink one.",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The total number of vehicles your parking area is designed for."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-required-parking-spaces",
+  "brookline-max-cars-per-home",
+  "brookline-front-yard-parking",
+  "brookline-parking-lot-screening"
+ ],
+ "date": "2026-12-28"
+}

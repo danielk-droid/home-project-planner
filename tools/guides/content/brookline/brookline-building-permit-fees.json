@@ -94,7 +94,9 @@
   "brookline-building-permit",
   "brookline-special-permit-variance",
   "brookline-tree-removal-permit",
-  "brookline-demolition-review"
+  "brookline-demolition-review",
+  "brookline-unpaid-taxes-permits",
+  "brookline-town-fines"
  ],
  "date": "2026-12-28",
  "confirm": {

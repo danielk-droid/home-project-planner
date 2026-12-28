@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-design-review",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "DESIGN REVIEW",
+ "h1": "Does your Brookline project need design review?",
+ "title": "Brookline Design Review (§5.09): What Triggers It",
+ "description": "Brookline design review covers multifamily buildings, main-street lots and additions over the size limit. By-right home changes are usually exempt.",
+ "short_answer": "Usually not for ordinary work on a home that is allowed by right in an S, SC, T or F district. You do need it for four or more units, or when an addition goes past the floor area limit.",
+ "short_answer_sources": [
+  "design"
+ ],
+ "sections": [
+  {
+   "heading": "What triggers it (§5.09)",
+   "facts": [
+    {
+     "text": "Four or more units on one property, or three or more attached homes.",
+     "sources": [
+      "design"
+     ]
+    },
+    {
+     "text": "An outside addition that needs a special permit to go over the size limit (§5.22).",
+     "sources": [
+      "design"
+     ],
+     "evidence": [
+      {
+       "source": "design",
+       "quote": "any exterior addition or exterior modification for which a special permit is requested pursuant to § 5.22 k. any structure for which a variance is requested pursuant to § 9.09, paragraph 1., subparagraph d . l. all subdivisions of 10 lots or more."
+      }
+     ]
+    },
+    {
+     "text": "A lot on or within 100 feet of Beacon, Boylston, Harvard or Washington Streets, Commonwealth Avenue or Brookline Avenue.",
+     "sources": [
+      "design"
+     ]
+    },
+    {
+     "text": "Building shell space that would put you over the limit if it were finished later.",
+     "sources": [
+      "design"
+     ]
+    },
+    {
+     "text": "A house, outside S-40 and S-25, that had a demolition hold the Preservation Commission did not lift.",
+     "sources": [
+      "design"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What is exempt",
+   "facts": [
+    {
+     "text": "Outside changes, fences, walls and driveways for homes allowed by right in S, SC, T and F districts, apart from the items above.",
+     "sources": [
+      "design"
+     ],
+     "evidence": [
+      {
+       "source": "design",
+       "quote": "to residential uses permitted by right in S, SC, T, and F districts; signs as regulated in §§ 7.02 , and 7.03 ; and regulated facade alterations as defined and regulated in § 7.06 shall be exempt from the requirements of this section."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Do not clear the site early",
+   "facts": [
+    {
+     "text": "Keep every tree and rock outcrop until the permit is approved.",
+     "sources": [
+      "design"
+     ],
+     "evidence": [
+      {
+       "source": "design",
+       "quote": "the applicant seeking a special permit or variance shall maintain all existing trees and other site features until a special permit or variance is approved."
+      }
+     ]
+    },
+    {
+     "text": "If you clear first, the Town can ask for a stop-work order and an arborist's report, and the board can make you replant.",
+     "sources": [
+      "design"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Papers",
+   "facts": [
+    {
+     "text": "A scale model at 1 inch to 20 feet, unless the project adds less than 100 percent to the floor area.",
+     "sources": [
+      "design"
+     ]
+    },
+    {
+     "text": "A drawing of existing trees and rock, and drawings of what you plan.",
+     "sources": [
+      "design"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is a major impact project?",
+   "a": "16 or more homes, over 25,000 square feet of nonresidential space, or another project with large effects. A neighborhood meeting is then required.",
+   "sources": [
+    "design"
+   ]
+  },
+  {
+   "q": "How early should neighbors hear?",
+   "a": "Notices for a neighborhood meeting go out at least seven days ahead.",
+   "sources": [
+    "design"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether an old demolition stay is attached to the property."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-exterior-addition-over-limit",
+  "brookline-special-permit-timeline",
+  "brookline-facade-alterations-main-streets",
+  "brookline-affordable-housing-rule"
+ ],
+ "date": "2026-12-28"
+}

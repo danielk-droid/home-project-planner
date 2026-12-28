@@ -1,0 +1,115 @@
+{
+ "slug": "brookline-max-cars-per-home",
+ "cluster": "Parking & driveways",
+ "eyebrow": "HOME PARKING",
+ "h1": "How many cars can you park at a Brookline, MA home?",
+ "title": "How Many Cars Can You Park at a Brookline Home?",
+ "description": "Brookline allows three parking spaces per home by right, or four for a house on 10,000 square feet or more. More spaces in a residence district need approval.",
+ "short_answer": "Up to three spaces for each home on the lot. A single-family house on 10,000 square feet or more can have four. In a residence district, more than that needs a special permit.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "By right",
+   "facts": [
+    {
+     "text": "Use 54 counts garage spaces and outdoor spaces together: three per dwelling unit on the lot.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "three spaces per dwelling unit on that lot, except that there may be four spaces for a single-family dwelling on a 10,000 sq."
+      }
+     ]
+    },
+    {
+     "text": "The four-space version is only for a single-family dwelling on a lot of at least 10,000 square feet. A two-family gets six under the three-per-unit rule.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "These are spaces for noncommercial motor vehicles. Boats, campers and commercial vehicles have their own line in the table.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Going over",
+   "facts": [
+    {
+     "text": "Use 55 covers more noncommercial vehicles than Use 54 allows, for people who live on or use the lot. It takes a special permit in S, SC, T, F and M districts.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "Other private garage* or parking for more non-commercial motor vehicles belonging to occupants or users of the lot than permitted in Use 54."
+      }
+     ]
+    },
+    {
+     "text": "A private garage for four or more vehicles must also meet a state fire law, M.G.L. chapter 148, sections 13 and 14.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "More than six vehicles also triggers a deeper setback on every side of the parking area (§6.04.5.c.4).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Maximum is not minimum",
+   "facts": [
+    {
+     "text": "This page is about the most you can have. Brookline also sets the fewest spaces a home must keep, and that number is separate (§6.02).",
+     "sources": [
+      "park-req"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a driveway count as parking?",
+   "a": "The table counts spaces in a garage or parking area. It does not say how to count cars lined up on a driveway, so ask the Building Department how it would count yours.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "Does an ADU add three more spaces?",
+   "a": "Do not assume so. The limit is written per dwelling unit, but the ADU rules have their own parking terms. Check both.",
+   "sources": [
+    "use-table",
+    "adu-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your lot size, if you are relying on the four-space rule.",
+   "How the Building Department counts tandem and driveway spaces."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-required-parking-spaces",
+  "brookline-boat-camper-commercial-vehicle",
+  "brookline-front-yard-parking",
+  "brookline-garage-door-width",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28"
+}

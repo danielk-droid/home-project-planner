@@ -1,0 +1,143 @@
+{
+ "slug": "brookline-lift-demolition-stay",
+ "cluster": "Historic & trees",
+ "eyebrow": "ENDING A DELAY",
+ "h1": "How do you end a Brookline demolition delay early?",
+ "title": "How to Lift a Brookline Demolition Stay Early",
+ "description": "Brookline's Preservation Commission can end a demolition delay early if the building can't reasonably be saved. See mitigation and three other ways out.",
+ "short_answer": "Ask the Preservation Commission to advise the Town that there is no reasonable likelihood the building can be preserved, restored or moved. It often comes with agreed conditions.",
+ "short_answer_sources": [
+  "demo-law"
+ ],
+ "sections": [
+  {
+   "heading": "What the Commission looks at",
+   "facts": [
+    {
+     "text": "Whether the building could be kept, restored, reused or moved (§5.3.11).",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "no reasonable likelihood that the building can be preserved, restored, rehabilitated or moved, the issuance of said permit being subject to such stipulations, if any, as the Commission and the applicant may have agreed upon as mitigation for said demolition."
+      }
+     ]
+    },
+    {
+     "text": "What you agree to do in exchange, called mitigation.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Kinds of mitigation the by-law names",
+   "facts": [
+    {
+     "text": "Moving the building, or offering it to someone who will.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Keeping part or all of it in the new building.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Letting the Commission review the design of the replacement.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Paying toward a move, and recording the old building in photos and drawings.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Use the delay",
+   "facts": [
+    {
+     "text": "After a finding, the Town invites you to look at other options with the Commission, Building and Planning. Go. It builds the record you need.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "to participate in an investigation of alternatives to demolition, including but not limited to incorporation of the building into the future development of the site;"
+      }
+     ]
+    },
+    {
+     "text": "The first hearing leaves your new design out on purpose. Save those drawings for this step.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Other ways out",
+   "facts": [
+    {
+     "text": "Immediate danger, as found by the Building Commissioner.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "A disability accommodation.",
+     "sources": [
+      "demo-law",
+      "accom"
+     ]
+    },
+    {
+     "text": "Waiting: 12 months, or 18 for National Register buildings.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a lifted stay pass to a buyer?",
+   "a": "Only for the design the vote was based on.",
+   "sources": [
+    "demo-law"
+   ]
+  },
+  {
+   "q": "If I just wait it out, is there a catch?",
+   "a": "There can be. Outside S-40 and S-25, replacing a house after a stay that wasn't lifted needs design review (§5.09).",
+   "sources": [
+    "design"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "What the Commission has accepted on similar houses. Its past minutes help."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-demolition-review",
+  "brookline-national-register-demolition",
+  "brookline-demolition-permit-new-owner",
+  "brookline-reasonable-accommodation",
+  "brookline-design-review"
+ ],
+ "date": "2026-12-28"
+}

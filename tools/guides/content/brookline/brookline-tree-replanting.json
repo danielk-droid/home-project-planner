@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-tree-replanting",
+ "cluster": "Historic & trees",
+ "eyebrow": "REPLANTING",
+ "h1": "What do you have to plant after removing a tree in Brookline?",
+ "title": "Replanting After Tree Removal in Brookline: Size, Dates",
+ "description": "Replacement trees in Brookline must be 3 inches thick, planted within 12 months and kept alive for two years. A nearby neighbor's yard can count.",
+ "short_answer": "Trees at least three inches in caliper, planted within 12 months if there is no construction, and kept healthy for 24 months. You can plant on your land or, with written approval, on a neighbor's.",
+ "short_answer_sources": [
+  "tree-law"
+ ],
+ "sections": [
+  {
+   "heading": "The new trees",
+   "facts": [
+    {
+     "text": "Minimum caliper is three inches. That is trunk width near the ground, not height (§8.42.5).",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "Each replacement tree must have a minimum caliper of at least three inches, and in the absence of construction work must be planted no later than 12 months following the removal of a protected tree or the transfer of ownership of the property, if earlier, either on the applicant's land or on land either abutting or reasonably proximate to the applicant's land with the express written approval of the owner of such land."
+      }
+     ]
+    },
+    {
+     "text": "A 12-inch tree takes 12 inches of replacements: four 3-inch trees, for example.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Small as they are, new replacement trees are protected right away.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where they can go",
+   "facts": [
+    {
+     "text": "Your land, or land next to or reasonably near yours, if that owner agrees in writing.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Whatever you don't plant is paid into the Town's tree fund at $500 per inch or more.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Deadlines",
+   "facts": [
+    {
+     "text": "No construction: 12 months after removal, or before you sell the property if that comes first.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "With construction: before the final certificate of occupancy.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "If a new tree dies within 24 months, plant another within nine months.",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "All replacement tree(s) shall be maintained in good health for a period of no less than 24 months from the date of planting."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "A number that doesn't match",
+   "facts": [
+    {
+     "text": "For trees of 25 to under 40 inches, the online by-law prints \".5 times\" but the Town's tree page uses 1.5. We use 1.5 in our cost examples. Get the Town's figure in writing.",
+     "sources": [
+      "tree-law",
+      "tree"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I mix planting and paying?",
+   "a": "Yes. The by-law allows one or a combination of both.",
+   "sources": [
+    "tree-law"
+   ]
+  },
+  {
+   "q": "What size do I measure?",
+   "a": "For the old tree, trunk width at 4.5 feet up. For new trees, caliper lower down: six inches up for trunks of up to four inches.",
+   "sources": [
+    "tree-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The species the Tree Warden will accept."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-tree-removal-permit",
+  "brookline-tree-permit-exemptions",
+  "brookline-tree-save-area",
+  "brookline-certificate-of-occupancy-bond"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "brookline-corner-lot-yards",
+ "cluster": "Yards & open space",
+ "eyebrow": "CORNER LOTS",
+ "h1": "What are the setback rules for a corner lot in Brookline, MA?",
+ "title": "Brookline Corner Lot Setbacks: Two Front Yards",
+ "description": "A Brookline corner lot has a front yard on each street, with a 20 percent relief rule and a 25-foot sight triangle. See how both work.",
+ "short_answer": "Both street sides count as front yards. In S, SC, T and F districts, one can shrink to 20 percent of the lot width if your rear lot line is also your neighbor's rear lot line.",
+ "short_answer_sources": [
+  "corner-yard"
+ ],
+ "sections": [
+  {
+   "heading": "The two front yards",
+   "facts": [
+    {
+     "text": "Each street line gets the full front yard as a starting point (§5.46).",
+     "sources": [
+      "corner-yard"
+     ],
+     "evidence": [
+      {
+       "source": "corner-yard",
+       "quote": "the required yard along any street lot line shall be calculated as a front yard, except that in S, SC, T and F Districts where the rear lot line of a corner lot is also the rear lot line of the contiguous lot, the required front yard extending from the rear yard to the corner shall be 20 percent of the width of the lot measured along the other front yard line, but need not be greater than the required front yard depth and shall not be less than the required width of a side yard calculated as if the street lot line were an interior side lot line."
+      }
+     ]
+    },
+    {
+     "text": "The 20 percent option is measured along the other front yard line. On a 70-foot side that is 14 feet, instead of 20 in S-7.",
+     "sources": [
+      "corner-yard",
+      "table"
+     ]
+    },
+    {
+     "text": "It never goes below the side yard your district would ask for.",
+     "sources": [
+      "corner-yard"
+     ]
+    },
+    {
+     "text": "It works only when the lot behind you backs onto yours. If you border your neighbor's side yard, you keep two full fronts.",
+     "sources": [
+      "corner-yard"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The sight triangle",
+   "facts": [
+    {
+     "text": "From the corner, go 25 feet along each street line and connect the points. Inside that triangle, nothing can block the view between 2.5 and 7 feet above the curb (§5.45).",
+     "sources": [
+      "corner"
+     ]
+    },
+    {
+     "text": "Fences, hedges and walls are all included. The Director of Transportation can allow one that drivers can see past.",
+     "sources": [
+      "corner"
+     ],
+     "evidence": [
+      {
+       "source": "corner",
+       "quote": "except if the Director of Transportation determines that no safety hazard will result, such as from a fence or plantings that allows adequate visibility."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Things that hit corner owners twice",
+   "facts": [
+    {
+     "text": "A heat pump or EV charger cannot go in a front yard, and you have two (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "Sheds and garages cannot sit in a required front yard either (§5.53).",
+     "sources": [
+      "front-acc"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Which line is my rear lot line?",
+   "a": "It depends on how the lots next door face. §2.12 has a separate rule for corner lots, and sometimes the owner gets to choose.",
+   "sources": [
+    "def-l"
+   ]
+  },
+  {
+   "q": "How tall can a fence be on the side street?",
+   "a": "It follows the front limit of 6 feet in that required front yard, and less inside the triangle.",
+   "sources": [
+    "front-fence",
+    "corner"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "How each neighbor's lot faces, since that decides the 20 percent rule.",
+   "Your curb level at the corner."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-fence-rules",
+  "brookline-front-yard-averaging",
+  "brookline-two-street-frontages",
+  "brookline-driveway-width",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28"
+}

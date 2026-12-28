@@ -1,0 +1,121 @@
+{
+ "slug": "brookline-enclose-a-porch",
+ "cluster": "Yards & open space",
+ "eyebrow": "PORCHES",
+ "h1": "Can you enclose a porch in Brookline, MA?",
+ "title": "Enclosing a Porch in Brookline: What Zoning Changes",
+ "description": "Adding glass or walls to a Brookline porch turns it into floor area and can break a setback. Screens alone do not. See what to check first.",
+ "short_answer": "Yes, but zoning then treats it as part of the house. Walls or windows of any kind make it an enclosed porch, which adds floor area. Screens alone do not.",
+ "short_answer_sources": [
+  "def-p",
+  "gfa"
+ ],
+ "sections": [
+  {
+   "heading": "Where the line is",
+   "facts": [
+    {
+     "text": "Open to the elements, or closed in only by screens: unenclosed, with or without a roof (§2.16.3).",
+     "sources": [
+      "def-p"
+     ],
+     "evidence": [
+      {
+       "source": "def-p",
+       "quote": "A porch, balcony or deck shall be deemed to be unenclosed, whether roofed or unroofed, if open to the elements or if enclosed only by screens."
+      }
+     ]
+    },
+    {
+     "text": "Any walls or permanent glass: enclosed, even with no heat. Sliders, awning windows and jalousies all count.",
+     "sources": [
+      "def-p"
+     ],
+     "evidence": [
+      {
+       "source": "def-p",
+       "quote": "A roofed porch, balcony or deck, even if unheated, shall be deemed to be enclosed if enclosed by walls and/or permanently by glass, including without limitation fixed windows or movable casement, jalousie, double-hung, awning, hopper, slider or tilt-turn windows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What changes",
+   "facts": [
+    {
+     "text": "The porch joins your gross floor area. A 10-by-20 porch adds 200 square feet (§2.07).",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "A deck allowed closer to the lot line because it was uncovered loses that allowance. The yard rule speaks of uncovered porches and decks (§5.74).",
+     "sources": [
+      "rear-fence"
+     ]
+    },
+    {
+     "text": "In T-5(NH), the enclosed porch starts to count toward the 60 percent depth limit.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "In the Greater Toxteth conservation district, enclosing any part of a front porch is reviewed.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "The addition of or to a front porch, or the enclosure of any portion thereof (such as to create a vestibule or a partially or fully enclosed porch) on an existing building."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Paths if you are over",
+   "facts": [
+    {
+     "text": "In S and SC districts, a porch room can be an exterior addition under §5.22, by special permit.",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Are roll-down plastic panels an enclosure?",
+   "a": "The definition talks about walls and permanent glass. Seasonal panels are not addressed, so ask first.",
+   "sources": [
+    "def-p"
+   ]
+  },
+  {
+   "q": "Is a three-season room easier?",
+   "a": "No. The definition says heat does not matter.",
+   "sources": [
+    "def-p"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Floor area before and after, compared with your limit.",
+   "Whether the old porch foundation can carry walls and windows."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-decks-porches",
+  "brookline-what-counts-as-floor-area",
+  "brookline-exterior-addition-over-limit",
+  "brookline-greater-toxteth-district",
+  "brookline-t5nh-building-depth"
+ ],
+ "date": "2026-12-28"
+}

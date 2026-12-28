@@ -1,0 +1,125 @@
+{
+ "slug": "brookline-ev-ready-parking",
+ "cluster": "Parking & driveways",
+ "eyebrow": "EV READINESS",
+ "h1": "When does Brookline require EV-ready parking at home?",
+ "title": "Brookline EV-Ready Rule: 50-Amp Circuit for New Homes",
+ "description": "A new or heavily rebuilt one- or two-family home in Brookline needs an EV-ready space with a 50-amp, 208/240-volt circuit. See what triggers it.",
+ "short_answer": "When you build a new one- or two-family home with parking, or rebuild more than 75 percent of its floor area. It then needs an EV-ready space with a 50-amp, 208/240-volt circuit.",
+ "short_answer_sources": [
+  "ev"
+ ],
+ "sections": [
+  {
+   "heading": "One- and two-family homes",
+   "facts": [
+    {
+     "text": "At least one parking space must be EV ready in a new or significantly rehabilitated one- or two-family home (§6.10.2.c).",
+     "sources": [
+      "ev"
+     ],
+     "evidence": [
+      {
+       "source": "ev",
+       "quote": "at least one parking space shall be EV Ready Space R.d. If the total number of existing parking spaces for Applicable Uses subject to Section 6.10 is increased or expanded by 10 parking spaces or more, the Requirements of Section 6."
+      }
+     ]
+    },
+    {
+     "text": "The definition of that space speaks of one per dwelling unit. For a two-family, ask which count the Building Department uses.",
+     "sources": [
+      "ev"
+     ],
+     "evidence": [
+      {
+       "source": "ev",
+       "quote": "At least one parking space per Dwelling Unit shall be equipped with one individual branch circuit rated for at least 50 amperes @ 208/240 volts for charging an EV, defined as Level 2 EV charging in the latest edition of the Massachusetts Electrical Code."
+      }
+     ]
+    },
+    {
+     "text": "Significant rehabilitation means the work area is more than 75 percent of the existing gross floor area. Repairs and refinishing are left out of that total.",
+     "sources": [
+      "ev"
+     ]
+    },
+    {
+     "text": "You need the circuit, not the charger.",
+     "sources": [
+      "ev"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Bigger buildings",
+   "facts": [
+    {
+     "text": "New or significantly rehabilitated buildings with three or more homes: 100 percent of the parking spaces must be EV ready. For these, the trigger is a work area over 50 percent.",
+     "sources": [
+      "ev"
+     ]
+    },
+    {
+     "text": "They can use a load management system that shares power, if each space still gets at least 1.92 kW.",
+     "sources": [
+      "ev"
+     ]
+    },
+    {
+     "text": "An existing parking area that grows by 10 or more spaces has its own trigger (§6.10.2.d).",
+     "sources": [
+      "ev"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Plans",
+   "facts": [
+    {
+     "text": "For a house, plans stamped by a licensed electrician with an electrical load calculation go in with the permit application (§6.10.8).",
+     "sources": [
+      "ev"
+     ],
+     "evidence": [
+      {
+       "source": "ev",
+       "quote": "plans stamped by a licensed and qualified electrician shall meet the Building Department's requirements for plan submissions and shall include an electrical service load calculation.For EV Ready Spaces C and EV Ready Spaces, plans stamped by an electrical engineer shall meet the Building Department's requirements for plan submissions and shall include an electrical service load calculation."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a kitchen remodel trigger this?",
+   "a": "Not by itself in most homes. The reconfigured area would have to pass 75 percent of the house.",
+   "sources": [
+    "ev"
+   ]
+  },
+  {
+   "q": "Can I get a waiver?",
+   "a": "The waiver in §6.10.5 is written for the larger-building spaces and only with certain other parking permits. We found none for a one- or two-family home.",
+   "sources": [
+    "ev"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your work area percentage, as your designer will show it on the permit drawings.",
+   "Your electric panel's spare capacity."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-heat-pump-ev-charger",
+  "brookline-building-permit",
+  "brookline-fossil-fuel-free-construction",
+  "brookline-bike-parking"
+ ],
+ "date": "2026-12-28"
+}

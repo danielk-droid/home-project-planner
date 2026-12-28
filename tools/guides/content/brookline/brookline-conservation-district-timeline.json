@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-conservation-district-timeline",
+ "cluster": "Historic & trees",
+ "eyebrow": "DISTRICT REVIEW TIME",
+ "h1": "How long does Brookline conservation district review take?",
+ "title": "Brookline Conservation District Review: 60-Day Clock",
+ "description": "Brookline must hold a conservation district hearing within 45 business days and decide within 60, or your certificate is issued. See votes and fines.",
+ "short_answer": "Up to 60 business days, or about 12 weeks. If the commission makes no decision by then, it must issue your certificate.",
+ "short_answer_sources": [
+  "ncd-law"
+ ],
+ "sections": [
+  {
+   "heading": "The clocks",
+   "facts": [
+    {
+     "text": "10 business days: staff decide whether you are exempt (§5.10.6).",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "45 business days: the hearing, counted from a complete application.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "Within 45 business days of the submittal of a complete application, including all required supporting information, the Commission shall hold a public hearing on the application."
+      }
+     ]
+    },
+    {
+     "text": "14 days: public notice before the hearing.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "60 business days: the decision, unless you agree to more time in writing.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "If the Commission should fail to make a determination within 60 business days of the filing of a complete application for a certificate, including all required supporting information, or within such further time as the applicant may allow in writing, the Commission shall thereupon issue a certificate of appropriateness due to failure to act."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The vote",
+   "facts": [
+    {
+     "text": "A majority of the full commission: three votes of five, or four of seven. A member who is absent works against you.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "The commission can add conditions or waive a guideline.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "A denial has to come with reasons.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Starting without a certificate",
+   "facts": [
+    {
+     "text": "Up to $300 a day until it is put right.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "No building permit, demolition permit or certificate of occupancy will be issued without it.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you want to demolish",
+   "facts": [
+    {
+     "text": "The commission can delay or fully block demolition, on top of the Town's demolition delay.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "The Commission may further delay or totally prohibit demolition in addition to any delay provided by the Brookline Demolition Delay By-law."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Who sits on the commission?",
+   "a": "Five or seven people. At least one comes from the Preservation Commission, and the Select Board appoints the rest.",
+   "sources": [
+    "ncd-law"
+   ]
+  },
+  {
+   "q": "Can my neighbor appeal?",
+   "a": "Yes, an immediate abutter can, even one outside the district.",
+   "sources": [
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The filing fee and the next hearing date."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-greater-toxteth-district",
+  "brookline-hancock-village-district",
+  "brookline-conservation-district-exemptions",
+  "brookline-demolition-review"
+ ],
+ "date": "2026-12-28"
+}

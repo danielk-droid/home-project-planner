@@ -1,0 +1,117 @@
+{
+ "slug": "brookline-use-of-home-for-lodgers",
+ "cluster": "Home uses",
+ "eyebrow": "RENTING ROOMS",
+ "h1": "How many rooms can you rent out in a Brookline home?",
+ "title": "Renting Rooms in Brookline: 2 Lodgers, 3 or a License",
+ "description": "You can rent up to two rooms to two lodgers in any Brookline district. A third needs a special permit and more than 2,000 square feet in T, F or M.",
+ "short_answer": "Two rooms to two lodgers, in any district, with no zoning permit. A third room or lodger needs a special permit, and is not allowed in S and SC districts.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Two lodgers",
+   "facts": [
+    {
+     "text": "Up to two rooms and two lodgers per dwelling unit, with no separate cooking facilities (Use 51).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "the renting of not more than two rooms as a lodging without separate cooking facilities and for not more than two lodgers;"
+      }
+     ]
+    },
+    {
+     "text": "A lodger is someone who pays for living or sleeping space and is not a close relative of the person renting it out (§2.12).",
+     "sources": [
+      "def-l"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Three lodgers",
+   "facts": [
+    {
+     "text": "Special permit only, in T, F and M districts (Use 51A).",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "The unit must be larger than 2,000 square feet of gross floor area.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "dwelling units of more than 2,000 square feet of gross floor area in T, F, and M Districts, the renting of not more than three rooms as a lodging without separate cooking facilities to not more than three lodgers;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Four or more",
+   "facts": [
+    {
+     "text": "Letting sleeping space to four or more unrelated people makes the building a lodging house. That is a different use with its own approvals.",
+     "sources": [
+      "def-l"
+     ],
+     "evidence": [
+      {
+       "source": "def-l",
+       "quote": "A dwelling structure in which sleeping accommodations without individual cooking facilities are designed to be let for compensation to four or more persons not within the second degree of kinship to the owner or operator, but not including dormitories, fraternities, or sororities."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Shared homes",
+   "facts": [
+    {
+     "text": "If unrelated people already share the unit, add them to the lodgers. The total cannot go past the by-law's limits for a family.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I give a lodger a kitchenette?",
+   "a": "Not under these lines. They cover rooms without separate cooking facilities. A unit with its own kitchen is an ADU question.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "What about nightly guests?",
+   "a": "Stays of 27 days or less are short-term rentals and need a certificate.",
+   "sources": [
+    "str-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your household counts as one family under §2.06."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-short-term-rental-registration",
+  "brookline-adu-rules",
+  "brookline-required-parking-spaces",
+  "brookline-zoning-district-comparison"
+ ],
+ "date": "2026-12-28"
+}

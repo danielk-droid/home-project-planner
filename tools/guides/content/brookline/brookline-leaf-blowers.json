@@ -1,0 +1,140 @@
+{
+ "slug": "brookline-leaf-blowers",
+ "cluster": "Noise, snow & streets",
+ "eyebrow": "LEAF BLOWERS",
+ "h1": "When can you use a leaf blower in Brookline?",
+ "title": "Brookline Leaf Blower Rules: Gas Seasons and Hours",
+ "description": "Gas leaf blowers in Brookline are allowed only March 15 to May 15 and October 1 to December 31. Electric ones run all year. See hours, limits and fines.",
+ "short_answer": "Electric leaf blowers can be used all year. Other kinds only from March 15 to May 15 and October 1 to December 31. Both have daily hour limits.",
+ "short_answer_sources": [
+  "leaf"
+ ],
+ "sections": [
+  {
+   "heading": "Hours for every blower (§8.31.3)",
+   "facts": [
+    {
+     "text": "Monday to Friday: 8 a.m. to 8 p.m.",
+     "sources": [
+      "leaf"
+     ]
+    },
+    {
+     "text": "Saturdays, Sundays and holidays: 9 a.m. to 6 p.m.",
+     "sources": [
+      "leaf"
+     ],
+     "evidence": [
+      {
+       "source": "leaf",
+       "quote": "from 9:00 a.m. to 6:00 p.m. on Saturdays, Sundays and legal holidays.C. On land parcels equal to or less than 7,500 square feet in size, no property owner or property manager or user shall operate or authorize the operation of more than two leaf blowers on such property simultaneously."
+      }
+     ]
+    },
+    {
+     "text": "Other yard machines can run until 8 p.m. on weekends, so blowers stop two hours sooner.",
+     "sources": [
+      "noise-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The machine",
+   "facts": [
+    {
+     "text": "It needs a maker's or Town label showing 67 dBA or less at 50 feet.",
+     "sources": [
+      "leaf"
+     ]
+    },
+    {
+     "text": "No label? The Town can test it for a small fee.",
+     "sources": [
+      "leaf"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How many",
+   "facts": [
+    {
+     "text": "On lots of 7,500 square feet or less, no more than two at once. That includes the sidewalk and road next to it.",
+     "sources": [
+      "leaf"
+     ],
+     "evidence": [
+      {
+       "source": "leaf",
+       "quote": "On land parcels equal to or less than 7,500 square feet in size, no property owner or property manager or user shall operate or authorize the operation of more than two leaf blowers on such property simultaneously."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where the leaves go",
+   "facts": [
+    {
+     "text": "Not onto a neighbor's property without permission, except to pick them up right away.",
+     "sources": [
+      "leaf"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fines",
+   "facts": [
+    {
+     "text": "First a written warning, then $50, $100 and $150. The count starts over each calendar year.",
+     "sources": [
+      "leaf"
+     ]
+    },
+    {
+     "text": "The owner and the landscaper can both be fined.",
+     "sources": [
+      "leaf"
+     ],
+     "evidence": [
+      {
+       "source": "leaf",
+       "quote": "both the property owner or property manager and the user shall be fined according to the table below:OffenseProperty Owner or Property ManagerUser, if Other Than Property Owner or Property ManagerFirst offenseWritten warningWritten warningSecond offense$50$50Third offense$100$100Each subsequent offense$150$150(3) Applicable court costs for any enforcement action taken."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "My landscaper uses gas in June. Who gets the ticket?",
+   "a": "Both of you can. Put the season dates in your contract.",
+   "sources": [
+    "leaf"
+   ]
+  },
+  {
+   "q": "Is there an exception after a storm?",
+   "a": "Public Works can waive the limits for cleanup after a severe storm, and posts it on the Town website.",
+   "sources": [
+    "leaf"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Any special permit your condo association or landscaper holds."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-construction-hours",
+  "brookline-ac-heat-pump-noise",
+  "brookline-town-fines",
+  "brookline-tree-removal-permit"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-historic-district-driveway-parking",
+ "cluster": "Historic & trees",
+ "eyebrow": "DRIVEWAYS",
+ "h1": "Do driveways and parking need review in a Brookline historic district?",
+ "title": "Historic District Driveways in Brookline: 4-Car Limit",
+ "description": "A ground-level driveway in a Brookline historic district is exempt from review unless the parking area holds more than four vehicles. See what else counts.",
+ "short_answer": "A ground-level driveway is exempt. If the paved area is meant for more than four vehicles, the Preservation Commission reviews how it is screened.",
+ "short_answer_sources": [
+  "historic-law"
+ ],
+ "sections": [
+  {
+   "heading": "The four-vehicle line",
+   "facts": [
+    {
+     "text": "Four or fewer at ground level: no historic review (§5.6.7).",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "More than four: the Commission looks at planting, berms or walls that hide the area from public view.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "on-grade areas intended for parking more than four motor vehicles are subject to review by the Preservation Commission to assure that adequate planting, earth berms, walls or similar structures are implemented to screen or regulate the physical scale of the areas and to minimize their visual impact as viewed from public ways.C. Storm doors and windows;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What isn't \"at grade\"",
+   "facts": [
+    {
+     "text": "The exemption is for structures at grade level. Retaining walls, raised terraces and garages are separate structures.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "Cutting into a slope usually means a wall, and visible walls are reviewed.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Zoning still applies",
+   "facts": [
+    {
+     "text": "Many homes can't have more than three spaces by right. A single-family home on 10,000 square feet or more can have four (§4.07).",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "Driveways can be up to 20 feet wide at the street (§6.04).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "The front yard is mostly off limits for parking.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "In the conservation districts",
+   "facts": [
+    {
+     "text": "Greater Toxteth: driveways at grade are exempt, but not for parking between the street and the front of the house (§5.10.3).",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "such improvements are not to be used for parking between the street and the front plane of a building (or the principal side wall plane along the street in the case of a building that occupies a corner property)."
+      }
+     ]
+    },
+    {
+     "text": "Other conservation district rules review driveways and paving in general.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do pavers instead of asphalt change this?",
+   "a": "The exemption doesn't mention the material. It turns on being at grade and the number of vehicles.",
+   "sources": [
+    "historic-law"
+   ]
+  },
+  {
+   "q": "Do I still need the curb cut permit?",
+   "a": "Yes. Historic rules and street permits are separate.",
+   "sources": [
+    "street"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The number of vehicles your plan would be judged to hold."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-driveway-width",
+  "brookline-max-cars-per-home",
+  "brookline-front-yard-parking",
+  "brookline-street-curb-cut-permits",
+  "brookline-historic-district-exempt-work"
+ ],
+ "date": "2026-12-28"
+}

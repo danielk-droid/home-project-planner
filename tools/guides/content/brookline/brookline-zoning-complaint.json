@@ -1,0 +1,125 @@
+{
+ "slug": "brookline-zoning-complaint",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "VIOLATIONS",
+ "h1": "How do you report a zoning violation in Brookline?",
+ "title": "Report a Zoning Violation in Brookline: Who and Fines",
+ "description": "Brookline's Building Commissioner enforces zoning, with fines of up to $300 a day. See what to report, what to gather and who handles other problems.",
+ "short_answer": "Tell the Building Commissioner. Zoning violations can bring a fine of up to $300, and each day counts as a new offense.",
+ "short_answer_sources": [
+  "zpenalty"
+ ],
+ "sections": [
+  {
+   "heading": "What the Town must do",
+   "facts": [
+    {
+     "text": "With well-founded information that the by-law is being broken, the Commissioner has to act right away (§9.02).",
+     "sources": [
+      "zpenalty"
+     ],
+     "evidence": [
+      {
+       "source": "zpenalty",
+       "quote": "Upon any well-founded information that this By-law is being violated, or upon their own initiative, the Building Commissioner shall take the appropriate immediate steps to enforce this By-law."
+      }
+     ]
+    },
+    {
+     "text": "Staff can also start on their own, without a complaint.",
+     "sources": [
+      "zpenalty"
+     ]
+    },
+    {
+     "text": "The Town can write a ticket instead of going to court.",
+     "sources": [
+      "zpenalty"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Make the report useful",
+   "facts": [
+    {
+     "text": "Give the address, the dates and what you saw. Photos from your own property or the street help show it is \"well-founded\".",
+     "sources": [
+      "zpenalty"
+     ]
+    },
+    {
+     "text": "Check for a special permit first. Its conditions are part of zoning, so breaking one is a violation too.",
+     "sources": [
+      "zpenalty"
+     ],
+     "evidence": [
+      {
+       "source": "zpenalty",
+       "quote": "violations of the Zoning By-law or approvals granted thereunder, pursuant to Article 10.1 of the Town By-laws."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Problems that go elsewhere",
+   "facts": [
+    {
+     "text": "Noise: Public Health, Building, Police or Public Works, depending on the source (§8.15.9).",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Tree cutting: Public Works.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Work on wetlands: the Conservation Commission.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Changes in a neighborhood conservation district: that district's commission.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Will my name be kept private?",
+   "a": "The by-law does not promise that. Ask before you put anything in writing.",
+   "sources": [
+    "zpenalty"
+   ]
+  },
+  {
+   "q": "The Commissioner disagrees with me. Now what?",
+   "a": "State zoning law lets people appeal some decisions to the Board of Appeals. The deadline is short, so get advice quickly.",
+   "sources": [
+    "enforce"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The complaint form or email address the Building Department uses now."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-town-fines",
+  "brookline-zoning-hearing-notice",
+  "brookline-unregistered-cars",
+  "brookline-illegal-demolition-penalty",
+  "brookline-keep-chickens-animals"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "brookline-yard-floodlights",
+ "cluster": "Home uses",
+ "eyebrow": "OUTDOOR LIGHTING",
+ "h1": "Can you put floodlights in a Brookline yard?",
+ "title": "Brookline Floodlight Rules: What You Can Light at Home",
+ "description": "Most Brookline residence districts ban floodlights and decorative lighting, except to light walks, driveways, doors and outdoor living areas.",
+ "short_answer": "Only to light a walk, driveway, doorway, outdoor living area or recreation area. In S, SC, T and low-density M districts, other floodlighting and decorative lighting is not permitted.",
+ "short_answer_sources": [
+  "signs"
+ ],
+ "sections": [
+  {
+   "heading": "Where the rule applies",
+   "facts": [
+    {
+     "text": "S, SC, T, M-0.5, M-1.0 and M-1.5 districts (§7.06).",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "no outdoor floodlighting or decorative lighting shall be permitted except lighting primarily designed to illuminate walks, driveways, doorways, outdoor living areas, or outdoor recreational facilities."
+      }
+     ]
+    },
+    {
+     "text": "F districts and denser M districts are not on that list.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "The rule sits in the sign article of the by-law, so it is easy to miss.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What you can light",
+   "facts": [
+    {
+     "text": "Walks, driveways, doorways, outdoor living areas and outdoor recreational facilities.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "Uplighting a tree or washing the front of the house does not fit those words. Ask before you pay for it.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "Holiday lights are left out of the sign definition (§7.00).",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Glare",
+   "facts": [
+    {
+     "text": "Lighting covered by the sign article must not shine directly on a street or nearby property.",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "All lighting shall be installed and maintained so that no direct light or glare shines on any street or nearby property."
+      }
+     ]
+    },
+    {
+     "text": "In a local historic district, freestanding light fixtures are reviewed (§5.6.7).",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "In Greater Toxteth, permanent lights are exempt from review if they limit direct light on neighbors.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I light a historic house front?",
+   "a": "The Board of Appeals can allow permanent decorative floodlighting of a historic building by special permit. It has to be steady, indirect and white.",
+   "sources": [
+    "signs"
+   ]
+  },
+  {
+   "q": "My neighbor's light shines in my window.",
+   "a": "You can report it to the Building Department, which enforces zoning.",
+   "sources": [
+    "enforce"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "New lighting rules. Town Meeting took up outdoor lighting articles in fall 2026, so ask what is in force now."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-residential-signs",
+  "brookline-zoning-complaint",
+  "brookline-historic-district-exempt-work",
+  "brookline-greater-toxteth-district"
+ ],
+ "date": "2026-12-28"
+}

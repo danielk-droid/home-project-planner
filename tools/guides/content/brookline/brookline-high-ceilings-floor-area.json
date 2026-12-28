@@ -1,0 +1,114 @@
+{
+ "slug": "brookline-high-ceilings-floor-area",
+ "cluster": "Size & height",
+ "eyebrow": "CATHEDRAL CEILINGS",
+ "h1": "Do high ceilings add floor area in Brookline, MA?",
+ "title": "Brookline High Ceilings: Over 12 Feet Adds Floor Area",
+ "description": "In Brookline, a home's ceiling over 12 feet counts as extra floor area. See the formula and a worked example for an 18-foot great room.",
+ "short_answer": "Yes, above 12 feet. In one-, two- and three-family buildings, the area under a higher ceiling is multiplied by the ceiling's highest point divided by 12.",
+ "short_answer_sources": [
+  "gfa"
+ ],
+ "sections": [
+  {
+   "heading": "The formula",
+   "facts": [
+    {
+     "text": "Take the maximum ceiling height in the tall area, divide by 12, then multiply by the floor area under the part that is over 12 feet (§2.07.1).",
+     "sources": [
+      "gfa"
+     ],
+     "evidence": [
+      {
+       "source": "gfa",
+       "quote": "gross floor area shall be calculated by dividing by 12 the maximum ceiling height in such areas where the ceiling height exceeds 12 feet, and multiplying the result by the horizontal square footage in such areas where the ceiling height exceeds 12 feet."
+      }
+     ]
+    },
+    {
+     "text": "The rule names atriums, vaulted ceilings and cathedral ceilings.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "Height is taken from the finished floor to the ceiling, not to the roof.",
+     "sources": [
+      "gfa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Worked example",
+   "facts": [
+    {
+     "text": "A 300-square-foot great room with an 18-foot peak: 18 divided by 12 is 1.5, so it counts as 450 square feet.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "The maximum height sets the multiplier for the whole tall area. A ceiling that slopes from 13 to 18 feet is still figured at 18.",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "Floor area under the part of the ceiling that is 12 feet or lower counts at its normal size.",
+     "sources": [
+      "gfa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "When it bites",
+   "facts": [
+    {
+     "text": "The extra 150 square feet in the example is as real as a new bedroom for the floor area cap. On a tight lot it can push the project into special permit territory.",
+     "sources": [
+      "table",
+      "far-ex"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does a 10- or 11-foot ceiling cost anything?",
+   "a": "No. The formula starts only above 12 feet.",
+   "sources": [
+    "gfa"
+   ]
+  },
+  {
+   "q": "Does removing the floor above a living room reduce floor area?",
+   "a": "Possibly not. The room below becomes a tall space with a multiplier, and closing off former living space can count as decommissioning, which stays in the total.",
+   "sources": [
+    "gfa"
+   ]
+  },
+  {
+   "q": "Does it apply to a condo building?",
+   "a": "The formula names one-, two- and three-family buildings only.",
+   "sources": [
+    "gfa"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Ceiling heights on the section drawings, not just the plans."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-what-counts-as-floor-area",
+  "brookline-attic-basement-floor-area",
+  "brookline-setbacks-height-floor-area",
+  "brookline-exterior-addition-over-limit"
+ ],
+ "date": "2026-12-28"
+}

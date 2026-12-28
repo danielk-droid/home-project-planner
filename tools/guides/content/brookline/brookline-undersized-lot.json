@@ -1,0 +1,127 @@
+{
+ "slug": "brookline-undersized-lot",
+ "cluster": "Zoning",
+ "eyebrow": "OLD SMALL LOTS",
+ "h1": "Can you build on an undersized lot in Brookline, MA?",
+ "title": "Building on an Undersized Lot in Brookline (§5.15)",
+ "description": "Brookline lets you build one house on an older lot of 4,000 square feet or more if it stood alone in 1962 and since. See the test for lots next door.",
+ "short_answer": "Often, for one single-family house. The lot must have been legal when created, be at least 4,000 square feet, meet the yard rules, and never have been owned with the lot next door since July 27, 1962.",
+ "short_answer_sources": [
+  "old-lots"
+ ],
+ "sections": [
+  {
+   "heading": "Lots that stood alone",
+   "facts": [
+    {
+     "text": "The exception covers building or altering a single-family dwelling only (§5.15).",
+     "sources": [
+      "old-lots"
+     ]
+    },
+    {
+     "text": "The key test is ownership. On July 27, 1962 and every date after, the lot was not next to another lot in the same ownership.",
+     "sources": [
+      "old-lots"
+     ],
+     "evidence": [
+      {
+       "source": "old-lots",
+       "quote": "On a lot that was not, on July 27, 1962, or any subsequent date, contiguous to a lot in the same ownership, provided that it meets the following conditions: a. The lot was lawful under zoning and subdivision regulations in effect when the lot was created."
+      }
+     ]
+    },
+    {
+     "text": "Yards are not waived. A narrow lot still needs its full side yards, which may leave a slim house.",
+     "sources": [
+      "old-lots"
+     ],
+     "evidence": [
+      {
+       "source": "old-lots",
+       "quote": "The yard requirements are observed. c. The lot is 4,000 square feet or more in area."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Lots that were owned together",
+   "facts": [
+    {
+     "text": "If you or a past owner also held the lot next door, you need a special permit (§5.15.2).",
+     "sources": [
+      "old-lots"
+     ]
+    },
+    {
+     "text": "The Board of Appeals must first find that redrawing the lots into legal ones is not practicable.",
+     "sources": [
+      "old-lots"
+     ],
+     "evidence": [
+      {
+       "source": "old-lots",
+       "quote": "provided the Board of Appeals finds that a replatting into conforming lots is not practicable and issues a special permit subject to the following conditions: a. The yard requirements are observed."
+      }
+     ]
+    },
+    {
+     "text": "The lot then has to be at least three-fourths of the required size or width. An exception applies where over half of the block's frontage is already built on lots that small.",
+     "sources": [
+      "old-lots"
+     ]
+    },
+    {
+     "text": "In an S-7 district, three-fourths of 7,000 is 5,250 square feet.",
+     "sources": [
+      "old-lots",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What the exception does not cover",
+   "facts": [
+    {
+     "text": "The section lifts the lot size and lot width rules. Floor area, height and parking still apply to the house you design.",
+     "sources": [
+      "old-lots",
+      "table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Why July 27, 1962?",
+   "a": "That is the effective date of the zoning by-law these rules measure from.",
+   "sources": [
+    "old-lots"
+   ]
+  },
+  {
+   "q": "Can I put a two-family on it?",
+   "a": "Not under this exception. It is written for a single-family dwelling.",
+   "sources": [
+    "old-lots"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Deeds for your lot and each lot next to it, back to 1962.",
+   "State law on older lots, with a zoning lawyer. It can give separate protection."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-buildable-lot",
+  "brookline-setbacks-height-floor-area",
+  "brookline-nonconforming-addition",
+  "brookline-special-permit-variance"
+ ],
+ "date": "2026-12-28"
+}

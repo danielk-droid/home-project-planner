@@ -1,0 +1,143 @@
+{
+ "slug": "brookline-conservation-district-exemptions",
+ "cluster": "Historic & trees",
+ "eyebrow": "DISTRICT EXEMPTIONS",
+ "h1": "What work is exempt in a Brookline conservation district?",
+ "title": "Brookline Conservation District Exemptions: The List",
+ "description": "Repairs, repainting wood, gutters, small sheds and interior work skip review in Brookline's neighborhood conservation districts. See the size limits.",
+ "short_answer": "Matching repairs, repainting wood, gutters, storm windows, small sheds and all interior work. You may still need a certificate of exemption, which staff decide on within 10 business days.",
+ "short_answer_sources": [
+  "ncd-law"
+ ],
+ "sections": [
+  {
+   "heading": "Exempt in every conservation district (§5.10.6)",
+   "facts": [
+    {
+     "text": "One-story sheds and playhouses of up to 100 square feet with no permanent foundation. Garages and covers for HVAC units don't count.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "One-story detached accessory structures without permanent foundations used as tool and storage sheds, playhouses, and similar uses, provided the floor area does not exceed 100 square feet."
+      }
+     ]
+    },
+    {
+     "text": "Ordinary repairs that match the material, design and size.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Repainting or staining wood. Painting bare brick is reviewed.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Storm windows, screens, gutters, downspouts and window air conditioners.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Satellite dishes under three feet wide.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Plants replaced in kind, and trees dying from weather or natural causes.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Windows and doors",
+   "facts": [
+    {
+     "text": "Replacements are exempt if size, scale and detail match and the glass isn't tinted or reflective. Built-in or attached window grilles count.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Siding surprise",
+   "facts": [
+    {
+     "text": "Taking off vinyl or aluminum is exempt. What you put up in its place is reviewed.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "Removal of substitute siding; provided, however, that any replacement siding and trim shall be reviewable. (6) Reversible changes of color (such as staining or repainting of wood siding or trim, but not work such as painting of previously unpainted masonry)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Not the same as a local historic district",
+   "facts": [
+    {
+     "text": "Review here is not limited to what you can see from the street, unless that district's rules say so.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "Nothing herein shall be deemed to limit review to features visible from a public way unless such a limitation is set forth in the particular design guidelines for a specific district set forth in Section 5."
+      }
+     ]
+    },
+    {
+     "text": "In a local historic district, paint color is exempt on any surface. Here, painting bare masonry is reviewed.",
+     "sources": [
+      "historic-law",
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "How do I get the exemption in writing?",
+   "a": "Ask staff for a certificate of exemption. They have 10 business days.",
+   "sources": [
+    "ncd-law"
+   ]
+  },
+  {
+   "q": "Is a heat pump exempt?",
+   "a": "Permanently installed HVAC equipment isn't on this list. Only removable window units are.",
+   "sources": [
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The extra exemptions in your own district's guidelines."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-greater-toxteth-district",
+  "brookline-hancock-village-district",
+  "brookline-conservation-district-timeline",
+  "brookline-historic-district-exempt-work",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28"
+}

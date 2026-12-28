@@ -1,0 +1,124 @@
+{
+ "slug": "brookline-parking-lot-screening",
+ "cluster": "Parking & driveways",
+ "eyebrow": "PARKING LOTS",
+ "h1": "Does a Brookline parking lot need screening and shielded lights?",
+ "title": "Brookline Parking Lot Screening and Lighting Rules",
+ "description": "Brookline parking areas must hide headlights from neighbors with planting or a 5-to-7-foot wall, and shield every light. See the planting sizes and limits.",
+ "short_answer": "Yes. Lights must be shielded from neighbors and streets, and headlights must be blocked by dense planting at least 4 feet wide or by a wall or fence 5 to 7 feet high.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "Lights",
+   "facts": [
+    {
+     "text": "Parking lot lighting must be shielded so it does not shine on nearby properties or streets (§6.04.6.a).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "All illumination on parking lots must be shielded so as not to shine upon abutting or other nearby properties or streets."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlight screening",
+   "facts": [
+    {
+     "text": "Option one is a planted strip at least 4 feet wide. The plants start at 4 feet high and must be a kind that makes a year-round screen 6 feet high within three years.",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "A strip of at least four feet wide, densely planted with shrubs or trees which are at least four feet high at the time of planting and which are of a type that may be expected to form a year-round dense screen at least six feet high within three years, or2) A wall, barrier, or fence of uniform appearance at least five feet high, but not more than seven feet above finished grade, or above the roof level, if on a roof."
+      }
+     ]
+    },
+    {
+     "text": "Option two is a wall, barrier or fence at least 5 feet and at most 7 feet high. Up to half of its face can be open.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Screening protects lots next door and across the street. It has to be kept in good condition.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Signs cannot hang on the screen unless the district allows them.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Distance and planting",
+   "facts": [
+    {
+     "text": "Spaces stay at least 10 feet from windows of living spaces at basement or first-story level. Lots for six vehicles or fewer are exempt from that one (§6.04.7, .11).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Lots with 21 or more spaces must landscape at least 5 percent of the interior, with trees. Border planting does not count toward it (§6.04.13).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "At least 5% of the interior of a parking lot with 21 or more parking spaces shall be landscaped and continuously maintained."
+      }
+     ]
+    },
+    {
+     "text": "Planting beds are at least 3 feet wide.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does this apply to a small driveway at a house?",
+   "a": "The six-vehicle exception does not list the light rules, so they still apply on paper to small parking areas.",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "My neighbor's lot was built in the 1950s. Is it exempt?",
+   "a": "Possibly. Lots built and used before July 27, 1962 that met the rules then are exempt, except for any expansion (§6.04.10).",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The approved site plan, if the lot was part of a special permit. Its conditions may be stricter."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-parking-space-size",
+  "brookline-fence-rules",
+  "brookline-yard-floodlights",
+  "brookline-zoning-complaint"
+ ],
+ "date": "2026-12-28"
+}

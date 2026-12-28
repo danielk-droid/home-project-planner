@@ -1,0 +1,142 @@
+{
+ "slug": "brookline-music-lessons-home-business",
+ "cluster": "Home uses",
+ "eyebrow": "HOME BUSINESSES",
+ "h1": "Can you teach music or run a small business from a Brookline home?",
+ "title": "Music Lessons and Home Businesses in Brookline: Rules",
+ "description": "Brookline allows art studios, dressmaking and teaching at home. One music pupil or four other pupils at a time, and a special permit if they visit.",
+ "short_answer": "Yes, as a customary home occupation. If pupils or customers come to your house in a residence district, you need a special permit.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "What counts",
+   "facts": [
+    {
+     "text": "Fine arts studios and dressmaking are named as examples (§2.08).",
+     "sources": [
+      "def-h"
+     ]
+    },
+    {
+     "text": "Teaching is too: up to four pupils at once, but only one at a time for music.",
+     "sources": [
+      "def-h"
+     ],
+     "evidence": [
+      {
+       "source": "def-h",
+       "quote": "Teaching of not more than four pupils simultaneously or, in the case of musical instruction, of not more than a single pupil at a time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What does not count",
+   "facts": [
+    {
+     "text": "Barber shops, beauty parlors, commercial kennels and stables, and real estate or insurance offices.",
+     "sources": [
+      "def-h"
+     ]
+    },
+    {
+     "text": "Reselling goods made somewhere else and brought to your home to sell.",
+     "sources": [
+      "def-h"
+     ],
+     "evidence": [
+      {
+       "source": "def-h",
+       "quote": "The sale of articles produced elsewhere than on the premises, and brought to the premises for the purpose of sale."
+      }
+     ]
+    },
+    {
+     "text": "Storing materials or products outside the main building.",
+     "sources": [
+      "def-h"
+     ]
+    },
+    {
+     "text": "Changing the outside of the house in ways that are not normal for a home.",
+     "sources": [
+      "def-h"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "When you need a special permit",
+   "facts": [
+    {
+     "text": "Customers or pupils coming to the house trigger it (Use 60).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "Special permit required if customers or pupils come to the house for business or instruction. Yes* Yes* Yes* Yes* Yes* Yes Yes Yes Yes 60A. Family Child Care Home, a private residence which, on a regular basis, receives for temporary custody and care during part or all of the day, children under 7 years of age, or children under 16 years of age if those children have special needs, and receives for temporary custody and care for a limited number of hours children of school age under regulations adopted by the board."
+      }
+     ]
+    },
+    {
+     "text": "Online lessons or shipped orders do not bring anyone to the house.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Music and noise",
+   "facts": [
+    {
+     "text": "Unamplified instruments are exempt from decibel limits between 9 a.m. and 9 p.m. Drums are not.",
+     "sources": [
+      "noise-law"
+     ],
+     "evidence": [
+      {
+       "source": "noise-law",
+       "quote": "Any and all decibel levels of sound caused by playing nonelectrified musical instruments between 9:00 a.m. and 9:00 p.m. shall be exempt with exception of drums.F. Animals."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I open a hair salon in my basement?",
+   "a": "Not as a home occupation. Barber shops and beauty parlors are on the excluded list.",
+   "sources": [
+    "def-h"
+   ]
+  },
+  {
+   "q": "Can my employee work here?",
+   "a": "The definition covers work done by the permanent residents of the home. Ask before you bring in a helper.",
+   "sources": [
+    "def-h"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your exact business counts as customary."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-home-office",
+  "brookline-professional-office-at-home",
+  "brookline-special-permit-timeline",
+  "brookline-residential-signs",
+  "brookline-family-child-care"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "brookline-reasonable-accommodation",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "ACCESSIBILITY",
+ "h1": "Can Brookline waive zoning rules for a disability?",
+ "title": "Brookline Zoning Relief for a Disability: 30-Day Review",
+ "description": "Brookline can adjust zoning rules for a resident with a disability with no public hearing. A decision is due in 30 days, or 7 in an emergency.",
+ "short_answer": "Yes. A person with a disability can ask the Building Commissioner to adjust a zoning rule that gets in the way of using their home. A decision is due within 30 days, with no public hearing.",
+ "short_answer_sources": [
+  "accom"
+ ],
+ "sections": [
+  {
+   "heading": "Asking",
+   "facts": [
+    {
+     "text": "Send a written request in person, by mail or online (§9.14). A family member or other representative can do it for you.",
+     "sources": [
+      "accom"
+     ],
+     "evidence": [
+      {
+       "source": "accom",
+       "quote": "The request for a reasonable accommodation with respect to housing shall be filed with the Building Commissioner in writing and may be submitted in person, by mail, or electronically."
+      }
+     ]
+    },
+    {
+     "text": "Say what you need, the address, and why it is needed to use the home. List the zoning section only if you know it.",
+     "sources": [
+      "accom"
+     ]
+    },
+    {
+     "text": "If you need help writing it, the Building Department must help.",
+     "sources": [
+      "accom"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The clock",
+   "facts": [
+    {
+     "text": "30 days for a written decision. If none comes, the request counts as granted.",
+     "sources": [
+      "accom"
+     ],
+     "evidence": [
+      {
+       "source": "accom",
+       "quote": "If no decision is issued by the Building Commissioner within the above-stated time period, the request shall be deemed granted.6."
+      }
+     ]
+    },
+    {
+     "text": "Seven days if the Commissioner agrees it is an emergency.",
+     "sources": [
+      "accom"
+     ]
+    },
+    {
+     "text": "The clock stops if the Town asks you for more information, until you answer.",
+     "sources": [
+      "accom"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Privacy",
+   "facts": [
+    {
+     "text": "What you send in is kept confidential as far as public records law allows.",
+     "sources": [
+      "accom"
+     ]
+    },
+    {
+     "text": "Other departments see it only if it matters to their review.",
+     "sources": [
+      "accom"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "After a yes",
+   "facts": [
+    {
+     "text": "Apply for the building permit within one year, or the Town may look at the request again.",
+     "sources": [
+      "accom"
+     ]
+    },
+    {
+     "text": "An accommodation can also clear the way for a demolition permit on a significant building (§5.3.11).",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What can I ask for?",
+   "a": "Any change to a zoning rule that gives you equal use of your home. A ramp in a required yard is the kind of thing it could cover.",
+   "sources": [
+    "accom"
+   ]
+  },
+  {
+   "q": "What if the answer is no?",
+   "a": "You can appeal to the Zoning Board of Appeals, and the board has to help you if you need it.",
+   "sources": [
+    "accom"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The request form on the Building Department's website."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setback-relief",
+  "brookline-special-permit-variance",
+  "brookline-lift-demolition-stay",
+  "brookline-adu-rules"
+ ],
+ "date": "2026-12-28"
+}

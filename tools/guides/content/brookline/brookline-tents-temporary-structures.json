@@ -1,0 +1,124 @@
+{
+ "slug": "brookline-tents-temporary-structures",
+ "cluster": "Home uses",
+ "eyebrow": "TENTS",
+ "h1": "Do you need a permit for a party tent in Brookline?",
+ "title": "Party Tents and Temporary Buildings in Brookline, MA",
+ "description": "Brookline's Building Commissioner can permit a tent for a few days, and a temporary construction building for up to two years with a bond. See how.",
+ "short_answer": "Zoning treats a tent as a structure, and the Building Commissioner can permit one for a special occasion if it stays up no more than a few days.",
+ "short_answer_sources": [
+  "temp-bldg"
+ ],
+ "sections": [
+  {
+   "heading": "Event tents",
+   "facts": [
+    {
+     "text": "The permit covers tents and marquees \"for not more than a few days\" (§4.06). There is no exact number, so state your dates.",
+     "sources": [
+      "temp-bldg"
+     ],
+     "evidence": [
+      {
+       "source": "temp-bldg",
+       "quote": "for such temporary structures as tents and marquees which will be in place for not more than a few days in connection with special occasions or events."
+      }
+     ]
+    },
+    {
+     "text": "Zoning's list of structures names tents (§2.19). Leaving one up all season is not what this permit is for.",
+     "sources": [
+      "def-s"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Construction buildings",
+   "facts": [
+    {
+     "text": "A temporary building or use can be allowed if a building project reasonably needs it.",
+     "sources": [
+      "temp-bldg"
+     ]
+    },
+    {
+     "text": "The first permit lasts up to two years.",
+     "sources": [
+      "temp-bldg"
+     ]
+    },
+    {
+     "text": "You post a bond and give the Town a bill of sale that takes effect if the building is not removed on time.",
+     "sources": [
+      "temp-bldg"
+     ],
+     "evidence": [
+      {
+       "source": "temp-bldg",
+       "quote": "only upon application accompanied by a bond and a bill of sale to the Town to be effective in case the building is not removed prior to the expiration date of the permit."
+      }
+     ]
+    },
+    {
+     "text": "Renewals can run up to two more years each.",
+     "sources": [
+      "temp-bldg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "In special districts",
+   "facts": [
+    {
+     "text": "In a local historic district, temporary structures that follow zoning are exempt from review (§5.6.7).",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "In a neighborhood conservation district, temporary structures are limited to six months (§5.10.6).",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "Temporary buildings and structures subject to time limits (no longer than six months) and size limits determined by the Neighborhood Conservation District Commission."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can the tent go in the street?",
+   "a": "Not without the Town. Placing a structure in a street needs a Select Board permit (§7.3).",
+   "sources": [
+    "street-work"
+   ]
+  },
+  {
+   "q": "Is a pop-up canopy a tent?",
+   "a": "The by-law does not give a size. Ask the Building Department before a large event.",
+   "sources": [
+    "temp-bldg"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Fire Department rules on tent size, exits and heaters."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-sheds-garages",
+  "brookline-historic-district-exempt-work",
+  "brookline-conservation-district-exemptions",
+  "brookline-construction-hours"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "brookline-parking-reduction",
+ "cluster": "Parking & driveways",
+ "eyebrow": "PARKING RELIEF",
+ "h1": "Can Brookline reduce the parking your project needs?",
+ "title": "Brookline Parking Relief: How to Get Fewer Spaces",
+ "description": "Brookline's Board of Appeals can cut or remove home parking minimums by special permit if the project gives something back. See the seven listed reasons.",
+ "short_answer": "Yes. The Zoning Board of Appeals can reduce or remove the parking minimum for housing by special permit, if it finds the change achieves at least one listed public benefit.",
+ "short_answer_sources": [
+  "park-req"
+ ],
+ "sections": [
+  {
+   "heading": "What can earn a reduction",
+   "facts": [
+    {
+     "text": "An extra home that zoning would allow except for the missing parking (§6.02.1.b).",
+     "sources": [
+      "park-req"
+     ],
+     "evidence": [
+      {
+       "source": "park-req",
+       "quote": "Creation of an additional unit or units than would be allowed under the existing zoning, except for the lack of available parking under current requirements.•Provision of on-site affordable housing units in excess of those required by Section 4.08 of the Zoning By-Law."
+      }
+     ]
+    },
+    {
+     "text": "More affordable units on site than §4.08 requires, or fossil-fuel-free construction when it is not already required.",
+     "sources": [
+      "park-req"
+     ]
+    },
+    {
+     "text": "Saving a building the Preservation Commission finds significant. A project that demolishes an existing structure can be turned down, historic or not.",
+     "sources": [
+      "park-req"
+     ],
+     "evidence": [
+      {
+       "source": "park-req",
+       "quote": "Reductions may be denied to any project that involves demolition"
+      }
+     ]
+    },
+    {
+     "text": "Saving a landmark tree or an important planting, as decided by the Town Tree Warden.",
+     "sources": [
+      "park-req"
+     ]
+    },
+    {
+     "text": "Much more open space than zoning requires, or support for a community service or facility the Town accepts.",
+     "sources": [
+      "park-req"
+     ]
+    },
+    {
+     "text": "The list is open-ended. The boards can accept another real benefit that balances the change.",
+     "sources": [
+      "park-req"
+     ],
+     "evidence": [
+      {
+       "source": "park-req",
+       "quote": "Or other material counterbalancing amenities as determined appropriate by the Planning Board and Zoning Board of Appeals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Limits",
+   "facts": [
+    {
+     "text": "Accessible spaces required in the transit overlay cannot be waived this way, and state accessibility rules still apply.",
+     "sources": [
+      "park-req"
+     ]
+    },
+    {
+     "text": "You also need the general special permit findings in §9.05.",
+     "sources": [
+      "sp-cond"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Other routes",
+   "facts": [
+    {
+     "text": "Converting a house to add a unit has its own special permit to reduce or drop parking (§6.01.2.a).",
+     "sources": [
+      "park-gen"
+     ]
+    },
+    {
+     "text": "If the problem is the size or layout rather than the count, §6.04.12 lets the Board approve other dimensions for new parking at an existing building.",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a parking reduction a variance?",
+   "a": "No. The by-law writes it as a special permit, which has a different and usually more reachable test. See our special permit guide.",
+   "sources": [
+    "park-req",
+    "sp-cond"
+   ]
+  },
+  {
+   "q": "Do I need a parking study?",
+   "a": "The housing rule does not ask for one by name. The Board can still want proof, so bring facts on transit, car ownership and street parking.",
+   "sources": [
+    "park-req"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Which listed benefit your project really meets, before you file.",
+   "Whether your lot already gets lower numbers from the Transit Parking Overlay."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-variance",
+  "brookline-required-parking-spaces",
+  "brookline-transit-parking-overlay",
+  "brookline-special-permit-timeline"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-unpaid-taxes-permits",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "UNPAID TAXES",
+ "h1": "Can Brookline refuse a permit because you owe taxes?",
+ "title": "Unpaid Brookline Taxes Can Block Your Building Permit",
+ "description": "If you owe Brookline taxes, fees or charges for 12 months or more, the Town can deny or suspend permits. See the hearing and payment plan options.",
+ "short_answer": "Yes. If you are on the Tax Collector's list of people who have owed taxes, fees or charges for at least 12 months, the Town may deny, suspend or revoke a permit.",
+ "short_answer_sources": [
+  "tax-law"
+ ],
+ "sections": [
+  {
+   "heading": "Who is on the list",
+   "facts": [
+    {
+     "text": "Anyone who has not paid local taxes, fees, assessments or other charges for 12 months or more (§4.7).",
+     "sources": [
+      "tax-law"
+     ],
+     "evidence": [
+      {
+       "source": "tax-law",
+       "quote": "for not less than a twelve-month period"
+      }
+     ]
+    },
+    {
+     "text": "You stay off it if you have a good-faith abatement application or an Appellate Tax Board case pending.",
+     "sources": [
+      "tax-law"
+     ]
+    },
+    {
+     "text": "The debt can follow the property. Work on land owned by someone on the list can be refused too.",
+     "sources": [
+      "tax-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Your rights",
+   "facts": [
+    {
+     "text": "Written notice first, then a hearing at least 14 days later.",
+     "sources": [
+      "tax-law"
+     ],
+     "evidence": [
+      {
+       "source": "tax-law",
+       "quote": "the party is given a hearing, to be held not earlier than 14 days after said notice. Said list shall be prima facie evidence for denial, revocation or suspension of said license or permit to any party."
+      }
+     ]
+    },
+    {
+     "text": "A chance to sign a payment agreement and get a permit with conditions.",
+     "sources": [
+      "tax-law"
+     ],
+     "evidence": [
+      {
+       "source": "tax-law",
+       "quote": "Any party shall be given an opportunity to enter into a payment agreement, thereby allowing the licensing authority to issue a certificate indicating said limitations to the license or permit and the validity of said license shall be conditioned upon the satisfactory compliance with said agreement."
+      }
+     ]
+    },
+    {
+     "text": "Missing a payment is grounds to suspend it.",
+     "sources": [
+      "tax-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Clearing it",
+   "facts": [
+    {
+     "text": "You need a certificate from the Tax Collector saying you are in good standing.",
+     "sources": [
+      "tax-law"
+     ]
+    },
+    {
+     "text": "Getting that before you apply is quicker than a hearing.",
+     "sources": [
+      "tax-law"
+     ]
+    },
+    {
+     "text": "Short-term rentals have the same rule, written into their own by-law.",
+     "sources": [
+      "str-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I'm the contractor, not the owner.",
+   "a": "The rule looks at who applies and at who owns the land, so ask the owner before you file.",
+   "sources": [
+    "tax-law"
+   ]
+  },
+  {
+   "q": "Can the Select Board let it go?",
+   "a": "Only in a narrow case, when the property owner has no business interest in the activity.",
+   "sources": [
+    "tax-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your balance for real estate, excise, water and any Town tickets."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-building-permit",
+  "brookline-building-permit-fees",
+  "brookline-town-fines",
+  "brookline-short-term-rental-registration"
+ ],
+ "date": "2026-12-28"
+}

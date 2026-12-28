@@ -1,0 +1,120 @@
+{
+ "slug": "brookline-buildable-lot",
+ "cluster": "Zoning",
+ "eyebrow": "LOT SIZE",
+ "h1": "What makes a lot buildable in Brookline, MA?",
+ "title": "Brookline Buildable Lots: Size, Width and Frontage",
+ "description": "A new Brookline lot must meet its district's size and width, plus 20 or 25 feet of frontage on a street 40 feet wide. See how each is measured.",
+ "short_answer": "It needs the lot size and width in Table 5.01, plus street frontage: at least 25 feet in S and SC districts and 20 feet elsewhere, on a street at least 40 feet wide.",
+ "short_answer_sources": [
+  "table",
+  "frontage"
+ ],
+ "sections": [
+  {
+   "heading": "Width and frontage are different",
+   "facts": [
+    {
+     "text": "Lot width runs between the side lot lines. S-7 needs 65 feet, S-10 needs 85 and S-15 needs 100.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "The house cannot stand on any part of the lot that is narrower than the required width (§5.13).",
+     "sources": [
+      "lot-width"
+     ],
+     "evidence": [
+      {
+       "source": "lot-width",
+       "quote": "no main building shall be erected on any part of a lot which has a width less than is specified in said Section, except as may be permitted by § 5.15 , and except that under a special permit the Board of Appeals may permit lot widths less than the minimum specified for one-family attached dwellings."
+      }
+     ]
+    },
+    {
+     "text": "Frontage is the part that touches the street, and it can be much smaller. That is how pie-shaped lots work.",
+     "sources": [
+      "frontage"
+     ]
+    },
+    {
+     "text": "Walls or fences cannot block cars from reaching the lot from that frontage (§5.14.1).",
+     "sources": [
+      "frontage"
+     ],
+     "evidence": [
+      {
+       "source": "frontage",
+       "quote": "Such frontage shall not be obstructed from vehicular access to the street by walls, fences, or other barriers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Narrow streets",
+   "facts": [
+    {
+     "text": "On a street 30 to 40 feet wide, you need a special permit. The street must have been opened before 1922 or approved by the Planning Board in a subdivision.",
+     "sources": [
+      "frontage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Land that does not count",
+   "facts": [
+    {
+     "text": "Lot area leaves out any public or private way open to public use, and water more than 10 feet from shore (§2.12.6).",
+     "sources": [
+      "def-l"
+     ]
+    },
+    {
+     "text": "Land already used to make another building legal cannot be counted again for yours (§5.02).",
+     "sources": [
+      "lot-area"
+     ],
+     "evidence": [
+      {
+       "source": "lot-area",
+       "quote": "The lot or yard areas required for any new building or use shall not include any part of a lot that is required by any other building or use to comply with any requirements of this By-law."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I split my lot in two?",
+   "a": "Only if both pieces meet the rules, including the house already there. Land sold off cannot leave the first house short.",
+   "sources": [
+    "lot-area"
+   ]
+  },
+  {
+   "q": "My lot is smaller than the table says. Is it useless?",
+   "a": "Not always. Older lots have an exception. See our undersized lot guide.",
+   "sources": [
+    "old-lots"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "A recorded plan or a new survey. Assessor maps are not exact enough.",
+   "The legal width of your street."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-undersized-lot",
+  "brookline-rear-lot-house",
+  "brookline-zoning-district-comparison",
+  "brookline-setbacks-height-floor-area"
+ ],
+ "date": "2026-12-28"
+}

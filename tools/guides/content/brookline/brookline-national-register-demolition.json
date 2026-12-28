@@ -1,0 +1,137 @@
+{
+ "slug": "brookline-national-register-demolition",
+ "cluster": "Historic & trees",
+ "eyebrow": "18-MONTH DELAY",
+ "h1": "When is the Brookline demolition delay 18 months instead of 12?",
+ "title": "Brookline's 18-Month Demolition Delay: National Register",
+ "description": "Brookline holds a demolition permit 18 months, not 12, for significant buildings on or eligible for the National Register. Extra work counts as demolition too.",
+ "short_answer": "When a significant building is on, in an area on, or eligible for the National or State Register of Historic Places. Other significant buildings get one year.",
+ "short_answer_sources": [
+  "demo-law"
+ ],
+ "sections": [
+  {
+   "heading": "Which buildings (§5.3.5)",
+   "facts": [
+    {
+     "text": "Listed on the National or State Register, or inside a listed area.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Eligible but never listed. You may not know this about your own house.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "is eligible for listing on the National or State Registers of Historic Places, or is a building for which a preliminary determination of eligibility has been made by the Massachusetts Historical Commission;"
+      }
+     ]
+    },
+    {
+     "text": "Given a first finding of eligibility by the Massachusetts Historical Commission.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "More work counts as demolition",
+   "facts": [
+    {
+     "text": "Removing outside details that give the building its historic character, bit by bit.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "the systematic removal, effacement, or destruction of the exterior architectural elements which define or contribute to the historic character of the building;"
+      }
+     ]
+    },
+    {
+     "text": "Gutting an interior that has generally been open to the public, such as a lobby or hall.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "For other buildings, the wall and roof tests are the main ones.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "When the clock starts",
+   "facts": [
+    {
+     "text": "On the date of the final finding that the building is significant, not the date you applied.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "from the date upon which the final determination was made that a building is a significant building except as provided in Section 5."
+      }
+     ]
+    },
+    {
+     "text": "That finding comes after a hearing, which is within 30 business days of the first decision by staff.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "A listing is not a local historic district",
+   "facts": [
+    {
+     "text": "A local historic district needs a certificate for visible changes. Register status alone doesn't. It lengthens the demolition delay.",
+     "sources": [
+      "demo-law",
+      "historic-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I shorten the 18 months?",
+   "a": "You can ask the Commission to lift the stay once it is satisfied the building can't reasonably be saved, often with conditions.",
+   "sources": [
+    "demo-law"
+   ]
+  },
+  {
+   "q": "Does the delay ever end in a no?",
+   "a": "The by-law delays demolition. It doesn't ban it, except where district rules also apply.",
+   "sources": [
+    "demo-law",
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your address on the state's MACRIS list of historic properties."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-demolition-review",
+  "brookline-lift-demolition-stay",
+  "brookline-demolition-permit-new-owner",
+  "brookline-local-historic-districts"
+ ],
+ "date": "2026-12-28"
+}

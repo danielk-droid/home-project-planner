@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-residential-signs",
+ "cluster": "Home uses",
+ "eyebrow": "HOUSE SIGNS",
+ "h1": "What signs can you put up at a Brookline home?",
+ "title": "Brookline Yard Sign Rules: Sizes for Homes",
+ "description": "Brookline homes can have a small address or name sign up to 1 square foot and temporary yard signs up to 12 square feet. See setbacks and lighting.",
+ "short_answer": "One permanent sign up to 1 square foot for your address or name, plus temporary noncommercial signs up to 12 square feet. A-frame signs are not allowed anywhere.",
+ "short_answer_sources": [
+  "signs"
+ ],
+ "sections": [
+  {
+   "heading": "Permanent signs",
+   "facts": [
+    {
+     "text": "In S, SC, T and F districts: one sign of up to 1 square foot for the address or occupant (§7.02).",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "One sign located in a manner intended to identify the address and/or occupant of the premises not exceeding 1 square foot in area."
+      }
+     ]
+    },
+    {
+     "text": "Two bulletin or announcement boards of up to 10 square feet are also allowed, after design review. The small address sign skips that review.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "A freestanding permanent sign over 1 square foot must be set back half of the required front yard.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "M districts allow two more signs, 20 square feet in total.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Temporary signs",
+   "facts": [
+    {
+     "text": "Up to 12 square feet for a home, in every district (§7.05).",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "Signs for an event come down within seven days after it.",
+     "sources": [
+      "signs"
+     ],
+     "evidence": [
+      {
+       "source": "signs",
+       "quote": "Signs related to an event on a specific date or dates shall be removed within 7 days after the event. § 7.06 ILLUMINATION 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Lights and motion",
+   "facts": [
+    {
+     "text": "No neon or moving parts. Lighting has to be steady, white and indirect.",
+     "sources": [
+      "signs"
+     ]
+    },
+    {
+     "text": "In S, SC and T districts, a sign cannot be lit after 11 p.m.",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What isn't a sign",
+   "facts": [
+    {
+     "text": "Flags, holiday lights and decorations are left out of the definition (§7.00).",
+     "sources": [
+      "signs"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I mark my own parking space?",
+   "a": "Yes. A sign up to 1.5 square feet saying who may use a space is allowed in every district, if it isn't lit.",
+   "sources": [
+    "signs"
+   ]
+  },
+  {
+   "q": "Does a home business get a bigger sign?",
+   "a": "No. And the by-right home office line allows no sign for the office at all.",
+   "sources": [
+    "signs",
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Local historic district rules, where even a small business sign must be painted wood letters."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-home-office",
+  "brookline-yard-floodlights",
+  "brookline-historic-district-exempt-work",
+  "brookline-facade-alterations-main-streets"
+ ],
+ "date": "2026-12-28"
+}

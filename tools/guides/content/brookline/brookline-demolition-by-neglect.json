@@ -1,0 +1,129 @@
+{
+ "slug": "brookline-demolition-by-neglect",
+ "cluster": "Historic & trees",
+ "eyebrow": "NEGLECT",
+ "h1": "Can Brookline treat a neglected house as demolished?",
+ "title": "Demolition by Neglect in Brookline: What Counts",
+ "description": "In Brookline, letting a building rot, leak or sit open to vandals can count as demolition. See what the by-law names and how to protect an empty house.",
+ "short_answer": "Yes. The demolition by-law includes \"demolition by neglect\": ongoing damage from poor upkeep that leads a building toward failure. It follows the same rules as tearing it down.",
+ "short_answer_sources": [
+  "demo-law"
+ ],
+ "sections": [
+  {
+   "heading": "What it covers (§5.3.2)",
+   "facts": [
+    {
+     "text": "A general lack of maintenance that leads to decay or structural failure.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Not securing a building against pests or vandals.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Not taking reasonable steps to keep out water, snow, ice and wind through the roof, walls or openings.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "failure to take reasonable measures to prevent the ingress of water, snow, ice, and wind through the roof, walls, or apertures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why it matters",
+   "facts": [
+    {
+     "text": "\"Demolition\" in the by-law is read to include it, so the penalties can apply to a significant building.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "shall be deemed to include demolition by neglect. DEMOLITION BY NEGLECT A process of ongoing damage to the fabric, viability and/or functionability of a building, leading towards and/or causing its eventual demolition due to decay and/or structural failure and/or severe degradation over a period of time as a result of a general lack of maintenance;"
+      }
+     ]
+    },
+    {
+     "text": "Fines run up to $300 a day, and the property can be shut out of building permits for two years after a court finding (§5.3.15).",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you own an empty or inherited house",
+   "facts": [
+    {
+     "text": "Cover roof leaks and broken windows first.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Lock or board openings, and keep dated photos and receipts.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Get a real repair plan going before the house gets worse. A rundown state does not make demolition approval automatic.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "True emergencies",
+   "facts": [
+    {
+     "text": "If a building is an immediate danger, the Building Commissioner can order it down after an inspection and a written report.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does peeling paint count?",
+   "a": "One cosmetic problem doesn't fit the definition. It describes ongoing damage over a period of time.",
+   "sources": [
+    "demo-law"
+   ]
+  },
+  {
+   "q": "Who can I tell about a neighbor's house?",
+   "a": "The Building Department and the Preservation Commission's staff.",
+   "sources": [
+    "demo-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether the building is already listed or found significant."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-demolition-review",
+  "brookline-illegal-demolition-penalty",
+  "brookline-lift-demolition-stay",
+  "brookline-unpaid-taxes-permits"
+ ],
+ "date": "2026-12-28"
+}

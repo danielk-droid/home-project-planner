@@ -1,0 +1,109 @@
+{
+ "slug": "brookline-garage-door-width",
+ "cluster": "Parking & driveways",
+ "eyebrow": "GARAGES",
+ "h1": "How wide can a front-facing garage be in Brookline, MA?",
+ "title": "Brookline Garage Door Width: The 24-Foot, 40% Rule",
+ "description": "A street-facing garage entrance in Brookline can take up no more than 40 percent of the front wall or 24 feet, whichever is less. See how it is measured.",
+ "short_answer": "Garage openings facing the street can take up no more than 40 percent of the building's facade width, or 24 feet, whichever is less. A garage behind the house is exempt.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "The limit",
+   "facts": [
+    {
+     "text": "It covers garages, carports and covered parking on a wall that faces a street, or sits within 45 degrees of parallel to it (§6.04.14).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "No more than 40% of the width, or twenty-four feet, whichever is less, of the facade of a building facing a way or within 45 degrees of parallel to a way may be devoted to the entrance of a garage, carport, or covered parking area."
+      }
+     ]
+    },
+    {
+     "text": "On a 40-foot-wide house, 40 percent is 16 feet. The 24-foot cap only becomes the limit at 60 feet wide.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "With two or more doors, you measure from the left edge of the first opening to the right edge of the last one. The wall between the doors counts.",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "The measurement of such entrance shall be the distance between the inside edge furthest to the left of the leftmost vehicular opening and the inside edge furthest to the right of the rightmost vehicular opening to the garage(s), carport(s), or covered parking area(s), which measurement shall include any distance between vehicular openings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Ways to avoid it",
+   "facts": [
+    {
+     "text": "Put the garage behind the plane of the house's rear wall. The limit then does not apply, as long as the other dimensions are met (§6.04.14.a).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "shall not apply to a garage, carport or covered parking area located behind the plane of the rear wall of the principal building, as long as other dimensional requirements of the Zoning By-law are met."
+      }
+     ]
+    },
+    {
+     "text": "On a lot with two street fronts, the garage can face the street where it does the least harm to looks and safety, if a side yard spot is not practical. The Building Commissioner decides (§6.04.14.b).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "The Board of Appeals can waive the limit by special permit, only as far as needed, if a side or rear garage is not feasible or would cost a lot of open space (§6.04.14.c).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does turning the garage sideways help?",
+   "a": "Yes, if its doors end up more than 45 degrees from parallel to the street. The rule is about entrances on the street-facing wall.",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "Are two single doors better than one double?",
+   "a": "Not for this rule. The gap between them is included in the measurement.",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The width of the whole street-facing wall, which sets your 40 percent.",
+   "Garage setbacks and height, which are in our sheds and garages guide."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-sheds-garages",
+  "brookline-driveway-width",
+  "brookline-max-cars-per-home",
+  "brookline-corner-lot-yards",
+  "brookline-underground-garage"
+ ],
+ "date": "2026-12-28"
+}

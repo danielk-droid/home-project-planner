@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-pool-draining-sump-pump",
+ "cluster": "Water & drainage",
+ "eyebrow": "DRAINING WATER",
+ "h1": "Can you drain a pool or sump pump into the street in Brookline?",
+ "title": "Draining a Pool or Sump Pump in Brookline: What's Allowed",
+ "description": "Brookline lets foundation drains, crawl space pumps, AC water and dechlorinated pool water into storm drains. See the one-week pool rule and the limits.",
+ "short_answer": "Clean water from foundation drains, crawl space pumps and air conditioners is allowed in the storm drain. Pool water is allowed only after it stands a week with chlorine under one part per million.",
+ "short_answer_sources": [
+  "storm-law"
+ ],
+ "sections": [
+  {
+   "heading": "Allowed in storm drains (§8.26.1)",
+   "facts": [
+    {
+     "text": "Water from outside foundation drains, footing drains and crawl space pumps.",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "Water from exterior foundation drains, footing drains (not including active groundwater dewatering systems), crawl space pumps, or air-conditioning condensation;"
+      }
+     ]
+    },
+    {
+     "text": "Drips from air conditioners.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Washing your own car at home.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Active groundwater pumping, like on a construction site, is not on the list.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Draining a pool",
+   "facts": [
+    {
+     "text": "Test for less than one part per million of chlorine.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Let the water stand for one week first.",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "provided the water is allowed to stand for one week prior to draining and the pool is drained in such a way as not to cause a nuisance;"
+      }
+     ]
+    },
+    {
+     "text": "Drain it so it doesn't cause a nuisance. Don't flood the neighbor or ice up the sidewalk.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Not allowed",
+   "facts": [
+    {
+     "text": "Old illegal hookups to the drain, even if they were fine when someone built them.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Leaves, paint, oil or soapy waste. The list covers only what it names.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Costs",
+   "facts": [
+    {
+     "text": "Stormwater fines start at $100, then $200 and $300.",
+     "sources": [
+      "fines"
+     ]
+    },
+    {
+     "text": "Washing or repairing a car in the street itself is barred by another by-law (§7.5.15).",
+     "sources": [
+      "street-use"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I pipe my sump pump straight into the Town drain?",
+   "a": "A new connection is a different question from the water in it. Ask Public Works first.",
+   "sources": [
+    "storm-law"
+   ]
+  },
+  {
+   "q": "What about a saltwater pool?",
+   "a": "The rule speaks only of chlorine. Ask Public Works, because salt is not addressed.",
+   "sources": [
+    "storm-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your basement drain runs to the storm drain or the sewer."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-swimming-pool-rules",
+  "brookline-erosion-control-plan",
+  "brookline-stormwater-site-plan",
+  "brookline-backflow-device"
+ ],
+ "date": "2026-12-28"
+}

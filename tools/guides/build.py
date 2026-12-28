@@ -67,14 +67,21 @@ PLANNER = {
 }
 if not NEWTON:
     LEGACY = CLUSTER_ALIASES = {}
-    PLANNER = {"addition": ("addition", ["brookline-setbacks-height-floor-area"]), "garage": ("garage project", ["brookline-sheds-garages"]),
+    PLANNER = {"addition": ("addition", ["brookline-setbacks-height-floor-area", "brookline-exterior-addition-over-limit", "brookline-nonconforming-addition"]), "garage": ("garage project", ["brookline-sheds-garages", "brookline-garage-door-width"]),
                "adu": ("ADU", ["brookline-adu-rules"]), "basement_finish": ("basement", ["brookline-attic-basement-floor-area"]),
-               "deck": ("deck", ["brookline-decks-porches"]), "site": ("site project", ["brookline-street-curb-cut-permits"])}
+               "deck": ("deck", ["brookline-decks-porches"]), "site": ("site project", ["brookline-street-curb-cut-permits", "brookline-driveway-width", "brookline-driveway-slope", "brookline-retaining-walls"])}
     CLUSTERS = [
         ("Permits & fees", "How Brookline building permits, fees, work hours and site plan review work."),
         ("Zoning", "Brookline setbacks, height and floor area limits, and how to ask for an exception."),
         ("Projects", "Brookline rules for the projects homeowners ask about most."),
-        ("Historic & trees", "Demolition review, local historic districts and the tree by-law."),
+        ("Parking & driveways", "How many cars, where they can go, and how wide or steep a driveway can be."),
+        ("Size & height", "How Brookline counts floor area and measures height."),
+        ("Yards & open space", "Setbacks for porches, corner lots and walls, and the open space a lot must keep."),
+        ("Home uses", "Working, renting, animals, pools and equipment at a Brookline home."),
+        ("Historic & trees", "Demolition review, historic and conservation districts, and the tree by-law."),
+        ("Approvals & enforcement", "Special permits, design review, flood zones, deadlines and fines."),
+        ("Water & drainage", "Wetlands, erosion control, backflow devices and draining water."),
+        ("Noise, snow & streets", "Equipment noise, shoveling, leaf blowers, hedges and junk cars."),
     ]
     RELIEF = CODE = re.compile(r"(?!)")
 HOME = "" if NEWTON else "/brookline"  # where this town's planner lives
@@ -179,6 +186,21 @@ for g in GUIDES:
     if len(g["description"]) > 170: fail(f"{g['slug']}: description too long")
     if not re.fullmatch(r"[a-z0-9-]+", g["slug"]): fail("bad slug " + g["slug"])
 for g in LEG: g["_cluster"] = g["cluster"]
+
+if not NEWTON:
+    # Every page must stand on its own: enough sourced facts, and not a reworded copy of another page in either town.
+    # shortcut: compares shared 5-word runs, so it misses a full paraphrase; read new pages against their neighbours too.
+    def body(g):
+        t = [g["short_answer"]] + [f["text"] for s in g.get("sections", []) for f in s["facts"]] + [x for q in g["qa"] for x in (q["q"], q["a"])]
+        return re.findall(r"[a-z0-9]+", re.sub(r"\b(newton|brookline|city)\b", "town", " . ".join(t).lower()))
+    def runs(g): w = body(g); return {tuple(w[i:i + 5]) for i in range(len(w) - 4)}
+    others = [(g["slug"], runs(g)) for g in map(lambda p: json.loads(p.read_text()), sorted((HERE / "content").glob("[!_]*.json")))]
+    for g in GUIDES:
+        if sum(len(s["facts"]) for s in g.get("sections", [])) < 5 or len(body(g)) < 140: fail(f"{g['slug']}: too thin to be its own page")
+        mine = runs(g)
+        for slug, r in others:
+            if len(mine & r) / min(len(mine), len(r)) > 0.15: fail(f"{g['slug']} repeats {slug}; merge them")
+        others.append((g["slug"], mine))
 
 def S(slug, i):
     if i not in SOURCES: fail(f"{slug}: unknown source {i}")
@@ -326,18 +348,20 @@ if not NEWTON:
         pages[f"{g['slug']}/index.html"] = page
         pages[f"{g['slug']}.md"] = md_guide(g, used)
     n, today = len(GUIDES), max(g["date"] for g in GUIDES)
-    desc = f"{n} plain-language guides to Brookline, MA permits, fees, setbacks, ADUs, trees and demolition review, each fact linked to the Town’s own source."
+    desc = f"{n} plain-language guides to Brookline, MA permits, zoning, parking, home uses, trees and historic review, each fact linked to an official source."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": BASE + "/brookline/guides/#page", "name": "Brookline, MA home project guides", "url": BASE + "/brookline/guides/", "description": desc,
          "publisher": {"@id": BASE + "/#org"}, "dateModified": today,
          "mainEntity": {"@type": "ItemList", "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/brookline/{g['slug']}/", "name": g["h1"]} for i, g in enumerate(GUIDES)]}}, ORG]}
-    secs = "".join(f'<section class="guide-cluster"><h2>{e(c)}</h2><p class="small">{e(d)}</p><ul class="guide-list">'
+    cid = lambda c: re.sub(r"[^a-z0-9]+", "-", c.lower()).strip("-")
+    nav = '<nav class="guide-topics" aria-label="Guide topics"><ul>' + "".join(f'<li><a href="#{cid(c)}">{e(c)} <span>{sum(g["_cluster"] == c for g in GUIDES)}</span></a></li>' for c, _ in CLUSTERS) + "</ul></nav>"
+    secs = "".join(f'<section class="guide-cluster" id="{cid(c)}"><h2>{e(c)}</h2><p class="small">{e(d)}</p><ul class="guide-list">'
                    + "".join(f'<li><a href="/brookline/{g["slug"]}/"><strong>{e(g["h1"])}</strong><span>{e(g["description"])}</span></a></li>' for g in GUIDES if g["_cluster"] == c)
                    + "</ul></section>" for c, d in CLUSTERS)
     pages["guides/index.html"] = (head("Brookline, MA Home Project Guides: Permits & Zoning", desc, "/brookline/guides/", "website", ld) + HEADER
         + '<main id="main"><article class="guide guide-index"><div class="eyebrow">BROOKLINE, MASSACHUSETTS</div><h1>Know Brookline’s rules before you build.</h1>'
-        + f'<p class="guide-lede">{n} short answers on permits, fees, setbacks, ADUs, trees and historic review. Every fact links to the Town of Brookline or Massachusetts source it came from.</p>'
-        + f'<p class="guide-meta">Updated <time datetime="{today}">{nice_date(today)}</time></p>' + secs + CTA + NOTE + "</article>" + FOOTER)
+        + f'<p class="guide-lede">{n} short answers on permits, zoning, parking, home uses, trees, historic review and living next door. Every fact links to the Town of Brookline or Massachusetts source it came from.</p>'
+        + f'<p class="guide-meta">Updated <time datetime="{today}">{nice_date(today)}</time></p>' + nav + secs + CTA + NOTE + "</article>" + FOOTER)
     for name, text in pages.items():
         # Catches Newton rules or wording leaking into another town. The switcher is the one place Newton belongs.
         if "newton" in text.replace(HEADER, "").lower(): fail(f"brookline/{name} mentions Newton")

@@ -1,0 +1,109 @@
+{
+ "slug": "brookline-boat-camper-commercial-vehicle",
+ "cluster": "Parking & driveways",
+ "eyebrow": "BOATS & CAMPERS",
+ "h1": "Can you park a boat, camper or work truck at home in Brookline?",
+ "title": "Brookline Rules: Boats, Campers and Work Trucks at Home",
+ "description": "In Brookline residence districts, keeping one boat, camper, trailer or commercial vehicle at home takes a special permit, screening, and a 1.5-ton limit.",
+ "short_answer": "Only with a special permit in residence districts, and only one. It can be no more than 1.5 tons and must be screened from all streets and neighboring properties.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "What the rule covers",
+   "facts": [
+    {
+     "text": "Use 56 treats a commercial motor vehicle, a boat, a boat trailer and a camper the same way.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "Garaging* or parking of not more than one commercial motor vehicle, boat, boat trailer, or camper on a lot containing less than 10 dwelling units, or not more than one such boat or vehicle for each 10 dwelling units on a lot containing more than 10 dwelling units, which boat or vehicle may not exceed 1-1/2 ton weight or capacity and which boat or vehicle shall be screened from all streets and adjoining properties."
+      }
+     ]
+    },
+    {
+     "text": "The limit is one in total, not one of each, on a lot with fewer than 10 homes. Bigger properties get one for each 10 homes.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "Garaging is included in the words of the rule, so an indoor spot is not automatically free of it.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "In S, SC, T, F and M districts the table shows SP, for special permit. Business and industrial districts allow it by right.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Size",
+   "facts": [
+    {
+     "text": "The vehicle or boat may not exceed 1.5 tons in weight or capacity.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "Parking stalls are meant for vehicles up to 7.5 feet wide and 18 feet long. Larger commercial vehicles need special stalls at least 100 feet from the nearest home in a residence district (§6.04.8).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "Stalls to provide parking for commercial vehicles exceeding seven and one-half feet by 18 feet in size shall be located at least 100 feet from the nearest dwelling unit in a residence district."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does my plumber's van in the driveway break this rule?",
+   "a": "A work visit is not storage. The rule is about garaging or parking a commercial vehicle on your lot as a use. Ask the Building Department where a van you drive home nightly falls.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "What about an unregistered car?",
+   "a": "That is a different by-law. See our junk vehicle guide.",
+   "sources": [
+    "junk"
+   ]
+  },
+  {
+   "q": "Does a kayak count?",
+   "a": "The text says boat and gives no size floor. We found no exemption for small boats, so ask before you apply for anything.",
+   "sources": [
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The vehicle's weight rating, on the door sticker or title.",
+   "What screening the Board would accept on your lot."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-max-cars-per-home",
+  "brookline-unregistered-cars",
+  "brookline-special-permit-variance",
+  "brookline-fence-rules"
+ ],
+ "date": "2026-12-28"
+}

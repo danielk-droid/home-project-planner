@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-ac-heat-pump-noise",
+ "cluster": "Noise, snow & streets",
+ "eyebrow": "EQUIPMENT NOISE",
+ "h1": "How loud can an AC or heat pump be in Brookline?",
+ "title": "Brookline AC and Heat Pump Noise Limits: 10 dBA Rule",
+ "description": "Outdoor equipment in Brookline can be up to 10 dBA over background noise, or 5 if it hums. Night is stricter. See where noise is measured and the fines.",
+ "short_answer": "No more than 10 dBA over the background noise, or 5 dBA if it whines, hums or buzzes. It is measured at the property line, and nights are stricter.",
+ "short_answer_sources": [
+  "noise-law"
+ ],
+ "sections": [
+  {
+   "heading": "The daytime limit (§8.15.6)",
+   "facts": [
+    {
+     "text": "10 dBA over background. In background noise of 50 dBA, that is 60.",
+     "sources": [
+      "noise-law"
+     ],
+     "evidence": [
+      {
+       "source": "noise-law",
+       "quote": "Any person shall operate such equipment in a manner not to exceed 10 dBA over the background noise and not greater than 5 dBA of tonal sound over the background noise."
+      }
+     ]
+    },
+    {
+     "text": "A steady tone drops that to 5 dBA over. In the same yard, that is 55.",
+     "sources": [
+      "noise-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "At night",
+   "facts": [
+    {
+     "text": "Equipment can't be louder than the average daytime background. In that same yard, 50 dBA.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Night runs from 11 p.m. to 7 a.m.",
+     "sources": [
+      "noise-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where it is measured",
+   "facts": [
+    {
+     "text": "At the boundary of the property with the equipment, or at the line of a person farther away who complains.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Two feet from the lot line is legal for a heat pump, but it puts the noise right at the measuring point.",
+     "sources": [
+      "elec",
+      "noise-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Choosing a unit",
+   "facts": [
+    {
+     "text": "Ask for the sound rating at low speed and full speed, at night settings.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "Keep it away from a neighbor's bedroom window, even if a closer spot would be legal.",
+     "sources": [
+      "noise-law"
+     ]
+    },
+    {
+     "text": "The Town can order changes to electrification equipment that breaks the limit (§5.75).",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "shall be subject to enforcement by the Building Department or other Town agencies who may impose mitigation conditions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fines",
+   "facts": [
+    {
+     "text": "$50, $100, then $200, and each day counts.",
+     "sources": [
+      "noise-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "How is background noise measured?",
+   "a": "It is the average of the lowest levels over at least five minutes, with your equipment out of the picture.",
+   "sources": [
+    "noise-law"
+   ]
+  },
+  {
+   "q": "Can I get an exception?",
+   "a": "The Select Board can grant one for undue hardship. It may ask you for sound barriers.",
+   "sources": [
+    "noise-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The maker's sound data at the distance to your lot line."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-heat-pump-ev-charger",
+  "brookline-backup-generator",
+  "brookline-zoning-complaint",
+  "brookline-leaf-blowers"
+ ],
+ "date": "2026-12-28"
+}

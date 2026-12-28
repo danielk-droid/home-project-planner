@@ -120,7 +120,9 @@
   "brookline-local-historic-districts",
   "brookline-building-permit",
   "brookline-setbacks-height-floor-area",
-  "brookline-sheds-garages"
+  "brookline-illegal-demolition-penalty",
+  "brookline-lift-demolition-stay",
+  "brookline-national-register-demolition"
  ],
  "date": "2026-12-28",
  "confirm": {

@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-bike-parking",
+ "cluster": "Parking & driveways",
+ "eyebrow": "BIKE PARKING",
+ "h1": "How much bike parking does a Brookline, MA building need?",
+ "title": "Brookline Bike Parking: 1.1 Spaces per Unit at 8+ Homes",
+ "description": "Brookline requires 1.1 long-term bike spaces per home once a building has eight units. See the space sizes, cargo bike share and waiver rules.",
+ "short_answer": "Buildings with eight or more homes need 1.1 long-term bike spaces per unit. Buildings with one to seven homes have no minimum.",
+ "short_answer_sources": [
+  "bike"
+ ],
+ "sections": [
+  {
+   "heading": "The count",
+   "facts": [
+    {
+     "text": "Age-restricted housing needs 0.5 per unit. A fully affordable building follows the same 1.1 as any other (Table 6.05-1).",
+     "sources": [
+      "bike"
+     ]
+    },
+    {
+     "text": "An 8-unit building works out to 8.8, which rounds up to 9 spaces.",
+     "sources": [
+      "bike"
+     ]
+    },
+    {
+     "text": "Accessory dwelling units count toward the seven-unit line, and small buildings have no minimum.",
+     "sources": [
+      "bike"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The spaces",
+   "facts": [
+    {
+     "text": "A standard space is at least 2 feet by 6 feet. A large one for cargo bikes and trailers is at least 3 feet by 10 feet.",
+     "sources": [
+      "bike"
+     ],
+     "evidence": [
+      {
+       "source": "bike",
+       "quote": "A physical space at least 2 feet by 6 feet"
+      }
+     ]
+    },
+    {
+     "text": "If 16 or more long-term spaces are required, 5 percent of them must be large, and never fewer than 2.",
+     "sources": [
+      "bike"
+     ],
+     "evidence": [
+      {
+       "source": "bike",
+       "quote": "Where 16 or more Long-Term Bicycle Parking Spaces are required, the required minimum quantity of Large Bicycle Parking Spaces shall be 5% of the total number of Long-Term Bicycle Parking Spaces Required and no fewer than 2."
+      }
+     ]
+    },
+    {
+     "text": "At least 75 percent must be on the ground at an inverted-U or post-and-ring rack. No more than 25 percent can be hanging or stacked racks.",
+     "sources": [
+      "bike"
+     ]
+    },
+    {
+     "text": "Mopeds and motorcycles cannot use these spaces. Electric bikes can.",
+     "sources": [
+      "bike"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Paperwork and relief",
+   "facts": [
+    {
+     "text": "Plans must be stamped by an architect, professional engineer, or qualified transportation planner or designer (§6.05.4).",
+     "sources": [
+      "bike"
+     ]
+    },
+    {
+     "text": "The Board of Appeals can waive up to half of the spaces when a building is converted to eight or more homes, or when one that already has at least seven adds a unit. The work cannot amount to demolition (§6.05.7).",
+     "sources": [
+      "bike"
+     ],
+     "evidence": [
+      {
+       "source": "bike",
+       "quote": "The Board of Appeals may waive by Special Permit up to one-half the bicycle parking spaces required in the following cases as long as the change or conversion does not meet the definition of demolition as defined in Article 5.3 of the General By-Laws:1."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a backyard bike shed allowed?",
+   "a": "Yes. A shed or locker outside a building is treated as an accessory structure, so yard setbacks apply.",
+   "sources": [
+    "bike"
+   ]
+  },
+  {
+   "q": "If I add bike racks voluntarily, do the rules apply?",
+   "a": "Yes. Spaces you choose to provide still follow §6.05 and the Town's design standards.",
+   "sources": [
+    "bike"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The current Bicycle Parking Design Standards, kept by the Building Commissioner outside the by-law."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-required-parking-spaces",
+  "brookline-transit-parking-overlay",
+  "brookline-sheds-garages",
+  "brookline-ev-ready-parking"
+ ],
+ "date": "2026-12-28"
+}

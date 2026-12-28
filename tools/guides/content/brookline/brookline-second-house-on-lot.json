@@ -1,0 +1,128 @@
+{
+ "slug": "brookline-second-house-on-lot",
+ "cluster": "Zoning",
+ "eyebrow": "TWO HOUSES",
+ "h1": "Can you put two houses on one lot in Brookline, MA?",
+ "title": "Two Houses on One Brookline Lot: Yards and Spacing",
+ "description": "Brookline treats two houses on one lot as if a lot line ran between them. A house at the rear must be twice the rear yard away. See the exceptions.",
+ "short_answer": "Only if the lot is big enough for both. Each house needs its own lot area and full yards, as if a lot line ran between them. One behind the other must sit at least two rear yards apart.",
+ "short_answer_sources": [
+  "two-main",
+  "rear-res"
+ ],
+ "sections": [
+  {
+   "heading": "Side by side",
+   "facts": [
+    {
+     "text": "You draw assumed lot lines on the permit plan. Each house then needs its front, side and rear yards from those lines (§5.03).",
+     "sources": [
+      "two-main"
+     ],
+     "evidence": [
+      {
+       "source": "two-main",
+       "quote": "required front, side, and rear yards shall be provided between each building and assumed lot lines shown upon the building permit application."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "One behind the other",
+   "facts": [
+    {
+     "text": "Each building needs its own required yards and its own required lot area (§5.04.1).",
+     "sources": [
+      "rear-res"
+     ],
+     "evidence": [
+      {
+       "source": "rear-res",
+       "quote": "each such building shall be independently provided with all required front, side, and rear yards, and required lot area;"
+      }
+     ]
+    },
+    {
+     "text": "The gap between the two is at least twice the required rear yard. In S-7 that is 60 feet, and in S-15 it is 80.",
+     "sources": [
+      "rear-res",
+      "table"
+     ]
+    },
+    {
+     "text": "Access to the street has to meet the frontage section, §5.14.",
+     "sources": [
+      "rear-res"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Converting a barn or garage",
+   "facts": [
+    {
+     "text": "Turning a detached garage or stable at the back into a home brings in the same rules (§5.04.2).",
+     "sources": [
+      "rear-res"
+     ],
+     "evidence": [
+      {
+       "source": "rear-res",
+       "quote": "Where an existing garage, stable or similar detached structure on the rear of a lot with a permitted main building, is to be converted for the occupancy of one or more families, the provisions of paragraph 1."
+      }
+     ]
+    },
+    {
+     "text": "An ADU is a different path with its own rules. Check that one first.",
+     "sources": [
+      "adu-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Relief",
+   "facts": [
+    {
+     "text": "The Board of Appeals can change the yards between the buildings by special permit if both stay under the same ownership and management. Light and air have to be just as good.",
+     "sources": [
+      "rear-res"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I later sell the second house separately?",
+   "a": "The relief for smaller yards depends on the buildings staying in the same ownership and management. A plan to sell calls for a lawyer first.",
+   "sources": [
+    "rear-res"
+   ]
+  },
+  {
+   "q": "Is a pool house a second house?",
+   "a": "Not if it has no dwelling unit. It is then an accessory structure with accessory setbacks.",
+   "sources": [
+    "rear-acc"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Lot area for two homes in your district.",
+   "Whether an ADU gets you the same result with less land."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-adu-rules",
+  "brookline-rear-lot-house",
+  "brookline-buildable-lot",
+  "brookline-sheds-garages",
+  "brookline-one-to-two-family",
+  "brookline-estate-conversion"
+ ],
+ "date": "2026-12-28"
+}

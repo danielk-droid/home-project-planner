@@ -1,0 +1,129 @@
+{
+ "slug": "brookline-special-permit-expiry",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "EXPIRED APPROVALS",
+ "h1": "When does a Brookline special permit expire?",
+ "title": "Does a Brookline Special Permit Expire? 1-Year Rule",
+ "description": "Brookline's by-law says work under a special permit must start within one year. One extension of up to a year is possible, after a new hearing.",
+ "short_answer": "Under the by-law, a special permit or variance is no longer valid if work does not start within one year. For a special permit, the board can add up to one more year.",
+ "short_answer_sources": [
+  "sp-time"
+ ],
+ "sections": [
+  {
+   "heading": "What keeps it alive",
+   "facts": [
+    {
+     "text": "Starting the work, or the use, within a year of the board granting it (§9.07).",
+     "sources": [
+      "sp-time"
+     ],
+     "evidence": [
+      {
+       "source": "sp-time",
+       "quote": "A special permit or variance shall become invalid unless the work or action authorized under it shall commence within one year after the Board of Appeals has granted such special permit or variance and thereafter shall proceed in good faith continuously to completion so far as is reasonably practicable under the circumstances.The Board of Appeals, upon written application and after due notice and a public hearing as provided by statute, may grant a time extension not to exceed six months for a variance, and not to exceed one year for a special permit."
+      }
+     ]
+    },
+    {
+     "text": "Then keeping at it in good faith until it is finished.",
+     "sources": [
+      "sp-time"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Getting more time",
+   "facts": [
+    {
+     "text": "Apply in writing. The board has to give notice and hold a public hearing.",
+     "sources": [
+      "sp-time"
+     ]
+    },
+    {
+     "text": "A special permit can get up to one more year. A variance can get up to six months.",
+     "sources": [
+      "sp-time"
+     ],
+     "evidence": [
+      {
+       "source": "sp-time",
+       "quote": "may grant a time extension not to exceed six months for a variance, and not to exceed one year for a special permit."
+      }
+     ]
+    },
+    {
+     "text": "The Planning Board does not have to write a report this time.",
+     "sources": [
+      "sp-time"
+     ],
+     "evidence": [
+      {
+       "source": "sp-time",
+       "quote": "Time extension requests shall not require an advisory report from the Planning Board. § 9.08 NOTICE TO TOWN MEETING MEMBERS AND OTHERS At least seven days before any public hearing on an application for a variance, a special permit, or an extension of time pursuant to § 9.07, the Board of Appeals shall mail or deliver a notice of such hearing, with a description of such application or a copy thereof, to each elected Town Meeting Member for the precinct in which the property is located and to those Town Meeting Members within all immediately adjoining precincts."
+      }
+     ]
+    },
+    {
+     "text": "Town Meeting Members in your precinct and the ones next to it get notice at least seven days before.",
+     "sources": [
+      "sp-notice"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where state law differs",
+   "facts": [
+    {
+     "text": "State zoning law gives a variance two years, with up to two more on request. The by-law's one-year figure is older. Get the date you must meet in writing.",
+     "sources": [
+      "mgl-section10"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Buying a house with a permit",
+   "facts": [
+    {
+     "text": "Ask for the decision's date and proof that work started. A permit on paper may already be dead.",
+     "sources": [
+      "sp-time"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does getting a building permit count as starting?",
+   "a": "The by-law says the \"work or action\" must commence. It does not say a building permit is enough, so ask the Zoning Administrator.",
+   "sources": [
+    "sp-time"
+   ]
+  },
+  {
+   "q": "Can I get a second extension?",
+   "a": "The by-law describes an extension with a cap on its length. Do not plan on more.",
+   "sources": [
+    "sp-time"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your exact deadline, counted from the grant date."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-timeline",
+  "brookline-special-permit-variance",
+  "brookline-certificate-of-occupancy-bond",
+  "brookline-nonconforming-use"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "brookline-short-term-rental-limits",
+ "cluster": "Home uses",
+ "eyebrow": "HOST RULES",
+ "h1": "How many nights and guests can a Brookline Airbnb have?",
+ "title": "Brookline Short-Term Rental Limits: 90 Days, 8 Guests",
+ "description": "A registered Brookline short-term rental can run 90 days a year with two guests per bedroom, up to eight. See house rules, fines and how you lose it.",
+ "short_answer": "Up to 90 rental days a year, and two people per bedroom with a maximum of eight. The Select Board can raise the days to 180 after a public hearing.",
+ "short_answer_sources": [
+  "str-law"
+ ],
+ "sections": [
+  {
+   "heading": "Nights",
+   "facts": [
+    {
+     "text": "A short-term rental is 27 days in a row or fewer.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Nothing shorter than 24 hours.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "Renting for durations of less than 24 consecutive hours shall not be permitted.J. Commercial uses are prohibited in short-term rental units.K. Short-term rental operators shall cooperate and comply with lawful requests for information made by the Select Board's office and its agents, including from the Planning, Building, Public Health and Human Services, Police, Fire and Public Works Departments."
+      }
+     ]
+    },
+    {
+     "text": "90 days a year is the standard limit.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "A short-term rental operator may rent their short-term rental unit for up to 90 days per year"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Guests",
+   "facts": [
+    {
+     "text": "Bedrooms times two, up to eight. A three-bedroom home is six people.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Long-term renters living on the property count toward that number.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "Occupancy (including long-term renters on the property) is limited to the number of bedrooms multiplied by two, up to a maximum of eight guests;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Inside the unit",
+   "facts": [
+    {
+     "text": "Post a diagram showing exits, extinguishers, alarms and gas shutoffs in each rented bedroom and at each way out.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Leave a binder with contacts, trash rules, overnight parking rules and your certificate.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Put your registration number in every ad.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Keep guest and rental records for three years.",
+     "sources": [
+      "str-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fines",
+   "facts": [
+    {
+     "text": "$100, then $200, then $300. Each day of a continuing violation counts again.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Three violation notices in 12 months means the certificate is revoked.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "Should the short-term rental operator be issued three or more violation notices within any twelve-month period under this chapter, or arising from any violation of any municipal ordinance, state law, or building code, the certificate of registration will be revoked."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can guests hold a wedding or photo shoot?",
+   "a": "Commercial uses are prohibited in the unit, so a paid event is out.",
+   "sources": [
+    "str-law"
+   ]
+  },
+  {
+   "q": "Can I list under a different name?",
+   "a": "No. Use the name on your application.",
+   "sources": [
+    "str-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "How the Town counts a rental day when you rent only one room."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-short-term-rental-registration",
+  "brookline-use-of-home-for-lodgers",
+  "brookline-rent-out-parking-space",
+  "brookline-town-fines"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,148 @@
+{
+ "slug": "brookline-snow-sidewalk",
+ "cluster": "Noise, snow & streets",
+ "eyebrow": "SNOW",
+ "h1": "When do you have to shovel your sidewalk in Brookline?",
+ "title": "Brookline Snow Shoveling Rules: 24 Hours, 36 Inches",
+ "description": "Brookline homes with up to four units have 24 hours after a storm to clear a 36-inch sidewalk path. Larger buildings get 3 hours. See the fines.",
+ "short_answer": "Within 24 hours after the storm ends, for homes with up to four units. Clear a path 36 inches wide and keep it from being slippery. Buildings with more than four units get three daylight hours.",
+ "short_answer_sources": [
+  "snow"
+ ],
+ "sections": [
+  {
+   "heading": "Homes with up to four units (§7.7.3)",
+   "facts": [
+    {
+     "text": "24 hours from the end of the storm.",
+     "sources": [
+      "snow"
+     ],
+     "evidence": [
+      {
+       "source": "snow",
+       "quote": "within 24 hours of the cessation of each storm that results in the accumulation of snow and/or ice on such sidewalk, and shall maintain said portion of sidewalk in a nonslippery condition by application(s) of sand and or melting agents as may be necessary for this purpose."
+      }
+     ]
+    },
+    {
+     "text": "30 hours if it ends between 4 p.m. Friday and noon Saturday.",
+     "sources": [
+      "snow"
+     ]
+    },
+    {
+     "text": "The fine is $50, then $100 for later violations in the same fiscal year.",
+     "sources": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "More than four units, or a business",
+   "facts": [
+    {
+     "text": "Three hours between sunrise and sunset after the storm.",
+     "sources": [
+      "snow"
+     ]
+    },
+    {
+     "text": "$100, then $150, then $200.",
+     "sources": [
+      "snow"
+     ]
+    },
+    {
+     "text": "If a plow fills in a corner you cleared, an apartment building gets six more hours.",
+     "sources": [
+      "snow"
+     ],
+     "evidence": [
+      {
+       "source": "snow",
+       "quote": "property owners will have an additional six hours to reclear corners. Section 7."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What to clear",
+   "facts": [
+    {
+     "text": "A 36-inch path along the whole sidewalk.",
+     "sources": [
+      "snow"
+     ]
+    },
+    {
+     "text": "Curb ramps at corners and mid-block, and where your driveway crosses the sidewalk.",
+     "sources": [
+      "snow"
+     ],
+     "evidence": [
+      {
+       "source": "snow",
+       "quote": "Corner and midblock curb ramps, and portions of driveways crossing sidewalks, are part of the sidewalk system, and shall likewise be maintained in a clear and nonslippery condition."
+      }
+     ]
+    },
+    {
+     "text": "Then sand or melt it.",
+     "sources": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Where not to put it",
+   "facts": [
+    {
+     "text": "Not on the street or the sidewalk. The fine is $250, five times a first shoveling fine for a small home.",
+     "sources": [
+      "snow"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I be fined twice for one storm?",
+   "a": "Yes. A new fine can come after each further 24 hours.",
+   "sources": [
+    "snow"
+   ]
+  },
+  {
+   "q": "I can't shovel. What can I do?",
+   "a": "Public Works can waive the rule for good cause. Ask before the winter starts.",
+   "sources": [
+    "snow"
+   ]
+  },
+  {
+   "q": "Can I run a snow blower at 6 a.m.?",
+   "a": "Snow blowers are exempt from the yard equipment hours.",
+   "sources": [
+    "noise-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether Public Works extended the time for this storm. It posts delays online."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-hedges-over-sidewalk",
+  "brookline-town-fines",
+  "brookline-construction-hours",
+  "brookline-driveway-width"
+ ],
+ "date": "2026-12-28"
+}

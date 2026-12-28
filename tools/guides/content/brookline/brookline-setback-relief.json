@@ -1,0 +1,122 @@
+{
+ "slug": "brookline-setback-relief",
+ "cluster": "Yards & open space",
+ "eyebrow": "SETBACK RELIEF",
+ "h1": "Can you get a smaller setback in Brookline without a variance?",
+ "title": "Brookline Setback Relief by Special Permit (§5.43)",
+ "description": "Brookline's §5.43 lets the Board of Appeals swap a smaller setback for something that makes up for it. See what counts and what is off limits.",
+ "short_answer": "Often, yes. Under §5.43 the Board of Appeals can approve a smaller yard by special permit if you offset it, with a bigger yard elsewhere or another benefit you did not have to provide.",
+ "short_answer_sources": [
+  "yard-sp"
+ ],
+ "sections": [
+  {
+   "heading": "How the trade works",
+   "facts": [
+    {
+     "text": "The result has to give neighbors the same standard of amenity the normal setback would (§5.43).",
+     "sources": [
+      "yard-sp"
+     ]
+    },
+    {
+     "text": "You can deepen another yard, or add or keep a condition or facility that is not otherwise required.",
+     "sources": [
+      "yard-sp"
+     ],
+     "evidence": [
+      {
+       "source": "yard-sp",
+       "quote": "that will counterbalance such a reduction; provided, however, that under this section the Board of Appeals shall not: 1."
+      }
+     ]
+    },
+    {
+     "text": "The by-law does not list examples. Screening trees or saving a mature tree are typical ideas to raise with the Planning staff.",
+     "sources": [
+      "yard-sp"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What it cannot do",
+   "facts": [
+    {
+     "text": "It cannot cut a front yard below 15 feet in an M district.",
+     "sources": [
+      "yard-sp"
+     ]
+    },
+    {
+     "text": "It cannot raise the building depth limit in T-5(NH).",
+     "sources": [
+      "yard-sp"
+     ],
+     "evidence": [
+      {
+       "source": "yard-sp",
+       "quote": "increase the maximum Building Depth, as defined in Sec."
+      }
+     ]
+    },
+    {
+     "text": "It deals with yards and setbacks only. Floor area has its own section, §5.22.",
+     "sources": [
+      "yard-sp",
+      "far-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why it beats a variance",
+   "facts": [
+    {
+     "text": "A variance needs proof of a hardship tied to your land under state law. This section asks about balance instead.",
+     "sources": [
+      "mgl-section10",
+      "yard-sp"
+     ]
+    },
+    {
+     "text": "You still go through a hearing and the general special permit findings.",
+     "sources": [
+      "sp-cond"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can it help with a heat pump?",
+   "a": "Yes. The electrification section points to §5.43 for reducing the 2-foot distance from a lot line.",
+   "sources": [
+    "elec"
+   ]
+  },
+  {
+   "q": "Do my neighbors have to agree?",
+   "a": "Their consent is not a condition in the text. They get notice and can speak, so talk to them first.",
+   "sources": [
+    "yard-sp",
+    "sp-notice"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "What you will offer in return, drawn on the plan before you apply."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-variance",
+  "brookline-special-permit-timeline",
+  "brookline-nonconforming-addition",
+  "brookline-angled-wall-setback",
+  "brookline-t5nh-building-depth"
+ ],
+ "date": "2026-12-28"
+}

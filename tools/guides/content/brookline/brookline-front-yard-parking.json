@@ -1,0 +1,133 @@
+{
+ "slug": "brookline-front-yard-parking",
+ "cluster": "Parking & driveways",
+ "eyebrow": "PARKING SETBACKS",
+ "h1": "Can you park in your front yard in Brookline, MA?",
+ "title": "Brookline Front Yard Parking and Driveway Setbacks",
+ "description": "Brookline house districts keep parking areas as far back from the street as the house itself. See the front, side and rear setbacks for parking and driveways.",
+ "short_answer": "Usually not in a new parking area. In S, SC, T, F and M-0.5 districts, parking pavement must sit back from the front lot line as far as a building would, except where the driveway crosses.",
+ "short_answer_sources": [
+  "parking"
+ ],
+ "sections": [
+  {
+   "heading": "Front",
+   "facts": [
+    {
+     "text": "The front setback for parking is the building setback in Table 5.01, or the average of the buildings next door, whichever is greater (§6.04.5.c.1).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "either the distance specified for building setback under Table 5.01, or the average of the setbacks of the buildings on the adjacent lots on either side, as calculated in § 5.54, whichever is greater;"
+      }
+     ]
+    },
+    {
+     "text": "An access driveway is allowed to cross that strip. A parking pad inside it is a different thing.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "In every district, stalls in a parking lot stay at least 5 feet from the street line, and farther if cars would back or turn on the sidewalk (§6.04.5.a).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Side and rear",
+   "facts": [
+    {
+     "text": "Beside the house, parking keeps the same side yard as a building in that district.",
+     "sources": [
+      "parking",
+      "table"
+     ]
+    },
+    {
+     "text": "A driveway can go closer to the side line: 5 feet, or one-third of the driveway's width, whichever is greater (§6.04.5.c.2). A 12-foot drive needs 5 feet. An 18-foot drive needs 6.",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "In the rear yard, parking stays at least 5 feet from the side and rear lot lines (§6.04.5.c.3).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "More than six vehicles: the whole parking lot keeps the front yard distance from every lot line (§6.04.5.c.4).",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "a parking lot containing more than six vehicles shall be set back from all lot lines the distance specified for minimum front yard depth under Table 5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The strip itself",
+   "facts": [
+    {
+     "text": "The setback area has to be landscaped and kept that way, close to the approved plan.",
+     "sources": [
+      "parking"
+     ],
+     "evidence": [
+      {
+       "source": "parking",
+       "quote": "such setback area shall be landscaped and continuously maintained substantially in accordance with the original approved plan:1) from the front lot line, except where an access driveway crosses the street lot line, either the distance specified for building setback under Table 5.01, or the average of the setbacks of the buildings on the adjacent lots on either side, as calculated in § 5.54, whichever is greater;"
+      }
+     ]
+    },
+    {
+     "text": "Curbs are required so cars cannot creep into the setback (§6.04.5.d).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "My house already has a front parking pad. Is it illegal?",
+   "a": "Not automatically. Parking lots built and used before July 27, 1962 that met the rules then are exempt, but any added part has to follow today's rules (§6.04.10).",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "q": "Can I get an exception?",
+   "a": "Possibly. For new parking serving an existing building, the Board of Appeals can approve other dimensions by special permit (§6.04.12).",
+   "sources": [
+    "parking"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your district's front and side yard numbers.",
+   "Old permits or photos, if you think the pad predates 1962."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-driveway-width",
+  "brookline-setbacks-height-floor-area",
+  "brookline-front-yard-averaging",
+  "brookline-max-cars-per-home",
+  "brookline-shared-driveway"
+ ],
+ "date": "2026-12-28"
+}

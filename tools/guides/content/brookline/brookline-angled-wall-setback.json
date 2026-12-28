@@ -1,0 +1,115 @@
+{
+ "slug": "brookline-angled-wall-setback",
+ "cluster": "Yards & open space",
+ "eyebrow": "ANGLED WALLS",
+ "h1": "How is a setback measured when a wall is angled in Brookline?",
+ "title": "Brookline Setbacks for Angled Walls and Lot Lines",
+ "description": "When a wall is not parallel to the lot line, Brookline uses the average setback, but no point can be closer than three-fourths of the minimum. See examples.",
+ "short_answer": "By the average. If your wall is not parallel to the lot line, the average distance has to meet the minimum, and the closest point must still be at least three-fourths of it.",
+ "short_answer_sources": [
+  "yard-gen"
+ ],
+ "sections": [
+  {
+   "heading": "The numbers",
+   "facts": [
+    {
+     "text": "In S-10 the side yard is 10 feet, so the closest corner can be 7.5 feet if the average is 10 (§5.40).",
+     "sources": [
+      "yard-gen",
+      "table"
+     ],
+     "evidence": [
+      {
+       "source": "yard-gen",
+       "quote": "said yard or setback shall not be narrower at any point than three-fourths of the required width or depth."
+      }
+     ]
+    },
+    {
+     "text": "In S-7 the side yard is 7.5 feet, so the closest point is about 5.6 feet.",
+     "sources": [
+      "yard-gen",
+      "table"
+     ]
+    },
+    {
+     "text": "For a 30-foot rear yard, the closest point is 22.5 feet.",
+     "sources": [
+      "yard-gen",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Using it",
+   "facts": [
+    {
+     "text": "It works for front, side and rear yards. The text covers any corresponding lot line.",
+     "sources": [
+      "yard-gen"
+     ]
+    },
+    {
+     "text": "The average is taken along the wall. For a straight wall, that is the midpoint between the near and far corner. A wall from 8 to 14 feet away averages 11.",
+     "sources": [
+      "yard-gen"
+     ]
+    },
+    {
+     "text": "The rule is written for a wall of a building. Do not assume it helps a fence, a deck or an air conditioner.",
+     "sources": [
+      "yard-gen"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Triangular lots",
+   "facts": [
+    {
+     "text": "If there is no rear lot line, measure to the corner farthest from the street. The house stays at least twice the rear yard from it, or 60 feet where the rear yard is 30 (§5.70).",
+     "sources": [
+      "rear-yard"
+     ],
+     "evidence": [
+      {
+       "source": "rear-yard",
+       "quote": "In the case of a triangular lot with no rear lot line, the distance between any point on the building and corner of the lot farthest from the front lot line shall be at least twice the minimum depth specified in Table 5."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I step the wall to use this rule?",
+   "a": "Each piece of a stepped wall that runs parallel to the lot line is just a parallel wall, so it gets no averaging.",
+   "sources": [
+    "yard-gen"
+   ]
+  },
+  {
+   "q": "Is this a special permit?",
+   "a": "No. It is how the by-law measures. You show it on the plot plan.",
+   "sources": [
+    "yard-gen"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Corner-to-line distances from a surveyor, to a tenth of a foot."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-setback-relief",
+  "brookline-bay-windows-chimneys",
+  "brookline-corner-lot-yards"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "brookline-professional-office-at-home",
+ "cluster": "Home uses",
+ "eyebrow": "PROFESSIONAL OFFICES",
+ "h1": "Can a lawyer, therapist or architect see clients at home in Brookline?",
+ "title": "Brookline Home Offices That See Clients: District Rules",
+ "description": "Professionals can see clients at home in some Brookline districts with a special permit. In S and SC districts the use is not allowed. See the table.",
+ "short_answer": "It depends on your district. In T, F and M districts it can be allowed with a special permit. In S and SC districts, a professional office of this kind is not allowed.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Who counts as a professional",
+   "facts": [
+    {
+     "text": "The by-law lists architecture, engineering, law, medicine and dentistry, plus other work needing a degree and professional standing (§2.16).",
+     "sources": [
+      "def-p"
+     ]
+    },
+    {
+     "text": "Real estate and insurance offices are not home occupations either (§2.08).",
+     "sources": [
+      "def-h"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "District by district (Use 59)",
+   "facts": [
+    {
+     "text": "S and SC: No.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "T: special permit.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "F and M: allowed, but clients visiting, an outside employee, more than one room or over 20 percent of the ground floor each trigger a special permit.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "the use of more than one room or more floor area than 20% of the area of the ground floor of the dwelling unit, or (c) the employment of a person who is not resident in the dwelling unit, or (d) any clients visiting the premises."
+      }
+     ]
+    },
+    {
+     "text": "Physicians and clergy are on a separate line, Use 58, which is open in S and SC too.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Rules once you are approved",
+   "facts": [
+    {
+     "text": "You register with the Building Commissioner.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "No more than two people who live elsewhere can work there (§4.05).",
+     "sources": [
+      "acc-use"
+     ],
+     "evidence": [
+      {
+       "source": "acc-use",
+       "quote": "Permit the employment of more than two persons not resident in the dwelling unit; d. Be in operation or be open to clients, pupils or other members of the general public (except those seeking emergency professional services of a physician or member of the clergy) between the hours of 10:00 p.m. and 7:00 a.m.; or e. Create any objectionable impact in terms of noise, traffic, parking or other nuisance."
+      }
+     ]
+    },
+    {
+     "text": "Closed to clients from 10 p.m. to 7 a.m., except emergency care by a physician or clergy.",
+     "sources": [
+      "acc-use"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I'm in an S district and never meet clients at home.",
+   "a": "Then look at the plain home office line. It is allowed in every district if you meet all five conditions.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "Does a doctor need a special permit?",
+   "a": "In residence districts, yes. The table lists a physician's office as one of the cases that need it.",
+   "sources": [
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Which use line fits your license, in writing."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-home-office",
+  "brookline-music-lessons-home-business",
+  "brookline-special-permit-timeline",
+  "brookline-residential-signs",
+  "brookline-zoning-district-comparison"
+ ],
+ "date": "2026-12-28"
+}

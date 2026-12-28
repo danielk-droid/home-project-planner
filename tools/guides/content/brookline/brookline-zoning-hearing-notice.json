@@ -1,0 +1,136 @@
+{
+ "slug": "brookline-zoning-hearing-notice",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "NEIGHBOR NOTICE",
+ "h1": "Who gets notice of a zoning hearing in Brookline, and when is it?",
+ "title": "Brookline Zoning Hearing Notices: Who Is Told and When",
+ "description": "Brookline mails zoning notices to abutters, tenants and Town Meeting Members at least seven days ahead. Appeals hearings start at 7 p.m. or later.",
+ "short_answer": "The Planning Board mails notice at least seven days ahead to you, your immediate abutters, tenants and Town Meeting Members. Board of Appeals hearings cannot start before 7 p.m.",
+ "short_answer_sources": [
+  "sp-notice",
+  "evening"
+ ],
+ "sections": [
+  {
+   "heading": "Before the Planning Board meets",
+   "facts": [
+    {
+     "text": "Immediate abutters are told, along with the tenants and residents of their buildings (§9.08).",
+     "sources": [
+      "sp-notice"
+     ]
+    },
+    {
+     "text": "So are people who live on your own property, and neighborhood associations registered with the Planning Department.",
+     "sources": [
+      "sp-notice"
+     ],
+     "evidence": [
+      {
+       "source": "sp-notice",
+       "quote": "to all neighborhood associations registered with the Planning and Community Development Department and to all those specified on the Planning Board interoffice and distribution lists which may be amended from time to time."
+      }
+     ]
+    },
+    {
+     "text": "This covers early meetings about a future application, not just the final one.",
+     "sources": [
+      "sp-notice"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Before the Board of Appeals hearing",
+   "facts": [
+    {
+     "text": "Every Town Meeting Member for your precinct and all the precincts that touch it hears at least seven days before.",
+     "sources": [
+      "sp-notice"
+     ],
+     "evidence": [
+      {
+       "source": "sp-notice",
+       "quote": "At least seven days before any public hearing on an application for a variance, a special permit, or an extension of time pursuant to § 9.07, the Board of Appeals shall mail or deliver a notice of such hearing, with a description of such application or a copy thereof, to each elected Town Meeting Member for the precinct in which the property is located and to those Town Meeting Members within all immediately adjoining precincts."
+      }
+     ]
+    },
+    {
+     "text": "No hearing on a variance, special permit or extension starts earlier than 7:00 p.m. (§9.10).",
+     "sources": [
+      "evening"
+     ],
+     "evidence": [
+      {
+       "source": "evening",
+       "quote": "No public hearing shall be held on an application for a variance, a special permit, or an extension of time pursuant to § 9.07 earlier than 7:00 p.m. § 9.11 ADMINISTRATIVE SITE PLAN REVIEW REQUIREMENTS FOR EDUCATIONAL USES IN RESIDENCE DISTRICTS 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you rent",
+   "facts": [
+    {
+     "text": "The by-law says owners and renters must be treated the same way in when and how they are told (§9.13).",
+     "sources": [
+      "art9"
+     ],
+     "evidence": [
+      {
+       "source": "art9",
+       "quote": "There shall be no discrimination on the basis of property ownership in the manner or timing of information provided to residents and tenants.B. Where notice is required to be mailed to abutters, such notice shall be mailed to the owner of the abutting property, to tenants and residents of each unit on the abutting property, and to tenants and residents of the subject property."
+      }
+     ]
+    },
+    {
+     "text": "Look for mail addressed to \"Current Resident\".",
+     "sources": [
+      "art9"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If it is your project",
+   "facts": [
+    {
+     "text": "Talk to abutters before the letter arrives. They will know your plans a week before the meeting either way.",
+     "sources": [
+      "sp-notice"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I comment without going?",
+   "a": "The notice section does not cover comments. Ask the Planning Department how to send them in writing.",
+   "sources": [
+    "sp-notice"
+   ]
+  },
+  {
+   "q": "Who are my Town Meeting Members?",
+   "a": "The Town Clerk keeps the list. Notices go to the names in the Clerk's records.",
+   "sources": [
+    "sp-notice"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The wider abutter list used for state-required hearing notice."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-timeline",
+  "brookline-zoning-complaint",
+  "brookline-special-permit-variance",
+  "brookline-design-review"
+ ],
+ "date": "2026-12-28"
+}

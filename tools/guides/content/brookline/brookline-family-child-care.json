@@ -1,0 +1,108 @@
+{
+ "slug": "brookline-family-child-care",
+ "cluster": "Home uses",
+ "eyebrow": "HOME CHILD CARE",
+ "h1": "Can you run a day care in your Brookline home?",
+ "title": "Home Day Care in Brookline, MA: Zoning by Size",
+ "description": "A Brookline home with up to six children in care is allowed by right in every district. A larger home day care needs a special permit in residence districts.",
+ "short_answer": "Yes. Care for up to six children is allowed by right in every district. A large family child care home needs a special permit in residence districts.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Up to six children",
+   "facts": [
+    {
+     "text": "Your own children count if they take part and live there (Use 60A).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "The total number of children under 16 in a family child care home shall not exceed 6, including participating children living in the residence, as defined in M.G.L. ch."
+      }
+     ]
+    },
+    {
+     "text": "It covers children under 7, children under 16 with special needs, and some limited hours for school-age children.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "More than six",
+   "facts": [
+    {
+     "text": "This is Use 60B. It takes a special permit in S, SC, T, F and M districts.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "You need at least one approved assistant when more than six children take part.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Before you open",
+   "facts": [
+    {
+     "text": "Give the Building Commissioner proof that you applied for a state license, before the certificate of occupancy is issued (§4.05).",
+     "sources": [
+      "acc-use"
+     ],
+     "evidence": [
+      {
+       "source": "acc-use",
+       "quote": "Documentation of application for appropriate licensing in accordance with M.G.L. chapter 15D, § 7-9 and its implementing regulations."
+      }
+     ]
+    },
+    {
+     "text": "The Commissioner can hold the approval until you show the license itself.",
+     "sources": [
+      "acc-use"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a center different?",
+   "a": "Yes. A day care center gets its own review by Planning, Building, Transportation, Public Health and Parks before a building permit (§9.12).",
+   "sources": [
+    "art9"
+   ]
+  },
+  {
+   "q": "Is noise from the yard an issue?",
+   "a": "The use table has no yard hours for home care. Neighbors can still rely on the noise by-law.",
+   "sources": [
+    "use-table",
+    "noise-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The state license steps, with the Department of Early Education and Care.",
+   "Whether your home needs building changes such as a second exit."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-timeline",
+  "brookline-certificate-of-occupancy-bond",
+  "brookline-home-office",
+  "brookline-required-parking-spaces"
+ ],
+ "date": "2026-12-28"
+}

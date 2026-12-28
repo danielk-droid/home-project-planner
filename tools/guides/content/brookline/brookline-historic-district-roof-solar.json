@@ -1,0 +1,130 @@
+{
+ "slug": "brookline-historic-district-roof-solar",
+ "cluster": "Historic & trees",
+ "eyebrow": "ROOFS AND SOLAR",
+ "h1": "Can you put solar panels on a Brookline historic district house?",
+ "title": "Solar and Roofing Rules in Brookline Historic Districts",
+ "description": "Visible solar panels and unusual roof colors need Preservation Commission review in Brookline's historic districts. Brown, black, gray or slate is easier.",
+ "short_answer": "You can apply, but visible panels are named in the by-law as something the Preservation Commission reviews. A new roof in a color other than brown, black, gray or slate is reviewed too.",
+ "short_answer_sources": [
+  "historic-law"
+ ],
+ "sections": [
+  {
+   "heading": "Solar panels",
+   "facts": [
+    {
+     "text": "\"Roof solar heating panels\" are called out for review (§5.6.7).",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "Use of roof solar heating panels are similarly subject to Commission review;(4) Reconstructions utilize the original foundations placed in the same location so as to respect the character of the massing of the original volume(s)."
+      }
+     ]
+    },
+    {
+     "text": "That wording is about heating panels. Ask staff how they treat panels that make electricity.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "The review is limited to what can be seen from a public street, way, park or water body, so a rear slope may be simpler.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Roofing",
+   "facts": [
+    {
+     "text": "New materials should match the original as nearly as possible.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "shall match as nearly as possible the original materials and new materials colored other than in the brown, black, gray or slate ranges shall be subject to review by the Preservation Commission."
+      }
+     ]
+    },
+    {
+     "text": "Colors in the brown, black, gray or slate range avoid the color review.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Outside a historic district",
+   "facts": [
+    {
+     "text": "Zoning lets roof panels reach into required yards, under fire code and maker limits (§5.75).",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "Roof-mounted solar photovoltaic panels may encroach in required Yard setbacks, subject to compliance with NFPA standards and manufacturer's specifications."
+      }
+     ]
+    },
+    {
+     "text": "In Greater Toxteth, panels lying close to the roof and parallel to it are exempt on their own (§5.10.3).",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Trees in the way",
+   "facts": [
+    {
+     "text": "If a protected tree has to go for solar, you can skip replanting with a signed contract and an arborist's letter. You still need the permit (§8.42).",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Should I sign with the installer first?",
+   "a": "Make the contract depend on historic approval. The Town can't issue the building permit without a certificate if your panels are reviewed.",
+   "sources": [
+    "historic-law"
+   ]
+  },
+  {
+   "q": "Does the house itself have to be old?",
+   "a": "No. The review covers buildings inside the district's lines.",
+   "sources": [
+    "historic-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The Commission's guidelines on panel placement and color."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-local-historic-districts",
+  "brookline-historic-district-exempt-work",
+  "brookline-ground-mounted-solar",
+  "brookline-tree-permit-exemptions",
+  "brookline-greater-toxteth-district"
+ ],
+ "date": "2026-12-28"
+}

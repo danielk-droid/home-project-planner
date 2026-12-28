@@ -1,0 +1,148 @@
+{
+ "slug": "brookline-greater-toxteth-district",
+ "cluster": "Historic & trees",
+ "eyebrow": "GREATER TOXTETH",
+ "h1": "What needs approval in Brookline's Greater Toxteth district?",
+ "title": "Greater Toxteth District Rules, Brookline: 15 and 33%",
+ "description": "In Brookline's Greater Toxteth district, additions of 15 percent, 33 percent over time, and front porch changes need a certificate. See what's exempt.",
+ "short_answer": "Adding 15 percent or more to your above-ground living space in one project, passing 33 percent over time, building new, or changing a front porch. Most other outside work is exempt.",
+ "short_answer_sources": [
+  "ncd-law"
+ ],
+ "sections": [
+  {
+   "heading": "What is reviewed (§5.10.3)",
+   "facts": [
+    {
+     "text": "One project that adds 15 percent or more, dormers included.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "increases the existing habitable space above grade (including new habitable space created by adding dormers to the roof or new stories) by 15% or more of the applicable baseline living area."
+      }
+     ]
+    },
+    {
+     "text": "Any project that brings the total added over the years to 33 percent.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "New buildings, including one that replaces a house lost to fire.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Adding or enclosing any part of a front porch.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Anything that brings the front of the house closer to the street.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Your baseline",
+   "facts": [
+    {
+     "text": "The 15 and 33 percent are measured from the above-ground living space the house had when the district took effect.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "For a 2,000-square-foot baseline, review starts at 300 square feet, and 660 is the running total.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Splitting the work into several permits doesn't help. The Commission can count them as one.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What is usually turned down",
+   "facts": [
+    {
+     "text": "More than 33 percent in total, unless your house started out much smaller than its neighbors.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "Porches or bays past the side and rear setbacks for the house itself.",
+     "sources": [
+      "ncd-law"
+     ]
+    },
+    {
+     "text": "A small front vestibule is fine: under 50 square feet.",
+     "sources": [
+      "ncd-law"
+     ],
+     "evidence": [
+      {
+       "source": "ncd-law",
+       "quote": "the creation of enclosed, front-door vestibules of less than 50 square feet shall be deemed to be consistent with the character of the neighborhood."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What is exempt on its own",
+   "facts": [
+    {
+     "text": "Windows, doors, siding, roofing, chimney caps and front fences up to four feet.",
+     "sources": [
+      "ncd-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a basement included?",
+   "a": "The baseline counts space above grade. Finishing a basement inside the house doesn't add to it.",
+   "sources": [
+    "ncd-law"
+   ]
+  },
+  {
+   "q": "Do replacement windows need a certificate?",
+   "a": "Not as a separate project. They can be looked at if they are part of a reviewed one.",
+   "sources": [
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The recorded baseline for your address. The Commission keeps a list."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-conservation-district-timeline",
+  "brookline-conservation-district-exemptions",
+  "brookline-enclose-a-porch",
+  "brookline-attic-basement-floor-area",
+  "brookline-exterior-addition-over-limit"
+ ],
+ "date": "2026-12-28"
+}

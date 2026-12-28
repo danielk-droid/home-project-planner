@@ -1,0 +1,142 @@
+{
+ "slug": "brookline-wetlands-hearing-permit",
+ "cluster": "Water & drainage",
+ "eyebrow": "WETLANDS PERMITS",
+ "h1": "How do you get a wetlands permit in Brookline?",
+ "title": "Brookline Wetlands Permit: Notices, 21-Day Clocks",
+ "description": "Brookline wetlands permits need certified mail to neighbors, a hearing within 21 days and recording at the Registry before work. See each step in order.",
+ "short_answer": "File with the Conservation Commission and mail notice to neighbors the same day. The hearing starts within 21 days, and a written decision comes within 21 days after it closes.",
+ "short_answer_sources": [
+  "wet-law"
+ ],
+ "sections": [
+  {
+   "heading": "Step by step (§8.27)",
+   "facts": [
+    {
+     "text": "File your plans, or ask for a determination if you aren't sure you need a permit.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Send certified mail or hand-deliver notice to abutters, people across the street, their tenants, and abutters' abutters within 100 feet.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Tell the Town Engineer and Building Commissioner at the same time. They get 14 days to comment.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "You pay for the newspaper notice, five business days before the hearing.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "The hearing opens within 21 days of a complete filing.",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "The Commission shall commence the public hearing within 21 days of receipt of a completed permit application or RFD unless an extension is authorized, in writing, by the applicant.E. The Commission shall issue its permit or determination, in writing, within 21 days of the close of the public hearing thereon unless an extension is authorized, in writing, by the applicant.F. The Commission in an appropriate case may combine its hearing under this by-law with the hearing conducted under the Wetlands Protection Act (MGL c. 131, § 40) and Regulations (310 CMR 10."
+      }
+     ]
+    },
+    {
+     "text": "The decision is issued within 21 days after the hearing closes.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Before you dig",
+   "facts": [
+    {
+     "text": "Record the permit at the Registry of Deeds and certify to the Commission that you did.",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "No work proposed in any permit application shall be undertaken until the permit issued by the Commission with respect to such work has been recorded in the Registry of Deeds or, if the land affected is registered land, in the registry section of the land court for the district wherein the land lies, and until the holder of the permit certifies, in writing, to the Commission that the permit has been recorded."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How long it lasts",
+   "facts": [
+    {
+     "text": "Three years, with one renewal of one year. Ask before it runs out.",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "A permit shall expire three years from the date of issuance. Notwithstanding the above, the Commission in its discretion may issue a permit expiring five years from the date of issuance for recurring or continuous maintenance work, provided that annual notification of time and location of work is given to the Commission."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you skip it",
+   "facts": [
+    {
+     "text": "Up to $300 a day, and an order to put the land back as it was.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can one filing cover state and Town rules?",
+   "a": "Yes, in an appropriate case. The Commission can accept your state filing and hold one hearing.",
+   "sources": [
+    "wet-law"
+   ]
+  },
+  {
+   "q": "Can they walk onto my land?",
+   "a": "Once you file, yes, for inspections. If you haven't filed, they talk to Town Counsel first.",
+   "sources": [
+    "wet-law"
+   ]
+  },
+  {
+   "q": "What if it was an emergency?",
+   "a": "Emergency work ordered by a public agency still needs an application within 21 days.",
+   "sources": [
+    "wet-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The Commission's meeting dates and current filing fees."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-wetlands-buffer",
+  "brookline-erosion-control-plan",
+  "brookline-floodplain-permit",
+  "brookline-zoning-hearing-notice"
+ ],
+ "date": "2026-12-28"
+}

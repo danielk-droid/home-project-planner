@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-floodplain-permit",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "FLOOD ZONES",
+ "h1": "What do you need to build in a Brookline flood zone?",
+ "title": "Building in a Brookline Flood Zone: Zones A and AE",
+ "description": "In Brookline flood zones A and AE even a fence, shed or paving needs a floodplain permit. See the 50 percent rule and which 2025 map applies.",
+ "short_answer": "A Floodplain Development Permit for almost any change to the land, including fences, sheds and paving. You also need a special permit unless the Town finds the work won't raise flooding.",
+ "short_answer_sources": [
+  "flood"
+ ],
+ "sections": [
+  {
+   "heading": "Is your lot in it?",
+   "facts": [
+    {
+     "text": "The overlay follows Zones A and AE on the FEMA map dated July 8, 2025 (§4.10).",
+     "sources": [
+      "flood"
+     ],
+     "evidence": [
+      {
+       "source": "flood",
+       "quote": "designated as Zone A or AE on the Norfolk County Flood Insurance Rate Map (FIRM) dated July 8, 2025 issued by the Federal Emergency Management Agency (FEMA) for the administration of the National Flood Insurance Program."
+      }
+     ]
+    },
+    {
+     "text": "Zone X is outside the overlay.",
+     "sources": [
+      "flood"
+     ]
+    },
+    {
+     "text": "An older flood letter or survey may use an earlier map. Check again.",
+     "sources": [
+      "flood"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What counts as development",
+   "facts": [
+    {
+     "text": "Building, filling, grading, paving, digging and storing equipment or materials.",
+     "sources": [
+      "flood"
+     ],
+     "evidence": [
+      {
+       "source": "flood",
+       "quote": "Means any man-made change to improved or unimproved real estate, including but not limited to building or other structures, mining, dredging, filling, grading, paving, excavation or drilling operations or storage of equipment or materials."
+      }
+     ]
+    },
+    {
+     "text": "The permit list names fences and sheds.",
+     "sources": [
+      "flood"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The 50 percent rule",
+   "facts": [
+    {
+     "text": "Work costing half or more of the building's market value before the work is a \"substantial improvement\". It is treated like new construction.",
+     "sources": [
+      "flood"
+     ]
+    },
+    {
+     "text": "Repairs after damage count the same way.",
+     "sources": [
+      "flood"
+     ]
+    },
+    {
+     "text": "Replacing half or more of a foundation has its own test.",
+     "sources": [
+      "flood"
+     ]
+    },
+    {
+     "text": "A historic building can be left out if the work keeps its historic status.",
+     "sources": [
+      "flood"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Easier cases",
+   "facts": [
+    {
+     "text": "Demolition or other work that cuts paved or roofed area needs no floodplain special permit.",
+     "sources": [
+      "flood"
+     ],
+     "evidence": [
+      {
+       "source": "flood",
+       "quote": "a special permit shall not be required for any demolition or other activity that reduces impervious surface on a lot within the Floodplain Overlay District."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Who decides?",
+   "a": "The Town's Floodplain Administrator, before any building permit is issued.",
+   "sources": [
+    "flood"
+   ]
+  },
+  {
+   "q": "Is a heat pump in the yard development?",
+   "a": "It can be, because any man-made change counts. Ask before you pour the pad.",
+   "sources": [
+    "flood"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Your base flood elevation, and whether you need an elevation certificate."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-wetlands-buffer",
+  "brookline-stormwater-site-plan",
+  "brookline-special-permit-timeline",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28"
+}

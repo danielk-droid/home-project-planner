@@ -1,0 +1,131 @@
+{
+ "slug": "brookline-short-term-rental-registration",
+ "cluster": "Home uses",
+ "eyebrow": "SHORT-TERM RENTALS",
+ "h1": "How do you register an Airbnb in Brookline, MA?",
+ "title": "Brookline Airbnb Registration: Steps, Papers, Inspection",
+ "description": "Brookline requires a certificate before you list a short-term rental. You must own it and live there 183 days a year. See the papers and inspections.",
+ "short_answer": "Apply to the Select Board's office for a certificate of registration. You must own the home, live there at least 183 days a year and pass a health and safety inspection.",
+ "short_answer_sources": [
+  "str-law"
+ ],
+ "sections": [
+  {
+   "heading": "Can you apply?",
+   "facts": [
+    {
+     "text": "The operator must be the owner, and the unit must be the operator's primary residence.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "An operator must be the owner of the short-term rental unit"
+      }
+     ]
+    },
+    {
+     "text": "Income-restricted units cannot be registered.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "Open code violations or unpaid Town taxes, fines or fees stop an application.",
+     "sources": [
+      "str-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What you hand in",
+   "facts": [
+    {
+     "text": "Proof you qualify for the Brookline residential tax exemption, plus a signed statement each year.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "A floor plan with every room labeled. Hand-drawn is fine.",
+     "sources": [
+      "str-law"
+     ],
+     "evidence": [
+      {
+       "source": "str-law",
+       "quote": "The floor plan may be sketched by hand but should be legibly labelled with the numerical or alphabetical identifier and the use of that room (e.g., bedroom, living room, etc.)."
+      }
+     ]
+    },
+    {
+     "text": "For a condo, a signed certification that your condo documents expressly permit short-term rentals.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "A contact who answers 24 hours a day and can be there in person within two hours.",
+     "sources": [
+      "str-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Inspection and notice",
+   "facts": [
+    {
+     "text": "Public Health, Building and Fire all inspect before the first certificate.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "The Town mails notice to adjacent abutters within 14 days after it issues the certificate.",
+     "sources": [
+      "str-law"
+     ]
+    },
+    {
+     "text": "A certificate lasts one to five years, and does not pass to a buyer.",
+     "sources": [
+      "str-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What if the office never answers?",
+   "a": "If there is no action within 45 days, you can appeal to the Select Board within 60 days of applying.",
+   "sources": [
+    "str-law"
+   ]
+  },
+  {
+   "q": "Can I register my ADU?",
+   "a": "No. The zoning definition leaves out ADUs and also the main home they go with (§2.19). ADU leases must be 28 days or longer.",
+   "sources": [
+    "def-s",
+    "adu-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The current application fee. The by-law leaves it to the Select Board."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-short-term-rental-limits",
+  "brookline-use-of-home-for-lodgers",
+  "brookline-unpaid-taxes-permits",
+  "brookline-adu-rules"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "brookline-landscaped-open-space",
+ "cluster": "Yards & open space",
+ "eyebrow": "OPEN SPACE",
+ "h1": "How much landscaped open space does a Brookline lot need?",
+ "title": "Brookline Landscaped Open Space: 10% and What Counts",
+ "description": "Brookline house lots need landscaped open space equal to 10 percent of the building's floor area. Driveways never count and patios count only in part.",
+ "short_answer": "For a house in an S, SC or S-4 district, at least 10 percent of the gross floor area of all buildings on the lot. A 3,000-square-foot house needs 300 square feet.",
+ "short_answer_sources": [
+  "open-land",
+  "table"
+ ],
+ "sections": [
+  {
+   "heading": "It follows the building, not the lot",
+   "facts": [
+    {
+     "text": "The percentage is of floor area, so a bigger house needs more green space (§5.90).",
+     "sources": [
+      "open-land"
+     ],
+     "evidence": [
+      {
+       "source": "open-land",
+       "quote": "landscaped open space with a total area not less than the percentage of gross floor area of all buildings on the lot as specified in Table 5."
+      }
+     ]
+    },
+    {
+     "text": "Other main uses in those districts need far more. In S-10 the figure is 40 percent, and in S-40 it is 100 percent.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What counts",
+   "facts": [
+    {
+     "text": "Ground-level space with trees, shrubs, ground cover and grass, plus natural features such as ledge (§2.15.3).",
+     "sources": [
+      "def-o"
+     ]
+    },
+    {
+     "text": "Walks and terraces count, but only up to 30 percent of the required amount. In the 300-square-foot example, 90 can be patio.",
+     "sources": [
+      "def-o"
+     ],
+     "evidence": [
+      {
+       "source": "def-o",
+       "quote": "Such hard surfaced walks and terraces may not exceed 30 per cent of the total required landscaped open space."
+      }
+     ]
+    },
+    {
+     "text": "Parking, driveways and other vehicle paving never count.",
+     "sources": [
+      "def-o"
+     ]
+    },
+    {
+     "text": "A roof garden does not count here, since the space has to be at ground level.",
+     "sources": [
+      "def-o"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Digging under it",
+   "facts": [
+    {
+     "text": "An underground garage or room can sit beneath no more than half of the required landscaped space (§5.44).",
+     "sources": [
+      "underground"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is this the same as usable open space?",
+   "a": "No. That is a separate and larger requirement, with a 15-foot minimum dimension. Your lot has to meet both.",
+   "sources": [
+    "open-use"
+   ]
+  },
+  {
+   "q": "Does artificial grass count?",
+   "a": "The definition lists trees, shrubs, ground covers and grass. It does not mention artificial turf, so get an answer from the Building Department first.",
+   "sources": [
+    "def-o"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Total floor area after your addition, since the requirement grows with it."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-usable-open-space",
+  "brookline-what-counts-as-floor-area",
+  "brookline-stormwater-site-plan",
+  "brookline-underground-garage",
+  "brookline-tree-removal-permit"
+ ],
+ "date": "2026-12-28"
+}

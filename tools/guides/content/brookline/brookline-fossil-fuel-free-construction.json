@@ -1,0 +1,135 @@
+{
+ "slug": "brookline-fossil-fuel-free-construction",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "ALL-ELECTRIC RULE",
+ "h1": "Can you still use gas in a new or renovated Brookline home?",
+ "title": "Brookline Gas Ban: New Homes and Major Renovations",
+ "description": "New homes in Brookline must be fossil fuel free, and renovations that rework over 50 percent of a building can't add gas equipment. See the waivers.",
+ "short_answer": "Not in a new home. In a major renovation, one that reworks more than half the building's area, you cannot install new equipment that burns fuel. Smaller projects are not covered.",
+ "short_answer_sources": [
+  "energy-law"
+ ],
+ "sections": [
+  {
+   "heading": "What is covered",
+   "facts": [
+    {
+     "text": "All new homes and commercial buildings, with a few exceptions for labs and medical buildings (§5.9).",
+     "sources": [
+      "energy-law"
+     ]
+    },
+    {
+     "text": "A renovation where the reworked space is more than 50 percent of the building before the project.",
+     "sources": [
+      "energy-law"
+     ],
+     "evidence": [
+      {
+       "source": "energy-law",
+       "quote": "includes the reconfiguration of space in which the work area is more than 50% of the aggregate area"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Working out the 50 percent",
+   "facts": [
+    {
+     "text": "Count areas where the layout changes. Leave out spaces that only get repairs or new finishes.",
+     "sources": [
+      "energy-law"
+     ],
+     "evidence": [
+      {
+       "source": "energy-law",
+       "quote": "Excluded from the calculation of work area are those portions of a building where only repairs, refinishing or incidental work occur or where work not initially intended by the applicant is specifically required by an inspector from the Building Department pursuant to the applicable building code."
+      }
+     ]
+    },
+    {
+     "text": "In a 2,400-square-foot house, the line is 1,200 square feet.",
+     "sources": [
+      "energy-law"
+     ]
+    },
+    {
+     "text": "Work that an inspector orders, and you didn't plan, is left out.",
+     "sources": [
+      "energy-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What you can't add",
+   "facts": [
+    {
+     "text": "New equipment for heat, hot water, cooking, clothes drying or lighting that can burn gas, oil or solid fuel.",
+     "sources": [
+      "energy-law"
+     ]
+    },
+    {
+     "text": "For low-rise homes the renovation rule says \"new\" equipment. It does not order you to rip out what is there.",
+     "sources": [
+      "energy-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Waivers",
+   "facts": [
+    {
+     "text": "The Building Commissioner can waive part of the rule if it makes the project financially infeasible or impractical.",
+     "sources": [
+      "energy-law"
+     ]
+    },
+    {
+     "text": "Expect to show a detailed cost comparison. You can ask early, using concept plans.",
+     "sources": [
+      "energy-law"
+     ]
+    },
+    {
+     "text": "You can appeal to the Select Board within 30 days.",
+     "sources": [
+      "energy-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I swap a broken gas boiler?",
+   "a": "The rule covers new construction and major renovations. A swap alone is neither.",
+   "sources": [
+    "energy-law"
+   ]
+  },
+  {
+   "q": "Is there still a gas hot water option for apartments?",
+   "a": "Only for multifamily buildings over 12,000 square feet with a permit application filed before January 1, 2027.",
+   "sources": [
+    "energy-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether a gas fireplace, grill line or generator counts on your project."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-heat-pump-ev-charger",
+  "brookline-backup-generator",
+  "brookline-building-permit",
+  "brookline-attic-basement-floor-area"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "brookline-condo-conversion",
+ "cluster": "Home uses",
+ "eyebrow": "CONDO CONVERSION",
+ "h1": "What does Brookline require when you convert a building to condos?",
+ "title": "Brookline Condo Conversion: 48-Hour Filing, Inspections",
+ "description": "Converting a Brookline two-family or triple-decker to condos? File the master deed with the Building Department within 48 hours. See the inspections.",
+ "short_answer": "File a copy of the master deed with the Building Department within 48 hours of recording it. Then Public Health and Building each inspect the building.",
+ "short_answer_sources": [
+  "condo-law"
+ ],
+ "sections": [
+  {
+   "heading": "The Town steps",
+   "facts": [
+    {
+     "text": "The 48 hours run from recording, so have the copy ready that day (§5.2.1).",
+     "sources": [
+      "condo-law"
+     ],
+     "evidence": [
+      {
+       "source": "condo-law",
+       "quote": "Within 48 hours of the recording of a master deed under MGL c. 183A"
+      }
+     ]
+    },
+    {
+     "text": "Public Health checks the building against the state sanitary code.",
+     "sources": [
+      "condo-law"
+     ]
+    },
+    {
+     "text": "The Building Department checks state and local building rules.",
+     "sources": [
+      "condo-law"
+     ]
+    },
+    {
+     "text": "Both inspections happen \"within a reasonable time\". The by-law sets no deadline.",
+     "sources": [
+      "condo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Missing the deadline",
+   "facts": [
+    {
+     "text": "The fine is up to $50, and every unit and every day is counted separately.",
+     "sources": [
+      "condo-law"
+     ],
+     "evidence": [
+      {
+       "source": "condo-law",
+       "quote": "Each unit converted in violation of Section 5.2.1 and each day of continued violation for such unit shall constitute a separate offense.C. The District Court Department, Brookline Division, and the Superior Court Department shall have jurisdiction over any action arising from any violation of Section 5."
+      }
+     ]
+    },
+    {
+     "text": "For three units, that can reach $150 a day.",
+     "sources": [
+      "condo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Tenants",
+   "facts": [
+    {
+     "text": "Tenant protections come from a 1983 state law, chapter 527, not from the Town's by-law. Read it before you give any notice.",
+     "sources": [
+      "condo-law"
+     ],
+     "evidence": [
+      {
+       "source": "condo-law",
+       "quote": "shall no longer be regulated by this chapter but instead shall be regulated by Chapter 527 of the 1983 Massachusetts Acts and Resolves, as the same may be amended from time to time.[1][1]Editor's Note: See MGL c. 183A. Section 5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Zoning does not change with the deed",
+   "facts": [
+    {
+     "text": "A deed splits ownership, not the lot. Adding a unit is a separate zoning question.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "An ADU cannot be sold separately as a condo.",
+     "sources": [
+      "adu-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does this apply to a new building?",
+   "a": "The filing duty is on owners who create a condominium by recording a master deed. The by-law has no exception for new buildings.",
+   "sources": [
+    "condo-law"
+   ]
+  },
+  {
+   "q": "Do I need parking for each condo?",
+   "a": "The conversion filing does not ask for it. A change in the number of units can.",
+   "sources": [
+    "condo-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Tenant notice periods and relocation payments, with a lawyer."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-one-to-two-family",
+  "brookline-required-parking-spaces",
+  "brookline-adu-rules",
+  "brookline-short-term-rental-registration"
+ ],
+ "date": "2026-12-28"
+}

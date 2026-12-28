@@ -1,0 +1,141 @@
+{
+ "slug": "brookline-wetlands-buffer",
+ "cluster": "Water & drainage",
+ "eyebrow": "WETLANDS",
+ "h1": "How close to a wetland can you build in Brookline, MA?",
+ "title": "Brookline Wetlands Buffer: 150 Feet, Not the State's 100",
+ "description": "Brookline's wetlands by-law covers land within 150 feet of a wetland, stream bank or pond. The state buffer is 100. See what counts and what is exempt.",
+ "short_answer": "You need Conservation Commission approval to change land within 150 feet of a wetland or stream bank in Brookline. The Commission can also make you leave a strip of up to 50 feet untouched.",
+ "short_answer_sources": [
+  "wet-law"
+ ],
+ "sections": [
+  {
+   "heading": "The distances",
+   "facts": [
+    {
+     "text": "150 feet from the edge of a protected area (§8.27.2).",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "That area of land extending 150 feet horizontally outward from the boundary of a resource area"
+      }
+     ]
+    },
+    {
+     "text": "Up to 50 feet of continuous plants left alone inside that zone.",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "may require that the applicant maintain a strip up to 50 feet wide"
+      }
+     ]
+    },
+    {
+     "text": "100 feet around a vernal pool is part of the pool itself.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Small wet spots count too",
+   "facts": [
+    {
+     "text": "Cut-off wetlands of 2,500 square feet or more.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Ponds of 5,000 square feet or more.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Streams that dry up for part of the year.",
+     "sources": [
+      "wet-law"
+     ]
+    },
+    {
+     "text": "Vernal pools, even if the state hasn't certified them.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What counts as altering",
+   "facts": [
+    {
+     "text": "Clearing plants, changing drainage or water levels. You don't have to pour concrete.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Exempt",
+   "facts": [
+    {
+     "text": "Land around reservoirs built for that purpose.",
+     "sources": [
+      "wet-law"
+     ],
+     "evidence": [
+      {
+       "source": "wet-law",
+       "quote": "Facilities constructed for the purpose of and designated as reservoirs shall be exempt from the jurisdiction of this by-law."
+      }
+     ]
+    },
+    {
+     "text": "Upkeep of a stormwater system that made its own wet area.",
+     "sources": [
+      "wet-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Near a stream, what must I prove?",
+   "a": "That there is no practical option with less harm, and that the work won't do significant harm.",
+   "sources": [
+    "wet-law"
+   ]
+  },
+  {
+   "q": "My stream runs in a pipe.",
+   "a": "If the pipe is over 200 feet long, the zone stops at the upstream end and picks up again downstream.",
+   "sources": [
+    "wet-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your yard is in the zone. You can file a request for determination to find out."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-wetlands-hearing-permit",
+  "brookline-floodplain-permit",
+  "brookline-erosion-control-plan",
+  "brookline-stormwater-site-plan"
+ ],
+ "date": "2026-12-28"
+}

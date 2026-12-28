@@ -1,0 +1,142 @@
+{
+ "slug": "brookline-tree-permit-exemptions",
+ "cluster": "Historic & trees",
+ "eyebrow": "TREE EXEMPTIONS",
+ "h1": "Who doesn't have to replace a tree in Brookline?",
+ "title": "Brookline Tree Rule Exemptions: Dead Trees, Solar, Income",
+ "description": "Dead or hazardous trees, solar projects and lower-income owners can skip Brookline's tree replacement cost. Most still need the permit. See the proof.",
+ "short_answer": "Owners of dead, hazardous or permanently diseased trees, storm-damaged trees, some solar projects, and owners at or below 80 percent of area median income. Most still have to get the permit.",
+ "short_answer_sources": [
+  "tree-law"
+ ],
+ "sections": [
+  {
+   "heading": "Because of the tree (§8.42.4)",
+   "facts": [
+    {
+     "text": "Dead, unviable or hazardous, confirmed in writing by a certified arborist.",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "Trees that are deemed dead, unviable, or hazardous as determined and confirmed in writing by a certified arborist;(3) Trees whose removal is desirable in order to enhance or benefit the health or condition of other trees on the same lot as determined and confirmed in writing by a certified arborist;(4) Trees currently infected by a disease or insect infestation of a permanent nature, as determined and confirmed in writing by a certified arborist;"
+      }
+     ]
+    },
+    {
+     "text": "Permanently diseased or infested, with the same letter.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Badly damaged in a natural disaster. Take photos. You can apply after the tree is down.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Removed to help other trees on the lot, with an arborist's letter.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Invasive species, but only if the Town agrees.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Because of the owner",
+   "facts": [
+    {
+     "text": "One- to three-family owners with the residential exemption and income at or below 80 percent of area median. They skip the fee and the replacement.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Condos of up to three units, if at least half the units have the exemption and half the owners meet the income limit.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Because of solar",
+   "facts": [
+    {
+     "text": "You need a signed solar contract and an arborist's letter saying trimming wouldn't solve it. The permit fee is waived too.",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "provided that the applicant submits a copy of an executed solar energy system installation contract, along with written documentation from a certified arborist attesting to the fact that no other reasonable alternative to removing the protected tree(s), such as tree trimming and/or pruning, would resolve the issue and allow for solar energy system installation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Outside the by-law",
+   "facts": [
+    {
+     "text": "Street trees and trees in state wetlands areas follow other laws.",
+     "sources": [
+      "tree-law"
+     ]
+    },
+    {
+     "text": "Emergencies count only once the Town says so in writing.",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "The tree drops branches on my roof. Is it hazardous?",
+   "a": "It is only if a certified arborist puts that in writing.",
+   "sources": [
+    "tree-law"
+   ]
+  },
+  {
+   "q": "What if the Town doesn't answer?",
+   "a": "After 30 days with no response, the application counts as approved.",
+   "sources": [
+    "tree-law"
+   ]
+  },
+  {
+   "q": "I was turned down.",
+   "a": "You have 20 days to appeal to the Select Board.",
+   "sources": [
+    "tree-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "This year's income limits for your household size."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-tree-removal-permit",
+  "brookline-tree-replanting",
+  "brookline-historic-district-roof-solar",
+  "brookline-wetlands-buffer"
+ ],
+ "date": "2026-12-28"
+}

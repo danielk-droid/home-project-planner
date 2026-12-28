@@ -1,0 +1,115 @@
+{
+ "slug": "brookline-two-street-frontages",
+ "cluster": "Yards & open space",
+ "eyebrow": "THROUGH LOTS",
+ "h1": "Which yard is the front on a Brookline lot between two streets?",
+ "title": "Brookline Through Lots: Two Front Yards, No Rear Yard",
+ "description": "A Brookline lot running from one street to another has two front yards and no rear lot line. See what that does to sheds, fences, heat pumps and height.",
+ "short_answer": "Both ends. When a lot runs between two streets and its side lines are not on streets, both street lines are front lot lines and no line counts as the rear.",
+ "short_answer_sources": [
+  "def-l"
+ ],
+ "sections": [
+  {
+   "heading": "What the definition says",
+   "facts": [
+    {
+     "text": "The by-law states that no lot line is considered a rear lot line on this kind of lot (§2.12).",
+     "sources": [
+      "def-l"
+     ],
+     "evidence": [
+      {
+       "source": "def-l",
+       "quote": "no lot line is considered a rear lot line. In the case of a more or less rectangular lot where three of the lot lines are street lot lines, the fourth lot line shall be considered a rear lot line if it is also the rear lot line of an adjoining lot."
+      }
+     ]
+    },
+    {
+     "text": "A front lot line is any line dividing the lot from a street, so both ends qualify.",
+     "sources": [
+      "def-l"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What changes in your backyard",
+   "facts": [
+    {
+     "text": "The yard behind the house has a front yard's depth, which is often less than a rear yard. In S-7 that is 20 feet rather than 30.",
+     "sources": [
+      "table",
+      "front-yard"
+     ]
+    },
+    {
+     "text": "Sheds and garages are not allowed in either required front yard (§5.53). The option to use a quarter of the rear yard depends on having one.",
+     "sources": [
+      "front-acc",
+      "rear-acc"
+     ]
+    },
+    {
+     "text": "Fences in both required front yards follow the 6-foot front limit, not 7 (§5.52).",
+     "sources": [
+      "front-fence"
+     ]
+    },
+    {
+     "text": "A heat pump cannot go in a front yard. There is an exception for a yard that backs onto an alley (§5.75.6.c).",
+     "sources": [
+      "elec"
+     ],
+     "evidence": [
+      {
+       "source": "elec",
+       "quote": "A Yard abutting an alley to the rear shall not be considered a Front Yard solely for the purposes of this Section."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Height",
+   "facts": [
+    {
+     "text": "The lot is split halfway between the streets. Each half measures height from its own street (§5.30.3).",
+     "sources": [
+      "height"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is an alley a street?",
+   "a": "The zoning definition of street includes an alley open to public use. That can turn a rear line into a front one, so ask before you design.",
+   "sources": [
+    "def-s"
+   ]
+  },
+  {
+   "q": "Which street is my address side?",
+   "a": "Zoning does not go by the address. It goes by which lines touch a street.",
+   "sources": [
+    "def-l"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether the way behind you is a street, a private way or an alley, with the Engineering Division."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-corner-lot-yards",
+  "brookline-sheds-garages",
+  "brookline-fence-rules",
+  "brookline-height-on-sloped-lot",
+  "brookline-heat-pump-ev-charger"
+ ],
+ "date": "2026-12-28"
+}

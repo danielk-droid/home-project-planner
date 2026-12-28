@@ -322,5 +322,371 @@
   "url": "https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10",
   "short": "c.40A §10",
   "checked": "Dec 28, 2026"
+ },
+ "acc-use": {
+  "title": "Brookline Zoning By-Law §4.05, Accessory uses",
+  "url": "https://ecode360.com/36311499",
+  "short": "Zoning §4.05",
+  "checked": "Dec 28, 2026"
+ },
+ "temp-bldg": {
+  "title": "Brookline Zoning By-Law §4.06, Temporary buildings",
+  "url": "https://ecode360.com/36311512",
+  "short": "Zoning §4.06",
+  "checked": "Dec 28, 2026"
+ },
+ "use-table": {
+  "title": "Brookline Zoning By-Law §4.07, Table of Use Regulations",
+  "url": "https://ecode360.com/36311516",
+  "short": "Zoning §4.07",
+  "checked": "Dec 28, 2026"
+ },
+ "afford": {
+  "title": "Brookline Zoning By-Law §4.08, Affordable housing requirements",
+  "url": "https://ecode360.com/36311517",
+  "short": "Zoning §4.08",
+  "checked": "Dec 28, 2026"
+ },
+ "flood": {
+  "title": "Brookline Zoning By-Law §4.10, Floodplain Overlay District",
+  "url": "https://ecode360.com/36311622",
+  "short": "Zoning §4.10",
+  "checked": "Dec 28, 2026"
+ },
+ "def-h": {
+  "title": "Brookline Zoning By-Law §2.08, Definitions: H, including home occupation",
+  "url": "https://ecode360.com/36311291",
+  "short": "Zoning §2.08",
+  "checked": "Dec 28, 2026"
+ },
+ "def-l": {
+  "title": "Brookline Zoning By-Law §2.12, Definitions: L, including lots",
+  "url": "https://ecode360.com/36311315",
+  "short": "Zoning §2.12",
+  "checked": "Dec 28, 2026"
+ },
+ "def-o": {
+  "title": "Brookline Zoning By-Law §2.15, Definitions: O, including open space",
+  "url": "https://ecode360.com/36311364",
+  "short": "Zoning §2.15",
+  "checked": "Dec 28, 2026"
+ },
+ "def-p": {
+  "title": "Brookline Zoning By-Law §2.16, Definitions: P, including porches",
+  "url": "https://ecode360.com/36311369",
+  "short": "Zoning §2.16",
+  "checked": "Dec 28, 2026"
+ },
+ "def-s": {
+  "title": "Brookline Zoning By-Law §2.19, Definitions: S, including structure",
+  "url": "https://ecode360.com/36311380",
+  "short": "Zoning §2.19",
+  "checked": "Dec 28, 2026"
+ },
+ "lot-area": {
+  "title": "Brookline Zoning By-Law §5.01, Table of dimensional requirements",
+  "url": "https://ecode360.com/36311799",
+  "short": "Zoning §5.01",
+  "checked": "Dec 28, 2026"
+ },
+ "two-main": {
+  "title": "Brookline Zoning By-Law §5.03, Spacing of buildings on one lot",
+  "url": "https://ecode360.com/36311801",
+  "short": "Zoning §5.03",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-res": {
+  "title": "Brookline Zoning By-Law §5.04, Residential building at the rear of a lot",
+  "url": "https://ecode360.com/36311802",
+  "short": "Zoning §5.04",
+  "checked": "Dec 28, 2026"
+ },
+ "convert": {
+  "title": "Brookline Zoning By-Law §5.05, Conversions",
+  "url": "https://ecode360.com/36311805",
+  "short": "Zoning §5.05",
+  "checked": "Dec 28, 2026"
+ },
+ "design": {
+  "title": "Brookline Zoning By-Law §5.09, Design review",
+  "url": "https://ecode360.com/36312047",
+  "short": "Zoning §5.09",
+  "checked": "Dec 28, 2026"
+ },
+ "lot-width": {
+  "title": "Brookline Zoning By-Law §5.13, Minimum lot width",
+  "url": "https://ecode360.com/36312178",
+  "short": "Zoning §5.13",
+  "checked": "Dec 28, 2026"
+ },
+ "old-lots": {
+  "title": "Brookline Zoning By-Law §5.15, Exceptions to lot size and width",
+  "url": "https://ecode360.com/36312182",
+  "short": "Zoning §5.15",
+  "checked": "Dec 28, 2026"
+ },
+ "solar-ground": {
+  "title": "Brookline Zoning By-Law §5.06.4.h, Special district regulations: solar",
+  "url": "https://ecode360.com/36311806",
+  "short": "Zoning §5.06.4.h",
+  "checked": "Dec 28, 2026"
+ },
+ "estate": {
+  "title": "Brookline Zoning By-Law §5.11, Cluster subdivisions and estate conversions",
+  "url": "https://ecode360.com/36312126",
+  "short": "Zoning §5.11",
+  "checked": "Dec 28, 2026"
+ },
+ "height-ex": {
+  "title": "Brookline Zoning By-Law §5.31, Exceptions to height limits",
+  "url": "https://ecode360.com/36312249",
+  "short": "Zoning §5.31",
+  "checked": "Dec 28, 2026"
+ },
+ "yard-gen": {
+  "title": "Brookline Zoning By-Law §5.40, General yard and setback rules",
+  "url": "https://ecode360.com/36312266",
+  "short": "Zoning §5.40",
+  "checked": "Dec 28, 2026"
+ },
+ "underground": {
+  "title": "Brookline Zoning By-Law §5.44, Accessory underground structures",
+  "url": "https://ecode360.com/36312275",
+  "short": "Zoning §5.44",
+  "checked": "Dec 28, 2026"
+ },
+ "corner-yard": {
+  "title": "Brookline Zoning By-Law §5.46, Yards on corner lots",
+  "url": "https://ecode360.com/36312288",
+  "short": "Zoning §5.46",
+  "checked": "Dec 28, 2026"
+ },
+ "front-yard": {
+  "title": "Brookline Zoning By-Law §5.50, Front yard rules",
+  "url": "https://ecode360.com/36312293",
+  "short": "Zoning §5.50",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-lot": {
+  "title": "Brookline Zoning By-Law §5.55, Front yard for rear lots",
+  "url": "https://ecode360.com/36312304",
+  "short": "Zoning §5.55",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-yard": {
+  "title": "Brookline Zoning By-Law §5.70, Rear yard rules",
+  "url": "https://ecode360.com/36312310",
+  "short": "Zoning §5.70",
+  "checked": "Dec 28, 2026"
+ },
+ "open-land": {
+  "title": "Brookline Zoning By-Law §5.90, Landscaped open space",
+  "url": "https://ecode360.com/36312318",
+  "short": "Zoning §5.90",
+  "checked": "Dec 28, 2026"
+ },
+ "open-use": {
+  "title": "Brookline Zoning By-Law §5.91, Usable open space",
+  "url": "https://ecode360.com/36312319",
+  "short": "Zoning §5.91",
+  "checked": "Dec 28, 2026"
+ },
+ "t5nh": {
+  "title": "Brookline Zoning By-Law §5.93, T-5(NH) building shape rules",
+  "url": "https://ecode360.com/44155447",
+  "short": "Zoning §5.93",
+  "checked": "Dec 28, 2026"
+ },
+ "park-gen": {
+  "title": "Brookline Zoning By-Law §6.01, General parking rules",
+  "url": "https://ecode360.com/36312336",
+  "short": "Zoning §6.01",
+  "checked": "Dec 28, 2026"
+ },
+ "park-req": {
+  "title": "Brookline Zoning By-Law §6.02, Parking space requirements",
+  "url": "https://ecode360.com/36312343",
+  "short": "Zoning §6.02",
+  "checked": "Dec 28, 2026"
+ },
+ "park-loc": {
+  "title": "Brookline Zoning By-Law §6.03, Location of required parking",
+  "url": "https://ecode360.com/36312381",
+  "short": "Zoning §6.03",
+  "checked": "Dec 28, 2026"
+ },
+ "bike": {
+  "title": "Brookline Zoning By-Law §6.05, Bicycle parking",
+  "url": "https://ecode360.com/36312448",
+  "short": "Zoning §6.05",
+  "checked": "Dec 28, 2026"
+ },
+ "ev": {
+  "title": "Brookline Zoning By-Law §6.10, Off-street EV readiness",
+  "url": "https://ecode360.com/41656384",
+  "short": "Zoning §6.10",
+  "checked": "Dec 28, 2026"
+ },
+ "art9": {
+  "title": "Brookline Zoning By-Law, Article IX: Administration and procedure",
+  "url": "https://ecode360.com/36312635",
+  "short": "Zoning Article IX",
+  "checked": "Dec 28, 2026"
+ },
+ "signs": {
+  "title": "Brookline Zoning By-Law, Article VII: Signs and illumination",
+  "url": "https://ecode360.com/36312543",
+  "short": "Zoning Article VII",
+  "checked": "Dec 28, 2026"
+ },
+ "noncon-fire": {
+  "title": "Brookline Zoning By-Law §8.03, Rebuilding after catastrophe",
+  "url": "https://ecode360.com/36312598",
+  "short": "Zoning §8.03",
+  "checked": "Dec 28, 2026"
+ },
+ "abandon": {
+  "title": "Brookline Zoning By-Law §8.04, Abandonment",
+  "url": "https://ecode360.com/36312605",
+  "short": "Zoning §8.04",
+  "checked": "Dec 28, 2026"
+ },
+ "subst": {
+  "title": "Brookline Zoning By-Law §8.05, Substitution",
+  "url": "https://ecode360.com/36312606",
+  "short": "Zoning §8.05",
+  "checked": "Dec 28, 2026"
+ },
+ "enforce": {
+  "title": "Brookline Zoning By-Law §9.00, Enforcement",
+  "url": "https://ecode360.com/36312608",
+  "short": "Zoning §9.00",
+  "checked": "Dec 28, 2026"
+ },
+ "zpenalty": {
+  "title": "Brookline Zoning By-Law §9.02, Penalty for violation",
+  "url": "https://ecode360.com/36312620",
+  "short": "Zoning §9.02",
+  "checked": "Dec 28, 2026"
+ },
+ "sp-proc": {
+  "title": "Brookline Zoning By-Law §9.04, Special permit procedures",
+  "url": "https://ecode360.com/36312625",
+  "short": "Zoning §9.04",
+  "checked": "Dec 28, 2026"
+ },
+ "sp-notice": {
+  "title": "Brookline Zoning By-Law §9.08, Hearing notices",
+  "url": "https://ecode360.com/36312652",
+  "short": "Zoning §9.08",
+  "checked": "Dec 28, 2026"
+ },
+ "evening": {
+  "title": "Brookline Zoning By-Law §9.10, Evening meetings",
+  "url": "https://ecode360.com/36312662",
+  "short": "Zoning §9.10",
+  "checked": "Dec 28, 2026"
+ },
+ "zsite": {
+  "title": "Brookline Zoning By-Law §9.13A, Site plan review",
+  "url": "https://ecode360.com/46395726",
+  "short": "Zoning §9.13A",
+  "checked": "Dec 28, 2026"
+ },
+ "accom": {
+  "title": "Brookline Zoning By-Law §9.14, Reasonable accommodations",
+  "url": "https://ecode360.com/49009856",
+  "short": "Zoning §9.14",
+  "checked": "Dec 28, 2026"
+ },
+ "tax-law": {
+  "title": "Brookline General By-Laws, Chapter 4.7: Nonpayment of Local Taxes, Fees and Charges",
+  "url": "https://ecode360.com/41145037",
+  "short": "Unpaid taxes by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "condo-law": {
+  "title": "Brookline General By-Laws, Chapter 5.2: Condominium Conversion",
+  "url": "https://ecode360.com/41144390",
+  "short": "Condo conversion by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "energy-law": {
+  "title": "Brookline General By-Laws, Chapter 5.9: Stretch and Specialized Energy Codes",
+  "url": "https://ecode360.com/41145770",
+  "short": "Energy code by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "str-law": {
+  "title": "Brookline General By-Laws, Chapter 5.11: Short-Term Rentals",
+  "url": "https://ecode360.com/41144308",
+  "short": "Short-term rental by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "tree-dmg": {
+  "title": "Brookline General By-Laws, Chapter 6.4: Damage to Trees",
+  "url": "https://ecode360.com/41145036",
+  "short": "Tree damage by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "street-work": {
+  "title": "Brookline General By-Laws, Chapter 7.3: Construction in Streets",
+  "url": "https://ecode360.com/41144425",
+  "short": "Street construction by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "street-use": {
+  "title": "Brookline General By-Laws, Chapter 7.5: Use of Streets",
+  "url": "https://ecode360.com/41144506",
+  "short": "Street use by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "snow": {
+  "title": "Brookline General By-Laws, Chapter 7.7: Removal of Snow and Ice from Sidewalks",
+  "url": "https://ecode360.com/41144575",
+  "short": "Snow by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "junk": {
+  "title": "Brookline General By-Laws, Chapter 7.11: Abandoned and Junk Vehicles",
+  "url": "https://ecode360.com/41145898",
+  "short": "Junk vehicle by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "dogs": {
+  "title": "Brookline General By-Laws, Chapter 8.6: Dog Control",
+  "url": "https://ecode360.com/41143989",
+  "short": "Dog by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "backflow": {
+  "title": "Brookline General By-Laws, Chapter 8.25: Water System Backflow and Cross-Connections",
+  "url": "https://ecode360.com/41144746",
+  "short": "Backflow by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "wet-law": {
+  "title": "Brookline General By-Laws, Chapter 8.27: Wetlands Protection",
+  "url": "https://ecode360.com/41144795",
+  "short": "Wetlands by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "leaf": {
+  "title": "Brookline General By-Laws, Chapter 8.31: Leaf Blowers",
+  "url": "https://ecode360.com/41144041",
+  "short": "Leaf blower by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "tree-law": {
+  "title": "Brookline General By-Laws, Chapter 8.42: Tree Preservation",
+  "url": "https://ecode360.com/50175413",
+  "short": "Tree by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "fines": {
+  "title": "Brookline General By-Laws, Chapter 10.3: Noncriminal Disposition",
+  "url": "https://ecode360.com/41144666",
+  "short": "Town fines table",
+  "checked": "Dec 28, 2026"
  }
 }

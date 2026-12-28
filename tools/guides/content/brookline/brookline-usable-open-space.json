@@ -1,0 +1,120 @@
+{
+ "slug": "brookline-usable-open-space",
+ "cluster": "Yards & open space",
+ "eyebrow": "USABLE OPEN SPACE",
+ "h1": "What counts as usable open space in Brookline, MA?",
+ "title": "Brookline Usable Open Space: 15-Foot and Roof Deck Rules",
+ "description": "Usable open space in Brookline must be at least 15 feet in each direction, mostly flat and open to the sky. A roof deck can cover half of it.",
+ "short_answer": "Outdoor space residents can use, at least 15 feet in each direction. Three-quarters of it must be close to flat and open to the sky. A roof deck or terrace can supply up to half.",
+ "short_answer_sources": [
+  "open-use"
+ ],
+ "sections": [
+  {
+   "heading": "The tests",
+   "facts": [
+    {
+     "text": "Each dimension is at least 15 feet. A 10-foot side yard adds nothing, however long it is (§5.91.2.c).",
+     "sources": [
+      "open-use"
+     ],
+     "evidence": [
+      {
+       "source": "open-use",
+       "quote": "Each dimension of such space is at least 15 feet; d. Such space is at least 10 feet from the front lot line if it is required to serve a multiple dwelling;"
+      }
+     ]
+    },
+    {
+     "text": "At least 75 percent has a grade under 8 percent.",
+     "sources": [
+      "open-use"
+     ]
+    },
+    {
+     "text": "At least 75 percent is open to the sky.",
+     "sources": [
+      "open-use"
+     ]
+    },
+    {
+     "text": "It is for recreation, gardens, a pool or chores such as drying clothes, and never for cars (§2.15.4).",
+     "sources": [
+      "def-o"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How much",
+   "facts": [
+    {
+     "text": "It is a share of floor area that changes by district for a single-family house: 100 percent in S-40, 80 in S-25, 60 in S-15, 40 in S-10 and 30 in S-7.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "A 3,000-square-foot house in S-10 needs 1,200 square feet of it.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Roof decks",
+   "facts": [
+    {
+     "text": "A roof or terrace designed for recreation can cover up to 50 percent of the requirement (§5.91.2.e).",
+     "sources": [
+      "open-use"
+     ],
+     "evidence": [
+      {
+       "source": "open-use",
+       "quote": "it may be counted up to 50 percent of the usable open space requirement, provided that for every two percent counted toward that requirement an additional one percent of landscaped open space, beyond that required by Table 5.01, shall be provided at ground level."
+      }
+     ]
+    },
+    {
+     "text": "There is a price. Every 2 percent met on a roof takes 1 percent of extra landscaped space on the ground.",
+     "sources": [
+      "open-use"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does my front yard count?",
+   "a": "It can for a house, if it passes the tests. For a multiple dwelling, the space has to be at least 10 feet from the front lot line.",
+   "sources": [
+    "open-use"
+   ]
+  },
+  {
+   "q": "Does a swimming pool use up my open space?",
+   "a": "No. The definition names pools and tennis courts as usable open space.",
+   "sources": [
+    "def-o"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Yard dimensions after your addition, since it can cut a yard below 15 feet.",
+   "Slope, if the yard is on a hill."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-landscaped-open-space",
+  "brookline-swimming-pool-rules",
+  "brookline-zoning-district-comparison",
+  "brookline-exterior-addition-over-limit",
+  "brookline-decks-porches"
+ ],
+ "date": "2026-12-28"
+}

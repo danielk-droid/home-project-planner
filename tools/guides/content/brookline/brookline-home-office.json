@@ -1,0 +1,119 @@
+{
+ "slug": "brookline-home-office",
+ "cluster": "Home uses",
+ "eyebrow": "WORKING FROM HOME",
+ "h1": "Do you need approval for a home office in Brookline?",
+ "title": "Brookline Home Office Rules: When No Permit Is Needed",
+ "description": "A one-room home office with no clients, outside staff or signs is allowed by right in every Brookline zoning district. See the five conditions.",
+ "short_answer": "No zoning approval is needed if the office is one room and you have no visiting clients, no outside employees, no sign and no nuisance. That is allowed in every district.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "The five conditions",
+   "facts": [
+    {
+     "text": "The office takes up no more than one room (Use 58A).",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "the office occupies not more than one room; (b) there are no nonresident employees;"
+      }
+     ]
+    },
+    {
+     "text": "Nobody who lives elsewhere works there.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "No clients visit. Clergy are excused from this one.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "No sign, and nothing outside that shows there is an office.",
+     "sources": [
+      "use-table"
+     ]
+    },
+    {
+     "text": "No noise, vibration, glare or similar effects that bother others.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The size cap",
+   "facts": [
+    {
+     "text": "An accessory office cannot take 25 percent or more of the floor area in S, SC, T and F districts, or 50 percent or more in M (§4.05).",
+     "sources": [
+      "acc-use"
+     ],
+     "evidence": [
+      {
+       "source": "acc-use",
+       "quote": "occupy 25% or more of the total floor area in an S, SC, T or F district, or occupy 50% or more of the total floor area in an M district;"
+      }
+     ]
+    },
+    {
+     "text": "It also cannot be larger than your ground floor.",
+     "sources": [
+      "acc-use"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If you miss one of the five",
+   "facts": [
+    {
+     "text": "A client visit or an outside employee moves you to a different line in the table. Which one depends on your work: a recognized profession, or a customary home occupation.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do video calls count as clients visiting?",
+   "a": "The condition is about clients visiting the premises. A call does not bring anyone to the house.",
+   "sources": [
+    "use-table"
+   ]
+  },
+  {
+   "q": "Can I build a backyard office?",
+   "a": "The by-right line covers an office \"within the place of residence\". A separate building raises other questions, so ask the Building Department before you build one.",
+   "sources": [
+    "use-table"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your work fits Use 58A, before you add a second room or a helper."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-professional-office-at-home",
+  "brookline-music-lessons-home-business",
+  "brookline-residential-signs",
+  "brookline-sheds-garages",
+  "brookline-family-child-care"
+ ],
+ "date": "2026-12-28"
+}

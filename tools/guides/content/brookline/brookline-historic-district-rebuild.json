@@ -1,0 +1,118 @@
+{
+ "slug": "brookline-historic-district-rebuild",
+ "cluster": "Historic & trees",
+ "eyebrow": "AFTER A FIRE",
+ "h1": "Can you rebuild after a fire in a Brookline historic district?",
+ "title": "Rebuilding After a Fire in a Brookline Historic District",
+ "description": "Rebuilding after fire or storm in a Brookline historic district skips review if you match the design, reuse the foundation and start within one year.",
+ "short_answer": "Yes, and without a new design review if you rebuild a substantially similar exterior on the original foundation and start within one year of the damage.",
+ "short_answer_sources": [
+  "historic-law"
+ ],
+ "sections": [
+  {
+   "heading": "Four conditions (§5.6.7)",
+   "facts": [
+    {
+     "text": "The outside design is substantially similar.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "You start within one year of the damage and keep at it.",
+     "sources": [
+      "historic-law"
+     ],
+     "evidence": [
+      {
+       "source": "historic-law",
+       "quote": "The reconstruction is begun within one year after the damage occurred and is carried on with due diligence;(3) Replacement of deteriorated roofing components shall match as nearly as possible the original materials and new materials colored other than in the brown, black, gray or slate ranges shall be subject to review by the Preservation Commission."
+      }
+     ]
+    },
+    {
+     "text": "You use the original foundations, in the same place.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "Roofing matches as nearly as possible. Colors outside brown, black, gray or slate are reviewed.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Watch the two clocks",
+   "facts": [
+    {
+     "text": "Zoning has its own rule for rebuilding nonconforming buildings after a disaster (§8.03). Meeting one doesn't mean you have met the other.",
+     "sources": [
+      "noncon-fire"
+     ]
+    },
+    {
+     "text": "The insurance claim doesn't stop the historic one-year clock. The by-law has no exception for it.",
+     "sources": [
+      "historic-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Keep proof",
+   "facts": [
+    {
+     "text": "Gather photos, old plans and window measurements before cleanup starts. \"Substantially similar\" is easier to show with pictures.",
+     "sources": [
+      "historic-law"
+     ]
+    },
+    {
+     "text": "If the building has to come down for safety, the Building Commissioner writes a report for the Preservation Commission (§5.3.11).",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "findings and reasons for immediate demolition shall be recorded in a written report, a copy of which shall be forwarded promptly to the Commission."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I make it bigger while I'm at it?",
+   "a": "Then it isn't the same exterior, so expect the normal certificate process.",
+   "sources": [
+    "historic-law"
+   ]
+  },
+  {
+   "q": "What about a neighborhood conservation district?",
+   "a": "Rebuilding a similar exterior is exempt there too, on the zoning by-law's time limit. Greater Toxteth lists replacement buildings as reviewable, so ask first.",
+   "sources": [
+    "ncd-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The start date the Town will accept as \"begun\"."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-rebuild-after-fire",
+  "brookline-local-historic-districts",
+  "brookline-conservation-district-exemptions",
+  "brookline-lift-demolition-stay"
+ ],
+ "date": "2026-12-28"
+}

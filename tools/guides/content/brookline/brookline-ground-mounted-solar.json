@@ -1,0 +1,124 @@
+{
+ "slug": "brookline-ground-mounted-solar",
+ "cluster": "Home uses",
+ "eyebrow": "GROUND SOLAR",
+ "h1": "Can you put ground-mounted solar panels in a Brookline yard?",
+ "title": "Ground-Mounted Solar in Brookline: Size and Setbacks",
+ "description": "Ground-mounted solar can cover up to 10 percent of a Brookline lot, with a 25-foot setback. Over 500 square feet needs a special permit.",
+ "short_answer": "Yes, as an accessory use, if the panels cover no more than 10 percent of your lot or 2,500 square feet, whichever is less. Over 500 square feet needs a special permit.",
+ "short_answer_sources": [
+  "use-table"
+ ],
+ "sections": [
+  {
+   "heading": "Size",
+   "facts": [
+    {
+     "text": "On a 7,000-square-foot lot, 10 percent is 700 square feet.",
+     "sources": [
+      "use-table"
+     ],
+     "evidence": [
+      {
+       "source": "use-table",
+       "quote": "Ground-Mounted Solar Photovoltaic Installations may not exceed 2,500 square feet of above-ground lot area nor exceed 10% of the lot area, whichever is less, and shall be subject to use regulations described in Section 5."
+      }
+     ]
+    },
+    {
+     "text": "The special permit line is 500 square feet, in every district.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Setbacks",
+   "facts": [
+    {
+     "text": "The solar section asks for 25 feet from every lot line (§5.06.4.h).",
+     "sources": [
+      "solar-ground"
+     ],
+     "evidence": [
+      {
+       "source": "solar-ground",
+       "quote": "For ground-mounted solar photovoltaic installations, all setbacks from lot lines shall be at least 25 feet. As part of Site Plan Review, the Planning Board may require larger setbacks if appropriate for screening, provided, however, that such larger setbacks shall not have the effect of rendering a Large Scale Solar Facility (of at least 250 kW DC) infeasible."
+      }
+     ]
+    },
+    {
+     "text": "That leaves nothing on a lot 50 feet wide or less, and it is much more than a shed needs.",
+     "sources": [
+      "solar-ground"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Paperwork",
+   "facts": [
+    {
+     "text": "A plan for upkeep, proof of liability insurance and an electrical diagram.",
+     "sources": [
+      "solar-ground"
+     ]
+    },
+    {
+     "text": "Proof that the electric utility was told, unless the system is off the grid.",
+     "sources": [
+      "solar-ground"
+     ],
+     "evidence": [
+      {
+       "source": "solar-ground",
+       "quote": "No ground-mounted solar photovoltaic installation shall be constructed until evidence has been given to the Planning Board that the utility company that operates the electrical grid where the installation is to be located has been informed of the solar photovoltaic installation owner or operator's intent to install an interconnected customer-owned generator."
+      }
+     ]
+    },
+    {
+     "text": "Connections go underground where reasonable.",
+     "sources": [
+      "solar-ground"
+     ]
+    },
+    {
+     "text": "The stormwater by-law applies as well.",
+     "sources": [
+      "use-table"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Are roof panels easier?",
+   "a": "For zoning, yes. Roof panels may even extend into required yards, under fire code and maker limits (§5.75).",
+   "sources": [
+    "elec"
+   ]
+  },
+  {
+   "q": "Will I lose required open space?",
+   "a": "Possibly. Check your landscaped open space number before you pick a spot.",
+   "sources": [
+    "open-land"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Which parts of §5.06.4.h staff apply to a small home system. The section was written with larger ones in mind."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-historic-district-roof-solar",
+  "brookline-landscaped-open-space",
+  "brookline-special-permit-timeline",
+  "brookline-stormwater-site-plan"
+ ],
+ "date": "2026-12-28"
+}

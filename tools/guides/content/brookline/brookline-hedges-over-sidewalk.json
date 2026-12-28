@@ -1,0 +1,131 @@
+{
+ "slug": "brookline-hedges-over-sidewalk",
+ "cluster": "Noise, snow & streets",
+ "eyebrow": "SIDEWALK PLANTS",
+ "h1": "Who trims hedges over the sidewalk in Brookline?",
+ "title": "Overgrown Hedges on Brookline Sidewalks: 21-Day Rule",
+ "description": "Brookline owners must trim plants that block the sidewalk within 21 days of notice, or pay $100, $200, then $300. Other obstructions get one hour.",
+ "short_answer": "The property owner or manager does. After the Town tells you, you have up to 21 days to clear it. After that the fine is $100, then $200, then $300.",
+ "short_answer_sources": [
+  "street-use"
+ ],
+ "sections": [
+  {
+   "heading": "Plants (§7.5.11)",
+   "facts": [
+    {
+     "text": "The rule covers any vegetation from your property that blocks free passage on the sidewalk or street next to it.",
+     "sources": [
+      "street-use"
+     ],
+     "evidence": [
+      {
+       "source": "street-use",
+       "quote": "nor shall any property owner or property manager allow vegetation from any property under their control to obstruct free passage on the sidewalks or ways contiguous to such property."
+      }
+     ]
+    },
+    {
+     "text": "You get 21 days, or less if Town regulations set a shorter time.",
+     "sources": [
+      "street-use"
+     ]
+    },
+    {
+     "text": "Each new notice starts another period, and the fines add up.",
+     "sources": [
+      "street-use"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Everything else",
+   "facts": [
+    {
+     "text": "Building materials, furniture or bins: one hour after you are told.",
+     "sources": [
+      "street-use"
+     ],
+     "evidence": [
+      {
+       "source": "street-use",
+       "quote": "Any roadway or sidewalk obstruction shall be removed within one hour of notification"
+      }
+     ]
+    },
+    {
+     "text": "$25, $50, then $100.",
+     "sources": [
+      "street-use"
+     ]
+    },
+    {
+     "text": "A Town permit covers construction or short-term storage on the sidewalk.",
+     "sources": [
+      "street-use"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Corner lots",
+   "facts": [
+    {
+     "text": "Between 2.5 and 7 feet above the curb, nothing can block the view in the 25-foot corner triangle (§5.45). That limit applies with no notice.",
+     "sources": [
+      "corner"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Whose tree is it?",
+   "facts": [
+    {
+     "text": "Don't cut a street tree yourself. That is a $100 fine (§6.4). Call Public Works.",
+     "sources": [
+      "tree-dmg",
+      "fines"
+     ]
+    },
+    {
+     "text": "Pruning your own protected tree too hard can count as removing it (§8.42).",
+     "sources": [
+      "tree-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "I rent the whole house. Is it on me?",
+   "a": "It can be. A tenant in control of the property is a \"property manager\" under this rule.",
+   "sources": [
+    "street-use"
+   ]
+  },
+  {
+   "q": "How high should branches be?",
+   "a": "The by-law gives no height. It asks for free passage, so think of people with strollers, umbrellas and wheelchairs.",
+   "sources": [
+    "street-use"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Any clearance height in Public Works regulations."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-corner-lot-yards",
+  "brookline-fence-rules",
+  "brookline-snow-sidewalk",
+  "brookline-town-fines",
+  "brookline-tree-removal-permit"
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "brookline-certificate-of-occupancy-bond",
+ "cluster": "Approvals & enforcement",
+ "eyebrow": "MOVE-IN APPROVAL",
+ "h1": "Can you move in before the landscaping is done in Brookline?",
+ "title": "Brookline Occupancy Bond: Move In Before Landscaping",
+ "description": "Brookline can issue a certificate of occupancy before fences and planting are done if you post 1.5 times the cost. You get one year to finish.",
+ "short_answer": "Yes, if you post a bond or deposit of one and a half times the cost of the unfinished outdoor work. You then have one year to finish, or the Town keeps it.",
+ "short_answer_sources": [
+  "enforce"
+ ],
+ "sections": [
+  {
+   "heading": "The bond",
+   "facts": [
+    {
+     "text": "It covers at-grade site work such as landscaping and fences (§9.00).",
+     "sources": [
+      "enforce"
+     ]
+    },
+    {
+     "text": "The amount is 1.5 times the total installed cost. For $10,000 of unfinished planting, that is $15,000.",
+     "sources": [
+      "enforce"
+     ],
+     "evidence": [
+      {
+       "source": "enforce",
+       "quote": "in the amount of 1 1/2 times the total installed cost of uncompleted required at-grade site improvements at the time of issuance of the certificate of occupancy."
+      }
+     ]
+    },
+    {
+     "text": "After a year the Town can use the money to finish the job itself.",
+     "sources": [
+      "enforce"
+     ],
+     "evidence": [
+      {
+       "source": "enforce",
+       "quote": "said bond or deposit shall be forfeited to the Town, and the Town shall utilize the bond or deposit to complete the required at-grade site improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Projects with zoning conditions",
+   "facts": [
+    {
+     "text": "Every condition in your special permit needs a signed notice of compliance before you get a building permit.",
+     "sources": [
+      "enforce"
+     ]
+    },
+    {
+     "text": "Reviewers get 20 days to act on each notice. After that, the Building Commissioner decides.",
+     "sources": [
+      "enforce"
+     ]
+    },
+    {
+     "text": "Before the certificate, those reviewers get another 14 days to object. Count that into your moving date.",
+     "sources": [
+      "enforce"
+     ],
+     "evidence": [
+      {
+       "source": "enforce",
+       "quote": "each Designated Authority which shall have 14 days from the date of that notice to request that the certificate of occupancy be withheld."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Other things that hold up a certificate",
+   "facts": [
+    {
+     "text": "Tree replanting, if you removed trees during construction (§8.42).",
+     "sources": [
+      "tree-law"
+     ],
+     "evidence": [
+      {
+       "source": "tree-law",
+       "quote": "In the event of construction, replanting shall occur prior to the issuance of a final certificate of occupancy, or be otherwise assured at such time to the satisfaction of the reviewing agent in a manner consistent with the rules and regulations established under this by-law;"
+      }
+     ]
+    },
+    {
+     "text": "Open stormwater violations (§8.26).",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Does the bond cover a missing deck or stairs?",
+   "a": "It is written for at-grade site work. Anything needed for safe entry is a building code matter.",
+   "sources": [
+    "enforce"
+   ]
+  },
+  {
+   "q": "What if we disagree about a condition?",
+   "a": "The Board of Appeals settles it.",
+   "sources": [
+    "enforce"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "The form of bond or deposit the Town accepts."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-special-permit-timeline",
+  "brookline-special-permit-expiry",
+  "brookline-tree-replanting",
+  "brookline-building-permit",
+  "brookline-stormwater-site-plan"
+ ],
+ "date": "2026-12-28"
+}

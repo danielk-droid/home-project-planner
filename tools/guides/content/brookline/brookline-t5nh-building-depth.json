@@ -1,0 +1,115 @@
+{
+ "slug": "brookline-t5nh-building-depth",
+ "cluster": "Size & height",
+ "eyebrow": "T-5(NH) ADDITIONS",
+ "h1": "How deep can a house be in Brookline's T-5(NH) district?",
+ "title": "Brookline T-5(NH) Building Depth: The 60% Rule",
+ "description": "A main house in Brookline's T-5(NH) district can be no deeper than 60 percent of the lot. See what is measured, plus the story and roof limits.",
+ "short_answer": "No deeper than 60 percent of the lot's depth. On a 100-foot-deep lot, the house can run 60 feet from its front wall to its farthest rear wall. The usual setback special permit cannot raise that.",
+ "short_answer_sources": [
+  "t5nh"
+ ],
+ "sections": [
+  {
+   "heading": "Measuring it",
+   "facts": [
+    {
+     "text": "Lot depth runs from the middle of the front lot line to the middle of the rear lot line.",
+     "sources": [
+      "t5nh"
+     ],
+     "evidence": [
+      {
+       "source": "t5nh",
+       "quote": "The Lot Depth shall be measured as the horizontal distance from the midpoint of the Front Lot line of the Primary Street to the midpoint of the Rear Lot Line."
+      }
+     ]
+    },
+    {
+     "text": "Building depth runs from the street facade to the farthest outside wall.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "Open porches, balconies and decks are left out. An enclosed porch is counted.",
+     "sources": [
+      "t5nh"
+     ],
+     "evidence": [
+      {
+       "source": "t5nh",
+       "quote": "An Enclosed Porch shall be included in the measurement for Building Depth. Rear Addition A rear addition is an extension from the rear wall of a Building."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "No setback trade",
+   "facts": [
+    {
+     "text": "Elsewhere, the Board can swap setbacks for another benefit under §5.43. For this depth limit it cannot.",
+     "sources": [
+      "t5nh",
+      "yard-sp"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stories and roofs",
+   "facts": [
+    {
+     "text": "The house can be 2.5 stories at most. A half story has no more than 70 percent of the floor below it.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "Above the second story, roofs can be gable, hip or gambrel. Flat and mansard are not allowed.",
+     "sources": [
+      "t5nh"
+     ]
+    },
+    {
+     "text": "A rear addition has the same 2.5-story limit and steps in 1 foot from the walls and the ridge.",
+     "sources": [
+      "t5nh"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "If I close in my back porch, does the house get deeper?",
+   "a": "Yes. It goes from not counted to counted, and that alone can put you over 60 percent.",
+   "sources": [
+    "t5nh"
+   ]
+  },
+  {
+   "q": "Does the rear yard still apply?",
+   "a": "Yes. T-5 keeps a 30-foot rear yard, and the stricter of the two controls. On a 100-foot lot the 60 percent rule is often tighter.",
+   "sources": [
+    "table",
+    "t5nh"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Lot depth from a survey, using the midpoints.",
+   "That your lot is in T-5(NH), not plain T-5."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-t5nh-dormers",
+  "brookline-enclose-a-porch",
+  "brookline-setback-relief",
+  "brookline-zoning-district-comparison"
+ ],
+ "date": "2026-12-28"
+}

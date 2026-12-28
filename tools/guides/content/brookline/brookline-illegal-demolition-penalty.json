@@ -1,0 +1,129 @@
+{
+ "slug": "brookline-illegal-demolition-penalty",
+ "cluster": "Historic & trees",
+ "eyebrow": "PENALTIES",
+ "h1": "What happens if you demolish a Brookline house without approval?",
+ "title": "Illegal Demolition in Brookline: $300 a Day, 2-Year Ban",
+ "description": "Tearing down a significant Brookline building without approval can cost $300 a day and block building permits for two years, even on the lot next door.",
+ "short_answer": "For a significant building, a fine of up to $300 a day and no building permit on the land while the case is in court or for two years after a court finds a violation.",
+ "short_answer_sources": [
+  "demo-law"
+ ],
+ "sections": [
+  {
+   "heading": "The money",
+   "facts": [
+    {
+     "text": "Up to $300, with every day counted from the start of demolition until a court rules (§5.3.15).",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "Each day from the date of the commencement of demolition to the final determination by a court of competent jurisdiction shall constitute a separate offense."
+      }
+     ]
+    },
+    {
+     "text": "A case that takes a year could pass $100,000.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The permit ban",
+   "facts": [
+    {
+     "text": "No building permit while the case is pending, or within two years of a ruling against you.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "no building permit may be issued for such premises while such court action is pending, or within two years of a judicial determination that there has been a violation of this by-law."
+      }
+     ]
+    },
+    {
+     "text": "\"Premises\" includes touching lots with the same owner. Your house next door could be stuck as well.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The one way around it",
+   "facts": [
+    {
+     "text": "Rebuild an exact copy of the outside. The Preservation Commission has to approve materials, sizes and details first.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How owners fall into it by accident",
+   "facts": [
+    {
+     "text": "Removing or covering 25 percent of the outside walls is demolition, even if the house stays standing.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "So is removing or covering most of one side, or removing or greatly changing the roof.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "A building can be found significant after it is gone.",
+     "sources": [
+      "demo-law"
+     ],
+     "evidence": [
+      {
+       "source": "demo-law",
+       "quote": "any building which the Commission determines in a public hearing would have met said criteria. General."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "My contractor took off more wall than planned.",
+   "a": "Stop and call the Building Department the same day. Unplanned damage past 25 percent is still past the line.",
+   "sources": [
+    "demo-law"
+   ]
+  },
+  {
+   "q": "Is a garage covered?",
+   "a": "A building is anything with a roof and a permanent foundation that shelters people, animals or property. A garage can fit.",
+   "sources": [
+    "demo-law"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether your scope of work, in writing, stays under the 25 percent line."
+  ],
+  "office": "building"
+ },
+ "related": [
+  "brookline-demolition-review",
+  "brookline-demolition-by-neglect",
+  "brookline-demolition-permit-new-owner",
+  "brookline-zoning-complaint"
+ ],
+ "date": "2026-12-28"
+}

@@ -92,7 +92,10 @@
  "related": [
   "brookline-building-permit",
   "brookline-stormwater-site-plan",
-  "brookline-building-permit-fees"
+  "brookline-building-permit-fees",
+  "brookline-driveway-width",
+  "brookline-driveway-slope",
+  "brookline-shared-driveway"
  ],
  "date": "2026-12-28",
  "confirm": {
