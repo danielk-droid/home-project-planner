@@ -3,19 +3,19 @@
   "title": "Inspectional Services Department",
   "url": "https://www.newtonma.gov/government/inspectional-services",
   "short": "City ISD",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "isd-contact": {
   "title": "Inspectional Services — Contact Us",
   "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
   "short": "ISD contact",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "bp": {
   "title": "Building Permits",
   "url": "https://www.newtonma.gov/government/inspectional-services/building-permits",
   "short": "Building permits",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "checklist": {
   "title": "Building Permit Application Checklist",
@@ -27,7 +27,7 @@
   "title": "Permit Fee Schedule",
   "url": "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
   "short": "Fee schedule",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "inspect": {
   "title": "Inspection Requests",
@@ -117,13 +117,13 @@
   "title": "Newton Accessory Dwelling Units (ADU)",
   "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
   "short": "Newton ADU page",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "energy": {
   "title": "Energy Code / Fossil Fuel-Free",
   "url": "https://www.newtonma.gov/government/inspectional-services/energy-code",
   "short": "Newton energy code",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "tree": {
   "title": "Tree Preservation Ordinance",
@@ -147,7 +147,7 @@
   "title": "Newton Historical Commission",
   "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
   "short": "Historical Commission",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "hdc": {
   "title": "Auburndale Historic District Commission",
@@ -213,7 +213,7 @@
   "title": "Newton Fire Department, Fire Prevention",
   "url": "https://www.newtonma.gov/government/fire/fire-prevention",
   "short": "Newton Fire Department, Fire Prevention",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 27, 2026"
  },
  "mgl-section6": {
   "title": "Massachusetts General Laws, Chapter 40A, Section 6",
@@ -412,5 +412,17 @@
   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9",
   "short": "https://malegislature.gov/Laws/GeneralLa",
   "checked": "Nov 13, 2026"
+ },
+ "newgov": {
+  "title": "NewGov, Newton’s online permit portal",
+  "url": "https://newtonma.portal.opengov.com/",
+  "short": "NewGov portal",
+  "checked": "Dec 27, 2026"
+ },
+ "newgov-search": {
+  "title": "NewGov public record search",
+  "url": "https://newtonma.portal.opengov.com/search",
+  "short": "NewGov record search",
+  "checked": "Dec 27, 2026"
  }
 }

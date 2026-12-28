@@ -30,7 +30,7 @@ The sources reviewed do not establish a universal answer. Confirm the exact equi
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 - [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
 
 ---

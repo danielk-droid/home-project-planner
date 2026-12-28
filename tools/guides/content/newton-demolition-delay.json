@@ -3,7 +3,7 @@
  "cluster": "Historic",
  "eyebrow": "HISTORIC",
  "h1": "What is Newton's demolition delay, and does it apply to my house?",
- "title": "Newton Demolition Delay: Review for Buildings 50+ Years Old",
+ "title": "Newton Demolition Delay: 12 or 18 Months, and Waivers",
  "description": "Newton Historical Commission demolition review: buildings 50+ years old (including garages and sheds), partial demolition, 12- and 18-month delays, and waivers.",
  "short_answer": "Full or partial demolition of any building at least 50 years old, including garages and sheds, needs Newton Historical Commission review. If the Commission finds the building Preferably Preserved, demolition is delayed 12 months, or 18 months for National Register-listed properties.",
  "short_answer_sources": [
@@ -44,6 +44,18 @@
     },
     {
      "text": "A full demolition waiver cannot be granted until at least four months after the Preferably Preserved finding, and it requires Commission approval.",
+     "sources": [
+      "nhc"
+     ]
+    },
+    {
+     "text": "For a partial demolition, a waiver can be requested at the same meeting as the Preferably Preserved finding.",
+     "sources": [
+      "nhc"
+     ]
+    },
+    {
+     "text": "If the property is sold during the delay, the delay period restarts under the new owner.",
      "sources": [
       "nhc"
      ]
@@ -93,5 +105,5 @@
   "historic-home-renovation",
   "do-i-need-a-permit-for-an-addition"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-27"
 }

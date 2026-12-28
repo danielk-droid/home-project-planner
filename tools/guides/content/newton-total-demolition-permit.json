@@ -16,9 +16,10 @@
    "heading": "Historic review for older structures",
    "facts": [
     {
-     "text": "Newton requires historical review for partial or total demolition of a building over 50 years old.",
+     "text": "Newton requires historical review for partial or total demolition of a building 50 or more years old.",
      "sources": [
-      "nwt-historic-preservation-submit-an-application"
+      "nwt-historic-preservation-submit-an-application",
+      "nhc"
      ]
     }
    ]
@@ -49,7 +50,7 @@
   "newton-historic-landmark-regulations",
   "newton-tree-removal-permit-process"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-27",
  "confirm": {
   "items": [
    "The building's age and whether any part of the structure is at least 50 years old",

@@ -1,17 +1,20 @@
 # How does Newton calculate building permit fees for residential renovations?
 
-> A Newton ISD fee schedule lists building and trade permit fees based on estimated construction cost, with a minimum residential permit fee. However, the schedule identifies an original effective date of July 1, 2015, so homeowners should confirm the current fee and any later changes directly with ISD before relying on the listed amounts.
+> Newton charges $20 for every $1,000 of estimated construction cost, rounded up to the next thousand. The minimum is $50 for a residential permit. The schedule took effect July 1, 2015 and was still posted on the City’s building permits page on December 27, 2026.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
 
 ## Published fee method
 
-- Newton's published fee document describes a fee calculated from estimated construction cost and lists a minimum residential fee. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
+- The $20 per $1,000 rate covers building, electrical, plumbing and gas permits, for new construction and remodeling. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
+- The minimum permit fee is $50 for residential work and $100 for commercial work. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
+- The City’s example: a $2,500 job rounds up to $3,000, so the permit fee is $60. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
+- A first re-inspection costs $50. A second or later re-inspection costs $100. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 
 ## Check current rates
 
@@ -34,11 +37,11 @@ No. The source carries an older effective date. Ask Newton ISD for the current f
 
 ## Sources
 
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 
 ---
-Suggested citation: Home Project Planner. “How does Newton calculate building permit fees for residential renovations?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation/
+Suggested citation: Home Project Planner. “How does Newton calculate building permit fees for residential renovations?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

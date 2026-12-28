@@ -36,7 +36,7 @@ No. Massachusetts guidance identifies a 180-day period for starting work and war
 
 - [Massachusetts Tenth Edition State Building Code Announcement](https://www.mass.gov/news/10th-edition-of-the-state-building-code-board-of-building-regulations-and-standards) — checked Nov 13, 2026
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 
 ---
 Suggested citation: Home Project Planner. “How long is a Newton building permit valid, and how do you request an extension?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-permit-expiration-extensions/

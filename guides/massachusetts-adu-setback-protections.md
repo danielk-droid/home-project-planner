@@ -37,7 +37,7 @@ No. State law expressly allows reasonable local dimensional setback, bulk, and h
 
 - [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Nov 13, 2026
 - [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Nov 13, 2026
-- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Nov 13, 2026
+- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 27, 2026
 - [760 CMR 71.00, Protected Use Accessory Dwelling Units](https://www.mass.gov/regulations/760-CMR-7100-protected-use-accessory-dwelling-units) — checked Nov 13, 2026
 
 ---

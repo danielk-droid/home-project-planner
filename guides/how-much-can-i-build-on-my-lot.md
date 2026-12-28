@@ -7,6 +7,7 @@ SETBACKS, COVERAGE AND FAR
 # How much can I build on my lot?
 
 Four zoning limits usually decide it: setbacks, lot coverage, floor area ratio (FAR), and height or stories. Each is set by your zoning district, and a project has to meet all of them.
+[Plan my project →](https://home-project-planner-mvp.vercel.app/#plan) Free, no account.
 
 ## Setbacks
 

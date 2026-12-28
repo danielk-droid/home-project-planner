@@ -7,6 +7,7 @@ BEFORE YOU START
 # What approvals do I need before renovating?
 
 The approvals depend on two things: what the work physically changes, and the property it happens on. Answer those first. Then call the right office with specific questions rather than a general "do I need a permit?"
+[Plan my project →](https://home-project-planner-mvp.vercel.app/#plan) Free, no account.
 
 ## 1. Describe the work precisely
 

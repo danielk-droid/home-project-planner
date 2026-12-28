@@ -4,8 +4,8 @@
  "eyebrow": "DETACHED ADUs",
  "h1": "What are the specific rules and setbacks for building a detached ADU in Newton, MA?",
  "title": "Newton Detached ADU Rules: Size, Height, Setbacks and Permits",
- "description": "Review Newton's current detached ADU size and setback standards and identify which larger-unit paths require additional approval.",
- "short_answer": "Newton allows a new detached ADU by right up to 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Certain existing accessory structures and owner-occupancy situations may qualify for a detached ADU up to 1,200 square feet, while a detached ADU up to 1,500 square feet requires a special permit. Setbacks and height depend on the local ordinance and building design.",
+ "description": "Newton detached ADU limits: 1,000 sq ft by right, up to 1,200 with conditions, 1,500 by special permit, plus the height and 5-foot setback rules.",
+ "short_answer": "Newton allows a new detached ADU by right up to 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Certain existing accessory structures and owner-occupancy situations may qualify for a detached ADU up to 1,200 square feet, while a detached ADU up to 1,500 square feet requires a special permit. It can be up to 2.5 stories or 36 feet tall. A lower one, up to 1.5 stories and 22 feet, may sit 5 feet from the side and rear lines.",
  "short_answer_sources": [
   "newton-adu",
   "nwt-doc-29823-4"
@@ -33,6 +33,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Height and setbacks",
+   "facts": [
+    {
+     "text": "A detached ADU can be up to 2.5 stories or 36 feet. It must meet the setbacks for a detached single-family home in its zoning district.",
+     "sources": [
+      "newton-adu"
+     ]
+    },
+    {
+     "text": "If it is no taller than 1.5 stories and 22 feet, it must be at least 5 feet from the side and back property lines, with the usual front setback.",
+     "sources": [
+      "newton-adu"
+     ]
+    },
+    {
+     "text": "Detached ADUs are not subject to the 700 sq ft footprint limit for other accessory buildings.",
+     "sources": [
+      "newton-adu"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -49,7 +72,7 @@
   "newton-garage-conversion-adu",
   "newton-adu-special-permit-exceptions"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-27",
  "confirm": {
   "items": [
    "Whether the detached unit is new construction or uses an existing lawful accessory structure",

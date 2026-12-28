@@ -34,7 +34,7 @@ No. Newton distinguishes between internal and detached units and lists condition
 
 ## Sources
 
-- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Nov 13, 2026
+- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 27, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 6.7](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852292948) — checked Nov 13, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 

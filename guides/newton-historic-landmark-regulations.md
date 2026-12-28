@@ -34,7 +34,7 @@ No. Historic approval and building permits are separate approvals. Newton says a
 
 ## Sources
 
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Nov 13, 2026
+- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
 - [Newton Historic Preservation Certificate Review Process](https://www.newtonma.gov/home/showpublisheddocument/82943/637846791352200000) — checked Nov 13, 2026
 

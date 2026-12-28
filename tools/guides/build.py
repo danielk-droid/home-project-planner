@@ -2,8 +2,8 @@
 """Build the HPP planning-guide library and its AI/search discovery files.
 
 Inputs : content/_sources.json and content/<slug>.json (one per guide). Every fact, short answer
-         and Q&A answer carries source ids and, for guides from 2026-11 onward, verbatim official
-         wording ("evidence") that was machine-checked against the live source text.
+         and Q&A answer carries source ids and, optionally, verbatim official
+         wording ("evidence").
 Outputs (under --root, default = repository root two levels up):
   guides/<slug>/index.html   guide pages            guides/<slug>.md       Markdown twin
   guides/index.html          library by topic       guides/quick-answers/  every short answer
@@ -46,6 +46,25 @@ CLUSTER_ALIASES = {"Zoning": "Zoning rules", "Energy": "Energy & mechanical", "S
                    "Trades": "Contractors & trades", "Environment": "Site & environment", "Trees &amp; Historic": "Historic", "Trees & Historic": "Historic", "Zoning relief &amp; appeals": "Zoning relief & appeals", "Contractors & consumer law": "Contractors & trades"}
 RELIEF = re.compile(r"(zoning-board|special-permit|variance|appeal|abutter|enforcement-time|nonconforming-single-family|zoning-relief)")
 CODE = re.compile(r"(egress|stair|ceiling-height|smoke-and-carbon|heat-detector|fire-separation|safety-glass|habitable-room|exhaust-fan|alarm|deck-construction-code|780-cmr|building-code|exempt-from-a-building-permit|emergency-repair)")
+
+# Planner project each guide opens with. Only guides about that exact kind of work; the rest open the plain planner.
+PLANNER = {
+    "addition": ("addition", ["newton-second-story-addition", "newton-dormer-addition-rules", "newton-front-porch-addition-rules", "newton-sunroom-screened-porch-permit"]),
+    "garage": ("garage project", ["newton-attached-garage-addition", "newton-detached-garage-rules"]),
+    "adu": ("ADU", ["newton-adu-rules", "newton-detached-adu-rules", "newton-adu-special-permit-exceptions", "newton-adu-utility-connections", "newton-basement-adu-requirements", "newton-garage-conversion-adu"]),
+    "basement_finish": ("basement", ["newton-finished-basement-permit"]),
+    "bathroom_renovation": ("bathroom", ["newton-bathroom-remodel-permit"]),
+    "kitchen_renovation": ("kitchen", ["newton-kitchen-remodel-permit"]),
+    "roofing": ("roof", ["newton-roof-replacement-permit"]),
+    "exterior": ("exterior project", ["newton-window-replacement-permit", "newton-siding-replacement-permit"]),
+    "site": ("site project", ["newton-driveway-permit", "newton-patio-walkway-permit", "newton-retaining-wall-permit", "newton-curb-cut-rules", "newton-drywell-infiltration-drainage"]),
+}
+START = {slug: (pid, label) for pid, (label, slugs_) in PLANNER.items() for slug in slugs_}
+def start_link(slug):
+    pid, label = START.get(slug, (None, None))
+    href, text = (f"/#plan/{pid}", f"Plan my {label}") if pid else ("/#plan", "Plan my project")
+    return f'<p class="guide-start"><a class="primary-link" href="{href}">{text} <span>→</span></a> <span class="small">Free, no account.</span></p>'
+def cta(slug): return CTA.replace("/#plan", start_link(slug).split('href="')[1].split('"')[0])
 
 def fail(msg): print("GUIDE BUILD ERROR:", msg); sys.exit(1)
 def nice_date(iso): d = datetime.date.fromisoformat(iso); return d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
@@ -168,7 +187,7 @@ def render(g):
             f'<p class="guide-meta">Updated <time datetime="{g["date"]}">{date}</time> · Built from {len(used)} official City of Newton and Massachusetts sources, each linked below.</p>',
             f'<section class="guide-answer" aria-label="Short answer"><div class="eyebrow">SHORT ANSWER</div><p class="guide-lede">{e(g["short_answer"])}</p>'
             f'<p class="small">Official source: {" ".join(src_link(S(slug, i)) for i in g["short_answer_sources"])}</p>'
-            f'{evidence_block(slug, g.get("short_answer_evidence"))}</section>']
+            f'{evidence_block(slug, g.get("short_answer_evidence"))}{start_link(slug)}</section>']
     for sec in g.get("sections", []):
         body.append(f'<h2>{e(sec["heading"])}</h2><ul>')
         evs = []
@@ -183,7 +202,7 @@ def render(g):
     if g.get("confirm"):
         c = g["confirm"]; office = f'<p>Contact: {src_link(S(slug, c["office"]))}</p>' if c.get("office") else ""
         body.append('<h2>What to confirm with the City</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in c["items"]) + "</ul>" + office)
-    body.append(CTA)
+    body.append(cta(slug))
     cite = f'{SITE}. “{g["h1"]}” Updated {date}. {url}'
     body.append('<section class="guide-cite" aria-label="Cite or share this guide"><h2>Cite or share this guide</h2>'
                 f'<p class="small">Suggested citation: {e(cite)}</p>'
@@ -210,7 +229,9 @@ def render(g):
             {"@type": "ListItem", "position": 2, "name": "Planning guides", "item": BASE + "/guides/"},
             {"@type": "ListItem", "position": 3, "name": g["h1"], "item": url}]}]}
     main = f'<main id="main"><article class="guide">{crumbs()}{"".join(body)}</article>'
-    return head(g["title"] + " | " + SITE, g["description"], path, "article", ld, md) + HEADER + main + FOOTER, used
+    full = g["title"] + " | " + SITE
+    # Google cuts titles near 60 characters, so the site name is added only when it fits.
+    return head(full if len(full) <= 60 else g["title"], g["description"], path, "article", ld, md) + HEADER + main + FOOTER, used
 
 # ---------- markdown ----------
 def md_guide(g, used):

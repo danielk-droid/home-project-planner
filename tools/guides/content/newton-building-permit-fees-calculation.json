@@ -3,9 +3,9 @@
  "cluster": "Permit process",
  "eyebrow": "PERMIT FEES",
  "h1": "How does Newton calculate building permit fees for residential renovations?",
- "title": "Newton Building Permit Fees: Construction Cost and Minimum Charges",
- "description": "Review the published Newton fee schedule and verify the current amount before budgeting for a permit.",
- "short_answer": "A Newton ISD fee schedule lists building and trade permit fees based on estimated construction cost, with a minimum residential permit fee. However, the schedule identifies an original effective date of July 1, 2015, so homeowners should confirm the current fee and any later changes directly with ISD before relying on the listed amounts.",
+ "title": "Newton Building Permit Fees: $20 per $1,000 of Work",
+ "description": "Newton charges $20 per $1,000 of estimated construction cost, with a $50 residential minimum. See the City's example and re-inspection fees.",
+ "short_answer": "Newton charges $20 for every $1,000 of estimated construction cost, rounded up to the next thousand. The minimum is $50 for a residential permit. The schedule took effect July 1, 2015 and was still posted on the City’s building permits page on December 27, 2026.",
  "short_answer_sources": [
   "fees",
   "isd"
@@ -15,7 +15,25 @@
    "heading": "Published fee method",
    "facts": [
     {
-     "text": "Newton's published fee document describes a fee calculated from estimated construction cost and lists a minimum residential fee.",
+     "text": "The $20 per $1,000 rate covers building, electrical, plumbing and gas permits, for new construction and remodeling.",
+     "sources": [
+      "fees"
+     ]
+    },
+    {
+     "text": "The minimum permit fee is $50 for residential work and $100 for commercial work.",
+     "sources": [
+      "fees"
+     ]
+    },
+    {
+     "text": "The City’s example: a $2,500 job rounds up to $3,000, so the permit fee is $60.",
+     "sources": [
+      "fees"
+     ]
+    },
+    {
+     "text": "A first re-inspection costs $50. A second or later re-inspection costs $100.",
      "sources": [
       "fees"
      ]
@@ -49,7 +67,7 @@
   "newton-certificate-of-occupancy-process",
   "massachusetts-hic-guaranty-fund"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-27",
  "confirm": {
   "items": [
    "The current residential base fee and cost-based fee rate",

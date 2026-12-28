@@ -1,0 +1,99 @@
+{
+ "slug": "newton-permit-lookup-by-address",
+ "cluster": "Permit process",
+ "eyebrow": "PERMIT LOOKUP",
+ "h1": "How do I look up a Newton building permit by address?",
+ "title": "Newton, MA Permit Lookup: Search by Address",
+ "description": "Search Newton, MA permits by address, no account needed. Where to find the City's public record search, how to use it, and what each result shows.",
+ "short_answer": "Open the City's NewGov record search, stay on the Locations tab, and type the street address. Pick the address from the list to see its records, with each record's number, type and status. You do not need an account.",
+ "short_answer_sources": [
+  "newgov-search"
+ ],
+ "sections": [
+  {
+   "heading": "How to search",
+   "facts": [
+    {
+     "text": "Locations tab: type the house number and street, then choose the matching address. Results can take a few seconds.",
+     "sources": [
+      "newgov-search"
+     ]
+    },
+    {
+     "text": "Records tab: use this if you already have a record number.",
+     "sources": [
+      "newgov-search"
+     ]
+    },
+    {
+     "text": "Some addresses appear more than once, for example with unit numbers. Check each match.",
+     "sources": [
+      "newgov-search"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What the results show",
+   "facts": [
+    {
+     "text": "An address page lists each record number, its type (such as Building Permit), and a status such as Active, Complete or Stopped.",
+     "sources": [
+      "newgov-search"
+     ]
+    },
+    {
+     "text": "The list is not only building permits. It can include other City records, such as fire inspections and dog licenses.",
+     "sources": [
+      "newgov-search"
+     ]
+    },
+    {
+     "text": "Inspectional Services points residents to this search for public permit records by address or record number.",
+     "sources": [
+      "isd"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do I need an account to look up a permit?",
+   "a": "No. The public search opens without signing in. You need an account only to submit or manage an application.",
+   "sources": [
+    "newgov-search",
+    "isd"
+   ]
+  },
+  {
+   "q": "No permit shows up. Does that mean the work was never permitted?",
+   "a": "Do not assume that. We could not confirm how far back the online records go. Ask Inspectional Services at (617) 796-1060 about older work.",
+   "sources": [
+    "isd-contact"
+   ]
+  },
+  {
+   "q": "How do I check that a contractor closed my permit?",
+   "a": "Look up the address and check the status. The City advises confirming permits are closed before you make the final payment.",
+   "sources": [
+    "newgov-search",
+    "close"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Whether older permits for the property are missing from the online search.",
+   "What a status means for your specific permit."
+  ],
+  "office": "isd-contact"
+ },
+ "related": [
+  "newton-permit-portal-opengov",
+  "how-to-close-an-open-permit-in-newton",
+  "newton-inspectional-services-department",
+  "newton-building-inspections"
+ ],
+ "date": "2026-12-27"
+}

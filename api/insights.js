@@ -41,6 +41,7 @@ export function summarize(feedbackRows, eventRows, now = new Date()) {
       newVisitors,
       returningVisitors: visits.length - newVisitors,
       projectsStarted: started,
+      propertiesChecked: count(events, 'property_checked'),
       plansGenerated: generated,
       projectsResumed: count(events, 'project_resumed'),
       feedback: feedback.length

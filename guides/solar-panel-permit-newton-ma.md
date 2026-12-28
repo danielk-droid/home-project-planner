@@ -38,10 +38,10 @@ Exterior changes in local historic districts require HDC review. (Source: [Histo
 
 ## Sources
 
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Nov 13, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
 - [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Nov 13, 2026
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Nov 13, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---
 Suggested citation: Home Project Planner. “Do I need a permit for solar panels in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/solar-panel-permit-newton-ma/

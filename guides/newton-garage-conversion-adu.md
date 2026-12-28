@@ -35,7 +35,7 @@ No. Newton lists conditions involving the existing structure and its approval hi
 
 ## Sources
 
-- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Nov 13, 2026
+- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 27, 2026
 - [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Nov 13, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 

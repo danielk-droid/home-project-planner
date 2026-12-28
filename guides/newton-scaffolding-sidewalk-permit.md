@@ -35,7 +35,7 @@ The sources reviewed do not establish that. Confirm separate public-way approval
 ## Sources
 
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 
 ---
 Suggested citation: Home Project Planner. “Do I need a permit for scaffolding or sidewalk obstruction in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit/

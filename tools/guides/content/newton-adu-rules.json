@@ -33,9 +33,10 @@
      ]
     },
     {
-     "text": "Minimum rental or occupancy term of 30 days for either dwelling (Sec. 6.7.1.C.4).",
+     "text": "The ordinance sets a minimum rental or occupancy term of 30 days for either dwelling (Sec. 6.7.1.C.4). Newton Planning’s ADU page says “more than 30 days.”",
      "sources": [
-      "ord"
+      "ord",
+      "newton-adu"
      ]
     }
    ]
@@ -66,6 +67,12 @@
      "sources": [
       "ord"
      ]
+    },
+    {
+     "text": "Newton Planning says a detached ADU can reach 1,200 sq ft or 50%, whichever is smaller, without a special permit if the owner lives on the property, or if it reuses an existing structure and the City’s four-year certificate-of-occupancy condition is met.",
+     "sources": [
+      "newton-adu"
+     ]
     }
    ]
   }
@@ -87,16 +94,18 @@
   },
   {
    "q": "Can I Airbnb my ADU in Newton?",
-   "a": "The ordinance sets a minimum rental or occupancy term of 30 days (Sec. 6.7.1.C.4).",
+   "a": "No. Newton Planning says ADUs cannot be used as short-term rentals and must be rented for more than 30 days. The ordinance sets a 30-day minimum (Sec. 6.7.1.C.4).",
    "sources": [
+    "newton-adu",
     "ord"
    ]
   },
   {
    "q": "How big can a detached ADU be in Newton?",
-   "a": "1,000 sq ft or 50% of the total gross floor area, whichever is less, or up to 1,500 sq ft by special permit.",
+   "a": "1,000 sq ft or 50% of the total gross floor area, whichever is less. Newton Planning lists conditions that allow up to 1,200 sq ft by right. A special permit can allow up to 1,500 sq ft.",
    "sources": [
-    "ord"
+    "ord",
+    "newton-adu"
    ]
   },
   {
@@ -122,9 +131,10 @@
   "office": "newton-adu"
  },
  "related": [
+  "massachusetts-adu-short-term-rentals",
   "are-adus-allowed-in-massachusetts",
   "how-big-can-an-adu-be-in-massachusetts",
   "newton-special-permits-and-variances"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-27"
 }

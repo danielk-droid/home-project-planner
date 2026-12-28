@@ -292,7 +292,15 @@ CTA = """<aside class="guide-cta"><div class="eyebrow">FOR NEWTON, MA PROPERTIES
 
 NOTE = """<p class="guide-note">HPP is an independent planning tool. It is not affiliated with, endorsed by, or a service of the City of Newton. This guide is general planning information, not legal, zoning or permitting advice. Rules outside Newton vary; confirm with your local building and planning departments.</p>"""
 
+# Planner project each guide opens with; the others open the plain planner.
+START = {"do-i-need-a-permit-for-a-deck": ("/#plan/deck", "Plan my deck"), "do-i-need-a-permit-for-an-addition": ("/#plan/addition", "Plan my addition"),
+         "stormwater-and-flood-zone-home-projects": ("/#plan/site", "Plan my site project")}
+
 def page(g):
+    href, label = START.get(g["slug"], ("/#plan", "Plan my project"))
+    start = f'<p class="guide-start"><a class="primary-link" href="{href}">{label} <span>→</span></a> <span class="small">Free, no account.</span></p>'
+    # The first paragraph of every body is the short answer.
+    body = g["body"].replace("</p>", "</p>" + start, 1); cta = CTA.replace("/#plan", href)
     path = f"/guides/{g['slug']}/"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": g["h1"], "description": g["desc"], "url": BASE + path,
@@ -306,7 +314,7 @@ def page(g):
     srcs = "".join(f'<li>{src(s)}</li>' for s in g["sources"])
     return (head(g["title"], g["desc"], path, "article", ld) +
         f"""<article class="guide"><nav class="guide-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Planning guides</a></nav>
-<div class="eyebrow">{g['eyebrow']}</div><h1>{html.escape(g['h1'])}</h1>{g['body']}{CTA}
+<div class="eyebrow">{g['eyebrow']}</div><h1>{html.escape(g['h1'])}</h1>{body}{cta}
 <section class="guide-sources"><h2>Sources</h2><ul>{srcs}</ul><p class="small">Newton sources last verified September 19, 2026.</p></section>
 <section class="guide-related"><h2>Related guides</h2><ul>{rel}</ul></section>{NOTE}</article></main>{FOOTER}</body></html>
 """)
@@ -330,11 +338,11 @@ def index():
 
 # Search titles and descriptions tuned on Nov 19, 2026. Kept here so a rebuild keeps them.
 SEO = {
-    "building-permit-vs-zoning-approval": ("Building Permit vs. Zoning in Newton, MA [2026]", "Compare Newton ISD building permits with City Council special permits and ZBA variances. Learn which approval your project needs before you build."),
-    "do-i-need-a-permit-for-a-deck": ("Newton Deck Permit: Height & Setback Rules [2026]", "Learn when a deck needs a Newton building permit and how deck height, location, and yard setbacks affect what you can build or replace."),
+    "building-permit-vs-zoning-approval": ("Building Permit vs. Zoning Approval in Newton, MA", "Compare Newton ISD building permits with City Council special permits and ZBA variances. Learn which approval your project needs before you build."),
+    "do-i-need-a-permit-for-a-deck": ("Newton Deck Permit: Height & Setback Rules", "Learn when a deck needs a Newton building permit and how deck height, location, and yard setbacks affect what you can build or replace."),
     "do-i-need-a-permit-for-an-addition": ("Newton, MA Addition Permits: What's Required?", "Find out when a Newton home addition needs a building permit, zoning review, setback checks, or dimensional relief before you design or build."),
-    "historic-home-renovation": ("Newton Historic Home Renovation: [2026] Rules", "Planning work on a Newton home over 50 years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval."),
-    "how-much-can-i-build-on-my-lot": ("How Much Can I Build on My Newton Lot? [2026]", "Check Newton lot coverage, floor area ratio (FAR), and open-space rules. Learn which measurements affect your buildable area before planning an addition."),
+    "historic-home-renovation": ("Newton Historic Home Renovation Rules", "Planning work on a Newton home 50 or more years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval."),
+    "how-much-can-i-build-on-my-lot": ("How Much Can I Build on My Newton, MA Lot?", "Check Newton lot coverage, floor area ratio (FAR), and open-space rules. Learn which measurements affect your buildable area before planning an addition."),
 }
 for g in GUIDES:
     if g["slug"] in SEO:

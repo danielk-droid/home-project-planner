@@ -34,7 +34,7 @@ The official sources reviewed do not establish that rule. Ask Newton how the spe
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026

@@ -7,6 +7,7 @@ HISTORIC REVIEW
 # Renovating a historic home or a house in a historic district
 
 Historic review usually applies to exterior changes and demolition, not interior renovations. Whether it applies depends on the property's historic status and, in some communities, the building's age.
+[Plan my project →](https://home-project-planner-mvp.vercel.app/#plan) Free, no account.
 
 ## What can trigger historic review
 

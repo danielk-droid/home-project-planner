@@ -7,6 +7,7 @@ DECKS
 # Do I need a permit for a deck?
 
 Usually, yes, for a new deck, a rebuilt deck, or a deck attached to the house. Reviewers care most about structure, height, stairs and guards, and where the deck sits on the lot.
+[Plan my deck →](https://home-project-planner-mvp.vercel.app/#plan/deck) Free, no account.
 
 ## What makes a deck a permit project
 

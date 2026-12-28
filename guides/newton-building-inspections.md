@@ -55,7 +55,7 @@ Last, after all other inspections pass. (Source: [Inspection Requests](https://w
 ## Sources
 
 - [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Nov 13, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do building inspections work in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-building-inspections/

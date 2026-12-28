@@ -35,7 +35,7 @@ No. Dig Safe notification is a state excavation requirement; it does not establi
 ## Sources
 
 - [Massachusetts Dig Safe Law, G.L. c. 82, Sections 40 and 40A](https://www.mass.gov/doc/the-dig-safe-law-mgl-c-82-ss-40-40a-40e/download) — checked Nov 13, 2026
-- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Nov 13, 2026
+- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Dec 27, 2026
 - [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe) — checked Nov 13, 2026
 
 ---

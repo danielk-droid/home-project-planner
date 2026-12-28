@@ -67,7 +67,16 @@ function hppTrack(event, projectType) {
   } catch {}
 }
 
+// Each funnel event counts once per project, however often a tile is clicked.
+const trackedOnce = new Set();
+function trackOnce(event, projectType) {
+  if (trackedOnce.has(event)) return;
+  trackedOnce.add(event);
+  hppTrack(event, projectType);
+}
+
 function startNewProjectState() {
+  trackedOnce.clear();
   applyProjectState(createEmptyProjectState());
   const addressField = document.getElementById('address');
   if (addressField) addressField.value = '';
@@ -127,7 +136,7 @@ function navigate(page) {
 }
 
 function routeFromHash() {
-  const hash = location.hash.replace('#','') || 'home';
+  const hash = location.hash.replace('#','').split('/')[0] || 'home';
   navigate(pageIdSet.has(hash) ? hash : 'home');
 }
 
@@ -378,6 +387,7 @@ function resumeSavedProject(key) {
   if (!saved) { renderSavedProjects(); return; }
   hppTrack('project_resumed', saved.type);
   startNewProjectState();
+  trackedOnce.add('project_started');
   const state = restoreProjectState(saved);
   applyProjectState(state);
   if (!activeProjectId) activeProjectId = saved.id || null;
@@ -551,8 +561,8 @@ function resetProjectSelection() {
   updateProjectSummary();
 }
 
-function selectProject(projectType, catalogId = null) {
-  hppTrack('project_started', projectType);
+function selectProject(projectType, catalogId = null, {track = true} = {}) {
+  if (track) trackOnce('project_started', projectType);
   answers = {};
   selectedCatalogId = catalogId || null;
   if ($('projectType')) $('projectType').value = projectType;
@@ -592,6 +602,7 @@ $('mobileMenu')?.querySelectorAll('[data-page-link]').forEach(link => link.addEv
 function setCatalogSelection(id) {
   const item = projectCatalogItem(id);
   if (!item) return;
+  trackOnce('project_started', item.flow);
   selectedCatalogId = item.id;
   answers = {projectCatalogId:item.id, projectCatalogLabel:item.label};
   if ($('projectType')) {
@@ -671,6 +682,11 @@ projectSelect?.addEventListener('change', () => {
     if (option) option.dataset.catalogId = item.id;
   });
 })();
+
+// Guide links such as #plan/deck open with that project chosen. Not counted as
+// a start: the visitor has not done anything in the planner yet.
+const linkedProject = (PROJECT_CATALOG.common || []).find(([id]) => location.hash === '#plan/' + id);
+if (linkedProject) selectProject(linkedProject[2], linkedProject[0], {track: false});
 
 if (addressInput) {
   addressInput.addEventListener('input', () => {
@@ -792,8 +808,12 @@ $('resolve').onclick = async () => {
     // Reuse the id only for a project that has not been saved yet; a new
     // address lookup after a saved plan starts a new project, so the saved
     // plan is never overwritten.
-    state.id = activeProjectId && !storage.get(storageKeyForId(activeProjectId)) ? activeProjectId : newProjectId();
+    const continuesProject = !activeProjectId || !storage.get(storageKeyForId(activeProjectId));
+    state.id = activeProjectId && continuesProject ? activeProjectId : newProjectId();
+    if (!continuesProject) trackedOnce.clear();
     applyProjectState(state);
+    trackOnce('project_started', chosenType);
+    trackOnce('property_checked', chosenType);
     history.pushState(null,'','#plan');
     renderQuestions();
   } catch (e) {
@@ -1063,7 +1083,10 @@ function renderQuestionCard({animate=false, keepActive=false} = {}) {
 
   $('nextQuestion').onclick = () => {
     if (!saveClusterValues(cluster)) {
-      $('questionHint').textContent=`Complete the questions shown above, or use “I'm not sure” to open a clarification.`;
+      const last = cluster[cluster.length-1];
+      $('questionHint').textContent = last.optional
+        ? `Enter an answer, or press “${last.skipLabel || 'Skip'}”.`
+        : `Complete the questions shown above, or use “I'm not sure” to open a clarification.`;
       $('questionHint').classList.add('validation');
       return;
     }
@@ -1126,7 +1149,7 @@ function textControl(q,current,id) {
 function readQuestionValue(q) {
   if (q.kind === 'choice') return document.querySelector('input[name="questionChoice-' + q.id + '"]:checked')?.value;
   if (q.kind === 'multi') return [...document.querySelectorAll('input[name="questionMulti-' + q.id + '"]:checked')].map(input => input.value);
-  if (q.kind === 'text') { const value = document.querySelector('#questionText-' + q.id)?.value.trim(); return value || undefined; }
+  if (q.kind === 'text') { const value = document.querySelector('#questionText-' + q.id)?.value.trim(); return value || (q.optional ? null : undefined); }
   const raw = document.querySelector('#questionNumber-' + q.id)?.value.trim();
   if (raw === '') return undefined;
   const value = Number(raw);

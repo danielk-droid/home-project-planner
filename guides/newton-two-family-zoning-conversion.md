@@ -36,7 +36,7 @@ No. Floor area alone does not establish zoning permission. The use must be allow
 
 - [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
 - [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
 ---

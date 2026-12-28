@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-short-term-rentals/
 - Topic: ADUs
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3); [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu)
@@ -34,11 +34,11 @@ Newton's published ADU guidance says ADUs cannot be used as short-term rentals a
 ## Sources
 
 - [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Nov 13, 2026
-- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Nov 13, 2026
+- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 27, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “Can an ADU be used for Airbnb or short-term rentals in Massachusetts?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-short-term-rentals/
+Suggested citation: Home Project Planner. “Can an ADU be used for Airbnb or short-term rentals in Massachusetts?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-short-term-rentals/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

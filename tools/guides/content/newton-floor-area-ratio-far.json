@@ -3,7 +3,7 @@
  "cluster": "Zoning",
  "eyebrow": "DIMENSIONS",
  "h1": "What is the floor area ratio (FAR) limit in Newton, MA?",
- "title": "Newton Floor Area Ratio (FAR) Limits Explained",
+ "title": "Newton, MA FAR Limits by Lot Size and Zoning District",
  "description": "How Newton defines FAR, the maximum FAR by lot size for SR and MR districts (Ord. Sec. 3.1.9 and 3.2.11), and the City's FAR calculator.",
  "short_answer": "FAR is the gross floor area of all buildings on a lot divided by the lot area. Newton's maximum FAR depends on the district and the lot size. For example, it is 0.46 on SR1 and SR2 lots of 4,999 sq ft or less, and it falls to 0.26 in SR1 at 25,000 sq ft or more. A special permit may allow more.",
  "short_answer_sources": [

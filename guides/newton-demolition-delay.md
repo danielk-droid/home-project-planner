@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay/
 - Topic: Historic
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission)
@@ -19,6 +19,8 @@ Official source: [Newton Historical Commission](https://www.newtonma.gov/governm
 - A Preferably Preserved finding triggers demolition delay. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
 - The delay is 12 months for properties not on the National Register, and 18 months for National Register-listed properties. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
 - A full demolition waiver cannot be granted until at least four months after the Preferably Preserved finding, and it requires Commission approval. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
+- For a partial demolition, a waiver can be requested at the same meeting as the Preferably Preserved finding. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
+- If the property is sold during the delay, the delay period restarts under the new owner. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
 
 ## Questions and answers
 
@@ -46,11 +48,11 @@ A full waiver needs Commission approval and cannot be granted until at least fou
 
 ## Sources
 
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Nov 13, 2026
+- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “What is Newton's demolition delay, and does it apply to my house?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay/
+Suggested citation: Home Project Planner. “What is Newton's demolition delay, and does it apply to my house?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

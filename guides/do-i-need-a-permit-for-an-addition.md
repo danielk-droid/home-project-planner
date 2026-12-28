@@ -7,6 +7,7 @@ ADDITIONS
 # Do I need a permit for a home addition?
 
 In nearly every U.S. community, yes. A home addition adds floor area and structure, so it almost always needs a building permit. It usually needs a zoning check too, because it changes how much of the lot is built on and how close the house sits to the property lines.
+[Plan my addition →](https://home-project-planner-mvp.vercel.app/#plan/addition) Free, no account.
 
 ## Why additions get more review than most projects
 

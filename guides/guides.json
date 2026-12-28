@@ -4,8 +4,8 @@
  "url": "https://home-project-planner-mvp.vercel.app/guides/",
  "publisher": "Home Project Planner",
  "independent": "Not affiliated with, endorsed by, or a service of the City of Newton.",
- "dateModified": "2026-11-13",
- "guideCount": 105,
+ "dateModified": "2026-12-27",
+ "guideCount": 107,
  "howToCite": "Home Project Planner. “<guide question>” Updated <date>. <guide url>",
  "planner": {
   "url": "https://home-project-planner-mvp.vercel.app/#plan",
@@ -63,7 +63,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/building-permit-vs-zoning-approval/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/building-permit-vs-zoning-approval.md",
    "question": "Building permit vs. zoning approval: what's the difference?",
-   "title": "Building Permit vs. Zoning in Newton, MA [2026]",
+   "title": "Building Permit vs. Zoning Approval in Newton, MA",
    "description": "Compare Newton ISD building permits with City Council special permits and ZBA variances. Learn which approval your project needs before you build.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
@@ -127,7 +127,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -195,7 +195,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -349,10 +349,11 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-inspectional-services-department",
     "how-to-close-an-open-permit-in-newton",
     "how-to-get-a-building-permit-in-newton-ma",
     "electrical-plumbing-gas-permits-newton-homeowners"
@@ -363,16 +364,26 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-permit-portal-opengov/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-permit-portal-opengov.md",
    "question": "How do I apply for and track a permit on Newton's online portal?",
-   "title": "Newton Permit Portal: How to Apply and Track Permits",
-   "description": "How Newton's online permitting works: the OpenGov account, starting an application, public record search by address, and checking permits are closed.",
+   "title": "Newton Permit Portal (NewGov): Log In, Apply, Look Up",
+   "description": "Newton's permit portal is NewGov, run on OpenGov. See what needs an account, which departments use it, and how to look up a permit by address.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "Newton's Inspectional Services takes applications online through Apply for Permits, which requires an OpenGov account. The City also provides a public search by address or record number, which you can use to confirm permits are closed before you make the final payment to a contractor.",
+   "updated": "2026-12-27",
+   "short_answer": "Newton's permit portal is called NewGov and runs on OpenGov. Open it at newtonma.portal.opengov.com. You need an account to submit or manage an application. You can search public records by address or record number without signing in.",
    "short_answer_sources": [
+    "https://newtonma.portal.opengov.com/",
+    "https://newtonma.portal.opengov.com/search",
     "https://www.newtonma.gov/government/inspectional-services"
    ],
    "facts": [
+    {
+     "section": "Using the portal",
+     "text": "NewGov lists services by department, including Inspectional Services, Fire, Conservation, Engineering, Planning and the Tree Warden.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/"
+     ],
+     "official_wording": []
+    },
     {
      "section": "Using the portal",
      "text": "Use the City's Apply for Permits link to start or manage an application.",
@@ -391,9 +402,9 @@
     },
     {
      "section": "Using the portal",
-     "text": "The City provides a public search link for address or record-number searches.",
+     "text": "The public search has a Locations tab for addresses and a Records tab for record numbers. Neither asks you to sign in.",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services"
+      "https://newtonma.portal.opengov.com/search"
      ],
      "official_wording": []
     },
@@ -408,6 +419,13 @@
    ],
    "questions": [
     {
+     "question": "Is NewGov the same as OpenGov?",
+     "answer": "NewGov is the City's name for its portal. OpenGov is the company whose software runs it.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/"
+     ]
+    },
+    {
      "question": "Do I need an account to apply?",
      "answer": "Yes. The City says an OpenGov account is required for online applications.",
      "sources": [
@@ -416,9 +434,9 @@
     },
     {
      "question": "Can I look up permits on my address?",
-     "answer": "Yes. The City provides a public search by address or record number.",
+     "answer": "Yes. Use the public record search, which needs no account. Our permit lookup guide walks through it.",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services"
+      "https://newtonma.portal.opengov.com/search"
      ]
     },
     {
@@ -441,9 +459,19 @@
    ],
    "sources": [
     {
+     "title": "NewGov, Newton’s online permit portal",
+     "url": "https://newtonma.portal.opengov.com/",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "NewGov public record search",
+     "url": "https://newtonma.portal.opengov.com/search",
+     "checked": "Dec 27, 2026"
+    },
+    {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "How to Close Open Permits",
@@ -453,10 +481,12 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-permit-lookup-by-address",
+    "newton-inspectional-services-department",
     "how-to-get-a-building-permit-in-newton-ma",
     "how-to-close-an-open-permit-in-newton",
     "newton-building-inspections"
@@ -467,7 +497,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/how-to-close-an-open-permit-in-newton/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/how-to-close-an-open-permit-in-newton.md",
    "question": "How do I close an open permit in Newton, MA?",
-   "title": "Close an Open Building Permit in Newton [Steps]",
+   "title": "How to Close an Open Building Permit in Newton, MA",
    "description": "Find old or expired permits on a Newton property, learn when an inspection is needed, and see how to resolve outstanding work with Inspectional Services.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
@@ -576,12 +606,144 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-permit-lookup-by-address",
     "newton-building-inspections",
     "newton-permit-portal-opengov",
+    "how-to-get-a-building-permit-in-newton-ma"
+   ]
+  },
+  {
+   "slug": "newton-inspectional-services-department",
+   "url": "https://home-project-planner-mvp.vercel.app/guides/newton-inspectional-services-department/",
+   "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-inspectional-services-department.md",
+   "question": "How do I contact Newton's building department?",
+   "title": "Newton, MA Building Department: Phone, Hours, Address",
+   "description": "Newton Inspectional Services: (617) 796-1060, City Hall Room 202, 1000 Commonwealth Ave. Department hours, permit hours and inspector office hours.",
+   "topic": "Permit process",
+   "jurisdiction": "Newton, Massachusetts",
+   "updated": "2026-12-27",
+   "short_answer": "Newton's building department is called Inspectional Services (ISD). Call (617) 796-1060 or go to City Hall, 1000 Commonwealth Avenue, 2nd floor, Room 202. The department is open Monday to Friday, 7:00 AM to 5:00 PM, and issues permits from 8:00 AM to 4:00 PM or as staff is available.",
+   "short_answer_sources": [
+    "https://www.newtonma.gov/government/inspectional-services",
+    "https://www.newtonma.gov/government/inspectional-services/contact-us"
+   ],
+   "facts": [
+    {
+     "section": "Hours",
+     "text": "Department: Monday to Friday, 7:00 AM to 5:00 PM.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Hours",
+     "text": "Permits issued: 8:00 AM to 4:00 PM, or as staff is available.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Hours",
+     "text": "Building, electrical, and plumbing/gas inspectors: office hours 7:00 to 9:00 AM and 3:00 to 4:00 PM.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Hours",
+     "text": "The City says ISD remains closed Tuesday night until further notice.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What ISD handles",
+     "text": "Building, electrical, plumbing and gas permits, inspections, and building and zoning code questions.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What ISD handles",
+     "text": "Applications are filed online and need an OpenGov account.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What ISD handles",
+     "text": "The building permits page links to a City map that shows which inspector covers your location.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services/building-permits"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "When construction is allowed",
+     "text": "Monday to Friday 7:00 AM to 7:00 PM and Saturday 8:00 AM to 7:00 PM. Sundays and holidays need an approved waiver.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    }
+   ],
+   "questions": [
+    {
+     "question": "What is the phone number for the Newton building department?",
+     "answer": "(617) 796-1060, Inspectional Services Department.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services/contact-us"
+     ]
+    },
+    {
+     "question": "Where do I find my building inspector?",
+     "answer": "The City’s building permits page lists the building inspectors and links to a map that identifies the inspector for your location.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services/building-permits"
+     ]
+    },
+    {
+     "question": "Is this the City’s website?",
+     "answer": "No. Home Project Planner is independent. Use the linked City pages for official and current details.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ]
+    }
+   ],
+   "confirm_with_city": [
+    "Current hours before you visit, especially around holidays."
+   ],
+   "sources": [
+    {
+     "title": "Inspectional Services Department",
+     "url": "https://www.newtonma.gov/government/inspectional-services",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "Inspectional Services — Contact Us",
+     "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "Building Permits",
+     "url": "https://www.newtonma.gov/government/inspectional-services/building-permits",
+     "checked": "Dec 27, 2026"
+    }
+   ],
+   "related": [
+    "newton-permit-portal-opengov",
+    "newton-permit-lookup-by-address",
+    "newton-building-inspections",
     "how-to-get-a-building-permit-in-newton-ma"
    ]
   },
@@ -590,11 +752,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma.md",
    "question": "How do I get a building permit in Newton, MA?",
-   "title": "Newton, MA Building Permit: Steps & Fees [2026]",
-   "description": "Apply for a Newton building permit through OpenGov. See which plans to prepare, how review works, and what to expect for fees and inspections.",
+   "title": "Newton, MA Building Permit: How to Apply, Plans and Fees",
+   "description": "Apply for a Newton building permit online through NewGov (OpenGov). See which plans to prepare, the $20 per $1,000 fee, and which inspections to expect.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Apply online through the City's OpenGov permitting system, using the City's Building Permit Application Checklist to assemble signatures, licensing and insurance documents, and plans. Inspectors review the application and issue the permit, and every permit needs a final inspection.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/inspectional-services/building-permits",
@@ -667,7 +829,7 @@
     },
     {
      "section": "Fees",
-     "text": "The published fee schedule charges $20 per $1,000 of estimated construction cost, with fractions rounded up to the next thousand.",
+     "text": "The posted fee schedule charges $20 per $1,000 of estimated construction cost, rounded up to the next thousand, with a $50 residential minimum.",
      "sources": [
       "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
      ],
@@ -728,7 +890,7 @@
     {
      "title": "Building Permits",
      "url": "https://www.newtonma.gov/government/inspectional-services/building-permits",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Building Permit Application Checklist",
@@ -738,7 +900,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "How to Close Open Permits",
@@ -753,19 +915,142 @@
     {
      "title": "Permit Fee Schedule",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
+     "checked": "Dec 27, 2026"
+    }
+   ],
+   "related": [
+    "newton-building-permit-fees-calculation",
+    "newton-permit-portal-opengov",
+    "newton-building-inspections",
+    "building-permit-vs-zoning-approval",
+    "how-to-close-an-open-permit-in-newton"
+   ]
+  },
+  {
+   "slug": "newton-permit-lookup-by-address",
+   "url": "https://home-project-planner-mvp.vercel.app/guides/newton-permit-lookup-by-address/",
+   "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-permit-lookup-by-address.md",
+   "question": "How do I look up a Newton building permit by address?",
+   "title": "Newton, MA Permit Lookup: Search by Address",
+   "description": "Search Newton, MA permits by address, no account needed. Where to find the City's public record search, how to use it, and what each result shows.",
+   "topic": "Permit process",
+   "jurisdiction": "Newton, Massachusetts",
+   "updated": "2026-12-27",
+   "short_answer": "Open the City's NewGov record search, stay on the Locations tab, and type the street address. Pick the address from the list to see its records, with each record's number, type and status. You do not need an account.",
+   "short_answer_sources": [
+    "https://newtonma.portal.opengov.com/search"
+   ],
+   "facts": [
+    {
+     "section": "How to search",
+     "text": "Locations tab: type the house number and street, then choose the matching address. Results can take a few seconds.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "How to search",
+     "text": "Records tab: use this if you already have a record number.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "How to search",
+     "text": "Some addresses appear more than once, for example with unit numbers. Check each match.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What the results show",
+     "text": "An address page lists each record number, its type (such as Building Permit), and a status such as Active, Complete or Stopped.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What the results show",
+     "text": "The list is not only building permits. It can include other City records, such as fire inspections and dog licenses.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What the results show",
+     "text": "Inspectional Services points residents to this search for public permit records by address or record number.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    }
+   ],
+   "questions": [
+    {
+     "question": "Do I need an account to look up a permit?",
+     "answer": "No. The public search opens without signing in. You need an account only to submit or manage an application.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search",
+      "https://www.newtonma.gov/government/inspectional-services"
+     ]
+    },
+    {
+     "question": "No permit shows up. Does that mean the work was never permitted?",
+     "answer": "Do not assume that. We could not confirm how far back the online records go. Ask Inspectional Services at (617) 796-1060 about older work.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services/contact-us"
+     ]
+    },
+    {
+     "question": "How do I check that a contractor closed my permit?",
+     "answer": "Look up the address and check the status. The City advises confirming permits are closed before you make the final payment.",
+     "sources": [
+      "https://newtonma.portal.opengov.com/search",
+      "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits"
+     ]
+    }
+   ],
+   "confirm_with_city": [
+    "Whether older permits for the property are missing from the online search.",
+    "What a status means for your specific permit."
+   ],
+   "sources": [
+    {
+     "title": "NewGov public record search",
+     "url": "https://newtonma.portal.opengov.com/search",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "Inspectional Services Department",
+     "url": "https://www.newtonma.gov/government/inspectional-services",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "Inspectional Services — Contact Us",
+     "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
+     "checked": "Dec 27, 2026"
+    },
+    {
+     "title": "How to Close Open Permits",
+     "url": "https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits",
      "checked": "Nov 13, 2026"
     }
    ],
    "related": [
     "newton-permit-portal-opengov",
-    "newton-building-inspections",
-    "building-permit-vs-zoning-approval",
-    "how-to-close-an-open-permit-in-newton"
+    "how-to-close-an-open-permit-in-newton",
+    "newton-inspectional-services-department",
+    "newton-building-inspections"
    ]
   },
   {
@@ -912,12 +1197,12 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation.md",
    "question": "How does Newton calculate building permit fees for residential renovations?",
-   "title": "Newton Building Permit Fees: Construction Cost and Minimum Charges",
-   "description": "Review the published Newton fee schedule and verify the current amount before budgeting for a permit.",
+   "title": "Newton Building Permit Fees: $20 per $1,000 of Work",
+   "description": "Newton charges $20 per $1,000 of estimated construction cost, with a $50 residential minimum. See the City's example and re-inspection fees.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "A Newton ISD fee schedule lists building and trade permit fees based on estimated construction cost, with a minimum residential permit fee. However, the schedule identifies an original effective date of July 1, 2015, so homeowners should confirm the current fee and any later changes directly with ISD before relying on the listed amounts.",
+   "updated": "2026-12-27",
+   "short_answer": "Newton charges $20 for every $1,000 of estimated construction cost, rounded up to the next thousand. The minimum is $50 for a residential permit. The schedule took effect July 1, 2015 and was still posted on the City’s building permits page on December 27, 2026.",
    "short_answer_sources": [
     "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
     "https://www.newtonma.gov/government/inspectional-services"
@@ -925,7 +1210,31 @@
    "facts": [
     {
      "section": "Published fee method",
-     "text": "Newton's published fee document describes a fee calculated from estimated construction cost and lists a minimum residential fee.",
+     "text": "The $20 per $1,000 rate covers building, electrical, plumbing and gas permits, for new construction and remodeling.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Published fee method",
+     "text": "The minimum permit fee is $50 for residential work and $100 for commercial work.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Published fee method",
+     "text": "The City’s example: a $2,500 job rounds up to $3,000, so the permit fee is $60.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Published fee method",
+     "text": "A first re-inspection costs $50. A second or later re-inspection costs $100.",
      "sources": [
       "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
      ],
@@ -961,12 +1270,12 @@
     {
      "title": "Permit Fee Schedule",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1038,7 +1347,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1184,7 +1493,7 @@
     {
      "title": "Newton Fire Department, Fire Prevention",
      "url": "https://www.newtonma.gov/government/fire/fire-prevention",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Massachusetts About Dig Safe",
@@ -1269,7 +1578,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1347,7 +1656,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1487,7 +1796,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1627,7 +1936,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -1695,10 +2004,11 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "solar-panel-permit-newton-ma",
     "newton-siding-replacement-permit",
     "newton-window-replacement-permit",
     "newton-total-demolition-permit"
@@ -1766,10 +2076,11 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-lead-paint-renovation-rules",
     "newton-siding-replacement-permit",
     "newton-roof-replacement-permit",
     "newton-historic-landmark-regulations"
@@ -1780,7 +2091,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/do-i-need-a-permit-for-a-deck/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/do-i-need-a-permit-for-a-deck.md",
    "question": "Do I need a permit for a deck?",
-   "title": "Newton Deck Permit: Height & Setback Rules [2026]",
+   "title": "Newton Deck Permit: Height & Setback Rules",
    "description": "Learn when a deck needs a Newton building permit and how deck height, location, and yard setbacks affect what you can build or replace.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
@@ -1856,10 +2167,11 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-swimming-pool-permit",
     "newton-shed-permit",
     "newton-driveway-permit",
     "newton-accessory-structure-setbacks"
@@ -1881,7 +2193,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-patio-walkway-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-patio-walkway-permit.md",
    "question": "Do I need a permit for a patio or walkway in Newton, MA?",
-   "title": "Newton Patio and Walkway Permits: Site Plans, Drainage and Historic Review",
+   "title": "Newton Patio and Walkway Permits: What Gets Reviewed",
    "description": "Learn why patio and walkway work can involve Engineering, zoning, stormwater, and historic review even when no building is constructed.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
@@ -1956,6 +2268,8 @@
     }
    ],
    "related": [
+    "newton-swimming-pool-permit",
+    "newton-outdoor-kitchen-fire-pit-permit",
     "newton-driveway-permit",
     "newton-open-space-permeable-surface",
     "newton-stormwater-management-permit"
@@ -2016,7 +2330,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 3.4.3",
@@ -2122,6 +2436,7 @@
     }
    ],
    "related": [
+    "newton-blasting-rock-removal-permit",
     "newton-stormwater-management-permit",
     "newton-grade-plane-height-measurement",
     "newton-drywell-infiltration-drainage"
@@ -2186,7 +2501,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Engineering Division",
@@ -2270,10 +2585,11 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
+    "newton-pergola-trellis-permit",
     "newton-fence-permit",
     "newton-accessory-structure-setbacks",
     "newton-detached-garage-rules"
@@ -2358,7 +2674,7 @@
     {
      "title": "Permit Fee Schedule",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Electrical Permits",
@@ -2373,7 +2689,7 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -2441,7 +2757,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -2592,7 +2908,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -2647,7 +2963,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -2719,12 +3035,12 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Historical Commission",
      "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -2791,7 +3107,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Inspection Requests",
@@ -2868,7 +3184,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -2882,12 +3198,12 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit.md",
    "question": "What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?",
-   "title": "Newton Fire Pit & Outdoor Kitchen Rules [2026]",
-   "description": "Check Newton fire pit rules, gas-line permit needs, outdoor-kitchen setbacks, and when to contact the Newton Fire Department before installation.",
+   "title": "Are Fire Pits Allowed in Newton, MA? Wood vs. Gas",
+   "description": "No wood-burning fire pits: Newton Fire Prevention bans solid-fuel fire pits and outdoor fireplaces. See what to check for a gas fire feature or outdoor kitchen.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "Newton's Fire Prevention guidance says solid-fuel fire pits and outdoor fireplaces are not allowed in the city. An outdoor kitchen or gas fire feature may also involve gas piping or electrical work that requires review through Newton ISD. Confirm the exact appliance and installation requirements before planning the project.",
+   "updated": "2026-12-27",
+   "short_answer": "Wood-burning fire pits are not allowed. Newton Fire Prevention says fire pits and outdoor fireplaces that burn solid fuel are not allowed in the city. A gas fire feature or outdoor kitchen may need gas or electrical permits through Newton ISD. Confirm your exact appliance with Fire Prevention first.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/fire/fire-prevention",
     "https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical"
@@ -2930,7 +3246,7 @@
     {
      "title": "Newton Fire Department, Fire Prevention",
      "url": "https://www.newtonma.gov/government/fire/fire-prevention",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -3002,7 +3318,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -3082,7 +3398,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -3146,7 +3462,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -3228,7 +3544,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -3313,7 +3629,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -3385,7 +3701,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -3842,7 +4158,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -3861,7 +4177,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/how-to-find-your-newton-zoning-district/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/how-to-find-your-newton-zoning-district.md",
    "question": "How do I find my zoning district in Newton, MA?",
-   "title": "Find Your Newton Zoning District [Quick Check]",
+   "title": "How to Find Your Newton, MA Zoning District",
    "description": "Use Newton's GIS map and property card to identify your parcel's zoning district. Learn where to verify the designation before planning work.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -4286,7 +4602,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/how-much-can-i-build-on-my-lot/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/how-much-can-i-build-on-my-lot.md",
    "question": "How much can I build on my lot?",
-   "title": "How Much Can I Build on My Newton Lot? [2026]",
+   "title": "How Much Can I Build on My Newton, MA Lot?",
    "description": "Check Newton lot coverage, floor area ratio (FAR), and open-space rules. Learn which measurements affect your buildable area before planning an addition.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -4390,7 +4706,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-open-space-permeable-surface/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-open-space-permeable-surface.md",
    "question": "What are Newton's minimum open space and permeable surface requirements?",
-   "title": "Newton Open Space and Lot Coverage: Rules by Zoning District",
+   "title": "Newton, MA Open Space Requirements by Zoning District",
    "description": "Compare Newton's published open-space and lot-coverage standards and learn why the property's district and creation date matter.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -4771,7 +5087,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-zoning-setbacks/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-zoning-setbacks.md",
    "question": "What are the zoning setbacks in Newton, MA?",
-   "title": "Newton Zoning Setbacks: Front, Side & Rear [2026]",
+   "title": "Newton Zoning Setbacks: Front, Side and Rear",
    "description": "Find Newton's front, side, and rear yard setback rules by zoning district. See what to check before placing an addition, garage, or deck.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -4954,7 +5270,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-floor-area-ratio-far/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-floor-area-ratio-far.md",
    "question": "What is the floor area ratio (FAR) limit in Newton, MA?",
-   "title": "Newton Floor Area Ratio (FAR) Limits Explained",
+   "title": "Newton, MA FAR Limits by Lot Size and Zoning District",
    "description": "How Newton defines FAR, the maximum FAR by lot size for SR and MR districts (Ord. Sec. 3.1.9 and 3.2.11), and the City's FAR calculator.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -5092,7 +5408,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-lot-coverage-limits/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-lot-coverage-limits.md",
    "question": "What is the maximum lot coverage in Newton, MA?",
-   "title": "Newton Lot Coverage Limits: [2026] Percentages",
+   "title": "Newton Lot Coverage Limits: Percentages by District",
    "description": "Compare Newton building and surface coverage limits by district. Calculate your lot's coverage before adding a patio, driveway, or home addition.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
@@ -5240,6 +5556,7 @@
     }
    ],
    "related": [
+    "newton-pergola-trellis-permit",
     "newton-shed-permit",
     "newton-detached-garage-rules",
     "newton-carport-permit-rules"
@@ -5455,7 +5772,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-zoning-variance-hardship-rules/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-zoning-variance-hardship-rules.md",
    "question": "What legal hardship standard is required to get a zoning variance in Newton, MA?",
-   "title": "Massachusetts and Newton Zoning Variances: The Legal Hardship Test",
+   "title": "Newton Zoning Variances: The Legal Hardship Test",
    "description": "Review the three statutory findings a zoning authority must make before granting a variance.",
    "topic": "Zoning relief & appeals",
    "jurisdiction": "Newton, Massachusetts",
@@ -5667,7 +5984,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-owner-occupancy-rules/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-owner-occupancy-rules.md",
    "question": "Can a city require owner occupancy for an ADU in Massachusetts?",
-   "title": "Massachusetts ADU Owner-Occupancy Rules [2026]",
+   "title": "Massachusetts ADU Owner-Occupancy Rules",
    "description": "Learn what the Affordable Homes Act changed for ADU owner-occupancy, which restrictions municipalities may impose, and what homeowners should confirm.",
    "topic": "ADUs",
    "jurisdiction": "Massachusetts",
@@ -5721,7 +6038,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -5740,11 +6057,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-short-term-rentals/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-short-term-rentals.md",
    "question": "Can an ADU be used for Airbnb or short-term rentals in Massachusetts?",
-   "title": "Massachusetts and Newton ADU Short-Term Rental Rules",
-   "description": "Learn how state ADU law treats short-term rentals and what Newton currently says about renting an ADU.",
+   "title": "Can You Airbnb an ADU in Newton, MA?",
+   "description": "No. Newton says ADUs cannot be short-term rentals and must be rented for more than 30 days. See what Massachusetts law lets cities restrict.",
    "topic": "ADUs",
    "jurisdiction": "Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Massachusetts state law allows municipalities to impose restrictions or prohibitions on short-term rentals of ADUs. Newton says its ADUs cannot be used as short-term rentals and must be rented for a period of more than 30 days. Confirm whether any separate rental registration or other housing requirements apply.",
    "short_answer_sources": [
     "https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3",
@@ -5792,7 +6109,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -5860,7 +6177,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "760 CMR 71.00 — Protected Use ADUs",
@@ -6202,7 +6519,7 @@
    "description": "Newton accessory dwelling unit rules from Ord. Sec. 6.7.1: one per lot, no extra parking, 30-day minimum rentals, and size limits for internal and detached ADUs.",
    "topic": "ADUs",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Newton allows one ADU per lot on a single- or two-family property, in any zoning district. No extra parking is required, the ADU can't be sold separately, and rentals must be at least 30 days. The baseline size is 1,000 sq ft or 50% of the home's floor area, whichever is less, and a special permit can allow more.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
@@ -6235,9 +6552,10 @@
     },
     {
      "section": "Core rules (Ord. Sec. 6.7.1)",
-     "text": "Minimum rental or occupancy term of 30 days for either dwelling (Sec. 6.7.1.C.4).",
+     "text": "The ordinance sets a minimum rental or occupancy term of 30 days for either dwelling (Sec. 6.7.1.C.4). Newton Planning’s ADU page says “more than 30 days.”",
      "sources": [
-      "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
+      "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000",
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
      ],
      "official_wording": []
     },
@@ -6272,6 +6590,14 @@
       "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
      ],
      "official_wording": []
+    },
+    {
+     "section": "Size",
+     "text": "Newton Planning says a detached ADU can reach 1,200 sq ft or 50%, whichever is smaller, without a special permit if the owner lives on the property, or if it reuses an existing structure and the City’s four-year certificate-of-occupancy condition is met.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
+     ],
+     "official_wording": []
     }
    ],
    "questions": [
@@ -6291,16 +6617,18 @@
     },
     {
      "question": "Can I Airbnb my ADU in Newton?",
-     "answer": "The ordinance sets a minimum rental or occupancy term of 30 days (Sec. 6.7.1.C.4).",
+     "answer": "No. Newton Planning says ADUs cannot be used as short-term rentals and must be rented for more than 30 days. The ordinance sets a 30-day minimum (Sec. 6.7.1.C.4).",
      "sources": [
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
       "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
      ]
     },
     {
      "question": "How big can a detached ADU be in Newton?",
-     "answer": "1,000 sq ft or 50% of the total gross floor area, whichever is less, or up to 1,500 sq ft by special permit.",
+     "answer": "1,000 sq ft or 50% of the total gross floor area, whichever is less. Newton Planning lists conditions that allow up to 1,200 sq ft by right. A special permit can allow up to 1,500 sq ft.",
      "sources": [
-      "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000"
+      "https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000",
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
      ]
     },
     {
@@ -6326,7 +6654,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30",
@@ -6335,6 +6663,7 @@
     }
    ],
    "related": [
+    "massachusetts-adu-short-term-rentals",
     "are-adus-allowed-in-massachusetts",
     "how-big-can-an-adu-be-in-massachusetts",
     "newton-special-permits-and-variances"
@@ -6346,11 +6675,11 @@
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-detached-adu-rules.md",
    "question": "What are the specific rules and setbacks for building a detached ADU in Newton, MA?",
    "title": "Newton Detached ADU Rules: Size, Height, Setbacks and Permits",
-   "description": "Review Newton's current detached ADU size and setback standards and identify which larger-unit paths require additional approval.",
+   "description": "Newton detached ADU limits: 1,000 sq ft by right, up to 1,200 with conditions, 1,500 by special permit, plus the height and 5-foot setback rules.",
    "topic": "ADUs",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "Newton allows a new detached ADU by right up to 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Certain existing accessory structures and owner-occupancy situations may qualify for a detached ADU up to 1,200 square feet, while a detached ADU up to 1,500 square feet requires a special permit. Setbacks and height depend on the local ordinance and building design.",
+   "updated": "2026-12-27",
+   "short_answer": "Newton allows a new detached ADU by right up to 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Certain existing accessory structures and owner-occupancy situations may qualify for a detached ADU up to 1,200 square feet, while a detached ADU up to 1,500 square feet requires a special permit. It can be up to 2.5 stories or 36 feet tall. A lower one, up to 1.5 stories and 22 feet, may sit 5 feet from the side and rear lines.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
     "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852292948"
@@ -6370,6 +6699,30 @@
      "sources": [
       "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
       "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852292948"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Height and setbacks",
+     "text": "A detached ADU can be up to 2.5 stories or 36 feet. It must meet the setbacks for a detached single-family home in its zoning district.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Height and setbacks",
+     "text": "If it is no taller than 1.5 stories and 22 feet, it must be at least 5 feet from the side and back property lines, with the usual front setback.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Height and setbacks",
+     "text": "Detached ADUs are not subject to the 700 sq ft footprint limit for other accessory buildings.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu"
      ],
      "official_wording": []
     }
@@ -6395,7 +6748,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 6.7",
@@ -6473,7 +6826,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -6487,7 +6840,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-setback-protections/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-setback-protections.md",
    "question": "What does Massachusetts law say about municipal setbacks for ADUs?",
-   "title": "Massachusetts ADU Setback Protections: State Law and Local Zoning",
+   "title": "Massachusetts ADU Setbacks: State Law vs. Local Rules",
    "description": "Understand why state ADU law does not erase local dimensional rules and how the protected-use standard applies.",
    "topic": "ADUs",
    "jurisdiction": "Massachusetts",
@@ -6554,7 +6907,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "760 CMR 71.00, Protected Use Accessory Dwelling Units",
@@ -6621,7 +6974,7 @@
     {
      "title": "Newton Accessory Dwelling Units (ADU)",
      "url": "https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 6.7",
@@ -6645,7 +6998,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-tree-removal-permit-process/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-tree-removal-permit-process.md",
    "question": "How do I apply for a tree removal permit in Newton, MA?",
-   "title": "Newton Tree Removal Permit: Steps & Rules [2026]",
+   "title": "Newton Tree Removal Permit: Steps and Rules",
    "description": "Learn when Newton's Tree Preservation Ordinance applies, how to submit a removal application, and what review or replacement requirements may follow.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
@@ -6701,6 +7054,7 @@
     }
    ],
    "related": [
+    "newton-tree-preservation-ordinance",
     "newton-tree-replacement-mitigation-fees",
     "newton-total-demolition-permit",
     "newton-stormwater-management-permit"
@@ -6759,7 +7113,7 @@
     {
      "title": "Newton Historical Commission",
      "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Newton Historic Preservation, Submit an Application",
@@ -6783,11 +7137,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/historic-home-renovation/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/historic-home-renovation.md",
    "question": "Renovating a historic home or a house in a historic district",
-   "title": "Newton Historic Home Renovation: [2026] Rules",
-   "description": "Planning work on a Newton home over 50 years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval.",
+   "title": "Newton Historic Home Renovation Rules",
+   "description": "Planning work on a Newton home 50 or more years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
-   "short_answer": "Planning work on a Newton home over 50 years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval."
+   "short_answer": "Planning work on a Newton home 50 or more years old? Check demolition-delay rules, Historical Commission review, and which renovations may need approval."
   },
   {
    "slug": "newton-tree-replacement-mitigation-fees",
@@ -6866,11 +7220,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay.md",
    "question": "What is Newton's demolition delay, and does it apply to my house?",
-   "title": "Newton Demolition Delay: Review for Buildings 50+ Years Old",
+   "title": "Newton Demolition Delay: 12 or 18 Months, and Waivers",
    "description": "Newton Historical Commission demolition review: buildings 50+ years old (including garages and sheds), partial demolition, 12- and 18-month delays, and waivers.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Full or partial demolition of any building at least 50 years old, including garages and sheds, needs Newton Historical Commission review. If the Commission finds the building Preferably Preserved, demolition is delayed 12 months, or 18 months for National Register-listed properties.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
@@ -6915,6 +7269,22 @@
       "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
      ],
      "official_wording": []
+    },
+    {
+     "section": "The delay",
+     "text": "For a partial demolition, a waiver can be requested at the same meeting as the Preferably Preserved finding.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "The delay",
+     "text": "If the property is sold during the delay, the delay period restarts under the new owner.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
+     ],
+     "official_wording": []
     }
    ],
    "questions": [
@@ -6955,7 +7325,7 @@
     {
      "title": "Newton Historical Commission",
      "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Historic Preservation",
@@ -6978,7 +7348,7 @@
    "description": "Review Newton's demolition application and historic-review process before planning to remove a house or other older structure.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Demolishing a house requires City permitting, and a structure at least 50 years old must go through Newton's historic-review process. The Newton Historical Commission determines whether an older structure is historically significant and preferably preserved before the demolition process proceeds. The sources reviewed do not establish one guaranteed demolition timeline for every property.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
@@ -6988,9 +7358,10 @@
    "facts": [
     {
      "section": "Historic review for older structures",
-     "text": "Newton requires historical review for partial or total demolition of a building over 50 years old.",
+     "text": "Newton requires historical review for partial or total demolition of a building 50 or more years old.",
      "sources": [
-      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
      ],
      "official_wording": []
     },
@@ -7029,12 +7400,12 @@
     {
      "title": "Newton Historical Commission",
      "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -7146,8 +7517,8 @@
    "description": "Learn when an addition or major renovation may count as partial demolition of an older structure.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "Newton says an addition to a building over 50 years old may qualify as partial demolition if it removes 50% or more of the roof or removes or encloses 50% or more of an exterior wall. These projects must be submitted for historical review. The Commission may also review removal of historic architectural features in certain cases.",
+   "updated": "2026-12-27",
+   "short_answer": "Newton says an addition to a building 50 or more years old may qualify as partial demolition if it removes 50% or more of the roof or removes or encloses 50% or more of an exterior wall. These projects must be submitted for historical review. The Commission may also review removal of historic architectural features in certain cases.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
     "https://www.newtonma.gov/how-do-i/view/frequently-asked-questions"
@@ -7162,10 +7533,19 @@
      "official_wording": []
     },
     {
-     "section": "Historic review",
-     "text": "Newton's historic review process covers partial demolition of buildings over 50 years old.",
+     "section": "Roof and exterior wall thresholds",
+     "text": "For a partial demolition, you can ask for a waiver of the delay at the same meeting where the building is found Preferably Preserved.",
      "sources": [
-      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Historic review",
+     "text": "Newton's historic review process covers partial demolition of buildings 50 or more years old.",
+     "sources": [
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
+      "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
      ],
      "official_wording": []
     }
@@ -7173,7 +7553,7 @@
    "questions": [
     {
      "question": "Can adding a large rear addition trigger demolition review?",
-     "answer": "Yes. Newton says an addition may qualify as partial demolition when it involves removal of at least half of the roof or removal or enclosure of at least half of an exterior wall on a structure over 50 years old.",
+     "answer": "Yes. Newton says an addition may qualify as partial demolition when it involves removal of at least half of the roof or removal or enclosure of at least half of an exterior wall on a structure 50 or more years old.",
      "sources": [
       "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission"
      ]
@@ -7190,7 +7570,7 @@
     {
      "title": "Newton Historical Commission",
      "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "https://www.newtonma.gov/how-do-i/view/frequently-asked-questions",
@@ -7286,7 +7666,7 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-tree-preservation-ordinance/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-tree-preservation-ordinance.md",
    "question": "Do I need a permit to cut down a tree in Newton, MA?",
-   "title": "Newton Tree Preservation Ordinance: [2026] Rules",
+   "title": "Newton Tree Preservation Ordinance: Rules for Homeowners",
    "description": "Check Newton tree-size thresholds, diameter at breast height (DBH), replacement-tree requirements, and mitigation fees before removing or damaging trees.",
    "topic": "Site & environment",
    "jurisdiction": "Newton, Massachusetts",
@@ -7905,11 +8285,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-energy-code-all-electric-rules/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-energy-code-all-electric-rules.md",
    "question": "Do new homes and renovations in Newton have to be all-electric?",
-   "title": "Newton Energy Code & All-Electric Rules for Homes",
+   "title": "Newton All-Electric Rules: New Homes and Major Renovations",
    "description": "Newton's Specialized Energy Code (since 2024) and fossil-fuel-free ordinance: electrified heating, cooling, cooking and drying for new builds and major renovations.",
    "topic": "Energy & mechanical",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-27",
    "short_answer": "Yes, for projects that trigger the rules. Newton says complete building permit applications received after January 1, 2024 fall under the Specialized Energy Code. Starting January 1, 2025, all new construction and major renovation projects must electrify heating, cooling, cooking and clothes drying.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/inspectional-services/energy-code"
@@ -7933,7 +8313,7 @@
     },
     {
      "section": "What Newton says",
-     "text": "Newton's 2026 notice says projects that trigger the fossil-fuel ordinance must be fully all-electric.",
+     "text": "As of January 1, 2026, the City says major renovations and additions over 1,000 sq ft can no longer keep natural gas cooking. Projects that trigger the ordinance must be fully all-electric.",
      "sources": [
       "https://www.newtonma.gov/government/inspectional-services/energy-code"
      ],
@@ -7979,7 +8359,7 @@
     {
      "title": "Energy Code / Fossil Fuel-Free",
      "url": "https://www.newtonma.gov/government/inspectional-services/energy-code",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Electrical Permits",
@@ -7989,7 +8369,7 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [
@@ -8139,7 +8519,7 @@
     {
      "title": "Inspectional Services — Contact Us",
      "url": "https://www.newtonma.gov/government/inspectional-services/contact-us",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 27, 2026"
     }
    ],
    "related": [

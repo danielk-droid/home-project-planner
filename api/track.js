@@ -3,7 +3,7 @@
 import { json, googleConfig, accessToken, sheets, ensureTab, limiter, sameOrigin, nodeAdapter } from './_google.js';
 
 const SCOPE = 'https://www.googleapis.com/auth/spreadsheets';
-export const EVENTS = new Set(['visit', 'project_started', 'plan_generated', 'project_resumed']);
+export const EVENTS = new Set(['visit', 'project_started', 'property_checked', 'plan_generated', 'project_resumed']);
 export const SOURCES = new Set(['direct', 'search', 'social', 'ai', 'referral', 'internal']);
 const HEADER = ['timestamp', 'event', 'project_type', 'returning_visitor', 'source', 'referrer_domain', 'landing_page'];
 const limited = limiter(60, 10 * 60 * 1000);

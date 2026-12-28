@@ -1,10 +1,10 @@
 # What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?
 
-> Newton's Fire Prevention guidance says solid-fuel fire pits and outdoor fireplaces are not allowed in the city. An outdoor kitchen or gas fire feature may also involve gas piping or electrical work that requires review through Newton ISD. Confirm the exact appliance and installation requirements before planning the project.
+> Wood-burning fire pits are not allowed. Newton Fire Prevention says fire pits and outdoor fireplaces that burn solid fuel are not allowed in the city. A gas fire feature or outdoor kitchen may need gas or electrical permits through Newton ISD. Confirm your exact appliance with Fire Prevention first.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention); [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical)
@@ -34,11 +34,11 @@ Newton Fire Prevention says solid-fuel fire pits and outdoor fireplaces are not 
 
 ## Sources
 
-- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Nov 13, 2026
+- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Dec 27, 2026
 - [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
+Suggested citation: Home Project Planner. “What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

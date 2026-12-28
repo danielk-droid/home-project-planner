@@ -3,7 +3,7 @@
  "cluster": "Permits by project",
  "eyebrow": "PATIOS AND WALKWAYS",
  "h1": "Do I need a permit for a patio or walkway in Newton, MA?",
- "title": "Newton Patio and Walkway Permits: Site Plans, Drainage and Historic Review",
+ "title": "Newton Patio and Walkway Permits: What Gets Reviewed",
  "description": "Learn why patio and walkway work can involve Engineering, zoning, stormwater, and historic review even when no building is constructed.",
  "short_answer": "A patio or walkway is not automatically covered by the state building-code exemption for sidewalks and driveways. Newton Engineering reviews expansions of impervious surface, including patios, and grade alterations. Properties in a Local Historic District also need historic review for exterior hardscaping changes.",
  "short_answer_sources": [
@@ -50,6 +50,8 @@
   }
  ],
  "related": [
+  "newton-swimming-pool-permit",
+  "newton-outdoor-kitchen-fire-pit-permit",
   "newton-driveway-permit",
   "newton-open-space-permeable-surface",
   "newton-stormwater-management-permit"

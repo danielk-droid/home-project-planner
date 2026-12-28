@@ -1,0 +1,114 @@
+{
+ "slug": "newton-inspectional-services-department",
+ "cluster": "Permit process",
+ "eyebrow": "BUILDING DEPARTMENT",
+ "h1": "How do I contact Newton's building department?",
+ "title": "Newton, MA Building Department: Phone, Hours, Address",
+ "description": "Newton Inspectional Services: (617) 796-1060, City Hall Room 202, 1000 Commonwealth Ave. Department hours, permit hours and inspector office hours.",
+ "short_answer": "Newton's building department is called Inspectional Services (ISD). Call (617) 796-1060 or go to City Hall, 1000 Commonwealth Avenue, 2nd floor, Room 202. The department is open Monday to Friday, 7:00 AM to 5:00 PM, and issues permits from 8:00 AM to 4:00 PM or as staff is available.",
+ "short_answer_sources": [
+  "isd",
+  "isd-contact"
+ ],
+ "sections": [
+  {
+   "heading": "Hours",
+   "facts": [
+    {
+     "text": "Department: Monday to Friday, 7:00 AM to 5:00 PM.",
+     "sources": [
+      "isd"
+     ]
+    },
+    {
+     "text": "Permits issued: 8:00 AM to 4:00 PM, or as staff is available.",
+     "sources": [
+      "isd"
+     ]
+    },
+    {
+     "text": "Building, electrical, and plumbing/gas inspectors: office hours 7:00 to 9:00 AM and 3:00 to 4:00 PM.",
+     "sources": [
+      "isd"
+     ]
+    },
+    {
+     "text": "The City says ISD remains closed Tuesday night until further notice.",
+     "sources": [
+      "isd"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What ISD handles",
+   "facts": [
+    {
+     "text": "Building, electrical, plumbing and gas permits, inspections, and building and zoning code questions.",
+     "sources": [
+      "isd"
+     ]
+    },
+    {
+     "text": "Applications are filed online and need an OpenGov account.",
+     "sources": [
+      "isd"
+     ]
+    },
+    {
+     "text": "The building permits page links to a City map that shows which inspector covers your location.",
+     "sources": [
+      "bp"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "When construction is allowed",
+   "facts": [
+    {
+     "text": "Monday to Friday 7:00 AM to 7:00 PM and Saturday 8:00 AM to 7:00 PM. Sundays and holidays need an approved waiver.",
+     "sources": [
+      "isd"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is the phone number for the Newton building department?",
+   "a": "(617) 796-1060, Inspectional Services Department.",
+   "sources": [
+    "isd-contact"
+   ]
+  },
+  {
+   "q": "Where do I find my building inspector?",
+   "a": "The City’s building permits page lists the building inspectors and links to a map that identifies the inspector for your location.",
+   "sources": [
+    "bp"
+   ]
+  },
+  {
+   "q": "Is this the City’s website?",
+   "a": "No. Home Project Planner is independent. Use the linked City pages for official and current details.",
+   "sources": [
+    "isd"
+   ]
+  }
+ ],
+ "confirm": {
+  "items": [
+   "Current hours before you visit, especially around holidays."
+  ],
+  "office": "isd-contact"
+ },
+ "related": [
+  "newton-permit-portal-opengov",
+  "newton-permit-lookup-by-address",
+  "newton-building-inspections",
+  "how-to-get-a-building-permit-in-newton-ma"
+ ],
+ "date": "2026-12-27"
+}

@@ -5,7 +5,7 @@
  "h1": "When does an addition or remodel trigger Newton's demolition delay ordinance?",
  "title": "Newton Partial Demolition Rules: Roof and Exterior Wall Removal",
  "description": "Learn when an addition or major renovation may count as partial demolition of an older structure.",
- "short_answer": "Newton says an addition to a building over 50 years old may qualify as partial demolition if it removes 50% or more of the roof or removes or encloses 50% or more of an exterior wall. These projects must be submitted for historical review. The Commission may also review removal of historic architectural features in certain cases.",
+ "short_answer": "Newton says an addition to a building 50 or more years old may qualify as partial demolition if it removes 50% or more of the roof or removes or encloses 50% or more of an exterior wall. These projects must be submitted for historical review. The Commission may also review removal of historic architectural features in certain cases.",
  "short_answer_sources": [
   "nhc",
   "nwt-view-frequently-asked-questions"
@@ -19,6 +19,12 @@
      "sources": [
       "nhc"
      ]
+    },
+    {
+     "text": "For a partial demolition, you can ask for a waiver of the delay at the same meeting where the building is found Preferably Preserved.",
+     "sources": [
+      "nhc"
+     ]
     }
    ]
   },
@@ -26,9 +32,10 @@
    "heading": "Historic review",
    "facts": [
     {
-     "text": "Newton's historic review process covers partial demolition of buildings over 50 years old.",
+     "text": "Newton's historic review process covers partial demolition of buildings 50 or more years old.",
      "sources": [
-      "nwt-historic-preservation-submit-an-application"
+      "nwt-historic-preservation-submit-an-application",
+      "nhc"
      ]
     }
    ]
@@ -37,7 +44,7 @@
  "qa": [
   {
    "q": "Can adding a large rear addition trigger demolition review?",
-   "a": "Yes. Newton says an addition may qualify as partial demolition when it involves removal of at least half of the roof or removal or enclosure of at least half of an exterior wall on a structure over 50 years old.",
+   "a": "Yes. Newton says an addition may qualify as partial demolition when it involves removal of at least half of the roof or removal or enclosure of at least half of an exterior wall on a structure 50 or more years old.",
    "sources": [
     "nhc"
    ]
@@ -48,7 +55,7 @@
   "newton-historic-landmark-regulations",
   "newton-second-story-addition"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-27",
  "confirm": {
   "items": [
    "The structure's age and whether the 50-year threshold is met",

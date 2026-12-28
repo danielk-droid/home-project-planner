@@ -3,16 +3,24 @@
  "cluster": "Permit process",
  "eyebrow": "PERMIT PROCESS",
  "h1": "How do I apply for and track a permit on Newton's online portal?",
- "title": "Newton Permit Portal: How to Apply and Track Permits",
- "description": "How Newton's online permitting works: the OpenGov account, starting an application, public record search by address, and checking permits are closed.",
- "short_answer": "Newton's Inspectional Services takes applications online through Apply for Permits, which requires an OpenGov account. The City also provides a public search by address or record number, which you can use to confirm permits are closed before you make the final payment to a contractor.",
+ "title": "Newton Permit Portal (NewGov): Log In, Apply, Look Up",
+ "description": "Newton's permit portal is NewGov, run on OpenGov. See what needs an account, which departments use it, and how to look up a permit by address.",
+ "short_answer": "Newton's permit portal is called NewGov and runs on OpenGov. Open it at newtonma.portal.opengov.com. You need an account to submit or manage an application. You can search public records by address or record number without signing in.",
  "short_answer_sources": [
+  "newgov",
+  "newgov-search",
   "isd"
  ],
  "sections": [
   {
    "heading": "Using the portal",
    "facts": [
+    {
+     "text": "NewGov lists services by department, including Inspectional Services, Fire, Conservation, Engineering, Planning and the Tree Warden.",
+     "sources": [
+      "newgov"
+     ]
+    },
     {
      "text": "Use the City's Apply for Permits link to start or manage an application.",
      "sources": [
@@ -26,9 +34,9 @@
      ]
     },
     {
-     "text": "The City provides a public search link for address or record-number searches.",
+     "text": "The public search has a Locations tab for addresses and a Records tab for record numbers. Neither asks you to sign in.",
      "sources": [
-      "isd"
+      "newgov-search"
      ]
     },
     {
@@ -42,6 +50,13 @@
  ],
  "qa": [
   {
+   "q": "Is NewGov the same as OpenGov?",
+   "a": "NewGov is the City's name for its portal. OpenGov is the company whose software runs it.",
+   "sources": [
+    "newgov"
+   ]
+  },
+  {
    "q": "Do I need an account to apply?",
    "a": "Yes. The City says an OpenGov account is required for online applications.",
    "sources": [
@@ -50,9 +65,9 @@
   },
   {
    "q": "Can I look up permits on my address?",
-   "a": "Yes. The City provides a public search by address or record number.",
+   "a": "Yes. Use the public record search, which needs no account. Our permit lookup guide walks through it.",
    "sources": [
-    "isd"
+    "newgov-search"
    ]
   },
   {
@@ -77,9 +92,11 @@
   "office": "isd-contact"
  },
  "related": [
+  "newton-permit-lookup-by-address",
+  "newton-inspectional-services-department",
   "how-to-get-a-building-permit-in-newton-ma",
   "how-to-close-an-open-permit-in-newton",
   "newton-building-inspections"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-27"
 }

@@ -45,7 +45,7 @@ The City advises waiting until after the final inspection and closure in the sys
 ## Sources
 
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Nov 13, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do I close an open permit in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-close-an-open-permit-in-newton/

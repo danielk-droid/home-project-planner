@@ -1,22 +1,27 @@
 # How do I apply for and track a permit on Newton's online portal?
 
-> Newton's Inspectional Services takes applications online through Apply for Permits, which requires an OpenGov account. The City also provides a public search by address or record number, which you can use to confirm permits are closed before you make the final payment to a contractor.
+> Newton's permit portal is called NewGov and runs on OpenGov. Open it at newtonma.portal.opengov.com. You need an account to submit or manage an application. You can search public records by address or record number without signing in.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-permit-portal-opengov/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/); [NewGov public record search](https://newtonma.portal.opengov.com/search); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
 
 ## Using the portal
 
+- NewGov lists services by department, including Inspectional Services, Fire, Conservation, Engineering, Planning and the Tree Warden. (Source: [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/))
 - Use the City's Apply for Permits link to start or manage an application. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
 - An OpenGov account is required for online applications. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
-- The City provides a public search link for address or record-number searches. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+- The public search has a Locations tab for addresses and a Records tab for record numbers. Neither asks you to sign in. (Source: [NewGov public record search](https://newtonma.portal.opengov.com/search))
 - Check the permitting website to confirm permits are closed before you pay the contractor in full. (Source: [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits))
 
 ## Questions and answers
+
+### Is NewGov the same as OpenGov?
+
+NewGov is the City's name for its portal. OpenGov is the company whose software runs it. (Source: [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/))
 
 ### Do I need an account to apply?
 
@@ -24,7 +29,7 @@ Yes. The City says an OpenGov account is required for online applications. (Sour
 
 ### Can I look up permits on my address?
 
-Yes. The City provides a public search by address or record number. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+Yes. Use the public record search, which needs no account. Our permit lookup guide walks through it. (Source: [NewGov public record search](https://newtonma.portal.opengov.com/search))
 
 ### When should I check my permit status?
 
@@ -41,12 +46,14 @@ Inspectional Services at (617) 796-1060, City Hall Room 202. (Source: [Inspectio
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/) — checked Dec 27, 2026
+- [NewGov public record search](https://newtonma.portal.opengov.com/search) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Nov 13, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---
-Suggested citation: Home Project Planner. “How do I apply for and track a permit on Newton's online portal?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-permit-portal-opengov/
+Suggested citation: Home Project Planner. “How do I apply for and track a permit on Newton's online portal?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-permit-portal-opengov/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

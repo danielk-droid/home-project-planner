@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 27, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits); [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564)
@@ -22,7 +22,7 @@ Official source: [Building Permits](https://www.newtonma.gov/government/inspecti
 
 ## Fees
 
-- The published fee schedule charges $20 per $1,000 of estimated construction cost, with fractions rounded up to the next thousand. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
+- The posted fee schedule charges $20 per $1,000 of estimated construction cost, rounded up to the next thousand, with a $50 residential minimum. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 
 ## Questions and answers
 
@@ -59,16 +59,16 @@ City Hall, 1000 Commonwealth Ave, second floor, Room 202. Phone (617) 796-1060. 
 
 ## Sources
 
-- [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits) — checked Nov 13, 2026
+- [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits) — checked Dec 27, 2026
 - [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
 - [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Nov 13, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---
-Suggested citation: Home Project Planner. “How do I get a building permit in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
+Suggested citation: Home Project Planner. “How do I get a building permit in Newton, MA?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

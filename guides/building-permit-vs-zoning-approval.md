@@ -7,6 +7,7 @@ PERMITS AND ZONING
 # Building permit vs. zoning approval: what's the difference?
 
 A building permit asks whether the work is built safely and to code. Zoning asks whether that building is allowed at that size and in that spot on the lot. Many projects need both, and passing one does not mean you pass the other.
+[Plan my project →](https://home-project-planner-mvp.vercel.app/#plan) Free, no account.
 
 ## The building permit
 
