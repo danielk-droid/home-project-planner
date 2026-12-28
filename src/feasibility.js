@@ -13,7 +13,8 @@ const HISTORIC_REVIEW = new Set([
   'property.preservation-restriction',
   'property.national-register',
   'property.historic-age',
-  'property.historic-age-demolition'
+  'property.historic-age-demolition',
+  'property.demolition-review'
 ]);
 
 const ZONING_UNRESOLVED = new Set([
@@ -26,7 +27,8 @@ const HISTORIC_UNRESOLVED = new Set([
   'property.historic-age-boundary-exterior',
   'property.historic-age-unknown',
   'project.historic-status-uncertain',
-  'project.age-boundary-uncertain'
+  'project.age-boundary-uncertain',
+  'property.demolition-review-uncertain'
 ]);
 
 export function feasibilitySummary(plan = {}) {

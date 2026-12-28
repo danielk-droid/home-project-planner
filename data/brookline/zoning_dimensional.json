@@ -1,0 +1,155 @@
+{
+ "source": {
+  "id": "brookline-zoning-table",
+  "officialUrl": "https://ecode360.com/36311797",
+  "textVerifiedAgainst": "Zoning By-Law Table 5.01 on eCode360, read 2026-12-28"
+ },
+ "scope": "One-family homes in S, SC, T-5, T-6 and F-1.0; two-family homes in T-5, T-6 and F-1.0; three-family homes in F-1.0. Attached homes, SC conversions to two units, T-5(NH), M and overlay districts are outside this screen.",
+ "districts": {
+  "S-40": {
+   "one": {
+    "far": 0.15,
+    "front": 30,
+    "side": 20,
+    "rear": 50,
+    "height": 35
+   }
+  },
+  "S-25": {
+   "one": {
+    "far": 0.2,
+    "front": 30,
+    "side": 20,
+    "rear": 50,
+    "height": 35
+   }
+  },
+  "S-15": {
+   "one": {
+    "far": 0.25,
+    "front": 25,
+    "side": 15,
+    "rear": 40,
+    "height": 35
+   }
+  },
+  "S-0.5P": {
+   "one": {
+    "far": 0.25,
+    "front": 25,
+    "side": 15,
+    "rear": 40,
+    "height": 35
+   }
+  },
+  "S-10": {
+   "one": {
+    "far": 0.3,
+    "front": 20,
+    "side": 10,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "S-7": {
+   "one": {
+    "far": 0.35,
+    "front": 20,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "S-0.75P": {
+   "one": {
+    "far": 0.35,
+    "front": 20,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "S-4": {
+   "one": {
+    "far": 1,
+    "front": 15,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "SC-7": {
+   "one": {
+    "far": 0.35,
+    "front": 20,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "SC-10": {
+   "one": {
+    "far": 0.35,
+    "front": 20,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "T-6": {
+   "one": {
+    "far": 0.75,
+    "front": 15,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   },
+   "two": {
+    "far": 0.75,
+    "front": 15,
+    "side": 10,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "T-5": {
+   "one": {
+    "far": 1,
+    "front": 15,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   },
+   "two": {
+    "far": 1,
+    "front": 15,
+    "side": 10,
+    "rear": 30,
+    "height": 35
+   }
+  },
+  "F-1.0": {
+   "one": {
+    "far": 1,
+    "front": 15,
+    "side": 7.5,
+    "rear": 30,
+    "height": 35
+   },
+   "two": {
+    "far": 1,
+    "front": 15,
+    "side": 10,
+    "rear": 30,
+    "height": 35
+   },
+   "three": {
+    "far": 1,
+    "front": 15,
+    "side": 10,
+    "rear": 30,
+    "height": 40
+   }
+  }
+ }
+}

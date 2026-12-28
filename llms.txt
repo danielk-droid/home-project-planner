@@ -159,7 +159,7 @@
 
 ## Brookline, Massachusetts
 
-A separate guide set for a different town. Newton rules do not apply in Brookline.
+A separate planner and guide set for a different town. Newton rules do not apply in Brookline. Free property planner: https://home-project-planner-mvp.vercel.app/brookline/
 
 - [Can I build an ADU in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-adu-rules.md): Yes, one ADU by right: up to 900 sq ft or half your home’s floor area, whichever is smaller. See Brookline’s new rules, approved September 21, 2026.
 - [Can I finish my attic or basement in Brookline, MA if I’m at the floor area limit?](https://home-project-planner-mvp.vercel.app/brookline/brookline-attic-basement-floor-area.md): In S and SC districts, a Brookline home at least 10 years old can finish its attic or basement up to 130% of the normal floor area limit. See the conditions.

@@ -129,6 +129,11 @@ export function listSavedProjects(store, now = Date.now()) {
   return items.sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')));
 }
 
+// Backup files made before towns were recorded are all Newton's.
+export function isFromAnotherTown(saved) {
+  return (saved?.town || 'newton') !== TOWN.id;
+}
+
 export function loadProject(store, key) {
   return normalizeSaved(parse(store.get(key)), key);
 }
@@ -146,6 +151,7 @@ export function saveProject(store, project, now = Date.now()) {
 
   const record = {
     id,
+    town: TOWN.id,
     type: project.type,
     property: project.property,
     answers: isPlainObject(project.answers) ? JSON.parse(JSON.stringify(project.answers)) : {},

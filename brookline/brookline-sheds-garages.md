@@ -59,6 +59,6 @@ No. The closest is 6 feet, and side yards on larger lots need more. If the rear 
 ---
 Suggested citation: Home Project Planner. “What are the rules for sheds and garages in Brookline, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/brookline/brookline-sheds-garages/
 
-More Brookline, MA guides: https://home-project-planner-mvp.vercel.app/brookline/
+Check a specific Brookline, MA property with the free planner: https://home-project-planner-mvp.vercel.app/brookline/#plan
 
 HPP is an independent planning tool. It is not affiliated with, endorsed by, or a service of the Town of Brookline. This is general planning information, not legal, zoning or permitting advice. Confirm requirements with the Town of Brookline before starting work.

@@ -9,7 +9,7 @@ Outputs (under --root, default = repository root two levels up):
   guides/index.html          library by topic       guides/quick-answers/  every short answer
   guides/guides.json         machine-readable set   llms.txt, llms-full.txt
   sitemap.xml, robots.txt
-Brookline (content/brookline/, also built by the default run): brookline/index.html, brookline/<slug>/, brookline/<slug>.md
+Brookline (content/brookline/, also built by the default run): brookline/index.html (planner, from index.html), brookline/guides/, brookline/<slug>/, brookline/<slug>.md
 Legacy guides (scripts/generate-guides.py) keep their HTML; this script only indexes them.
 The build fails on any fact without a source, unknown source ids, duplicate slugs/titles,
 or over-long descriptions."""
@@ -65,8 +65,11 @@ PLANNER = {
     "exterior": ("exterior project", ["newton-window-replacement-permit", "newton-siding-replacement-permit"]),
     "site": ("site project", ["newton-driveway-permit", "newton-patio-walkway-permit", "newton-retaining-wall-permit", "newton-curb-cut-rules", "newton-drywell-infiltration-drainage"]),
 }
-if not NEWTON:  # the property planner only knows Newton rules and maps, so other towns must not link to it
+if not NEWTON:
     LEGACY = CLUSTER_ALIASES = {}
+    PLANNER = {"addition": ("addition", ["brookline-setbacks-height-floor-area"]), "garage": ("garage project", ["brookline-sheds-garages"]),
+               "adu": ("ADU", ["brookline-adu-rules"]), "basement_finish": ("basement", ["brookline-attic-basement-floor-area"]),
+               "deck": ("deck", ["brookline-decks-porches"]), "site": ("site project", ["brookline-street-curb-cut-permits"])}
     CLUSTERS = [
         ("Permits & fees", "How Brookline building permits, fees, work hours and site plan review work."),
         ("Zoning", "Brookline setbacks, height and floor area limits, and how to ask for an exception."),
@@ -74,13 +77,13 @@ if not NEWTON:  # the property planner only knows Newton rules and maps, so othe
         ("Historic & trees", "Demolition review, local historic districts and the tree by-law."),
     ]
     RELIEF = CODE = re.compile(r"(?!)")
+HOME = "" if NEWTON else "/brookline"  # where this town's planner lives
 START = {slug: (pid, label) for pid, (label, slugs_) in PLANNER.items() for slug in slugs_}
 def start_link(slug):
-    if not NEWTON: return '<p class="guide-start"><a class="primary-link" href="/brookline/">All Brookline guides <span>→</span></a> <span class="small">Free, no account.</span></p>'
     pid, label = START.get(slug, (None, None))
-    href, text = (f"/#plan/{pid}", f"Plan my {label}") if pid else ("/#plan", "Plan my project")
+    href, text = (f"{HOME}/#plan/{pid}", f"Plan my {label}") if pid else (f"{HOME}/#plan", "Plan my project")
     return f'<p class="guide-start"><a class="primary-link" href="{href}">{text} <span>→</span></a> <span class="small">Free, no account.</span></p>'
-def cta(slug): return CTA if not NEWTON else CTA.replace("/#plan", start_link(slug).split('href="')[1].split('"')[0])
+def cta(slug): return CTA.replace(f"{HOME}/#plan", start_link(slug).split('href="')[1].split('"')[0])
 
 def fail(msg): print("GUIDE BUILD ERROR:", msg); sys.exit(1)
 def nice_date(iso): d = datetime.date.fromisoformat(iso); return d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
@@ -119,15 +122,15 @@ ORG = {"@type": "Organization", "@id": BASE + "/#org", "name": SITE, "url": BASE
 
 if not NEWTON:
     HEADER = (HEADER.replace("Newton, Massachusetts", "Brookline, Massachusetts").replace('class="brand" href="/"', 'class="brand" href="/brookline/"')
-              .replace('<a href="/guides/">Guides</a><a class="guide-nav-cta" href="/#plan">Start a project</a>', '<a class="guide-nav-cta" href="/brookline/">All guides</a>')
+              .replace('<a href="/guides/">Guides</a><a class="guide-nav-cta" href="/#plan">Start a project</a>', '<a href="/brookline/guides/">Guides</a><a class="guide-nav-cta" href="/brookline/#plan">Start a project</a>')
               .replace(TOWN_STRIP, TOWN_STRIP.replace(' aria-current="page"', "").replace('href="/brookline/"', 'href="/brookline/" aria-current="page"')))
     FOOTER = (FOOTER.replace("Newton, Massachusetts", "Brookline, Massachusetts").replace("City of Newton", "Town of Brookline")
-              .replace('<a href="/guides/">Planning guides</a>', '<a href="/brookline/">Brookline guides</a>'))
-    CTA = ('<aside class="guide-cta"><div class="eyebrow">FOR BROOKLINE, MA HOMES</div><h2>Ready to apply?</h2>'
-           '<p>Brookline takes building, plumbing, gas, electrical, mechanical, tree and demolition applications online through its Accela portal. Check the fee and the zoning limits first.</p>'
-           '<a class="primary-link" href="https://www.brooklinema.gov/187/Online-Permits" target="_blank" rel="noopener noreferrer">Open Brookline’s permit page <span>↗</span></a></aside>')
+              .replace('<a href="/guides/">Planning guides</a>', '<a href="/brookline/guides/">Brookline guides</a>'))
+    CTA = ('<aside class="guide-cta"><div class="eyebrow">FOR BROOKLINE, MA HOMES</div><h2>Check this for your own Brookline property.</h2>'
+           '<p>HPP looks up the property in the Town’s maps, asks only the questions that can change your project, and separates what applies from what still needs Town confirmation. '
+           'It’s free and needs no account, and your answers stay in your browser.</p><a class="primary-link" href="/brookline/#plan">Start a project <span>→</span></a></aside>')
     NOTE = NOTE.replace("City of Newton", "Town of Brookline")
-    ORG = {**ORG, "description": "Independent, free guide library for residential projects in Brookline, Massachusetts. Not affiliated with the Town of Brookline.",
+    ORG = {**ORG, "description": "Independent, free planning tool and guide library for residential projects in Brookline, Massachusetts. Not affiliated with the Town of Brookline.",
            "areaServed": {"@type": "City", "name": "Brookline", "containedInPlace": {"@type": "State", "name": "Massachusetts"}}}
 
 def head(title, desc, path, ogtype, ld, md=None):
@@ -142,7 +145,7 @@ def head(title, desc, path, ogtype, ld, md=None):
             '<link rel="stylesheet" href="/site.css"><script src="/ui-theme.js"></script><script src="/analytics.js" defer></script>\n</head>')
 
 def crumbs(extra=""):
-    if not NEWTON: return '<nav class="guide-crumbs" aria-label="Breadcrumb"><a href="/brookline/">Brookline guides</a></nav>'
+    if not NEWTON: return '<nav class="guide-crumbs" aria-label="Breadcrumb"><a href="/brookline/">Brookline planner</a> / <a href="/brookline/guides/">Brookline guides</a></nav>'
     return f'<nav class="guide-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Planning guides</a>{extra}</nav>'
 
 def ask_links(url, question):
@@ -258,7 +261,7 @@ def render(g):
             [{"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in g["qa"]]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Planning guides" if NEWTON else "Brookline guides", "item": BASE + f"/{T['dir']}/"},
+            {"@type": "ListItem", "position": 2, "name": "Planning guides" if NEWTON else "Brookline guides", "item": BASE + ("/guides/" if NEWTON else "/brookline/guides/")},
             {"@type": "ListItem", "position": 3, "name": g["h1"], "item": url}]}]}
     main = f'<main id="main"><article class="guide">{crumbs()}{"".join(body)}</article>'
     full = g["title"] + " | " + SITE
@@ -289,7 +292,7 @@ def md_guide(g, used):
         L.append("")
     L += ["## Sources", ""] + [f"- [{SOURCES[i]['title']}]({SOURCES[i]['url']}) — checked {SOURCES[i]['checked']}" for i in used] + [""]
     L += ["---", f"Suggested citation: {SITE}. “{g['h1']}” Updated {nice_date(g['date'])}. {url}", "",
-          f"Check a specific Newton, MA property with the free planner: {BASE}/#plan" if NEWTON else f"More Brookline, MA guides: {BASE}/brookline/", "",
+          f"Check a specific Newton, MA property with the free planner: {BASE}/#plan" if NEWTON else f"Check a specific Brookline, MA property with the free planner: {BASE}/brookline/#plan", "",
           f"HPP is an independent planning tool. It is not affiliated with, endorsed by, or a service of the {T['gov']}. This is general planning information, not legal, zoning or permitting advice. Confirm requirements with the {T['gov']} before starting work.", ""]
     return "\n".join(L)
 
@@ -325,13 +328,13 @@ if not NEWTON:
     n, today = len(GUIDES), max(g["date"] for g in GUIDES)
     desc = f"{n} plain-language guides to Brookline, MA permits, fees, setbacks, ADUs, trees and demolition review, each fact linked to the Town’s own source."
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "@id": BASE + "/brookline/#page", "name": "Brookline, MA home project guides", "url": BASE + "/brookline/", "description": desc,
+        {"@type": "CollectionPage", "@id": BASE + "/brookline/guides/#page", "name": "Brookline, MA home project guides", "url": BASE + "/brookline/guides/", "description": desc,
          "publisher": {"@id": BASE + "/#org"}, "dateModified": today,
          "mainEntity": {"@type": "ItemList", "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/brookline/{g['slug']}/", "name": g["h1"]} for i, g in enumerate(GUIDES)]}}, ORG]}
     secs = "".join(f'<section class="guide-cluster"><h2>{e(c)}</h2><p class="small">{e(d)}</p><ul class="guide-list">'
                    + "".join(f'<li><a href="/brookline/{g["slug"]}/"><strong>{e(g["h1"])}</strong><span>{e(g["description"])}</span></a></li>' for g in GUIDES if g["_cluster"] == c)
                    + "</ul></section>" for c, d in CLUSTERS)
-    pages["index.html"] = (head("Brookline, MA Home Project Guides: Permits & Zoning", desc, "/brookline/", "website", ld) + HEADER
+    pages["guides/index.html"] = (head("Brookline, MA Home Project Guides: Permits & Zoning", desc, "/brookline/guides/", "website", ld) + HEADER
         + '<main id="main"><article class="guide guide-index"><div class="eyebrow">BROOKLINE, MASSACHUSETTS</div><h1>Know Brookline’s rules before you build.</h1>'
         + f'<p class="guide-lede">{n} short answers on permits, fees, setbacks, ADUs, trees and historic review. Every fact links to the Town of Brookline or Massachusetts source it came from.</p>'
         + f'<p class="guide-meta">Updated <time datetime="{today}">{nice_date(today)}</time></p>' + secs + CTA + NOTE + "</article>" + FOOTER)
@@ -340,6 +343,8 @@ if not NEWTON:
         if "newton" in text.replace(HEADER, "").lower(): fail(f"brookline/{name} mentions Newton")
         if re.search(r"\b(the|with the|of the) City\b", text): fail(f"brookline/{name} says City; Brookline is a Town")
         f = out / name; f.parent.mkdir(exist_ok=True); f.write_text(text)
+    import brookline_home
+    (out / "index.html").write_text(brookline_home.page((ROOT / "index.html").read_text(), TOWN_STRIP.strip(), fail, BASE))
     print(f"built {n} Brookline guides; sources {len(SOURCES)}"); sys.exit()
 
 # ---------- write guide pages + md ----------
@@ -464,7 +469,7 @@ for c, _ in CLUSTERS:
     lines.append(f"\n## {c}\n")
     lines += [f"- [{x['question']}]({x['markdown_url']}): {x['description']}" for x in items]
 BK = [json.loads(p.read_text()) for p in sorted((CONTENT / "brookline").glob("[!_]*.json"))]
-lines.append("\n## Brookline, Massachusetts\n\nA separate guide set for a different town. Newton rules do not apply in Brookline.\n")
+lines.append(f"\n## Brookline, Massachusetts\n\nA separate planner and guide set for a different town. Newton rules do not apply in Brookline. Free property planner: {BASE}/brookline/\n")
 lines += [f"- [{g['h1']}]({BASE}/brookline/{g['slug']}.md): {g['description']}" for g in BK]
 lines.append(f"\n## Optional\n\n- [Guide data (JSON)]({BASE}/guides/guides.json): Questions, answers, facts and official source URLs for every guide.\n- [Full guide text]({BASE}/llms-full.txt): Every guide in one Markdown file.\n")
 (ROOT / "llms.txt").write_text("\n".join(lines))
@@ -476,7 +481,7 @@ for x in DATA:
 # ---------- sitemap + robots ----------
 def lm(x): return x.get("updated", "2026-12-28")
 urls = [("/", "2026-09-29"), ("/guides/", TODAY), ("/guides/quick-answers/", TODAY)] + [(f"/guides/{x['slug']}/", lm(x)) for x in DATA]
-urls += [("/brookline/", max(g["date"] for g in BK))] + [(f"/brookline/{g['slug']}/", g["date"]) for g in BK]
+urls += [("/brookline/", max(g["date"] for g in BK)), ("/brookline/guides/", max(g["date"] for g in BK))] + [(f"/brookline/{g['slug']}/", g["date"]) for g in BK]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 DIS = ["/api/", "/docs/", "/tests/", "/scripts/"]

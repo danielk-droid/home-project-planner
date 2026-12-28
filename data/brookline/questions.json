@@ -1,0 +1,2223 @@
+[
+ {
+  "id": "basement_finish",
+  "label": "Finish or remodel a basement",
+  "questions": [
+   {
+    "id": "sleepingRoomAdded",
+    "text": "Will you create a bedroom or other room intended for sleeping?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "sleepingUse",
+    "text": "What will the new room be used for?",
+    "kind": "choice",
+    "showWhen": [
+     [
+      "sleepingRoomAdded",
+      "unsure"
+     ]
+    ],
+    "options": [
+     [
+      "sleeping",
+      "Someone may sleep here"
+     ],
+     [
+      "other",
+      "Something else"
+     ]
+    ]
+   },
+   {
+    "id": "egressType",
+    "text": "How will the sleeping room have emergency escape/rescue access?",
+    "kind": "choice",
+    "options": [
+     [
+      "window",
+      "An existing window"
+     ],
+     [
+      "new_window",
+      "A new or enlarged window"
+     ],
+     [
+      "bulkhead",
+      "A bulkhead / exterior exit"
+     ],
+     [
+      "other",
+      "Something else"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "sleepingRoomAdded",
+      "yes"
+     ],
+     [
+      "sleepingUse",
+      "sleeping"
+     ]
+    ]
+   },
+   {
+    "id": "egressKnown",
+    "text": "Do you know the approximate clear opening dimensions and how the opening relates to grade?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "egressType",
+      "window"
+     ],
+     [
+      "egressType",
+      "new_window"
+     ],
+     [
+      "egressType",
+      "bulkhead"
+     ]
+    ]
+   },
+   {
+    "id": "egressMeasurements",
+    "text": "Do you have the actual opening/grade measurements available?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "egressKnown",
+      "no"
+     ],
+     [
+      "egressKnown",
+      "unsure"
+     ],
+     [
+      "egressType",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "egressClearWidth",
+    "text": "What is the clear opening width?",
+    "kind": "number",
+    "unit": "inches",
+    "min": 0,
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "id": "egressClearHeight",
+    "text": "What is the clear opening height?",
+    "kind": "number",
+    "unit": "inches",
+    "min": 0,
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "id": "egressSillHeight",
+    "text": "What is the sill height above the floor?",
+    "kind": "number",
+    "unit": "inches",
+    "min": 0,
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "id": "egressWellWidth",
+    "text": "If there is a window well, what is its approximate width?",
+    "kind": "number",
+    "unit": "inches",
+    "min": 0,
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ],
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "egressWellDepth",
+    "text": "If there is a window well, what is its approximate clear depth?",
+    "kind": "number",
+    "unit": "inches",
+    "min": 0,
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ],
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "egressException",
+    "text": "Is there an existing bulkhead, qualifying door, sprinkler condition, or other code exception you believe applies?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "egressMeasurements",
+      "yes"
+     ],
+     [
+      "egressKnown",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "id": "bathroomAdded",
+    "text": "Will you add a bathroom?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "bathroomIntent",
+    "text": "Are you considering adding plumbing fixtures for a bathroom, even if you haven't decided yet?",
+    "kind": "choice",
+    "showWhen": [
+     [
+      "bathroomAdded",
+      "unsure"
+     ]
+    ],
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ]
+    ]
+   },
+   {
+    "id": "electricalWork",
+    "text": "Will you add, move, or alter electrical wiring, fixtures, or equipment?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "plumbingWork",
+    "text": "Will you add, move, or alter plumbing?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "bathroomAdded",
+      "no"
+     ],
+     [
+      "bathroomAdded",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "gasWork",
+    "text": "Will you add, move, or alter gas piping or gas equipment?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "structuralChanges",
+    "text": "Will you alter structural walls, beams, columns, joists, or framing?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "exteriorExpansion",
+    "text": "Will the project change the exterior building envelope, excavate outside, or add/enlarge an exterior opening?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "projectDescription",
+    "text": "Add a short note about the project (optional)",
+    "kind": "text",
+    "required": false,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "condo",
+    "text": "Is this property part of a condominium or other shared ownership?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolition",
+    "text": "Will any existing walls, rooms, structures, or exterior elements be demolished or substantially removed?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolitionExtent",
+    "text": "Will the work remove or cover 25% or more of the outside walls, most of one side of the building, or greatly change the roof?",
+    "kind": "choice",
+    "why": "Brookline counts this as demolition, and preservation staff review it at any building age.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ],
+     [
+      "exteriorExpansion",
+      "yes"
+     ],
+     [
+      "exteriorExpansion",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "guttingExtent",
+    "text": "Will the project gut more than half of the existing dwelling or structure?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "ceilingHeight",
+    "text": "Approximately how high is the basement ceiling?",
+    "kind": "number",
+    "unit": "feet",
+    "min": 0
+   },
+   {
+    "id": "condoApproval",
+    "text": "Does the condominium association require approval for this work?",
+    "kind": "choice",
+    "showWhen": [
+     [
+      "condo",
+      "yes"
+     ]
+    ],
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bathroom_renovation",
+  "label": "Renovate a bathroom",
+  "questions": [
+   {
+    "id": "plumbingWork",
+    "text": "Will plumbing be moved, added, or substantially altered?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "electricalWork",
+    "text": "Will you add or alter electrical work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "gasWork",
+    "text": "Will you add or alter gas work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "structuralChanges",
+    "text": "Will you alter structural walls, beams, or framing?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "newVentilation",
+    "text": "Will you add or alter ventilation or exhaust?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "newWindow",
+    "text": "Will you add or enlarge a window or make another exterior opening?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "projectDescription",
+    "text": "Add a short note about the project (optional)",
+    "kind": "text",
+    "required": false,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "condo",
+    "text": "Is this property part of a condominium or other shared ownership?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolition",
+    "text": "Will any existing walls, rooms, structures, or exterior elements be demolished or substantially removed?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolitionExtent",
+    "text": "Will the work remove or cover 25% or more of the outside walls, most of one side of the building, or greatly change the roof?",
+    "kind": "choice",
+    "why": "Brookline counts this as demolition, and preservation staff review it at any building age.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "guttingExtent",
+    "text": "Will the project gut more than half of the existing dwelling or structure?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "layoutChange",
+    "text": "Will you change the bathroom layout or remove/add walls?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "condoApproval",
+    "text": "Does the condominium association require approval for this work?",
+    "kind": "choice",
+    "showWhen": [
+     [
+      "condo",
+      "yes"
+     ]
+    ],
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deck",
+  "label": "Build or replace a deck / exterior platform",
+  "questions": [
+   {
+    "id": "deckNew",
+    "text": "Is this a new deck rather than a replacement of an existing deck?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "deckHeight",
+    "text": "Approximately how high will the deck be above grade at its highest point?",
+    "kind": "number",
+    "unit": "feet",
+    "min": 0,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "electricalWork",
+    "text": "Will you add or alter electrical work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "structuralChanges",
+    "text": "Will the deck attach to or alter structural components of the house?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "treeWithin30Ft",
+    "text": "Will the work change the building's footprint, demolish something, or dig for a new structure within 30 feet of a tree 6 inches or wider? Count a neighbor's tree too.",
+    "kind": "choice",
+    "why": "Brookline needs a tree permit for this, even if no tree comes down.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "treeRemoval",
+    "text": "Will any tree 6 inches or wider be removed?",
+    "kind": "choice",
+    "why": "Brookline measures the trunk 4.5 feet above the ground.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "projectDescription",
+    "text": "Add a short note about the project (optional)",
+    "kind": "text",
+    "required": false,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "condo",
+    "text": "Is this property part of a condominium or other shared ownership?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolition",
+    "text": "Will any existing walls, rooms, structures, or exterior elements be demolished or substantially removed?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolitionExtent",
+    "text": "Will the work remove or cover 25% or more of the outside walls, most of one side of the building, or greatly change the roof?",
+    "kind": "choice",
+    "why": "Brookline counts this as demolition, and preservation staff review it at any building age.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "guttingExtent",
+    "text": "Will the project gut more than half of the existing dwelling or structure?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "demolition",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "id": "stairsOrGuard",
+    "text": "Will the deck include new stairs, guards, or railings?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "addition",
+  "label": "Build a residential addition",
+  "questions": [
+   {
+    "id": "newArea",
+    "text": "Approximately how much new floor area will be added?",
+    "kind": "number",
+    "unit": "square feet",
+    "min": 0
+   },
+   {
+    "id": "stories",
+    "text": "How many stories will the addition have?",
+    "kind": "number",
+    "min": 1,
+    "max": 5
+   },
+   {
+    "id": "structuralChanges",
+    "text": "Will the addition involve structural work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "electricalWork",
+    "text": "Will you add or alter electrical work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "plumbingWork",
+    "text": "Will you add or alter plumbing?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "gasWork",
+    "text": "Will you add or alter gas work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "windowsOrDoors",
+    "text": "Will you add, enlarge, or relocate exterior windows or doors?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "siteWork",
+    "text": "Will the addition require grading, excavation, retaining walls, or other significant site work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "treeWithin30Ft",
+    "text": "Will the work change the building's footprint, demolish something, or dig for a new structure within 30 feet of a tree 6 inches or wider? Count a neighbor's tree too.",
+    "kind": "choice",
+    "why": "Brookline needs a tree permit for this, even if no tree comes down.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "treeRemoval",
+    "text": "Will any tree 6 inches or wider be removed?",
+    "kind": "choice",
+    "why": "Brookline measures the trunk 4.5 feet above the ground.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "projectDescription",
+    "text": "Add a short note about the project (optional)",
+    "kind": "text",
+    "required": false,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "condo",
+    "text": "Is this property part of a condominium or other shared ownership?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolition",
+    "text": "Will any existing walls, rooms, structures, or exterior elements be demolished or substantially removed?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolitionExtent",
+    "text": "Will the work remove or cover 25% or more of the outside walls, most of one side of the building, or greatly change the roof?",
+    "kind": "choice",
+    "why": "Brookline counts this as demolition, and preservation staff review it at any building age.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "guttingExtent",
+    "text": "Will the project gut more than half of the existing dwelling or structure?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "footprintChange",
+    "text": "Will the building footprint increase, decrease, or otherwise change?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "zoningDwellingType",
+    "text": "How many homes will the building hold after the project? Do not count an accessory apartment (ADU).",
+    "kind": "choice",
+    "why": "Brookline's side setbacks and height limits can change with the number of homes.",
+    "options": [
+     [
+      "one",
+      "One"
+     ],
+     [
+      "two",
+      "Two"
+     ],
+     [
+      "three",
+      "Three"
+     ],
+     [
+      "more",
+      "Four or more"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "zoningSideSetbackFt",
+    "text": "After the project, what will be the smallest distance from the house to a side lot line?",
+    "kind": "number",
+    "unit": "feet",
+    "min": 0,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "zoningRearSetbackFt",
+    "text": "After the project, what will be the smallest distance from the house to the rear lot line?",
+    "kind": "number",
+    "unit": "feet",
+    "min": 0,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "zoningHeightFt",
+    "text": "After the project, how tall will the building be, from the street level at the middle of your frontage to the top of the roof ridge?",
+    "kind": "number",
+    "unit": "feet",
+    "min": 0,
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "zoningTotalFloorAreaSqFt",
+    "text": "After the project, what will the total floor area be, counted the way Brookline's zoning does? Enclosed porches count. Unfinished basements and attics usually don't.",
+    "kind": "number",
+    "unit": "square feet",
+    "min": 0,
+    "optional": true,
+    "skipLabel": "Skip"
+   }
+  ]
+ },
+ {
+  "id": "general_project",
+  "label": "Other home project",
+  "questions": [
+   {
+    "id": "primaryWorkArea",
+    "text": "What part of the home are you changing?",
+    "kind": "choice",
+    "why": "This identifies the main work area so the planner can focus the next questions on the requirements most likely to affect your project.",
+    "options": [
+     [
+      "interior",
+      "Interior space"
+     ],
+     [
+      "bath",
+      "Bathroom or plumbing area"
+     ],
+     [
+      "kitchen",
+      "Kitchen"
+     ],
+     [
+      "exterior",
+      "Exterior or outdoor structure"
+     ],
+     [
+      "addition",
+      "Adding or expanding space"
+     ],
+     [
+      "systems",
+      "Electrical, HVAC, gas, or other systems"
+     ],
+     [
+      "site",
+      "Yard, grading, drainage, driveway, or trees"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "primaryWorkAreaDetail",
+    "text": "What are you trying to change in that area?",
+    "kind": "choice",
+    "why": "A broad area can lead to very different review paths; this narrows the work without making you know the permit terminology.",
+    "showWhen": [
+     [
+      "primaryWorkArea",
+      "unsure"
+     ]
+    ],
+    "options": [
+     [
+      "room",
+      "Change or finish a room"
+     ],
+     [
+      "structure",
+      "Change a structure or building exterior"
+     ],
+     [
+      "systems",
+      "Change a home system or utility"
+     ],
+     [
+      "site",
+      "Change the property or site"
+     ]
+    ]
+   },
+   {
+    "id": "systemType",
+    "text": "Which home system is the main part of this project?",
+    "kind": "choice",
+    "options": [
+     [
+      "electrical",
+      "Electrical work"
+     ],
+     [
+      "plumbing",
+      "Plumbing work"
+     ],
+     [
+      "gas",
+      "Gas work"
+     ],
+     [
+      "mechanical",
+      "HVAC / mechanical work"
+     ],
+     [
+      "mixed",
+      "More than one system"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "primaryWorkArea",
+      "systems"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalEquipmentType",
+    "text": "What HVAC/mechanical equipment is involved?",
+    "kind": "choice",
+    "options": [
+     [
+      "furnace",
+      "Furnace"
+     ],
+     [
+      "boiler",
+      "Boiler"
+     ],
+     [
+      "heat_pump",
+      "Heat pump"
+     ],
+     [
+      "central_ac",
+      "Central air conditioning"
+     ],
+     [
+      "mini_split",
+      "Mini-split / ductless system"
+     ],
+     [
+      "ventilation",
+      "Ventilation / exhaust equipment"
+     ],
+     [
+      "other",
+      "Other mechanical equipment"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalInstallation",
+    "text": "Is the mechanical equipment new, a replacement, or being relocated/altered?",
+    "kind": "choice",
+    "options": [
+     [
+      "new",
+      "New installation"
+     ],
+     [
+      "replacement",
+      "Replacement"
+     ],
+     [
+      "alteration",
+      "Relocation or alteration"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalFuel",
+    "text": "What is the equipment's fuel or energy source?",
+    "kind": "choice",
+    "options": [
+     [
+      "electric",
+      "Electric"
+     ],
+     [
+      "gas",
+      "Natural gas / other gas"
+     ],
+     [
+      "oil",
+      "Oil"
+     ],
+     [
+      "other",
+      "Other source"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalDuctwork",
+    "text": "Will ductwork, ventilation, or combustion/exhaust venting change?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalElectrical",
+    "text": "Will electrical circuits, service, or equipment change as part of the HVAC work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalGas",
+    "text": "Will gas piping or gas equipment change as part of the HVAC work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalPlumbing",
+    "text": "Will plumbing or hydronic/water connections change as part of the HVAC work?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "mechanicalExterior",
+    "text": "Will exterior equipment, penetrations, or outdoor structures change?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhen": [
+     [
+      "systemType",
+      "mechanical"
+     ]
+    ]
+   },
+   {
+    "id": "useChange",
+    "text": "Will the project change the use of a room, building, unit, or property?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "unitCountChange",
+    "text": "Will the number of dwelling units change?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "historicPreservationRestriction",
+    "text": "Is the property subject to a Preservation Restriction?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ],
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "historicNationalRegister",
+    "text": "Is the property listed on the National Register of Historic Places?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ],
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "fireProtectionWork",
+    "text": "Will you add or alter fire-protection, alarm, sprinkler, or other fire-safety systems?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "landDisturbanceKnown",
+    "text": "Will the project disturb land outside the existing building footprint?",
+    "kind": "choice",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "siteWork",
+      "yes"
+     ],
+     [
+      "siteWork",
+      "unsure"
+     ],
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "landDisturbanceSqFt",
+    "text": "Approximately how many square feet of land will be disturbed?",
+    "kind": "number",
+    "unit": "square feet",
+    "min": 0,
+    "showWhen": [
+     [
+      "landDisturbanceKnown",
+      "yes"
+     ]
+    ],
+    "optional": true,
+    "skipLabel": "Skip"
+   },
+   {
+    "id": "treeWithin30Ft",
+    "text": "Will the work change the building's footprint, demolish something, or dig for a new structure within 30 feet of a tree 6 inches or wider? Count a neighbor's tree too.",
+    "kind": "choice",
+    "why": "Brookline needs a tree permit for this, even if no tree comes down.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ],
+     [
+      "siteWork",
+      "yes"
+     ],
+     [
+      "siteWork",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "treeRemoval",
+    "text": "Will any tree 6 inches or wider be removed?",
+    "kind": "choice",
+    "why": "Brookline measures the trunk 4.5 feet above the ground.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ],
+     [
+      "siteWork",
+      "yes"
+     ],
+     [
+      "siteWork",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "structuralChanges",
+    "text": "Will you change walls, framing, foundations, beams, columns, or other structural parts?",
+    "kind": "choice",
+    "why": "Structural work can change the building-plan, engineering, and inspection path.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "electricalWork",
+    "text": "Will you add, move, or alter electrical wiring, fixtures, service, or equipment?",
+    "kind": "choice",
+    "why": "Electrical work can create a separate permit and inspection path.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "plumbingWork",
+    "text": "Will you add, move, or alter plumbing or plumbing fixtures?",
+    "kind": "choice",
+    "why": "Plumbing work can create a separate permit and inspection path.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "gasWork",
+    "text": "Will you add, move, or alter gas piping or gas equipment?",
+    "kind": "choice",
+    "why": "Gas work can create a separate permit and inspection path.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "exteriorChange",
+    "text": "Will the project change the outside of the building or add exterior construction?",
+    "kind": "choice",
+    "why": "Exterior work can trigger zoning, historic, tree, conservation, and building reviews that interior work may not.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "exteriorChangeDetail",
+    "text": "What kind of exterior change is closest?",
+    "kind": "choice",
+    "why": "Different exterior changes can trigger different site or historic reviews.",
+    "showWhen": [
+     [
+      "exteriorChange",
+      "unsure"
+     ]
+    ],
+    "options": [
+     [
+      "opening",
+      "Windows, doors, or another opening"
+     ],
+     [
+      "structure",
+      "Deck, porch, addition, or structure"
+     ],
+     [
+      "surface",
+      "Roof, siding, or exterior finish"
+     ],
+     [
+      "site",
+      "Ground, trees, drainage, or other site work"
+     ]
+    ]
+   },
+   {
+    "id": "siteWork",
+    "text": "Will the project change grading, drainage, excavation, retaining walls, paving, trees, or other site features?",
+    "kind": "choice",
+    "why": "Site work can trigger property-specific zoning, conservation, tree, or engineering review.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "condo",
+    "text": "Is this property part of a condominium or other shared ownership?",
+    "kind": "choice",
+    "why": "Shared ownership can add an approval path that is separate from Town requirements.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolition",
+    "text": "Will anything existing be demolished or substantially removed?",
+    "kind": "choice",
+    "why": "Demolition can change the permit, historic, structural, and inspection requirements.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ]
+   },
+   {
+    "id": "demolitionExtent",
+    "text": "Will the work remove or cover 25% or more of the outside walls, most of one side of the building, or greatly change the roof?",
+    "kind": "choice",
+    "why": "Brookline counts this as demolition, and preservation staff review it at any building age.",
+    "options": [
+     [
+      "yes",
+      "Yes"
+     ],
+     [
+      "no",
+      "No"
+     ],
+     [
+      "unsure",
+      "I'm not sure"
+     ]
+    ],
+    "showWhenAny": [
+     [
+      "demolition",
+      "yes"
+     ],
+     [
+      "demolition",
+      "unsure"
+     ],
+     [
+      "exteriorChange",
+      "yes"
+     ],
+     [
+      "exteriorChange",
+      "unsure"
+     ]
+    ]
+   },
+   {
+    "id": "projectDescription",
+    "text": "Add a short note about what you want to accomplish (optional)",
+    "kind": "text",
+    "why": "A plain-language description gives the planner context without requiring you to know construction terminology.",
+    "required": false,
+    "optional": true,
+    "skipLabel": "Skip"
+   }
+  ]
+ }
+]

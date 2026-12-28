@@ -7,7 +7,8 @@ import {
   saveProject,
   restoreProjectState,
   storageKeyForId,
-  newProjectId
+  newProjectId,
+  isFromAnotherTown
 } from './src/project-state.js';
 import {TOWN} from './src/town.js';
 import {actionForResult} from './src/result-presentation.js';
@@ -60,7 +61,7 @@ function applyProjectState(state) {
 function hppTrack(event, projectType) {
   try {
     const body = {event};
-    const t = String(projectType || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+    const t = String(projectType ? TOWN.trackPrefix + projectType : '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
     if (t) body.projectType = t;
     const data = JSON.stringify(body);
     if (navigator.sendBeacon) navigator.sendBeacon('/api/track', new Blob([data], {type: 'application/json'}));
@@ -222,7 +223,9 @@ function renderSavedProjects() {
     if (!file) return;
     try {
       const imported = JSON.parse(await file.text());
-      if (importSavedProject(imported)) {
+      if (isFromAnotherTown(imported)) {
+        window.alert('That project was made for a different town. Open it from that town’s planner.');
+      } else if (importSavedProject(imported)) {
         renderSavedProjects();
         resumeSavedProject(projectSaveKeyFor(imported));
       } else {

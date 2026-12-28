@@ -1,0 +1,416 @@
+[
+ {
+  "id": "brookline-gis",
+  "title": "Town of Brookline maps",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://maps.brooklinema.gov/",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-addresses",
+  "title": "Address points layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/0",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-parcels",
+  "title": "Parcels layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/2",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-zoning-map",
+  "title": "Zoning districts layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/9",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-overlays",
+  "title": "Zoning overlay districts layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/10",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-lhd-map",
+  "title": "Local historic districts layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/5",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-register-map",
+  "title": "National and State Register layers",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/4",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-restrictions-map",
+  "title": "Preservation restrictions layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/0",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-flood-map",
+  "title": "FEMA flood zones 2025 layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/7",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-wetlands-map",
+  "title": "MassDEP wetlands layer",
+  "publisher": "Town of Brookline GIS",
+  "url": "https://gis.brooklinema.gov/server/rest/services/Accela/MapServer/5",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "massgis-hydrography",
+  "title": "MassGIS streams and shorelines",
+  "publisher": "MassGIS",
+  "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/1_25_000_USGS_MassDEP_Hydrography/FeatureServer/0",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "massgis-parcels",
+  "title": "MassGIS property tax parcels",
+  "publisher": "MassGIS",
+  "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0",
+  "authority": "official_data",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_gis"
+ },
+ {
+  "id": "brookline-online",
+  "title": "Brookline online building permits",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/187/Online-Permits",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-forms",
+  "title": "Brookline Building Department applications and forms",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/178/Applications-Forms",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-building",
+  "title": "Brookline Building Department",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/172/Building-Department",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-fees",
+  "title": "Brookline Building Dept. fee increase effective July 1, 2026",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-energy",
+  "title": "Residential Stretch Code and Specialized Opt-in Code, 225 CMR 22",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/38828",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-coa",
+  "title": "Certificate of Occupancy application",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/56401",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-accela",
+  "title": "Brookline Accela permit portal",
+  "publisher": "Town of Brookline",
+  "url": "https://aca-prod.accela.com/Brookline/Default.aspx",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-zoning-table",
+  "title": "Brookline Zoning By-Law, Article V and Table 5.01",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36311797",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-front",
+  "title": "Brookline Zoning By-Law §5.54, Existing alignment",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312297",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-height",
+  "title": "Brookline Zoning By-Law §5.30, Maximum height",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312229",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-far",
+  "title": "Brookline Zoning By-Law §5.22, Extra floor area for homes",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312205",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-gfa",
+  "title": "Brookline Zoning By-Law §2.07, Gross floor area",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36311288",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-accessory-side",
+  "title": "Brookline Zoning By-Law §5.63, Accessory buildings in side yards",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312308",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-accessory-rear",
+  "title": "Brookline Zoning By-Law §5.72, Accessory buildings in rear yards",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312312",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-front-projections",
+  "title": "Brookline Zoning By-Law §5.51, Projections into front yards",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312294",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-side-terraces",
+  "title": "Brookline Zoning By-Law §5.62, Fences and terraces in side yards",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312307",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-electrification",
+  "title": "Brookline Zoning By-Law §5.75, Electrification equipment",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/46048596",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-parking",
+  "title": "Brookline Zoning By-Law §6.04, Design of off-street parking",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312386",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-zoning-nonconforming",
+  "title": "Brookline Zoning By-Law §8.02, Alteration or extension",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36312590",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-special-permit",
+  "title": "Brookline guide to the special permit and variance process",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-adu",
+  "title": "Brookline Accessory Dwelling Units (ADUs)",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/4114/Accessory-Dwelling-Units-ADUs",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-adu-law",
+  "title": "Brookline Town Meeting Article 14, May 2026: ADU zoning changes",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/63143",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-demolition",
+  "title": "Brookline demolition review and permits",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/911/Demolition",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-demolition-law",
+  "title": "Brookline Demolition Delay By-law, Article 5.3",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/56387",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-historic",
+  "title": "Brookline Local Historic Districts",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/907/Local-Historic-Districts",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-historic-guidelines",
+  "title": "Brookline Local Historic District Design Guidelines",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/63869",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-bylaws",
+  "title": "Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/25283",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-tree",
+  "title": "Brookline Tree Preservation By-law and permits",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/3709/Tree-Protection-Removal",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-stormwater",
+  "title": "Brookline Stormwater Management By-law page",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/3984/Stormwater-Management-By-law",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-stormwater-law",
+  "title": "Brookline erosion and sediment control by-law, §8.26.2",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/18578",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance"
+ },
+ {
+  "id": "brookline-site-plan",
+  "title": "Brookline DPW Site Plan Approval Process",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/819/Site-Plan-Approval-Process",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-curb-cut",
+  "title": "Brookline street opening, occupancy and curb cut permits",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "brookline-wetlands",
+  "title": "Brookline Wetlands Protection",
+  "publisher": "Town of Brookline",
+  "url": "https://www.brooklinema.gov/1183/Wetlands-Protection",
+  "authority": "official",
+  "lastVerified": "2026-12-28",
+  "sourceType": "official_page"
+ },
+ {
+  "id": "ma-building-code",
+  "title": "Massachusetts State Building Code — 780 CMR",
+  "publisher": "Massachusetts BBRS",
+  "url": "https://www.mass.gov/massachusetts-state-building-code-780-cmr",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "primary"
+ }
+]

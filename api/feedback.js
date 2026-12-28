@@ -10,7 +10,7 @@ const rateBuckets = new Map();
 
 const ALLOWED = {
   role: new Set(['Homeowner','Contractor','Architect/designer','Developer','Realtor','City/planning professional','Other']),
-  project: new Set(['Planning a home project','Checking what approvals might apply','Understanding a Newton requirement','Testing/reviewing HPP','Other']),
+  project: new Set(['Planning a home project','Checking what approvals might apply','Understanding a Newton requirement','Understanding a Brookline requirement','Testing/reviewing HPP','Other']),
   usefulness: new Set(['Very useful','Somewhat useful','Not very useful','Not useful']),
   newInformation: new Set(['Yes','Somewhat','No'])
 };

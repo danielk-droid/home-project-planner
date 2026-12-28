@@ -52,6 +52,6 @@ Usually not. Basement and attic space that isn’t habitable is left out of floo
 ---
 Suggested citation: Home Project Planner. “Can I finish my attic or basement in Brookline, MA if I’m at the floor area limit?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/brookline/brookline-attic-basement-floor-area/
 
-More Brookline, MA guides: https://home-project-planner-mvp.vercel.app/brookline/
+Check a specific Brookline, MA property with the free planner: https://home-project-planner-mvp.vercel.app/brookline/#plan
 
 HPP is an independent planning tool. It is not affiliated with, endorsed by, or a service of the Town of Brookline. This is general planning information, not legal, zoning or permitting advice. Confirm requirements with the Town of Brookline before starting work.

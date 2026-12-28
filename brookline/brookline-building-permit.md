@@ -60,6 +60,6 @@ The Town’s posted schedule, dated 2022, charges $50 per $1,000 of construction
 ---
 Suggested citation: Home Project Planner. “How do I get a building permit in Brookline, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/brookline/brookline-building-permit/
 
-More Brookline, MA guides: https://home-project-planner-mvp.vercel.app/brookline/
+Check a specific Brookline, MA property with the free planner: https://home-project-planner-mvp.vercel.app/brookline/#plan
 
 HPP is an independent planning tool. It is not affiliated with, endorsed by, or a service of the Town of Brookline. This is general planning information, not legal, zoning or permitting advice. Confirm requirements with the Town of Brookline before starting work.
