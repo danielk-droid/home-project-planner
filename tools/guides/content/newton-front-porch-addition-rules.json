@@ -37,9 +37,21 @@
    "heading": "House width limit",
    "facts": [
     {
-     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "text": "For detached one- and two-family homes, the front of the house can take up at most 60% of the lot’s frontage (Sec. 1.5.7). Walls more than 20 feet behind the frontmost wall don’t count.",
      "sources": [
-      "nwt-doc-29823"
+      "nwt-c67"
+     ]
+    },
+    {
+     "text": "Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof.",
+     "sources": [
+      "nwt-c67"
+     ]
+    },
+    {
+     "text": "The City Council can allow a wider front by special permit.",
+     "sources": [
+      "nwt-c67"
      ]
     }
    ]
@@ -67,7 +79,7 @@
    "Whether the porch is counted in floor area or lot coverage",
    "Whether a special permit or variance is required",
    "Historic review and building-code requirements",
-   "Whether the 60% front-width limit or one of its exemptions applies"
+   "Whether the 60% front-width limit applies to your design"
   ],
   "office": "planning"
  }

@@ -4015,9 +4015,25 @@
     },
     {
      "section": "House width limit",
-     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "text": "For detached one- and two-family homes, the front of the house can take up at most 60% of the lot’s frontage (Sec. 1.5.7). Walls more than 20 feet behind the frontmost wall don’t count.",
      "sources": [
-      "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000"
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "The City Council can allow a wider front by special permit.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
      ],
      "official_wording": []
     }
@@ -4037,7 +4053,7 @@
     "Required fire separation between the garage and dwelling",
     "Foundation, structural, and energy-code requirements",
     "Whether special-permit approval is needed",
-    "Whether the 60% front-width limit or one of its exemptions applies"
+    "Whether the 60% front-width limit applies to your design"
    ],
    "sources": [
     {
@@ -4049,6 +4065,11 @@
      "title": "Newton Special Permits and Land Use",
      "url": "https://www.newtonma.gov/government/planning/development-review/special-permits-land-use",
      "checked": "Nov 13, 2026"
+    },
+    {
+     "title": "Newton Ordinance C-67: Residential Facade Build Out Ratio",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 3.4.3",
@@ -4330,9 +4351,25 @@
     },
     {
      "section": "House width limit",
-     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "text": "For detached one- and two-family homes, the front of the house can take up at most 60% of the lot’s frontage (Sec. 1.5.7). Walls more than 20 feet behind the frontmost wall don’t count.",
      "sources": [
-      "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000"
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "The City Council can allow a wider front by special permit.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
      ],
      "official_wording": []
     }
@@ -4352,7 +4389,7 @@
     "Whether the porch is counted in floor area or lot coverage",
     "Whether a special permit or variance is required",
     "Historic review and building-code requirements",
-    "Whether the 60% front-width limit or one of its exemptions applies"
+    "Whether the 60% front-width limit applies to your design"
    ],
    "sources": [
     {
@@ -4364,6 +4401,11 @@
      "title": "Newton Special Permits and Land Use",
      "url": "https://www.newtonma.gov/government/planning/development-review/special-permits-land-use",
      "checked": "Nov 13, 2026"
+    },
+    {
+     "title": "Newton Ordinance C-67: Residential Facade Build Out Ratio",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 3.4.3",
@@ -5194,9 +5236,25 @@
     },
     {
      "section": "House width limit",
-     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "text": "For detached one- and two-family homes, the front of the house can take up at most 60% of the lot’s frontage (Sec. 1.5.7). Walls more than 20 feet behind the frontmost wall don’t count.",
      "sources": [
-      "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000"
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "The City Council can allow a wider front by special permit.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000"
      ],
      "official_wording": []
     }
@@ -5216,13 +5274,18 @@
     "Whether the lot is a corner lot or has unusual street access",
     "Whether a nonconforming-lot provision or recorded plan affects the property",
     "Whether a proposed subdivision or lot-line change is involved",
-    "Whether the 60% front-width limit or one of its exemptions applies"
+    "Whether the 60% front-width limit applies to your design"
    ],
    "sources": [
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Definitions",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000",
      "checked": "Nov 13, 2026"
+    },
+    {
+     "title": "Newton Ordinance C-67: Residential Facade Build Out Ratio",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Planning & Development Department",

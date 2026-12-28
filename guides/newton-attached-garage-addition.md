@@ -19,7 +19,9 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 
 ## House width limit
 
-- In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7). (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+- For detached one- and two-family homes, the front of the house can take up at most 60% of the lot’s frontage (Sec. 1.5.7). Walls more than 20 feet behind the frontmost wall don’t count. (Source: [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000))
+- Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof. (Source: [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000))
+- The City Council can allow a wider front by special permit. (Source: [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000))
 
 ## Questions and answers
 
@@ -34,13 +36,14 @@ Do not apply the detached accessory-building rule automatically. An attached gar
 - Required fire separation between the garage and dwelling
 - Foundation, structural, and energy-code requirements
 - Whether special-permit approval is needed
-- Whether the 60% front-width limit or one of its exemptions applies
+- Whether the 60% front-width limit applies to your design
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources
 
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
 - [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Nov 13, 2026
+- [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
