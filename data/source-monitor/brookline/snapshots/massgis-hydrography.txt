@@ -1,0 +1,158 @@
+ArcGIS REST Services Directory
+Home > services > 1_25_000_USGS_MassDEP_Hydrography (FeatureServer) > 1:25,000 USGS-MassDEP Linear Water Features
+| API Reference
+JSON
+Layer: 1:25,000 USGS-MassDEP Linear Water Features (ID:0)
+View In:
+Map Viewer
+Name: 1:25,000 USGS-MassDEP Linear Water Features
+Display Field: MINOR_TOT
+Type: Feature Layer
+Geometry Type: esriGeometryPolyline
+Description:
+Copyright Text:
+Min. Scale: 150000
+Max. Scale: 0
+Default Visibility: true
+Max Record Count: 2000
+Supported query Formats: JSON, geoJSON, PBF
+Use Standardized Queries: True
+Extent:
+XMin: 33978.1445000023
+YMin: 739141.3125
+XMax: 370684.843800001
+YMax: 972430.25
+Spatial Reference: 26986 (26986)
+Drawing Info:
+{"renderer":{"type":"uniqueValue","field1":"ARC_CODE","uniqueValueGroups":[{"heading":"","classes":[{"label":"Perennial Stream","description":"Perennial Stream","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[73,148,245,255],"width":1.4},"values":[["4"]]},{"label":"Intermittent Stream","description":"Intermittent Stream","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[73,148,245,255],"width":1},"values":[["5"]]},{"label":"Shoreline","description":"Shoreline","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[34,112,230,255],"width":1},"values":[["1"]]},{"label":"Intermittent Shoreline","description":"Intermittent Shoreline","symbol":{"type":"esriSLS","style":"esriSLSDash","color":[0,92,230,255],"width":0.4},"values":[["9"]]},{"label":"Manmade Shoreline","description":"Manmade Shoreline","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[52,52,52,255],"width":0.8},"values":[["10"]]},{"label":"Ditch/Canal","description":"Ditch/Canal","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[0,112,255,255],"width":0.4},"values":[["6"]]},{"label":"Aqueduct","description":"Aqueduct","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[0,112,255,255],"width":5},"values":[["7"]]},{"label":"Dam","description":"Dam","symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[78,78,78,255],"width":2},"values":[["8"]]},{"label":"Channel in Water","description":"Channel in Water","symbol":{"type":"esriSLS","style":"esriSLSDash","color":[0,92,230,255],"width":0.4},"values":[["11"]]}]}],"uniqueValueInfos":[{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[73,148,245,255],"width":1.4},"value":"4","label":"Perennial Stream"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[73,148,245,255],"width":1},"value":"5","label":"Intermittent Stream"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[34,112,230,255],"width":1},"value":"1","label":"Shoreline"},{"symbol":{"type":"esriSLS","style":"esriSLSDash","color":[0,92,230,255],"width":0.4},"value":"9","label":"Intermittent Shoreline"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[52,52,52,255],"width":0.8},"value":"10","label":"Manmade Shoreline"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[0,112,255,255],"width":0.4},"value":"6","label":"Ditch/Canal"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[0,112,255,255],"width":5},"value":"7","label":"Aqueduct"},{"symbol":{"type":"esriSLS","style":"esriSLSSolid","color":[78,78,78,255],"width":2},"value":"8","label":"Dam"},{"symbol":{"type":"esriSLS","style":"esriSLSDash","color":[0,92,230,255],"width":0.4},"value":"11","label":"Channel in Water"}],"fieldDelimiter":",","authoringInfo":{"colorRamp":{"type":"multipart","colorRamps":[{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[244,204,252,255],"toColor":[244,204,252,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[179,252,189,255],"toColor":[179,252,189,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[252,217,182,255],"toColor":[252,217,182,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[179,240,252,255],"toColor":[179,240,252,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[252,184,198,255],"toColor":[252,184,198,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[240,252,215,255],"toColor":[240,252,215,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[182,191,252,255],"toColor":[182,191,252,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[250,179,252,255],"toColor":[250,179,252,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[210,225,252,255],"toColor":[210,225,252,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[184,252,226,255],"toColor":[184,252,226,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[252,251,184,255],"toColor":[252,251,184,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[252,219,212,255],"toColor":[252,219,212,255]},{"type":"algorithmic","algorithm":"esriCIELabAlgorithm","fromColor":[252,179,228,255],"toColor":[252,179,228,255]}]}}},"scaleSymbols":true,"transparency":0,"labelingInfo":[{"labelExpression":"[NAME]","labelPlacement":"esriServerLinePlacementAboveAlong","textLayout":"followFeature","deconflictionStrategy":"dynamic","allowOverrun":true,"repeatLabel":false,"lineConnection":"minimizeLabels","useClippedGeometry":true,"allowOverlapOfFeatureInterior":"avoid","offsetDistance":3,"stackLabel":false,"removeDuplicates":"all","removeDuplicatesDistance":200,"where":"ARC_CODE IN (5, 4)","useCodedValues":true,"maxScale":0,"minScale":150000,"name":"Default","priority":-1,"symbol":{"type":"esriTS","color":[0,92,230,255],"backgroundColor":null,"borderLineColor":null,"borderLineSize":null,"verticalAlignment":"baseline","horizontalAlignment":"left","rightToLeft":false,"angle":0,"xoffset":0,"yoffset":0,"kerning":true,"haloColor":[255,255,255,216],"haloSize":1.5,"font":{"family":"Merriweather","size":8,"style":"italic","weight":"bold","decoration":"none"}}}]}
+HasZ: false
+HasM: false
+Has Attachments: false
+Has Geometry Properties: true
+HTML Popup Type: esriServerHTMLPopupTypeAsHTMLText
+Object ID Field: OBJECTID
+Unique ID Field:
+Name : OBJECTID
+IsSystemMaintained : True
+Global ID Field: GlobalID
+Type ID Field: ARC_CODE
+Fields:
+OBJECTID (type: esriFieldTypeOID, alias: OBJECTID, SQL Type: sqlTypeOther, length: 0, nullable: false, editable: false)
+MINOR_TOT (type: esriFieldTypeString, alias: MINOR_TOT, SQL Type: sqlTypeOther, length: 12, nullable: true, editable: true)
+ARC_CODE (type: esriFieldTypeInteger, alias: ARC_CODE, SQL Type: sqlTypeOther, nullable: true, editable: true)
+PWSID (type: esriFieldTypeString, alias: PWSID, SQL Type: sqlTypeOther, length: 11, nullable: true, editable: true)
+SOURCE (type: esriFieldTypeString, alias: SOURCE, SQL Type: sqlTypeOther, length: 12, nullable: true, editable: true)
+MINOR_NUM (type: esriFieldTypeDouble, alias: MINOR_NUM, SQL Type: sqlTypeOther, nullable: true, editable: true)
+RESOLUTION (type: esriFieldTypeString, alias: RESOLUTION, SQL Type: sqlTypeOther, length: 12, nullable: true, editable: true)
+NAME (type: esriFieldTypeString, alias: NAME, SQL Type: sqlTypeOther, length: 100, nullable: true, editable: true)
+SARISNAME (type: esriFieldTypeString, alias: SARISNAME, SQL Type: sqlTypeOther, length: 30, nullable: true, editable: true)
+SARISCODE (type: esriFieldTypeDouble, alias: SARISCODE, SQL Type: sqlTypeOther, nullable: true, editable: true)
+Shape__Length (type: esriFieldTypeDouble, alias: Shape__Length, SQL Type: sqlTypeDouble, nullable: true, editable: false)
+GlobalID (type: esriFieldTypeGlobalID, alias: GlobalID, SQL Type: sqlTypeOther, length: 38, nullable: false, editable: false)
+Types:
+ID: 4
+Name: Perennial Stream
+Domains:
+Templates:
+Name: 4
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 4
+ID: 5
+Name: Intermittent Stream
+Domains:
+Templates:
+Name: 5
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 5
+ID: 1
+Name: Shoreline
+Domains:
+Templates:
+Name: 1
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 1
+ID: 9
+Name: Intermittent Shoreline
+Domains:
+Templates:
+Name: 9
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 9
+ID: 10
+Name: Manmade Shoreline
+Domains:
+Templates:
+Name: 10
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 10
+ID: 6
+Name: Ditch/Canal
+Domains:
+Templates:
+Name: 6
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 6
+ID: 7
+Name: Aqueduct
+Domains:
+Templates:
+Name: 7
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 7
+ID: 8
+Name: Dam
+Domains:
+Templates:
+Name: 8
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 8
+ID: 11
+Name: Channel in Water
+Domains:
+Templates:
+Name: 11
+Description:
+Drawing Tool: esriFeatureEditToolLine
+Prototype:
+Attributes:
+ARC_CODE : 11
+Is Data Versioned: false
+Has Contingent Values: false
+Supports Rollback On Failure Parameter: true
+Last Edit Date: 4/9/2026 5:02:21 AM
+Schema Last Edit Date: 4/9/2026 5:02:18 AM
+Data Last Edit Date: 4/9/2026 5:00:37 AM
+Supported Operations:
+Query
+Query Pivot
+Query Top Features
+Query Analytic
+Query Bins
+Generate Renderer
+Validate SQL
+Get Estimates
+ConvertFormat

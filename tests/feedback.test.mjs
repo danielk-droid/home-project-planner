@@ -95,6 +95,13 @@ const appended = JSON.parse(append.options.body).values[0];
 assert.equal(appended[1], 'Homeowner');
 assert.equal(appended[5], 'The project path was clear.');
 
+// the Brookline page sends its own topic; it must reach the same sheet unchanged
+mockGoogle();
+res = await fetchHandler(post({...valid, project: 'Understanding a Brookline requirement', feedback: 'Brookline test'}));
+assert.equal(res.status, 200);
+const brookline = JSON.parse(calls.find(c => c.url.includes('sheets.googleapis.com')).options.body).values[0];
+assert.ok(brookline.includes('Understanding a Brookline requirement') && brookline.includes('Brookline test'));
+
 // invalid payload is rejected before Google is contacted
 mockGoogle();
 res = await fetchHandler(post({...valid, usefulness: 'Amazing'}));

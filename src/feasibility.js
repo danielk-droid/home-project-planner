@@ -19,6 +19,8 @@ const HISTORIC_REVIEW = new Set([
 
 const ZONING_UNRESOLVED = new Set([
   'zoning.screen-incomplete',
+  'zoning.use-not-listed',
+  'zoning.use-conditions',
   'zoning.district-unsupported',
   'zoning.district-unknown'
 ]);

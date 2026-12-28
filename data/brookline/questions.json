@@ -1317,11 +1317,15 @@
     "id": "zoningDwellingType",
     "text": "How many homes will the building hold after the project? Do not count an accessory apartment (ADU).",
     "kind": "choice",
-    "why": "Brookline's side setbacks and height limits can change with the number of homes.",
+    "why": "Brookline's size limits, and whether the building type is allowed, can change with the number of homes.",
     "options": [
      [
       "one",
-      "One"
+      "One, detached"
+     ],
+     [
+      "attached",
+      "One, attached to the next house (rowhouse)"
      ],
      [
       "two",

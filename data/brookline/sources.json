@@ -114,7 +114,8 @@
   "url": "https://www.brooklinema.gov/187/Online-Permits",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-forms",
@@ -123,7 +124,8 @@
   "url": "https://www.brooklinema.gov/178/Applications-Forms",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-building",
@@ -132,7 +134,8 @@
   "url": "https://www.brooklinema.gov/172/Building-Department",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-fees",
@@ -141,7 +144,8 @@
   "url": "https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-energy",
@@ -150,7 +154,8 @@
   "url": "https://www.brooklinema.gov/DocumentCenter/View/38828",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-coa",
@@ -159,7 +164,8 @@
   "url": "https://www.brooklinema.gov/DocumentCenter/View/56401",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-accela",
@@ -177,7 +183,8 @@
   "url": "https://ecode360.com/36311797",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-front",
@@ -186,7 +193,8 @@
   "url": "https://ecode360.com/36312297",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-height",
@@ -195,7 +203,8 @@
   "url": "https://ecode360.com/36312229",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-far",
@@ -204,7 +213,8 @@
   "url": "https://ecode360.com/36312205",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-gfa",
@@ -213,7 +223,8 @@
   "url": "https://ecode360.com/36311288",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-accessory-side",
@@ -222,7 +233,8 @@
   "url": "https://ecode360.com/36312308",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-accessory-rear",
@@ -231,7 +243,8 @@
   "url": "https://ecode360.com/36312312",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-front-projections",
@@ -240,7 +253,8 @@
   "url": "https://ecode360.com/36312294",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-side-terraces",
@@ -249,7 +263,8 @@
   "url": "https://ecode360.com/36312307",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-electrification",
@@ -258,7 +273,8 @@
   "url": "https://ecode360.com/46048596",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-parking",
@@ -267,7 +283,8 @@
   "url": "https://ecode360.com/36312386",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-zoning-nonconforming",
@@ -276,7 +293,28 @@
   "url": "https://ecode360.com/36312590",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
+ },
+ {
+  "id": "brookline-zoning-uses",
+  "title": "Brookline Zoning By-Law §4.07, Table of Use Regulations",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/36311516",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
+ },
+ {
+  "id": "brookline-zoning-massing",
+  "title": "Brookline Zoning By-Law §5.93, Massing Requirements for T-5(NH)",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/44155447",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-special-permit",
@@ -285,7 +323,8 @@
   "url": "https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-adu",
@@ -294,7 +333,8 @@
   "url": "https://www.brooklinema.gov/4114/Accessory-Dwelling-Units-ADUs",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-adu-law",
@@ -303,7 +343,8 @@
   "url": "https://www.brooklinema.gov/DocumentCenter/View/63143",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-demolition",
@@ -312,16 +353,18 @@
   "url": "https://www.brooklinema.gov/911/Demolition",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-demolition-law",
-  "title": "Brookline Demolition Delay By-law, Article 5.3",
+  "title": "Brookline General By-Laws, Chapter 5.3: Demolition Delay By-Law",
   "publisher": "Town of Brookline",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/56387",
+  "url": "https://ecode360.com/41145550",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-historic",
@@ -330,7 +373,8 @@
   "url": "https://www.brooklinema.gov/907/Local-Historic-Districts",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-historic-guidelines",
@@ -339,16 +383,18 @@
   "url": "https://www.brooklinema.gov/DocumentCenter/View/63869",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
-  "id": "brookline-bylaws",
-  "title": "Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)",
+  "id": "brookline-conservation-district-law",
+  "title": "Brookline General By-Laws, Chapter 5.10: Neighborhood Conservation Districts",
   "publisher": "Town of Brookline",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/25283",
+  "url": "https://ecode360.com/41145324",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-tree",
@@ -357,7 +403,8 @@
   "url": "https://www.brooklinema.gov/3709/Tree-Protection-Removal",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-stormwater",
@@ -366,16 +413,18 @@
   "url": "https://www.brooklinema.gov/3984/Stormwater-Management-By-law",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-stormwater-law",
-  "title": "Brookline erosion and sediment control by-law, §8.26.2",
+  "title": "Brookline General By-Laws, Chapter 8.26: Stormwater Management",
   "publisher": "Town of Brookline",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/18578",
+  "url": "https://ecode360.com/41145921",
   "authority": "primary",
   "lastVerified": "2026-12-28",
-  "sourceType": "ordinance"
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-site-plan",
@@ -384,7 +433,8 @@
   "url": "https://www.brooklinema.gov/819/Site-Plan-Approval-Process",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-curb-cut",
@@ -393,7 +443,8 @@
   "url": "https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "brookline-wetlands",
@@ -402,7 +453,8 @@
   "url": "https://www.brooklinema.gov/1183/Wetlands-Protection",
   "authority": "official",
   "lastVerified": "2026-12-28",
-  "sourceType": "official_page"
+  "sourceType": "official_page",
+  "manualEveryDays": 90
  },
  {
   "id": "ma-building-code",

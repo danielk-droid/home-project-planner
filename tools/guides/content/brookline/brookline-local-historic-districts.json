@@ -7,7 +7,7 @@
  "description": "Brookline has nine local historic districts. Most exterior changes visible from the street need a certificate before a permit. See what’s exempt and the fees.",
  "short_answer": "Most outside changes you can see from a public street, way or park. You need a certificate from the Preservation Commission before the Town can issue a building permit. Paint color, storm windows and walkways at ground level are exempt.",
  "short_answer_sources": [
-  "bylaws",
+  "historic-law",
   "lhd"
  ],
  "sections": [
@@ -21,10 +21,9 @@
      ]
     },
     {
-     "text": "The guidelines include a list of every address. The printed by-law we checked names only eight, so use the guidelines.",
+     "text": "The guidelines include a list of every address.",
      "sources": [
-      "lhd-guide",
-      "bylaws"
+      "lhd-guide"
      ]
     }
    ]
@@ -35,19 +34,19 @@
     {
      "text": "Building, demolishing, moving or altering a building or structure in a way that affects its visible exterior.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     },
     {
      "text": "That includes windows, doors, lights, siding materials, fences, walls and pools.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     },
     {
      "text": "Solar panels and roofing colors outside brown, black, gray or slate are also called out for review.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     }
    ]
@@ -58,19 +57,19 @@
     {
      "text": "Paint color.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     },
     {
      "text": "Storm windows and doors, screens and window air conditioners.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     },
     {
      "text": "Terraces, walks and driveways at ground level, unless they park more than four vehicles.",
      "sources": [
-      "bylaws"
+      "historic-law"
      ]
     }
    ]
@@ -81,13 +80,13 @@
     {
      "text": "The by-law also sets up two neighborhood conservation districts, Greater Toxteth and Hancock Village, with their own review (Article 5.10).",
      "sources": [
-      "bylaws"
+      "ncd-law"
      ]
     },
     {
      "text": "In Greater Toxteth, review covers new buildings, front porches, building closer to the street, and additions that grow above-ground living space by 15% or more (33% in total over time).",
      "sources": [
-      "bylaws"
+      "ncd-law"
      ]
     }
    ]
@@ -121,7 +120,7 @@
    "q": "Can I replace my windows?",
    "a": "You need approval first if they can be seen from a public way. Talk to preservation staff before you order.",
    "sources": [
-    "bylaws",
+    "historic-law",
     "lhd"
    ]
   },
@@ -129,7 +128,7 @@
    "q": "What if nobody can see the work from the street?",
    "a": "The Commission’s authority covers features visible from public streets, ways, parks or water. You may still need a Certificate of Non-Applicability to get your permit.",
    "sources": [
-    "bylaws"
+    "historic-law"
    ]
   }
  ],

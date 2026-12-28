@@ -11,6 +11,9 @@ on:
       - "data/sources.json"
       - "data/rules.json"
       - "data/questions.json"
+      - "data/brookline/sources.json"
+      - "data/brookline/rules.json"
+      - "data/brookline/questions.json"
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
@@ -22,7 +25,7 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,12 +36,16 @@ jobs:
       - name: Run monitoring automation tests
         run: node tests/source-monitor.test.mjs
       - name: Monitor official sources
-        run: node scripts/monitor-sources.mjs --write-state
+        run: |
+          node scripts/monitor-sources.mjs --write-state
+          MONITOR_TOWN=brookline node scripts/monitor-sources.mjs --write-state
         env:
           MONITOR_TIMEOUT_MS: 30000
           MONITOR_HISTORY_LIMIT: 20
       - name: Validate monitoring output
-        run: node scripts/validate-monitor-output.mjs
+        run: |
+          node scripts/validate-monitor-output.mjs
+          MONITOR_OUT=source-monitor-output/brookline node scripts/validate-monitor-output.mjs
       - name: Upload monitoring evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -65,9 +72,13 @@ jobs:
         run: |
           node - <<'NODE'
           const fs=require('fs');
-          const r=JSON.parse(fs.readFileSync('source-monitor-output/monitor-results.json','utf8'));
-          const pending=JSON.parse(fs.readFileSync('source-monitor-output/pending-reviews.json','utf8')).items||[];
-          const broken=r.results.filter(x=>x.changeStatus==='source_unavailable'||x.changeStatus==='extraction_failure');
+          const read=f=>['','brookline/'].map(t=>JSON.parse(fs.readFileSync('source-monitor-output/'+t+f,'utf8')));
+          const [r,b]=read('monitor-results.json');
+          const pending=read('pending-reviews.json').flatMap(x=>x.items||[]);
+          const all=[...r.results,...b.results];
+          const broken=all.filter(x=>x.changeStatus==='source_unavailable'||x.changeStatus==='extraction_failure');
+          const due=all.filter(x=>x.changeStatus==='manual_check_due');
+          const manual=all.filter(x=>x.health==='manual').length;
           const clip=s=>String(s).slice(0,200);
           const body=[
             'Daily HPP source check. This issue is rewritten on every run, so it always shows what is waiting now.',
@@ -83,12 +94,17 @@ jobs:
             `## Sources the check could not read this run (${broken.length})`,
             ...(broken.length?broken.map(x=>`- \`${x.sourceId}\`: ${x.changeStatus} (${x.rationale})`):['None.']),
             '',
-            'Record a decision with `node scripts/review-source-change.mjs --source <id> --decision approved|needs_fix|noise`.',
+            `## Pages a person needs to read again (${due.length})`,
+            ...(due.length?due.map(x=>`- \`${x.sourceId}\`: ${x.url} (${x.rationale})`):['None.']),
+            '',
+            `${manual} page(s) refused the automatic check this run, so only a person reading them can spot a change.`,
+            '',
+            'Record a decision with `node scripts/review-source-change.mjs --source <id> --decision approved|needs_fix|noise`. Add `--town brookline` for Brookline sources.',
             'Safety gate: this workflow never changes rules, questions or published content.'
           ].join('\n');
           fs.writeFileSync('/tmp/hpp-review-body.md',body);
-          fs.writeFileSync('/tmp/hpp-review-title.txt',`[HPP Regulatory Review] ${pending.length} change(s) waiting, ${broken.length} source(s) unreadable`);
-          fs.writeFileSync('/tmp/hpp-review-needed.txt',(pending.length||broken.length)?'yes':'no');
+          fs.writeFileSync('/tmp/hpp-review-title.txt',`[HPP Regulatory Review] ${pending.length} change(s) waiting, ${broken.length} source(s) unreadable, ${due.length} hand check(s) due`);
+          fs.writeFileSync('/tmp/hpp-review-needed.txt',(pending.length||broken.length||due.length)?'yes':'no');
           NODE
           existing="$(gh issue list --state open --search "[HPP Regulatory Review] in:title" --json number --jq '.[0].number // empty')"
           if [ -n "$existing" ]; then
@@ -100,4 +116,4 @@ jobs:
           fi
       - name: Report source health
         run: |
-          node -e "const fs=require('fs'); const r=JSON.parse(fs.readFileSync('source-monitor-output/monitor-results.json','utf8')); console.log(JSON.stringify({changed:r.changed,irrelevant:r.irrelevant,unreachable:r.unreachable,extractionFailures:r.extractionFailures,highImpact:r.highImpact,reviewRequired:r.reviewRequired},null,2)); process.exit(r.unreachable ? 1 : 0)"
+          node -e "const fs=require('fs'); let bad=0; for (const t of ['','brookline/']) { const r=JSON.parse(fs.readFileSync('source-monitor-output/'+t+'monitor-results.json','utf8')); bad+=r.unreachable; console.log(t||'newton', JSON.stringify({changed:r.changed,irrelevant:r.irrelevant,unreachable:r.unreachable,manual:r.manual,manualDue:r.manualDue,extractionFailures:r.extractionFailures,highImpact:r.highImpact,reviewRequired:r.reviewRequired},null,2)); } process.exit(bad ? 1 : 0)"

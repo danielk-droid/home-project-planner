@@ -126,7 +126,7 @@ function dimensionRows(screen) {
   if (far.ratio == null && !farMissing.length) { farMissing.push('proposed total gross floor area'); farReasons.push('proposed total floor area is unavailable'); }
   else if (far.ratio == null) { farMissing.push('proposed total gross floor area'); farReasons.push('proposed total floor area is unavailable'); }
   if (far.status === 'unknown' && far.ratio != null && farLimits.length) {
-    farReasons.push(T.farReason(screen));
+    farReasons.push(T.farReason(screen, far));
   }
   rows.push(row({metric: 'far', label: 'Floor area ratio (FAR)', value: far.ratio, unit: '', limits: farLimits, type: 'max', engineStatus: far.status, missingInputs: farMissing, reasons: farReasons, precision: {min: 2}}));
 
@@ -150,7 +150,7 @@ function dimensionRows(screen) {
     const lim = uniqueNums(part.limits);
     const missing = [], reasons = [];
     if (part.value == null) { missing.push(`proposed ${key} setback`); reasons.push(`the proposed smallest ${key} setback is unavailable`); }
-    else if (part.status === 'unknown') { const e = T.limitsReason(screen, lim); if (e) reasons.push(e); }
+    else if (part.status === 'unknown') { const e = part.reason || T.limitsReason(screen, lim); if (e) reasons.push(e); }
     rows.push(row({metric: key + '_setback', label, value: part.value, unit: 'ft', limits: lim, type: 'min', engineStatus: part.status, missingInputs: missing, reasons}));
   }
 
@@ -159,6 +159,7 @@ function dimensionRows(screen) {
   const hLimits = uniqueNums(h.limits);
   const hMissing = [], hReasons = [];
   if (h.height == null) { hMissing.push('proposed building height'); hReasons.push('the proposed building height is unavailable'); }
+  else if (h.reason) hReasons.push(h.reason);
   else if (h.status === 'unknown' && !screen.roofType) { hMissing.push('roof type'); hReasons.push('the roof type is not established and the sloped- and flat-roof limits give different results'); }
   rows.push(row({metric: 'height', label: 'Height', value: h.height, unit: 'ft', limits: hLimits, type: 'max', engineStatus: h.status, missingInputs: hMissing, reasons: hReasons}));
 

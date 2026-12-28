@@ -42,7 +42,7 @@ for (let i = 0; i < 3000; i++) {
     if (a[q.id] !== undefined || rnd() < 0.2) continue;
     a[q.id] = q.options ? pick(q.options)[0] : pick([0, 3, 7.5, 12, 30, 36, 50, 900, 2600, 4000, null]);
   }
-  const prop = {...property, zoningDistrict: pick(['S-10', 'SC-7', 'T-5', 'F-1.0', 'T-5(NH)', 'M-1.0', 'G-2.0', null]), lotSizeSqFt: pick([4000, 10000, 40000, null]), zoningConflict: rnd() < 0.1, floodplain: rnd() < 0.2, conservationPotential: rnd() < 0.3, historicExteriorReview: rnd() < 0.3, nationalRegister: rnd() < 0.2, preservationRestriction: rnd() < 0.1};
+  const prop = {...property, zoningDistrict: pick(['S-10', 'SC-7', 'T-5', 'F-1.0', 'T-5(NH)', 'M-1.0', 'M-1.5', 'G-2.0', 'H-MS', null]), lotSizeSqFt: pick([4000, 10000, 40000, null]), zoningConflict: rnd() < 0.1, floodplain: rnd() < 0.2, conservationPotential: rnd() < 0.3, historicExteriorReview: rnd() < 0.3, nationalRegister: rnd() < 0.2, preservationRestriction: rnd() < 0.1};
   const plan = core.buildPlan(type, prop, a);
   plan.results.forEach(r => { fired.add(r.id); const g = TOWN.guidanceForRequirement(r); if (g) assert.ok(TOWN.links[g.sourceId], r.id + ' guidance link'); });
   assert.ok(plan.results.filter(r => r.id.startsWith('project.site-plan-review')).length <= 1, 'one site plan answer per plan');
@@ -66,14 +66,42 @@ s = screen('S-10', {...fits, zoningSideSetbackFt: 9.9, zoningHeightFt: 35.1, zon
 assert.ok(s.zoningSetbackExceeds && s.zoningHeightExceeds && s.zoningFarExceeds);
 assert.ok(screen('T-5', {...fits, zoningDwellingType: 'unsure', zoningSideSetbackFt: 8}).zoningScreenIncomplete, '8 ft passes for one home, fails for two');
 assert.ok(screen('T-5', {...fits, zoningDwellingType: 'two', zoningSideSetbackFt: 8}).zoningSetbackExceeds);
-assert.ok(screen('S-10', {...fits, zoningDwellingType: 'two'}).zoningDistrictUnsupported);
-assert.ok(screen('T-5(NH)', fits).zoningDistrictUnsupported);
+s = screen('S-7', {...fits, zoningDwellingType: 'two', zoningSideSetbackFt: 8});
+assert.ok(s.zoningSetbackExceeds && s.zoningUseNotListed, 'footnote 10: two homes in S need 10 ft, and the use is not allowed');
+s = screen('T-5(NH)', fits);
+assert.ok(s.zoningMassing && !s.zoningScreenIncomplete && !s.zoningSetbackExceeds, 'T-5(NH) uses the T-5 row plus the shape rules');
+const st = (d, a) => { const c = screen(d, {...fits, ...a}).zoningScreen.checks; return [c.setbacks.parts.side.status, c.setbacks.parts.rear.status, c.height.status, c.far.status].map(x => x[0]).join(''); };
+for (const [d, a, want, why] of [
+  ['T-5', {zoningDwellingType: 'attached', zoningSideSetbackFt: 0}, 'uwww', 'a rowhouse side wall is never called a violation'],
+  ['T-5', {zoningDwellingType: 'attached', zoningSideSetbackFt: 20}, 'uwww', 'the end of a long row can need more'],
+  ['M-1.0', {zoningDwellingType: 'three', zoningSideSetbackFt: 9}, 'ewww', '10 + L/10 is always over 10'],
+  ['M-1.0', {zoningDwellingType: 'three', zoningSideSetbackFt: 14}, 'uwww', 'wall length unknown'],
+  ['M-1.0', {zoningDwellingType: 'three', zoningSideSetbackFt: 0}, 'uwww', 'footnote 2 allows the lot line in some cases'],
+  ['M-1.5', {zoningDwellingType: 'more', zoningHeightFt: 44, zoningRearSetbackFt: 29}, 'ueww', '30 ft rear is the floor at any height'],
+  ['M-1.5', {zoningDwellingType: 'more', zoningHeightFt: 44}, 'uuww', 'tall formula'],
+  ['M-1.5', {zoningDwellingType: 'more', zoningHeightFt: 48}, 'uuuw', '45 or 50 ft depends on the buffer'],
+  ['M-1.5', {zoningDwellingType: 'more', zoningHeightFt: 51}, 'uuew', 'over both height limits'],
+  ['M-2.0', {zoningDwellingType: 'one'}, 'wwww', 'detached house in M'],
+  ['SC-7', {zoningDwellingType: 'two', zoningTotalFloorAreaSqFt: 4500}, 'wwwu', '.45 is between the two rows'],
+  ['SC-7', {zoningDwellingType: 'two', zoningTotalFloorAreaSqFt: 5100}, 'wwwe', 'over both rows'],
+  ['L-0.5', {zoningDwellingType: 'two', zoningTotalFloorAreaSqFt: 5100, zoningHeightFt: 40}, 'wwwe', 'business height and ratio, M yards'],
+  ['T-5', {zoningDwellingType: 'unsure', zoningSideSetbackFt: 12}, 'uwww', 'could be a rowhouse']
+]) assert.equal(st(d, a), want, d + ': ' + why);
+assert.ok(screen('F-1.0', {...fits, zoningDwellingType: 'attached'}).zoningUseConditions);
+assert.ok(screen('H-MS', fits).zoningDistrictUnsupported && screen('G-1.75(CC)', fits).zoningDistrictUnsupported);
+// Every district and type resolves to a row and a use answer.
+const dims = JSON.parse(readFileSync(new URL('../data/brookline/zoning_dimensional.json', import.meta.url)));
+for (const d of Object.keys(dims.districts)) for (const t of ['one', 'attached', 'two', 'three', 'more']) {
+  assert.ok(dims.districts[d][t]?.length, d + ' ' + t);
+  assert.ok(['yes', 'no', 'conditions'].includes(screen(d, {...fits, zoningDwellingType: t}).zoningScreen.use), d + ' ' + t + ' use');
+}
 assert.ok(screen('S-10', fits, {zoningConflict: true}).zoningDistrictUnknown);
 assert.ok(screen('S-10', fits, {lotSizeSqFt: null}).zoningScreenIncomplete, 'missing lot size is never compliance');
 
 // Stormwater: the smaller of 2,500 sq ft or 25% of the lot.
 const dirt = (sqft, lot) => core.buildPlan('addition', {...property, lotSizeSqFt: lot}, {siteWork: 'yes', landDisturbanceSqFt: sqft}).project;
 assert.ok(dirt(1100, 4000).landDisturbanceOver);
+assert.ok(core.buildPlan('addition', property, {siteWork: 'yes', landDisturbanceSqFt: 2600}).results.some(r => r.id === 'project.site-plan-review'), 'digging over the limit needs site plan review');
 assert.ok(!dirt(1000, 4000).landDisturbanceOver && !dirt(1000, 4000).landDisturbanceUncertain);
 assert.ok(dirt(2000, null).landDisturbanceUncertain && dirt(2600, null).landDisturbanceOver);
 
@@ -110,6 +138,8 @@ const body = part => Object.entries(sent).find(([u]) => u.includes(part))[1];
 assert.equal(body('Planning/MapServer/7').get('where'), "SFHA_TF='T'", 'low-risk flood areas must not count');
 assert.equal(body('Accela/MapServer/5').get('distance'), '150');
 assert.equal(body('Hydrography').get('distance'), '200');
+stub({'AddressBuildingParcel/MapServer/0': [{attributes: {SiteAddress: '10-12 FENENO TERRACE #_CONDOMAIN', ZIP: '02445'}}]});
+assert.deepEqual((await core.searchAddresses('10-12 Feneno Ter')).map(x => x.Address), ['10-12 Feneno Terrace'], 'no leftover unit label in suggestions');
 stub({...base, 'Planning/MapServer/11': [{attributes: {ZONECLASS: 'T-5'}}], 'Accela/MapServer/5': [{attributes: {IT_VALDESC: 'BOG'}}]});
 p = await core.resolveProperty('12 Main St');
 assert.ok(p.zoningConflict && p.wetland && p.conservationPotential);

@@ -204,8 +204,8 @@
   "checked": "Dec 28, 2026"
  },
  "demo-law": {
-  "title": "Brookline Demolition Delay By-law, Article 5.3",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/56387",
+  "title": "Brookline General By-Laws, Chapter 5.3: Demolition Delay By-Law",
+  "url": "https://ecode360.com/41145550",
   "short": "Demolition by-law",
   "checked": "Dec 28, 2026"
  },
@@ -239,10 +239,22 @@
   "short": "Historic district guidelines",
   "checked": "Dec 28, 2026"
  },
- "bylaws": {
-  "title": "Brookline General By-Laws, Articles 5.6 and 5.10 (historic and conservation districts) and 8.15 (noise)",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/25283",
-  "short": "General By-Laws",
+ "historic-law": {
+  "title": "Brookline General By-Laws, Chapter 5.6: Historic Districts",
+  "url": "https://ecode360.com/41144429",
+  "short": "Historic Districts By-Law",
+  "checked": "Dec 28, 2026"
+ },
+ "ncd-law": {
+  "title": "Brookline General By-Laws, Chapter 5.10: Neighborhood Conservation Districts",
+  "url": "https://ecode360.com/41145324",
+  "short": "Conservation Districts By-Law",
+  "checked": "Dec 28, 2026"
+ },
+ "noise-law": {
+  "title": "Brookline General By-Laws, Chapter 8.15: Noise Control",
+  "url": "https://ecode360.com/41145803",
+  "short": "Noise By-Law",
   "checked": "Dec 28, 2026"
  },
  "tree": {
@@ -258,8 +270,8 @@
   "checked": "Dec 28, 2026"
  },
  "storm-law": {
-  "title": "Brookline erosion and sediment control by-law, §8.26.2",
-  "url": "https://www.brooklinema.gov/DocumentCenter/View/18578",
+  "title": "Brookline General By-Laws, Chapter 8.26: Stormwater Management",
+  "url": "https://ecode360.com/41145921",
   "short": "Erosion control by-law",
   "checked": "Dec 28, 2026"
  },

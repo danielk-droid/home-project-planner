@@ -13,7 +13,7 @@ assert.match(fs.readFileSync(script,'utf8'),/history/);
 function run(file,env,args=['--write-state']){return new Promise((resolve,reject)=>{const p=spawn(process.execPath,[file,...args],{cwd:root,env:{...process.env,...env}});let out='',err='';p.stdout.on('data',d=>out+=d);p.stderr.on('data',d=>err+=d);p.on('error',reject);p.on('close',code=>resolve({code,out,err}))})}
 const tmp=fs.mkdtempSync(path.join(root,'.tmp-monitor-test-')),out=path.join(tmp,'out'),sources=path.join(tmp,'sources.json'),state=path.join(tmp,'state.json');
 let mode='same';
-const server=http.createServer((req,res)=>{if(req.url==='/unavailable'){res.writeHead(503);return res.end('down')}if(req.url==='/malformed'){res.writeHead(200,{'content-type':'application/json'});return res.end('{bad')}if(req.url==='/pdf'){res.writeHead(200,{'content-type':'application/pdf'});return res.end('%PDF-fake')}res.writeHead(200,{'content-type':'text/html'});
+const server=http.createServer((req,res)=>{if(req.url==='/unavailable'){res.writeHead(503);return res.end('down')}if(req.url==='/refused'){res.writeHead(403);return res.end('no')}if(req.url==='/gone'){res.writeHead(404);return res.end('gone')}if(req.url==='/malformed'){res.writeHead(200,{'content-type':'application/json'});return res.end('{bad')}if(req.url==='/pdf'){res.writeHead(200,{'content-type':'application/pdf'});return res.end('%PDF-fake')}res.writeHead(200,{'content-type':'text/html'});
  const nav=mode==='nav'?'<nav>Menu: New City alert</nav>':'<nav>Menu</nav>';
  res.end(mode==='changed'?nav+'<main><p>Changed permit guidance</p><p>Decks over 30 inches need a permit.</p></main><footer>Updated 09/23/2026</footer>':nav+'<main><p>Guidance</p><p>Decks over 30 inches need a permit.</p></main><footer>Updated 09/22/2026</footer>')});
 try{
@@ -56,5 +56,19 @@ try{
  r=await run(script,{MONITOR_SOURCES_PATH:sources,MONITOR_STATE_PATH:state,MONITOR_OUT:out});assert.equal(r.code,0,r.err);
  report=JSON.parse(fs.readFileSync(path.join(out,'monitor-results.json'),'utf8'));
  assert.equal(report.results.find(x=>x.sourceId==='newton-planning').changeStatus,'baseline_created');assert.equal(report.pendingReviews,0);
+
+ // A site that refuses automated visitors is reported as a hand check with a due date, never as fine or as broken.
+ const day=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10),refused=(id,p,age)=>({...source(id,p),manualEveryDays:90,lastVerified:day(age)});
+ fs.writeFileSync(sources,JSON.stringify([refused('fresh','/refused',5),refused('stale','/refused',91),{...refused('undated','/refused',0),lastVerified:undefined},refused('gone','/gone',5),refused('answers','/ok',200),source('plain','/refused')]));
+ r=await run(script,{MONITOR_SOURCES_PATH:sources,MONITOR_STATE_PATH:state,MONITOR_OUT:out});assert.equal(r.code,0,r.err);
+ report=JSON.parse(fs.readFileSync(path.join(out,'monitor-results.json'),'utf8'));
+ assert.deepEqual(Object.fromEntries(report.results.map(x=>[x.sourceId,x.changeStatus])),{fresh:'manual_check_current',stale:'manual_check_due',undated:'manual_check_due',gone:'source_unavailable',answers:'baseline_created',plain:'source_unavailable'});
+ assert.equal(report.unreachable,2);assert.equal(report.manualDue,2);
+ r=await run(validator,{MONITOR_OUT:out});assert.equal(r.code,0,r.err);
+ // Each town reads its own sources and rules, and keeps its own record.
+ fs.writeFileSync(sources,JSON.stringify([source('brookline-tree','/mapped')]));
+ r=await run(script,{MONITOR_TOWN:'brookline',MONITOR_SOURCES_PATH:sources,MONITOR_STATE_PATH:state,MONITOR_OUT:out});assert.equal(r.code,0,r.err);
+ report=JSON.parse(fs.readFileSync(path.join(out,'monitor-results.json'),'utf8'));
+ assert.ok(report.results[0].impactedRuleIds.includes('project.tree'));
 }finally{if(server.listening)server.close();fs.rmSync(tmp,{recursive:true,force:true})}
 console.log('source monitor automation tests: PASS');

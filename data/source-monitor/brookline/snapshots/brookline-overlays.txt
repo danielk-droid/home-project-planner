@@ -1,0 +1,326 @@
+{
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": false,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true
+ },
+ "advancedQueryCapabilities": {
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsMaxRecordCountFactor": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": false,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsResultPaginationToken": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": 1780699890000,
+  "supportsQueryWithHistoricMoment": true
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Map,Query,Data",
+ "cimVersion": "3.7.0",
+ "copyrightText": "",
+ "currentVersion": 12.1,
+ "dateFieldsTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": true,
+ "description": "",
+ "displayField": "ZONECLASS",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     252,
+     215,
+     204,
+     255
+    ],
+    "outline": {
+     "color": [
+      110,
+      110,
+      110,
+      255
+     ],
+     "style": "esriSLSSolid",
+     "type": "esriSLS",
+     "width": 0.7
+    },
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -119851500,
+   "falseY": -94498200,
+   "falseZ": -100000,
+   "latestWkid": 2249,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102686,
+   "xyTolerance": 0.0006561666666666666,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 762800.3099587113,
+  "xmin": 743004.4401021153,
+  "ymax": 2953433.808285415,
+  "ymin": 2932567.499951333,
+  "zmax": 0,
+  "zmin": 0
+ },
+ "fields": [
+  {
+   "alias": "Zoning Classification",
+   "domain": null,
+   "length": 10,
+   "name": "ZONECLASS",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Zoning Description",
+   "domain": null,
+   "length": 100,
+   "name": "ZONEDESC",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Base Elevation",
+   "domain": null,
+   "name": "BASEELEV",
+   "nullable": true,
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Height",
+   "domain": null,
+   "name": "HEIGHT",
+   "nullable": true,
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "SHAPE",
+   "domain": null,
+   "name": "SHAPE",
+   "nullable": true,
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "NOTES",
+   "domain": null,
+   "length": 150,
+   "name": "NOTES",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_user",
+   "domain": null,
+   "length": 255,
+   "name": "created_user",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_date",
+   "domain": null,
+   "length": 8,
+   "name": "created_date",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "last_edited_user",
+   "domain": null,
+   "length": 255,
+   "name": "last_edited_user",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "last_edited_date",
+   "domain": null,
+   "length": 8,
+   "name": "last_edited_date",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "GlobalID",
+   "domain": null,
+   "length": 38,
+   "name": "GlobalID",
+   "nullable": false,
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "nullable": false,
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "SHAPE.STArea()",
+   "domain": null,
+   "name": "SHAPE.STArea()",
+   "nullable": true,
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "SHAPE.STLength()",
+   "domain": null,
+   "name": "SHAPE.STLength()",
+   "nullable": true,
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "mapUnits": {
+   "uwkid": 9003
+  },
+  "shapeAreaFieldName": "SHAPE.STArea()",
+  "shapeLengthFieldName": "SHAPE.STLength()",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": false,
+ "hasLastEditTime": false,
+ "hasMetadata": true,
+ "hasZ": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 10,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "UUID_1370"
+  },
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "gdb_ct3_1370"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "S1070_idx"
+  }
+ ],
+ "isDataArchived": true,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "maxSelectionCount": 2000,
+ "minScale": 0,
+ "name": "ZoningOverlayDistrict",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0,
+ "relationships": [],
+ "serviceItemId": "1900f4bebf5f4a7989d157af62ad6b39",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -119851499.999991,
+  "falseY": -94498199.9999962,
+  "falseZ": -100000,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102686,
+  "xyTolerance": 0.0000193670857968315,
+  "xyUnits": 413071.95537435,
+  "zTolerance": 0.001,
+  "zUnits": 10000
+ },
+ "spatialReference": {
+  "falseM": -100000,
+  "falseX": -119851500,
+  "falseY": -94498200,
+  "falseZ": -100000,
+  "latestWkid": 2249,
+  "mTolerance": 0.001,
+  "mUnits": 10000,
+  "wkid": 102686,
+  "xyTolerance": 0.0006561666666666666,
+  "xyUnits": 3048.0060960121928,
+  "zTolerance": 0.001,
+  "zUnits": 10000
+ },
+ "standardMaxRecordCount": 4000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "tileMaxRecordCount": 4000,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

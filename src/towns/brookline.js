@@ -45,6 +45,8 @@ async function query(url, params) {
 }
 
 const quote = s => String(s).replace(/'/g, "''");
+// Drops a leftover unit label such as "#_CONDOMAIN".
+const siteName = s => titleCase(String(s || '').replace(/ #.*$/, ''));
 const titleCase = s => String(s || '').toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 
 // Street endings people type, matched to the Town's spelled-out list.
@@ -78,7 +80,10 @@ export async function searchAddresses(value) {
     outFields: 'SiteAddress,ZIP', returnDistinctValues: 'true', orderByFields: 'SiteAddress', resultRecordCount: '30'
   });
   const seen = new Map();
-  for (const {attributes: a} of rows) if (a.SiteAddress && !seen.has(a.SiteAddress)) seen.set(a.SiteAddress, {Address: titleCase(a.SiteAddress), City: 'Brookline', ZipCode: a.ZIP});
+  for (const {attributes: a} of rows) {
+    const site = siteName(a.SiteAddress);
+    if (site && !seen.has(site)) seen.set(site, {Address: site, City: 'Brookline', ZipCode: a.ZIP});
+  }
   return [...seen.values()].slice(0, 8);
 }
 
@@ -86,8 +91,9 @@ export async function resolveProperty(input) {
   const address = normalizeAddress(input);
   if (!/^\d/.test(address)) throw new Error('Enter a Brookline street address, including the house number.');
   const found = await query(LAYER.address, {
-    // The Town's list holds one road ending in RD, so the text as typed is tried too.
-    where: `SiteAddress IN ('${quote(address)}','${quote(String(input).toUpperCase().trim())}')`,
+    // The Town's list holds one road ending in RD, so the text as typed is tried too,
+    // and one condo building with a leftover unit label on its street address.
+    where: `SiteAddress IN ('${quote(address)}','${quote(String(input).toUpperCase().trim())}','${quote(address)} #_CONDOMAIN')`,
     outFields: 'SiteAddress,ASSOC_PAR_1', returnGeometry: 'true', resultRecordCount: '200'
   });
   const hit = found.find(f => f.geometry?.x != null && f.geometry?.y != null);
@@ -137,7 +143,7 @@ export async function resolveProperty(input) {
   const national = regDistrict.length + regSite.length + landmark.length > 0;
   const none = 'None returned by layer';
   return {
-    resolvedAddress: titleCase(hit.attributes.SiteAddress) + ', Brookline',
+    resolvedAddress: siteName(hit.attributes.SiteAddress) + ', Brookline',
     parcelId: p.PARCELID || null,
     zoningDistrict, zoningConflict,
     lotSizeSqFt: lotSize,
@@ -154,7 +160,7 @@ export async function resolveProperty(input) {
     openPermitsUnknown: true,
     sources: ['brookline-addresses', 'brookline-parcels', 'brookline-zoning-map', 'brookline-overlays', 'brookline-lhd-map', 'brookline-register-map', 'brookline-restrictions-map', 'brookline-flood-map', 'brookline-wetlands-map', 'massgis-hydrography', 'massgis-parcels'],
     evidence: [
-      {label: 'Address', value: titleCase(hit.attributes.SiteAddress), source: 'brookline-addresses'},
+      {label: 'Address', value: siteName(hit.attributes.SiteAddress), source: 'brookline-addresses'},
       {label: 'Parcel', value: p.PARCELID || 'Not returned', source: 'brookline-parcels'},
       {label: 'Zoning', value: zoningDistrict || 'Not resolved', source: 'brookline-zoning-map'},
       ...(zoningConflict ? [{label: 'Zoning on parcel record', value: recordDistrict || 'More than one district', source: 'brookline-parcels'}] : []),
@@ -286,7 +292,7 @@ export default {
     treeRemoval: 'Measure the trunk 4.5 feet above the ground. A trunk about 19 inches around is 6 inches wide.'
   },
   followUps: {
-    zoningDwellingType: ['How many separate front doors or kitchens will the building have, not counting an ADU?', [['one', 'One', 'one'], ['two', 'Two', 'two'], ['three', 'Three', 'three'], ['more', 'Four or more', 'more'], ['unknown', 'I can’t tell', 'unsure']]],
+    zoningDwellingType: ['How many separate front doors or kitchens will the building have, not counting an ADU?', [['one', 'One, standing on its own', 'one'], ['attached', 'One, sharing a side wall with the next house', 'attached'], ['two', 'Two', 'two'], ['three', 'Three', 'three'], ['more', 'Four or more', 'more'], ['unknown', 'I can’t tell', 'unsure']]],
     historicNationalRegister: ['Has a historic database, the Town, or a past owner ever said the property is on the National Register?', NOT_CHECKED],
     demolitionExtent: ['What will happen to the outside of the building?', [['big', 'A whole side, a quarter of the walls, or much of the roof will be removed or covered', Y], ['small', 'Only small areas will change', N], ['unknown', 'I don’t have drawings yet', 'unsure']]],
     treeWithin30Ft: ['Is there a tree with a trunk at least 19 inches around within 30 feet of the digging, building or demolition?', [[Y, 'Yes', Y], [N, 'No', N], ['unknown', 'I have not measured', 'unsure']]],
@@ -303,28 +309,38 @@ export default {
     limitations: 'This is a preliminary planning analysis based on the information available to HPP. It is not a zoning decision or permit approval, and it does not replace confirmation from the Town of Brookline or a qualified professional.',
     zoningSource: 'brookline-zoning-table',
     notScreened: [
+      'Building depth, stories and roof shape in T-5(NH) (§5.93)',
       'Front setback (Brookline can use your neighbors’ average, up to twice the table number, §5.54)',
       'Landscaped and usable open space',
       'Lot size and frontage minimums',
       'Overlay districts and neighborhood conservation districts',
       'Existing nonconformities, easements and special permit relief'
     ],
-    dimensionIssues: /Building type/,
-    limitsReason: (screen, limits) => (!screen.dwellingType && limits.length > 1 ? 'the number of homes in the building is not established and the possible limits give different results' : null),
-    farReason: () => 'the number of homes in the building is not established and the possible limits give different results',
+    dimensionIssues: /Building type|Exact size limit/,
+    // The size check records its own reason on every number it can't settle.
+    limitsReason: () => null,
+    farReason: (screen, far) => far.reason,
     districtConfirmations({screen, addInfo, addConfirmation}) {
       if (screen.applies && screen.districtStatus === 'unknown') {
         addConfirmation({issue: 'Zoning district', reason: 'The Town’s records did not settle which zoning district applies, so HPP did not apply any size limits.', informationNeeded: 'The zoning district for this lot', question: 'Which zoning district applies to this lot?', contact: CONTACT, sourceId: 'brookline-building', priority: 1});
         addInfo('Zoning district for the lot');
       }
       if (screen.applies && screen.districtStatus === 'unsupported') {
-        addConfirmation({issue: 'Size limits for this district', reason: `HPP’s size check does not cover this building type in ${screen.district}.`, informationNeeded: `The setback, height and floor area limits in ${screen.district}`, question: `What setback, height and floor area limits apply to this project in ${screen.district}?`, contact: CONTACT, sourceId: 'brookline-building', priority: 1});
+        addConfirmation({issue: 'Size limits for this district', reason: `${screen.district} has its own size rules that HPP does not check.`, informationNeeded: `The setback, height and floor area limits in ${screen.district}`, question: `What setback, height and floor area limits apply to this project in ${screen.district}?`, contact: CONTACT, sourceId: 'brookline-building', priority: 1});
       }
     },
     dimensionConfirmations({screen, dimensions, addInfo, addConfirmation, STATUS}) {
       if (dimensions.some(d => d.status === STATUS.NEEDS_CONFIRMATION && /number of homes/.test(d.explanation))) {
         addInfo('The number of homes in the building after the project');
         addConfirmation({issue: 'Building type', reason: 'Brookline’s side setback and height limits change with the number of homes, and the answer changes this result.', informationNeeded: 'The number of homes in the building', question: 'Does this building count as a one-, two- or three-family home for zoning?', contact: CONTACT, sourceId: 'brookline-building', priority: 2});
+      }
+      const open = dimensions.filter(d => d.status === STATUS.NEEDS_CONFIRMATION && !d.missingInputs.length && !/number of homes/.test(d.explanation));
+      if (open.length) addConfirmation({issue: 'Exact size limit', reason: `HPP can’t settle this limit: ${open.map(d => d.label[0].toLowerCase() + d.label.slice(1)).join(', ')}. ${open[0].explanation}`, informationNeeded: 'The limit the Building Department applies to your plans', question: 'Which exact limits apply to my building under Table 5.01 and its footnotes?', contact: CONTACT, sourceId: 'brookline-building', priority: 2});
+      if (screen.use === 'no' || screen.use === 'conditions') {
+        addConfirmation({issue: 'Number of homes allowed', reason: screen.use === 'no' ? 'The Town’s use table does not list this type of building as allowed in this district. An existing building may keep older rights.' : 'The Town’s use table allows this type of building here only under certain conditions.', informationNeeded: 'How many homes the building legally has now', question: 'Is this number of homes legal on this lot, and what conditions apply?', contact: CONTACT, sourceId: 'brookline-building', priority: 1});
+      }
+      if (screen.applies && screen.district === 'T-5(NH)') {
+        addConfirmation({issue: 'Building depth and roof shape', reason: 'T-5(NH) also limits building depth, stories, roof types and dormers (§5.93). HPP does not measure these.', informationNeeded: 'Building depth, lot depth and the roof plan', question: 'Does the plan meet the T-5(NH) shape rules in §5.93?', contact: CONTACT, sourceId: 'brookline-building', priority: 3, notEvaluated: true});
       }
       if (screen.applies && screen.supportedDistrict) {
         addConfirmation({issue: 'Front setback', reason: 'Brookline can require a deeper front setback based on your neighbors’ houses. HPP can’t measure those, so it shows no front setback result.', informationNeeded: 'Your front setback and those of the houses within 150 feet on your block', question: 'What front setback applies to this lot under the averaging rule in §5.54?', contact: CONTACT, sourceId: 'brookline-building', priority: 5, notEvaluated: true});

@@ -13,7 +13,7 @@ Official source: [Brookline street opening, occupancy and curb cut permits](http
 
 - A curb cut permit is needed to create an access point from private property to the street. It still uses a paper application. (Source: [Brookline street opening, occupancy and curb cut permits](https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit))
 - In residence districts a driveway can be up to 20 feet wide at the street line (§6.04). (Source: [Brookline Zoning By-Law §6.04, Design of off-street parking](https://ecode360.com/36312386))
-- In S, SC, T and F districts, keep it at least 25 feet from a street corner (§6.04). (Source: [Brookline Zoning By-Law §6.04, Design of off-street parking](https://ecode360.com/36312386))
+- In S, SC, T and F districts, keep it at least 25 feet from a street corner. In other districts it is 50 feet (§6.04). (Source: [Brookline Zoning By-Law §6.04, Design of off-street parking](https://ecode360.com/36312386))
 - Within 20 feet of the property line, the slope can’t be more than 10% (§6.04). (Source: [Brookline Zoning By-Law §6.04, Design of off-street parking](https://ecode360.com/36312386))
 
 ## Dumpsters and equipment

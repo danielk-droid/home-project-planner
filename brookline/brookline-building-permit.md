@@ -25,7 +25,7 @@ Official source: [Brookline online building permits](https://www.brooklinema.gov
 ## Checks to do first
 
 - If the plans don’t meet zoning, the Building Department sends a denial letter listing the sections you need relief from. That letter is step one of a special permit. (Source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl))
-- Removing or covering 25% or more of the outside walls, or changing the roof a lot, can count as demolition and trigger a historic review. (Source: [Brookline Demolition Delay By-law, Article 5.3](https://www.brooklinema.gov/DocumentCenter/View/56387))
+- Removing or covering 25% or more of the outside walls, or changing the roof a lot, can count as demolition and trigger a historic review. (Source: [Brookline General By-Laws, Chapter 5.3: Demolition Delay By-Law](https://ecode360.com/41145550))
 - Work that changes the building’s footprint within 30 feet of a tree 6 inches or wider needs a tree permit first. (Source: [Brookline Tree Preservation By-law and permits](https://www.brooklinema.gov/3709/Tree-Protection-Removal))
 
 ## Questions and answers
@@ -52,7 +52,7 @@ The Town’s posted schedule, dated 2022, charges $50 per $1,000 of construction
 - [Brookline Building Dept. fee increase effective July 1, 2026](https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575) — checked Dec 28, 2026
 - [Brookline Building Department applications and forms](https://www.brooklinema.gov/178/Applications-Forms) — checked Dec 28, 2026
 - [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl) — checked Dec 28, 2026
-- [Brookline Demolition Delay By-law, Article 5.3](https://www.brooklinema.gov/DocumentCenter/View/56387) — checked Dec 28, 2026
+- [Brookline General By-Laws, Chapter 5.3: Demolition Delay By-Law](https://ecode360.com/41145550) — checked Dec 28, 2026
 - [Brookline Tree Preservation By-law and permits](https://www.brooklinema.gov/3709/Tree-Protection-Removal) — checked Dec 28, 2026
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
 - [Brookline Building Dept. Permit & Fee Schedule](https://www.brooklinema.gov/183/Permit-Fee-Schedule) — checked Dec 28, 2026

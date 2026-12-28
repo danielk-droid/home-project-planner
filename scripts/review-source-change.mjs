@@ -1,5 +1,5 @@
 // Records a decision on a City source change that the daily monitor flagged.
-// Usage: node scripts/review-source-change.mjs --source <sourceId> --decision approved|needs_fix|noise [--note "..."] [--by "name"]
+// Usage: node scripts/review-source-change.mjs --source <sourceId> --decision approved|needs_fix|noise [--note "..."] [--by "name"] [--town brookline]
 //   approved  = the change was read and the planner already matches it (or was updated to match)
 //   needs_fix = the planner must be updated; a fix is tracked elsewhere
 //   noise     = layout or wording only; nothing in the planner depends on it
@@ -9,13 +9,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const DIR = process.env.MONITOR_DIR || path.join(ROOT, 'data', 'source-monitor');
-const PENDING_PATH = path.join(DIR, 'pending-reviews.json');
-const LOG_PATH = path.join(DIR, 'review-log.json');
 const DECISIONS = new Set(['approved', 'needs_fix', 'noise']);
 
 const argv = process.argv.slice(2);
 const opt = name => { const i = argv.indexOf('--' + name); return i >= 0 ? argv[i + 1] : undefined; };
+const town = opt('town') || '';
+if (!/^[a-z]*$/.test(town)) { console.error('Unknown town.'); process.exit(2); }
+const DIR = process.env.MONITOR_DIR || path.join(ROOT, 'data', 'source-monitor', town);
+const PENDING_PATH = path.join(DIR, 'pending-reviews.json');
+const LOG_PATH = path.join(DIR, 'review-log.json');
 const sourceId = opt('source'), decision = opt('decision'), note = opt('note') || '', by = opt('by') || 'owner';
 if (!sourceId || !DECISIONS.has(decision)) {
   console.error('Usage: --source <sourceId> --decision approved|needs_fix|noise [--note "..."] [--by "name"]');

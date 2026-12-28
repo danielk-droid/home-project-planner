@@ -9,7 +9,7 @@ const byId=new Map(results.results.map(r=>[r.sourceId,r]));
 for(const r of results.results){
   if(!r.sourceId||!r.changeStatus||!r.risk||!r.confidence)throw Error('Malformed source result');
   if(r.reviewRequired&&r.automaticContentUpdate)throw Error('Unsafe automatic update');
-  if((r.changeStatus==='changed_high_impact'||r.changeStatus==='source_unavailable'||r.changeStatus==='extraction_failure')&&!r.reviewRequired)throw Error('Safety gate bypassed');
+  if((r.changeStatus==='changed_high_impact'||r.changeStatus==='source_unavailable'||r.changeStatus==='manual_check_due'||r.changeStatus==='extraction_failure')&&!r.reviewRequired)throw Error('Safety gate bypassed');
 }
 for(const p of proposals.proposals){
   if(!byId.has(p.sourceId)||!p.reviewRequired||p.automaticContentUpdate!==false)throw Error('Invalid proposal');
