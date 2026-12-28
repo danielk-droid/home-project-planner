@@ -36,22 +36,22 @@
    ]
   },
   {
-   "heading": "If it’s an accessory building",
+   "heading": "What Newton counts as a carport",
    "facts": [
     {
-     "text": "Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3).",
+     "text": "A one-story roofed structure for a vehicle that stays open on at least three sides (Sec. 8.3).",
      "sources": [
       "ord"
+     ],
+     "evidence": [
+      {
+       "quote": "A one-story roofed structure permanently open on at least three sides",
+       "source": "ord"
+      }
      ]
     },
     {
-     "text": "Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3).",
-     "sources": [
-      "ord"
-     ]
-    },
-    {
-     "text": "Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3).",
+     "text": "Close in a second side and it no longer fits that definition, so the garage and floor area rules can apply.",
      "sources": [
       "ord"
      ]
@@ -59,10 +59,16 @@
    ]
   },
   {
-   "heading": "If it isn’t a building",
+   "heading": "Where it can go",
    "facts": [
     {
-     "text": "Accessory structures that aren’t buildings must meet the house’s own setbacks (Sec. 3.4.3).",
+     "text": "Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house, 22 feet tall and 700 sq ft (Secs. 3.4.3 and 8.3).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "If the City doesn’t, your house’s own setbacks apply instead. Ask Planning which one before you order a kit.",
      "sources": [
       "ord"
      ]
@@ -73,7 +79,7 @@
    "heading": "Floor area",
    "facts": [
     {
-     "text": "Carports don’t count toward floor area ratio.",
+     "text": "A carport doesn’t count toward your floor area ratio. A detached garage does.",
      "sources": [
       "ord"
      ]

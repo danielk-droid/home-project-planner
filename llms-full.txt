@@ -272,6 +272,7 @@ Official source: [NewGov, Newton’s online permit portal](https://newtonma.port
 - Building Permit: additions, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 - Roof & Siding: all roof or siding work. Windows/Doors: all window or door work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 - Zoning Permit: driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Engineering Construction Permit: driveway repaving, sidewalk and curb work, and water, sewer or drain connections. Your contractor applies. (Source: [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
 - Separate applications cover electrical, plumbing, gas, sheet metal (HVAC), solar, pools, insulation and demolition. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Questions and answers
@@ -312,6 +313,8 @@ No. Home Project Planner is independent. The City’s portal is at newtonma.port
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Dec 28, 2026
 - [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079) — checked Dec 28, 2026
+- [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490) — checked Dec 28, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 28, 2026
 
 ---
@@ -656,43 +659,76 @@ HPP is an independent planning tool. It is not affiliated with, endorsed by, or 
 
 # How do you get approval for a new or widened curb cut in Newton, MA?
 
-> Newton Engineering reviews new and changed curb cuts. For homes with five or fewer parking stalls, zoning requires an entrance drive between 12 and 20 feet wide. Ask Engineering about the curb opening itself before you build.
+> You need written approval from the Commissioner of Public Works before building or changing the driveway entrance in the public way. In practice that’s two steps with Engineering: a site plan review, then a construction permit your contractor applies for. A driveway on the curve of a street corner needs City Council permission.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-curb-cut-rules/
 - Topic: Permit process
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
+Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490)
 
-## Engineering review
+## Step 1: Get the plan approved
 
-- Newton Engineering reviews site plans that include modifying curb cuts. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- Submit a site plan online. Engineering reviews plans that modify curb cuts, in the order they arrive. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000))
+- Reviews generally take 30 business days. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+  > Official wording: “Site plan reviews generally take thirty (30) business days.”
+- Include the completed checklist. Since May 18, 2026, plans without it don’t enter the review queue. (Source: [Newton Engineering Site Plan Review Checklist memo (May 14, 2026)](https://www.newtonma.gov/home/showpublisheddocument/138824/639144609842970000))
+- Show each existing opening with its width and material, the size of the new one, and how you’ll close any opening you’re giving up. (Source: [Newton Engineering Site Plan Review Checklist](https://www.newtonma.gov/home/showpublisheddocument/138651/639142821290030000))
 
-## Driveway width and parking
+## Step 2: Get the construction permit
 
-- Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- The contractor files for an Engineering Construction Permit with a $20,000 bond and $1 million in liability insurance. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
+- Engineering must get 48 hours’ notice before work starts. It inspects driveway aprons, the sloped part between the street and your property. (Source: [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- The entrance must follow grades set by the City Engineer (Sec. 26-65). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+
+## Size and location
+
+- The City’s standard drawing shows residential openings from 12 to 22 feet wide. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
+- Zoning caps the drive itself at 20 feet on most home lots, so don’t plan on 22 without asking (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- No driveway may enter on the curve where two streets meet unless the City Council allows it (Sec. 26-25). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+- Engineering won’t put in an opening unless there’s a clear 9 by 19 foot space behind it that a car can reach. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
+- The City’s drawing calls for 6 inches of cement concrete at driveway aprons. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
+
+## What can add cost or another permit
+
+- If a pole, hydrant or sign is in the way, you arrange the move with the utility or agency that owns it. A tree in the way goes through the City’s forestry staff. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
+- The Detail Book says state permits are also needed on Needham Street, Route 9, Quinobequin Road and Hammond Pond Parkway. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
+- Village Center Overlay projects have their own limits, including one curb cut per street frontage (Sec. 9.2.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
-### How wide can my driveway be in Newton?
+### Can I just drive over the curb instead?
 
-12 to 20 feet at the entrance for a home with five or fewer stalls (Sec. 5.1.7). Engineering may have its own standard for the curb opening. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+No. Sec. 26-16 bans driving across a sidewalk, berm or curb except at a driveway entrance or with a permit. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+
+### Can I have two driveway openings?
+
+The City’s standards include circular driveways, which use two openings, if the lot meets the size and open space rules. Village Center Overlay projects get one per street frontage. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### What does the permit cost?
+
+The permit terms say the fee depends on the permit, with no set price. Ask Engineering for yours. (Source: [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000))
 
 ## What to confirm with the City
 
-- Maximum width for the proposed residential curb opening
-- Required spacing from intersections, hydrants, and nearby curb cuts
-- Whether the driveway crosses a sidewalk or public right-of-way
-- Required site plan, sight-distance, drainage, or restoration documents
-- Whether a zoning or historic approval is needed
+- The widest opening Engineering will approve for your lot
+- How far the opening must be from the corner, hydrants and your neighbor’s driveway
+- The permit fee and any police detail
+- Whether the street was recently repaved and has extra repair rules
+- Whether your street belongs to the City or the state
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
 
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
+- [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490) — checked Dec 28, 2026
+- [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000) — checked Dec 28, 2026
+- [Newton Engineering Site Plan Review Checklist memo (May 14, 2026)](https://www.newtonma.gov/home/showpublisheddocument/138824/639144609842970000) — checked Dec 28, 2026
+- [Newton Engineering Site Plan Review Checklist](https://www.newtonma.gov/home/showpublisheddocument/138651/639142821290030000) — checked Dec 28, 2026
+- [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000) — checked Dec 28, 2026
+- [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
 
 ---
@@ -993,6 +1029,7 @@ Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.corne
 - The exemption only covers the state building permit. Other laws can still require a permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 - Newton is an example: it requires a local permit for a perimeter fence over 4 feet, even though the state exempts fences up to 7 feet. (Source: [Newton Ordinances, Chapter 5: Buildings, Fences and Pools](https://www.newtonma.gov/home/showpublisheddocument/29771))
 - Newton also has its own Zoning Permit Application for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Newton Engineering also lists repaving driveways as work that needs its construction permit. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000))
 
 ## Questions and answers
 
@@ -1017,6 +1054,7 @@ No. It’s exempt from the state building permit, but local zoning can still lim
 - [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources) — checked Dec 28, 2026
 - [Newton Ordinances, Chapter 5: Buildings, Fences and Pools](https://www.newtonma.gov/home/showpublisheddocument/29771) — checked Dec 28, 2026
 - [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What home projects don’t need a building permit in Massachusetts?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-work-without-building-permit/
@@ -1300,19 +1338,20 @@ Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/
 - The state’s list of exempt work for one- and two-family homes doesn’t mention carports. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 - NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
-## If it’s an accessory building
+## What Newton counts as a carport
 
-- Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A one-story roofed structure for a vehicle that stays open on at least three sides (Sec. 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+  > Official wording: “A one-story roofed structure permanently open on at least three sides”
+- Close in a second side and it no longer fits that definition, so the garage and floor area rules can apply. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## If it isn’t a building
+## Where it can go
 
-- Accessory structures that aren’t buildings must meet the house’s own setbacks (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house, 22 feet tall and 700 sq ft (Secs. 3.4.3 and 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- If the City doesn’t, your house’s own setbacks apply instead. Ask Planning which one before you order a kit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Floor area
 
-- Carports don’t count toward floor area ratio. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A carport doesn’t count toward your floor area ratio. A detached garage does. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
@@ -2140,60 +2179,76 @@ HPP is an independent planning tool. It is not affiliated with, endorsed by, or 
 
 # Do I need a permit to repave or widen a driveway in Newton, MA?
 
-> Usually, yes. NewGov’s Zoning Permit Application covers driveways, and Newton Engineering reviews driveway expansions and curb cuts. You don’t need a state building permit for a driveway at a one- or two-family home.
+> Plan on yes for both. Newton Engineering lists repaving driveways as work that needs its construction permit, which a bonded and insured contractor must apply for. Widening adds a zoning permit and an Engineering plan review. The state building permit doesn’t apply to driveways at one- and two-family homes.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-driveway-permit/
 - Topic: Permits by project
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2)
+Official source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490); [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2)
 
-## City review
+## Repaving the same driveway
 
-- NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
-- Newton Engineering reviews site plans involving expansions of impervious area, including driveways, and modifications to curb cuts. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
-- For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
+- Engineering’s guide lists “repaving driveways” under its Engineering Construction Permit. NewGov lists “Driveway Resurfacing” there too. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079))
+- Your contractor applies, not you. The City wants a contractor with a bond and insurance, and work can’t start until the permit is issued. (Source: [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
+  > Official wording: “This application must be submitted by a bonded and insured contractor.”
+- Neither page says whether a small job that stays entirely on your own land is treated differently. Call Engineering at 617-796-1020 before you book the paving. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
 
-## Width and parking spots
+## Making it wider or longer
 
-- Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Apply for a Zoning Permit on NewGov. That application covers driveways. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Submit a site plan too. Engineering reviews added paving and any change to the grade. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- Keep the drive between 12 and 20 feet wide if your lot has five or fewer parking stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Changing the opening at the street is a separate approval. Our curb cut guide covers it. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
-## Historic properties
+## Paving and rainwater
 
-- Exterior driveway changes at properties in Newton's Local Historic Districts require a Historic District Application. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
+- Adding 401 to 1,000 sq ft of hard surface needs a minor stormwater permit ($100). Going over 1,000 needs a major one, $300 for a property with one to four homes (§§29-148, 29-150). Ask Engineering about smaller additions, since some residential redevelopment is covered too. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Gravel, pavers and packed dirt count as hard surface in that rule, not only asphalt. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Laying new pavement over old doesn’t need a stormwater permit if the paved area stays the same size. (Source: [Newton Stormwater Management Rules and Regulations](https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000))
+  > Official wording: “Overlaying of existing pavement, with no increase in impervious area.”
+- The parking area must be graded and surfaced so cars can use it in all weather (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## Local historic districts
+
+- Exterior driveway changes in a Local Historic District need a Historic District Application first. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
 
 ## Questions and answers
 
-### How wide can a driveway be?
-
-12 to 20 feet at the entrance for homes with five or fewer stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-
-### Can I park in my front yard?
-
-One stall per unit may be in the street setback, but not within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-
 ### Do I need a permit just to repave?
 
-The City pages we checked don’t say. Ask Inspectional Services if the size, slope and curb cut stay the same. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+Assume so. Engineering lists repaving driveways as permit work. Ask Engineering to confirm if nothing at the sidewalk or street will be touched. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000))
+
+### Does a gravel driveway avoid the stormwater rules?
+
+No. Newton’s ordinance counts gravel and compacted dirt driveways as impervious. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+
+### Do I need a state building permit?
+
+Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own permits still apply. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## What to confirm with the City
 
-- Whether the work changes the curb cut or public right-of-way
-- The allowed curb-cut width and spacing for the particular property
-- Whether the work increases impervious area or changes grades
-- Whether the lot has historic, wetlands, floodplain, or drainage restrictions
-- Whether the proposed parking layout complies with Newton zoning
+- Whether your repaving job needs the Engineering permit if it stays off the sidewalk and street
+- How many square feet of new hard surface the plan adds
+- Whether you need a stamped site plan
+- Whether the lot is in a historic district, wetlands buffer or floodplain
+- Whether a tree is close to the new paving
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
 
+- [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000) — checked Dec 28, 2026
+- [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490) — checked Dec 28, 2026
 - [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
+- [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079) — checked Dec 28, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
+- [Newton Stormwater Management Rules and Regulations](https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000) — checked Dec 28, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 
 ---
@@ -3510,7 +3565,7 @@ HPP is an independent planning tool. It is not affiliated with, endorsed by, or 
 
 # How many parking spaces are required for single- and two-family homes in Newton, MA?
 
-> Two parking stalls per unit for a single-family or two-family home. One stall per unit may be in the street setback and two in the side setback, but none within 5 feet of the street.
+> Two stalls for each home: two for a single-family and four for a two-family. They must be on your own lot. You can’t remove a required stall unless you replace it, which matters if you’re converting a garage.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-residential-parking-requirements/
 - Topic: Zoning rules
@@ -3519,29 +3574,55 @@ HPP is an independent planning tool. It is not affiliated with, endorsed by, or 
 
 Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
-## Minimum parking count
+## How many you need
 
-- Newton's parking table lists 2 parking stalls per unit for a single-family or two-family dwelling. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Newton’s parking table requires 2 stalls per unit for single-family and two-family homes (Sec. 5.1.4). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Townhouse-style and multi-family homes also start at 2 per unit. The City Council can lower that to 1.25 by special permit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A Newton ADU doesn’t add to the count (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## Where parking can go
+## Where a stall can go
 
-- Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Side yard: up to two stalls per home may sit inside the required side setback. They can be tandem, one behind the other (Secs. 5.1.4 and 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Front yard: one stall may sit inside the street setback (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Every stall must stay at least 5 feet back from the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+  > Official wording: “in no case shall a parking stall be set back less than 5 feet from the street”
+- Size: at least 9 feet wide and 19 feet deep, or 21 feet for parallel parking. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## Changing the parking you have
+
+- You can’t remove a required stall without replacing it. Extra stalls above the minimum can go (Sec. 5.1.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Older parking that met the rules when it was built can stay. Anything you add must meet today’s rules (Sec. 5.1.2). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- More than five stalls on a lot brings stricter design rules and a parking permit with an engineer’s or surveyor’s plan (Secs. 5.1.5 and 5.1.8). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## If your lot can’t fit it
+
+- The City Council can grant an exception by special permit when the lot’s size, shape or slope makes the rules impractical (Sec. 5.1.13). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- It can also approve required stalls on another lot within 500 feet (Sec. 5.1.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
+### Can I turn my garage into living space?
+
+Parking is one test. If the garage holds a required stall, you need to fit a replacement elsewhere on the lot. The conversion also needs its own permits. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
 ### Can all my parking be in the front yard?
 
-No. One stall per unit may be in the street setback, and never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+Not inside the front setback, where the rule allows one stall. Space behind the setback line isn’t covered by that limit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### Does a two-family get two front stalls?
+
+The wording isn’t clear. It allows two stalls “per dwelling unit” at the side, then “1” at the street. Ask Planning before you design around two. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### Can I count street or City lot parking?
+
+No. Required stalls go on your lot, and City parking lots don’t count (Secs. 5.1.3 and 5.1.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
-- Whether the property is single-family, two-family, or another residential use under zoning
-- Whether tandem parking is allowed for the proposed layout
-- The applicable front- and side-setback parking exceptions
-- Whether the property is within an overlay district or subject to a special permit
-- Whether ADU parking rules change the result
+- The front and side setbacks for your lot
+- How many legal stalls you have today
+- Whether a two-family can use more than one stall in the front setback
+- Whether an overlay district or past special permit changes the count
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources

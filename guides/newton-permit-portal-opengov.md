@@ -22,6 +22,7 @@ Official source: [NewGov, Newton’s online permit portal](https://newtonma.port
 - Building Permit: additions, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 - Roof & Siding: all roof or siding work. Windows/Doors: all window or door work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 - Zoning Permit: driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Engineering Construction Permit: driveway repaving, sidewalk and curb work, and water, sewer or drain connections. Your contractor applies. (Source: [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
 - Separate applications cover electrical, plumbing, gas, sheet metal (HVAC), solar, pools, insulation and demolition. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Questions and answers
@@ -62,6 +63,8 @@ No. Home Project Planner is independent. The City’s portal is at newtonma.port
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Dec 28, 2026
 - [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [NewGov: DPW Engineering applications](https://newtonma.viewpointcloud.com/categories/1079) — checked Dec 28, 2026
+- [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490) — checked Dec 28, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 28, 2026
 
 ---

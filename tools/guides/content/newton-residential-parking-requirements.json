@@ -3,18 +3,30 @@
  "cluster": "Zoning rules",
  "eyebrow": "RESIDENTIAL PARKING",
  "h1": "How many parking spaces are required for single- and two-family homes in Newton, MA?",
- "title": "Newton Residential Parking Requirements: Single- and Two-Family Homes",
- "description": "Review Newton's published minimum parking requirement and check the separate restrictions on where spaces may be located.",
- "short_answer": "Two parking stalls per unit for a single-family or two-family home. One stall per unit may be in the street setback and two in the side setback, but none within 5 feet of the street.",
+ "title": "Newton Parking Requirements for Single- and Two-Family Homes",
+ "description": "Newton requires two parking stalls per home for single- and two-family houses. See stall sizes, front yard limits, tandem parking and garage changes.",
+ "short_answer": "Two stalls for each home: two for a single-family and four for a two-family. They must be on your own lot. You can’t remove a required stall unless you replace it, which matters if you’re converting a garage.",
  "short_answer_sources": [
   "ord"
  ],
  "sections": [
   {
-   "heading": "Minimum parking count",
+   "heading": "How many you need",
    "facts": [
     {
-     "text": "Newton's parking table lists 2 parking stalls per unit for a single-family or two-family dwelling.",
+     "text": "Newton’s parking table requires 2 stalls per unit for single-family and two-family homes (Sec. 5.1.4).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Townhouse-style and multi-family homes also start at 2 per unit. The City Council can lower that to 1.25 by special permit.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "A Newton ADU doesn’t add to the count (Sec. 6.7.1).",
      "sources": [
       "ord"
      ]
@@ -22,22 +34,74 @@
    ]
   },
   {
-   "heading": "Where parking can go",
+   "heading": "Where a stall can go",
    "facts": [
     {
-     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
+     "text": "Side yard: up to two stalls per home may sit inside the required side setback. They can be tandem, one behind the other (Secs. 5.1.4 and 5.1.7).",
      "sources": [
       "ord"
      ]
     },
     {
-     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "text": "Front yard: one stall may sit inside the street setback (Sec. 5.1.7).",
      "sources": [
       "ord"
      ]
     },
     {
-     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "text": "Every stall must stay at least 5 feet back from the street (Sec. 5.1.7).",
+     "sources": [
+      "ord"
+     ],
+     "evidence": [
+      {
+       "quote": "in no case shall a parking stall be set back less than 5 feet from the street",
+       "source": "ord"
+      }
+     ]
+    },
+    {
+     "text": "Size: at least 9 feet wide and 19 feet deep, or 21 feet for parallel parking.",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Changing the parking you have",
+   "facts": [
+    {
+     "text": "You can’t remove a required stall without replacing it. Extra stalls above the minimum can go (Sec. 5.1.3).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Older parking that met the rules when it was built can stay. Anything you add must meet today’s rules (Sec. 5.1.2).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "More than five stalls on a lot brings stricter design rules and a parking permit with an engineer’s or surveyor’s plan (Secs. 5.1.5 and 5.1.8).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If your lot can’t fit it",
+   "facts": [
+    {
+     "text": "The City Council can grant an exception by special permit when the lot’s size, shape or slope makes the rules impractical (Sec. 5.1.13).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "It can also approve required stalls on another lot within 500 feet (Sec. 5.1.6).",
      "sources": [
       "ord"
      ]
@@ -47,8 +111,29 @@
  ],
  "qa": [
   {
+   "q": "Can I turn my garage into living space?",
+   "a": "Parking is one test. If the garage holds a required stall, you need to fit a replacement elsewhere on the lot. The conversion also needs its own permits.",
+   "sources": [
+    "ord"
+   ]
+  },
+  {
    "q": "Can all my parking be in the front yard?",
-   "a": "No. One stall per unit may be in the street setback, and never within 5 feet of the street (Sec. 5.1.7).",
+   "a": "Not inside the front setback, where the rule allows one stall. Space behind the setback line isn’t covered by that limit.",
+   "sources": [
+    "ord"
+   ]
+  },
+  {
+   "q": "Does a two-family get two front stalls?",
+   "a": "The wording isn’t clear. It allows two stalls “per dwelling unit” at the side, then “1” at the street. Ask Planning before you design around two.",
+   "sources": [
+    "ord"
+   ]
+  },
+  {
+   "q": "Can I count street or City lot parking?",
+   "a": "No. Required stalls go on your lot, and City parking lots don’t count (Secs. 5.1.3 and 5.1.6).",
    "sources": [
     "ord"
    ]
@@ -57,16 +142,18 @@
  "related": [
   "newton-driveway-permit",
   "newton-curb-cut-rules",
+  "newton-detached-garage-rules",
+  "newton-two-family-zoning-conversion",
+  "newton-adu-rules",
   "massachusetts-adu-parking-rules"
  ],
  "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the property is single-family, two-family, or another residential use under zoning",
-   "Whether tandem parking is allowed for the proposed layout",
-   "The applicable front- and side-setback parking exceptions",
-   "Whether the property is within an overlay district or subject to a special permit",
-   "Whether ADU parking rules change the result"
+   "The front and side setbacks for your lot",
+   "How many legal stalls you have today",
+   "Whether a two-family can use more than one stall in the front setback",
+   "Whether an overlay district or past special permit changes the count"
   ],
   "office": "planning"
  }

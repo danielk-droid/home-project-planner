@@ -1,6 +1,6 @@
 # How many parking spaces are required for single- and two-family homes in Newton, MA?
 
-> Two parking stalls per unit for a single-family or two-family home. One stall per unit may be in the street setback and two in the side setback, but none within 5 feet of the street.
+> Two stalls for each home: two for a single-family and four for a two-family. They must be on your own lot. You can’t remove a required stall unless you replace it, which matters if you’re converting a garage.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-residential-parking-requirements/
 - Topic: Zoning rules
@@ -9,29 +9,55 @@
 
 Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
-## Minimum parking count
+## How many you need
 
-- Newton's parking table lists 2 parking stalls per unit for a single-family or two-family dwelling. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Newton’s parking table requires 2 stalls per unit for single-family and two-family homes (Sec. 5.1.4). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Townhouse-style and multi-family homes also start at 2 per unit. The City Council can lower that to 1.25 by special permit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A Newton ADU doesn’t add to the count (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## Where parking can go
+## Where a stall can go
 
-- Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Side yard: up to two stalls per home may sit inside the required side setback. They can be tandem, one behind the other (Secs. 5.1.4 and 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Front yard: one stall may sit inside the street setback (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Every stall must stay at least 5 feet back from the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+  > Official wording: “in no case shall a parking stall be set back less than 5 feet from the street”
+- Size: at least 9 feet wide and 19 feet deep, or 21 feet for parallel parking. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## Changing the parking you have
+
+- You can’t remove a required stall without replacing it. Extra stalls above the minimum can go (Sec. 5.1.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Older parking that met the rules when it was built can stay. Anything you add must meet today’s rules (Sec. 5.1.2). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- More than five stalls on a lot brings stricter design rules and a parking permit with an engineer’s or surveyor’s plan (Secs. 5.1.5 and 5.1.8). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## If your lot can’t fit it
+
+- The City Council can grant an exception by special permit when the lot’s size, shape or slope makes the rules impractical (Sec. 5.1.13). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- It can also approve required stalls on another lot within 500 feet (Sec. 5.1.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
+### Can I turn my garage into living space?
+
+Parking is one test. If the garage holds a required stall, you need to fit a replacement elsewhere on the lot. The conversion also needs its own permits. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
 ### Can all my parking be in the front yard?
 
-No. One stall per unit may be in the street setback, and never within 5 feet of the street (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+Not inside the front setback, where the rule allows one stall. Space behind the setback line isn’t covered by that limit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### Does a two-family get two front stalls?
+
+The wording isn’t clear. It allows two stalls “per dwelling unit” at the side, then “1” at the street. Ask Planning before you design around two. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### Can I count street or City lot parking?
+
+No. Required stalls go on your lot, and City parking lots don’t count (Secs. 5.1.3 and 5.1.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
-- Whether the property is single-family, two-family, or another residential use under zoning
-- Whether tandem parking is allowed for the proposed layout
-- The applicable front- and side-setback parking exceptions
-- Whether the property is within an overlay district or subject to a special permit
-- Whether ADU parking rules change the result
+- The front and side setbacks for your lot
+- How many legal stalls you have today
+- Whether a two-family can use more than one stall in the front setback
+- Whether an overlay district or past special permit changes the count
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources

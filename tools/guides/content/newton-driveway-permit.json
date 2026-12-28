@@ -3,55 +3,105 @@
  "cluster": "Permits by project",
  "eyebrow": "DRIVEWAYS",
  "h1": "Do I need a permit to repave or widen a driveway in Newton, MA?",
- "title": "Newton Driveway Permits: Repaving, Widening and Curb Cuts",
- "description": "Find out which driveway changes may need Engineering review, how curb-cut changes are handled, and when historic or zoning rules may apply.",
- "short_answer": "Usually, yes. NewGov’s Zoning Permit Application covers driveways, and Newton Engineering reviews driveway expansions and curb cuts. You don’t need a state building permit for a driveway at a one- or two-family home.",
+ "title": "Newton Driveway Permit: Repaving, Widening and New Paving",
+ "description": "Repaving a driveway in Newton is on Engineering’s permit list, and widening one needs more review. See the width, paving and stormwater rules.",
+ "short_answer": "Plan on yes for both. Newton Engineering lists repaving driveways as work that needs its construction permit, which a bonded and insured contractor must apply for. Widening adds a zoning permit and an Engineering plan review. The state building permit doesn’t apply to driveways at one- and two-family homes.",
  "short_answer_sources": [
+  "nwt-eng-help",
+  "nwt-eng-permit",
   "isd-portal",
-  "nwt-public-works-engineering",
   "ma-r105-2"
  ],
  "sections": [
   {
-   "heading": "City review",
+   "heading": "Repaving the same driveway",
    "facts": [
     {
-     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "text": "Engineering’s guide lists “repaving driveways” under its Engineering Construction Permit. NewGov lists “Driveway Resurfacing” there too.",
+     "sources": [
+      "nwt-eng-help",
+      "nwt-eng-apps"
+     ]
+    },
+    {
+     "text": "Your contractor applies, not you. The City wants a contractor with a bond and insurance, and work can’t start until the permit is issued.",
+     "sources": [
+      "nwt-eng-permit"
+     ],
+     "evidence": [
+      {
+       "quote": "This application must be submitted by a bonded and insured contractor.",
+       "source": "nwt-eng-permit"
+      }
+     ]
+    },
+    {
+     "text": "Neither page says whether a small job that stays entirely on your own land is treated differently. Call Engineering at 617-796-1020 before you book the paving.",
+     "sources": [
+      "nwt-eng-help",
+      "nwt-eng-permit"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Making it wider or longer",
+   "facts": [
+    {
+     "text": "Apply for a Zoning Permit on NewGov. That application covers driveways.",
      "sources": [
       "isd-portal"
      ]
     },
     {
-     "text": "Newton Engineering reviews site plans involving expansions of impervious area, including driveways, and modifications to curb cuts.",
+     "text": "Submit a site plan too. Engineering reviews added paving and any change to the grade.",
      "sources": [
       "nwt-public-works-engineering"
      ]
     },
     {
-     "text": "For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review.",
-     "sources": [
-      "ma-r105-2"
-     ]
-    }
-   ]
-  },
-  {
-   "heading": "Width and parking spots",
-   "facts": [
-    {
-     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
+     "text": "Keep the drive between 12 and 20 feet wide if your lot has five or fewer parking stalls (Sec. 5.1.7).",
      "sources": [
       "ord"
      ]
     },
     {
-     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "text": "Changing the opening at the street is a separate approval. Our curb cut guide covers it.",
      "sources": [
-      "ord"
+      "nwt-ch26"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Paving and rainwater",
+   "facts": [
+    {
+     "text": "Adding 401 to 1,000 sq ft of hard surface needs a minor stormwater permit ($100). Going over 1,000 needs a major one, $300 for a property with one to four homes (§§29-148, 29-150). Ask Engineering about smaller additions, since some residential redevelopment is covered too.",
+     "sources": [
+      "nwt-ch29"
      ]
     },
     {
-     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "text": "Gravel, pavers and packed dirt count as hard surface in that rule, not only asphalt.",
+     "sources": [
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Laying new pavement over old doesn’t need a stormwater permit if the paved area stays the same size.",
+     "sources": [
+      "nwt-storm-rules"
+     ],
+     "evidence": [
+      {
+       "quote": "Overlaying of existing pavement, with no increase in impervious area.",
+       "source": "nwt-storm-rules"
+      }
+     ]
+    },
+    {
+     "text": "The parking area must be graded and surfaced so cars can use it in all weather (Sec. 5.1.7).",
      "sources": [
       "ord"
      ]
@@ -59,10 +109,10 @@
    ]
   },
   {
-   "heading": "Historic properties",
+   "heading": "Local historic districts",
    "facts": [
     {
-     "text": "Exterior driveway changes at properties in Newton's Local Historic Districts require a Historic District Application.",
+     "text": "Exterior driveway changes in a Local Historic District need a Historic District Application first.",
      "sources": [
       "nwt-historic-preservation-submit-an-application"
      ]
@@ -72,40 +122,42 @@
  ],
  "qa": [
   {
-   "q": "How wide can a driveway be?",
-   "a": "12 to 20 feet at the entrance for homes with five or fewer stalls (Sec. 5.1.7).",
-   "sources": [
-    "ord"
-   ]
-  },
-  {
-   "q": "Can I park in my front yard?",
-   "a": "One stall per unit may be in the street setback, but not within 5 feet of the street (Sec. 5.1.7).",
-   "sources": [
-    "ord"
-   ]
-  },
-  {
    "q": "Do I need a permit just to repave?",
-   "a": "The City pages we checked don’t say. Ask Inspectional Services if the size, slope and curb cut stay the same.",
+   "a": "Assume so. Engineering lists repaving driveways as permit work. Ask Engineering to confirm if nothing at the sidewalk or street will be touched.",
    "sources": [
-    "isd-portal"
+    "nwt-eng-help"
+   ]
+  },
+  {
+   "q": "Does a gravel driveway avoid the stormwater rules?",
+   "a": "No. Newton’s ordinance counts gravel and compacted dirt driveways as impervious.",
+   "sources": [
+    "nwt-ch29"
+   ]
+  },
+  {
+   "q": "Do I need a state building permit?",
+   "a": "Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own permits still apply.",
+   "sources": [
+    "ma-r105-2"
    ]
   }
  ],
  "related": [
-  "newton-patio-walkway-permit",
   "newton-curb-cut-rules",
+  "newton-residential-parking-requirements",
+  "newton-stormwater-management-permit",
+  "newton-patio-walkway-permit",
   "newton-open-space-permeable-surface"
  ],
  "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the work changes the curb cut or public right-of-way",
-   "The allowed curb-cut width and spacing for the particular property",
-   "Whether the work increases impervious area or changes grades",
-   "Whether the lot has historic, wetlands, floodplain, or drainage restrictions",
-   "Whether the proposed parking layout complies with Newton zoning"
+   "Whether your repaving job needs the Engineering permit if it stays off the sidewalk and street",
+   "How many square feet of new hard surface the plan adds",
+   "Whether you need a stamped site plan",
+   "Whether the lot is in a historic district, wetlands buffer or floodplain",
+   "Whether a tree is close to the new paving"
   ],
   "office": "nwt-public-works-engineering"
  }

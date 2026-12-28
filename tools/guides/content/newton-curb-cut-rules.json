@@ -3,42 +3,128 @@
  "cluster": "Permit process",
  "eyebrow": "CURB CUTS",
  "h1": "How do you get approval for a new or widened curb cut in Newton, MA?",
- "title": "Newton Curb Cut Permits: Driveway Openings and Engineering Review",
- "description": "Newton Engineering reviews curb cuts. Zoning sets a 12 to 20 foot driveway width for homes. See the parking and street setback rules.",
- "short_answer": "Newton Engineering reviews new and changed curb cuts. For homes with five or fewer parking stalls, zoning requires an entrance drive between 12 and 20 feet wide. Ask Engineering about the curb opening itself before you build.",
+ "title": "Newton Curb Cut Permit: Steps, Opening Width and Corner Lots",
+ "description": "A new or wider curb cut in Newton needs Public Works approval. See the two steps, the 12 to 22 foot opening and the rule for corner lots.",
+ "short_answer": "You need written approval from the Commissioner of Public Works before building or changing the driveway entrance in the public way. In practice that’s two steps with Engineering: a site plan review, then a construction permit your contractor applies for. A driveway on the curve of a street corner needs City Council permission.",
  "short_answer_sources": [
+  "nwt-ch26",
   "nwt-public-works-engineering",
-  "ord"
+  "nwt-eng-permit"
  ],
  "sections": [
   {
-   "heading": "Engineering review",
+   "heading": "Step 1: Get the plan approved",
    "facts": [
     {
-     "text": "Newton Engineering reviews site plans that include modifying curb cuts.",
+     "text": "Submit a site plan online. Engineering reviews plans that modify curb cuts, in the order they arrive.",
+     "sources": [
+      "nwt-public-works-engineering",
+      "nwt-eng-help"
+     ]
+    },
+    {
+     "text": "Reviews generally take 30 business days.",
      "sources": [
       "nwt-public-works-engineering"
+     ],
+     "evidence": [
+      {
+       "quote": "Site plan reviews generally take thirty (30) business days.",
+       "source": "nwt-public-works-engineering"
+      }
+     ]
+    },
+    {
+     "text": "Include the completed checklist. Since May 18, 2026, plans without it don’t enter the review queue.",
+     "sources": [
+      "nwt-eng-memo"
+     ]
+    },
+    {
+     "text": "Show each existing opening with its width and material, the size of the new one, and how you’ll close any opening you’re giving up.",
+     "sources": [
+      "nwt-eng-checklist"
      ]
     }
    ]
   },
   {
-   "heading": "Driveway width and parking",
+   "heading": "Step 2: Get the construction permit",
    "facts": [
     {
-     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
+     "text": "The contractor files for an Engineering Construction Permit with a $20,000 bond and $1 million in liability insurance.",
+     "sources": [
+      "nwt-eng-help",
+      "nwt-eng-permit"
+     ]
+    },
+    {
+     "text": "Engineering must get 48 hours’ notice before work starts. It inspects driveway aprons, the sloped part between the street and your property.",
+     "sources": [
+      "nwt-eng-terms",
+      "nwt-public-works-engineering"
+     ]
+    },
+    {
+     "text": "The entrance must follow grades set by the City Engineer (Sec. 26-65).",
+     "sources": [
+      "nwt-ch26"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Size and location",
+   "facts": [
+    {
+     "text": "The City’s standard drawing shows residential openings from 12 to 22 feet wide.",
+     "sources": [
+      "nwt-eng-details"
+     ]
+    },
+    {
+     "text": "Zoning caps the drive itself at 20 feet on most home lots, so don’t plan on 22 without asking (Sec. 5.1.7).",
      "sources": [
       "ord"
      ]
     },
     {
-     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "text": "No driveway may enter on the curve where two streets meet unless the City Council allows it (Sec. 26-25).",
      "sources": [
-      "ord"
+      "nwt-ch26"
      ]
     },
     {
-     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "text": "Engineering won’t put in an opening unless there’s a clear 9 by 19 foot space behind it that a car can reach.",
+     "sources": [
+      "nwt-eng-details"
+     ]
+    },
+    {
+     "text": "The City’s drawing calls for 6 inches of cement concrete at driveway aprons.",
+     "sources": [
+      "nwt-eng-details"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What can add cost or another permit",
+   "facts": [
+    {
+     "text": "If a pole, hydrant or sign is in the way, you arrange the move with the utility or agency that owns it. A tree in the way goes through the City’s forestry staff.",
+     "sources": [
+      "nwt-eng-details"
+     ]
+    },
+    {
+     "text": "The Detail Book says state permits are also needed on Needham Street, Route 9, Quinobequin Road and Hammond Pond Parkway.",
+     "sources": [
+      "nwt-eng-details"
+     ]
+    },
+    {
+     "text": "Village Center Overlay projects have their own limits, including one curb cut per street frontage (Sec. 9.2.6).",
      "sources": [
       "ord"
      ]
@@ -48,27 +134,42 @@
  ],
  "qa": [
   {
-   "q": "How wide can my driveway be in Newton?",
-   "a": "12 to 20 feet at the entrance for a home with five or fewer stalls (Sec. 5.1.7). Engineering may have its own standard for the curb opening.",
+   "q": "Can I just drive over the curb instead?",
+   "a": "No. Sec. 26-16 bans driving across a sidewalk, berm or curb except at a driveway entrance or with a permit.",
    "sources": [
-    "ord",
-    "nwt-public-works-engineering"
+    "nwt-ch26"
+   ]
+  },
+  {
+   "q": "Can I have two driveway openings?",
+   "a": "The City’s standards include circular driveways, which use two openings, if the lot meets the size and open space rules. Village Center Overlay projects get one per street frontage.",
+   "sources": [
+    "nwt-eng-details",
+    "ord"
+   ]
+  },
+  {
+   "q": "What does the permit cost?",
+   "a": "The permit terms say the fee depends on the permit, with no set price. Ask Engineering for yours.",
+   "sources": [
+    "nwt-eng-terms"
    ]
   }
  ],
  "related": [
   "newton-driveway-permit",
+  "newton-corner-lot-setbacks",
   "newton-residential-parking-requirements",
-  "newton-corner-lot-setbacks"
+  "newton-mbta-communities-village-center-zoning"
  ],
  "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Maximum width for the proposed residential curb opening",
-   "Required spacing from intersections, hydrants, and nearby curb cuts",
-   "Whether the driveway crosses a sidewalk or public right-of-way",
-   "Required site plan, sight-distance, drainage, or restoration documents",
-   "Whether a zoning or historic approval is needed"
+   "The widest opening Engineering will approve for your lot",
+   "How far the opening must be from the corner, hydrants and your neighbor’s driveway",
+   "The permit fee and any police detail",
+   "Whether the street was recently repaved and has extra repair rules",
+   "Whether your street belongs to the City or the state"
   ],
   "office": "nwt-public-works-engineering"
  }

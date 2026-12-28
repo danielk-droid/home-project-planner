@@ -15,19 +15,20 @@ Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/
 - The state’s list of exempt work for one- and two-family homes doesn’t mention carports. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 - NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
-## If it’s an accessory building
+## What Newton counts as a carport
 
-- Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A one-story roofed structure for a vehicle that stays open on at least three sides (Sec. 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+  > Official wording: “A one-story roofed structure permanently open on at least three sides”
+- Close in a second side and it no longer fits that definition, so the garage and floor area rules can apply. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## If it isn’t a building
+## Where it can go
 
-- Accessory structures that aren’t buildings must meet the house’s own setbacks (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house, 22 feet tall and 700 sq ft (Secs. 3.4.3 and 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- If the City doesn’t, your house’s own setbacks apply instead. Ask Planning which one before you order a kit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Floor area
 
-- Carports don’t count toward floor area ratio. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A carport doesn’t count toward your floor area ratio. A detached garage does. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 

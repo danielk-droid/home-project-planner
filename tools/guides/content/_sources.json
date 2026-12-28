@@ -430,5 +430,53 @@
   "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1",
   "short": "780 CMR R105.1",
   "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-help": {
+  "title": "Newton Engineering, “How We Can Help You” guide",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000",
+  "short": "Engineering guide",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-permit": {
+  "title": "NewGov: Engineering Construction Permit application",
+  "url": "https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490",
+  "short": "Engineering permit",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-apps": {
+  "title": "NewGov: DPW Engineering applications",
+  "url": "https://newtonma.viewpointcloud.com/categories/1079",
+  "short": "NewGov Engineering",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-terms": {
+  "title": "Newton Engineering permit: Terms and Conditions",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000",
+  "short": "Permit terms",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-details": {
+  "title": "Newton General Construction Detail Book",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000",
+  "short": "Detail Book",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-memo": {
+  "title": "Newton Engineering Site Plan Review Checklist memo (May 14, 2026)",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/138824/639144609842970000",
+  "short": "Checklist memo",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-eng-checklist": {
+  "title": "Newton Engineering Site Plan Review Checklist",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/138651/639142821290030000",
+  "short": "Plan checklist",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-storm-rules": {
+  "title": "Newton Stormwater Management Rules and Regulations",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000",
+  "short": "Stormwater rules",
+  "checked": "Dec 28, 2026"
  }
 }
