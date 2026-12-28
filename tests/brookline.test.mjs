@@ -45,6 +45,7 @@ for (let i = 0; i < 3000; i++) {
   const prop = {...property, zoningDistrict: pick(['S-10', 'SC-7', 'T-5', 'F-1.0', 'T-5(NH)', 'M-1.0', 'G-2.0', null]), lotSizeSqFt: pick([4000, 10000, 40000, null]), zoningConflict: rnd() < 0.1, floodplain: rnd() < 0.2, conservationPotential: rnd() < 0.3, historicExteriorReview: rnd() < 0.3, nationalRegister: rnd() < 0.2, preservationRestriction: rnd() < 0.1};
   const plan = core.buildPlan(type, prop, a);
   plan.results.forEach(r => { fired.add(r.id); const g = TOWN.guidanceForRequirement(r); if (g) assert.ok(TOWN.links[g.sourceId], r.id + ' guidance link'); });
+  assert.ok(plan.results.filter(r => r.id.startsWith('project.site-plan-review')).length <= 1, 'one site plan answer per plan');
   const report = feasibilityReport(plan), summary = feasibilitySummary(plan);
   assert.ok(sourceUrl(summary.sourceId) && TOWN.links[summary.sourceId], 'summary link');
   for (const c of report.confirmations) assert.ok(c.sourceUrl, c.issue + ' link');
@@ -77,9 +78,12 @@ assert.ok(!dirt(1000, 4000).landDisturbanceOver && !dirt(1000, 4000).landDisturb
 assert.ok(dirt(2000, null).landDisturbanceUncertain && dirt(2600, null).landDisturbanceOver);
 
 // Lookup, with a stubbed network.
-assert.equal(core.normalizeAddress('12 Main St., Unit 3, Brookline, MA 02445'), '12 MAIN ST');
-assert.equal(core.normalizeAddress('20 St. Paul St'), '20 SAINT PAUL ST');
-assert.equal(core.normalizeAddress('5 Unity Rd'), '5 UNITY RD');
+for (const [typed, stored] of [
+  ['12 Main St., Unit 3, Brookline, MA 02445', '12 MAIN STREET'], ['20 St. Paul St', '20 SAINT PAUL STREET'],
+  ['20 Saint Paul Street', '20 SAINT PAUL STREET'], ["9 St. Mary's Ct", '9 SAINT MARYS COURT'], ['5 Unity Rd', '5 UNITY ROAD'],
+  ['31.5 Englewood Ave', '31.5 ENGLEWOOD AVENUE'], ['7 VFW Pkwy', '7 VETERANS OF FOREIGN WARS PARKWAY'],
+  ['4 Oakland Rd Ext', '4 OAKLAND ROAD EXTENSION'], ['1 Brookline Pl', '1 BROOKLINE PLACE'], ['31-33 Summit Ave', '31-33 SUMMIT AVENUE']
+]) assert.equal(core.normalizeAddress(typed), stored);
 const ring = [[0, 0], [0, 100], [100, 100], [100, 0], [0, 0]];
 const base = {
   'AddressBuildingParcel/MapServer/0': [{attributes: {SiteAddress: '12 MAIN STREET', ASSOC_PAR_1: '001 0100'}, geometry: {x: 5, y: 5}}],

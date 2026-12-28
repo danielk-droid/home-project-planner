@@ -47,22 +47,34 @@ async function query(url, params) {
 const quote = s => String(s).replace(/'/g, "''");
 const titleCase = s => String(s || '').toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 
-// "12 Main St., Unit 3, Brookline MA 02445" -> "12 MAIN ST"
+// Street endings people type, matched to the Town's spelled-out list.
+const ENDINGS = {ST: 'STREET', STR: 'STREET', RD: 'ROAD', AV: 'AVENUE', AVE: 'AVENUE', PL: 'PLACE', EXT: 'EXTENSION', TER: 'TERRACE', TERR: 'TERRACE', CIR: 'CIRCLE', CSWY: 'CROSSWAY', CT: 'COURT', DR: 'DRIVE', SQ: 'SQUARE', LN: 'LANE', CRES: 'CRESCENT', CR: 'CRESCENT', PKY: 'PARKWAY', PKWY: 'PARKWAY'};
+
+// "12 Main St., Unit 3, Brookline MA 02445" -> "12 MAIN STREET"
 export function normalizeAddress(input) {
   return String(input || '').toUpperCase().replace(/\s+/g, ' ').trim()
     .replace(/,?\s*\d{5}(?:-\d{4})?$/, '')
     .replace(/,?\s*(?:MA|MASS|MASSACHUSETTS)\.?$/, '')
     .replace(/(?:,\s*|\s)(?:BROOKLINE|CHESTNUT HILL)$/, '')
     .replace(/,?\s*(?:#|\bAPT\b|\bUNIT\b|\bSUITE\b).*$/, '')
-    .replace(/[.,]/g, m => (m === '.' ? '' : ' ')).replace(/\s+/g, ' ')
-    .replace(/^(\d+\S*) ST (?=\S+ \S)/, '$1 SAINT ').trim();
+    .replace(/(\d)\.(?=\d)/g, '$1@').replace(/[.'’]/g, '').replace(/@/g, '.').replace(/,/g, ' ').replace(/\s+/g, ' ').trim()
+    .replace(/^(\S+) ST (?=\S)/, '$1 SAINT ')
+    .replace(/^(\S+) VFW\b/, '$1 VETERANS OF FOREIGN WARS')
+    .replace(/ (\S+)(?= (?:EXTENSION|EXT|WEST)$)/, (m, word) => ' ' + (ENDINGS[word] || word))
+    .replace(/^(\S+ .+ )(\S+)$/, (m, start, end) => start + (ENDINGS[end] || end));
 }
 
 export async function searchAddresses(value) {
   const text = quote(normalizeAddress(String(value || '').slice(0, 200)).replace(/[%_]/g, ''));
   if (!text) return [];
+  // The spelled-out ending may be a half-typed word ("10 Park Dr" for "Drew"), so the short form is searched too.
+  const short = Object.entries(ENDINGS).find(([, full]) => text.endsWith(' ' + full))?.[1];
+  const typed = short ? Object.keys(ENDINGS).filter(k => ENDINGS[k] === short).map(k => text.slice(0, -short.length) + k) : [];
+  // A few buildings are listed only as a range, such as 31-33.
+  const [, number, street] = text.match(/^(\d+) (.+)$/) || [];
+  const patterns = [text, ...typed].map(t => `${t}%`).concat(number ? [`${number}-% ${street}%`, `%-${number} ${street}%`] : []);
   const rows = await query(LAYER.address, {
-    where: `(SiteAddress LIKE '${text}%' OR SiteAddressAbbrv LIKE '${text}%') AND SiteAddress NOT LIKE '0 %'`,
+    where: `(${patterns.map(t => `SiteAddress LIKE '${t}'`).join(' OR ')}) AND SiteAddress NOT LIKE '0 %'`,
     outFields: 'SiteAddress,ZIP', returnDistinctValues: 'true', orderByFields: 'SiteAddress', resultRecordCount: '30'
   });
   const seen = new Map();
@@ -74,7 +86,8 @@ export async function resolveProperty(input) {
   const address = normalizeAddress(input);
   if (!/^\d/.test(address)) throw new Error('Enter a Brookline street address, including the house number.');
   const found = await query(LAYER.address, {
-    where: ['SiteAddress', 'SiteAddressAbbrv', 'StAddr'].map(f => `${f}='${quote(address)}'`).join(' OR '),
+    // The Town's list holds one road ending in RD, so the text as typed is tried too.
+    where: `SiteAddress IN ('${quote(address)}','${quote(String(input).toUpperCase().trim())}')`,
     outFields: 'SiteAddress,ASSOC_PAR_1', returnGeometry: 'true', resultRecordCount: '200'
   });
   const hit = found.find(f => f.geometry?.x != null && f.geometry?.y != null);
@@ -151,7 +164,7 @@ export async function resolveProperty(input) {
       {label: 'Local historic district', value: lhd.length ? names(lhd, 'LocalHistoricDist') || 'Mapped' : none, source: 'brookline-lhd-map'},
       {label: 'National or State Register', value: national ? names(regDistrict, 'NRSR_Dist') || names(landmark, 'NationalHistoricSite') || 'Listed individually' : none, source: 'brookline-register-map'},
       {label: 'Preservation restriction', value: restriction.length ? names(restriction, 'PreservationRestriction') || 'Mapped' : none, source: 'brookline-restrictions-map'},
-      {label: 'FEMA high-risk flood zone', value: flood.length ? 'Zone ' + [...new Set(flood.map(f => f.attributes.FLD_ZONE))].join(', ') + ' on part of the lot' : none, source: 'brookline-flood-map'},
+      {label: 'FEMA high-risk flood zone', value: flood.length ? 'Zone ' + [...new Set(flood.map(f => f.attributes.FLD_ZONE))].join(', ') + ' touches the lot' : none, source: 'brookline-flood-map'},
       {label: 'Wetland', value: wetlands.length ? 'Mapped within 150 ft of the lot' : none, source: 'brookline-wetlands-map'},
       {label: 'Stream or shoreline', value: streams.length ? 'Mapped within 200 ft of the lot' : none, source: 'massgis-hydrography'}
     ]
