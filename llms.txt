@@ -157,6 +157,27 @@
 
 - [Can a homeowner do electrical, plumbing or gas work in Newton, MA?](https://home-project-planner-mvp.vercel.app/guides/electrical-plumbing-gas-permits-newton-homeowners.md): See who may pull electrical, plumbing, and gas permits in Massachusetts, when licensed contractors are required, and what Newton homeowners must verify.
 
+## Brookline, Massachusetts
+
+A separate guide set for a different town. Newton rules do not apply in Brookline.
+
+- [Can I build an ADU in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-adu-rules.md): Yes, one ADU by right, up to 900 sq ft or half your home’s floor area. Brookline’s new ADU rules were approved September 21, 2026. See what changed.
+- [Can I finish my attic or basement in Brookline, MA if I’m at the floor area limit?](https://home-project-planner-mvp.vercel.app/brookline/brookline-attic-basement-floor-area.md): In S and SC districts, a Brookline home at least 10 years old can finish its attic or basement up to 130% of the normal floor area limit. See the conditions.
+- [How much is a building permit in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-building-permit-fees.md): Brookline charges $21 per $1,000 of estimated cost as of July 1, 2026. See sample fees, certificate and after-hours costs, and other town fees to plan for.
+- [How do I get a building permit in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-building-permit.md): Apply online through Brookline’s Accela portal. See the steps, forms to attach, the 2026 fee, and the zoning and historic checks that can slow a permit.
+- [What hours is construction allowed in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-construction-hours.md): Construction equipment can run 7 AM–7 PM on weekdays and 8:30 AM–6 PM on weekends and holidays in Brookline. See yard equipment hours and fines.
+- [What are the deck and porch rules in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-decks-porches.md): An open deck can use up to half of a required yard in Brookline but must stay 6 feet from the property line. See covered porch limits and the permit exemption.
+- [Does my Brookline project need demolition review?](https://home-project-planner-mvp.vercel.app/brookline/brookline-demolition-review.md): Brookline reviews full and partial demolition of every building. Removing or covering 25% of the outside walls counts, so additions can trigger a 12–18 month delay.
+- [How tall can a fence be in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-fence-rules.md): In Brookline, fences can be up to 6 feet in the front yard and 7 feet at the sides and rear. See the corner-lot, historic district and permit rules.
+- [Where can I put a heat pump or EV charger in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-heat-pump-ev-charger.md): In Brookline, heat pumps and EV chargers can sit in side and rear setbacks at least 2 feet from the lot line, but not in the front yard. See noise rules.
+- [What needs approval in a Brookline local historic district?](https://home-project-planner-mvp.vercel.app/brookline/brookline-local-historic-districts.md): Brookline has nine local historic districts. Most exterior changes visible from the street need a certificate before a permit. See what’s exempt and the fees.
+- [What are the setbacks, height and size limits in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-setbacks-height-floor-area.md): Brookline setbacks, 35-foot height limit and floor area ratios for S, SC, T and F districts, straight from Zoning Table 5.01, with a worked example.
+- [What are the rules for sheds and garages in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-sheds-garages.md): Brookline sheds and garages: up to 15 feet tall in a required side or rear yard, at least 6 feet from the lot line, and never in the required front yard.
+- [How do special permits and variances work in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-special-permit-variance.md): Start with a denial letter, then go to the Planning Board and Zoning Board of Appeals. See Brookline’s fees, the 20-day appeal period and 2026 state changes.
+- [When does a Brookline project need stormwater or site plan review?](https://home-project-planner-mvp.vercel.app/brookline/brookline-stormwater-site-plan.md): Disturbing over 2,500 sq ft or 25% of your lot, whichever is smaller, triggers Brookline review. So do new homes, big renovations and some tree work.
+- [Do I need a permit for a dumpster or driveway curb cut in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-street-curb-cut-permits.md): A new curb cut needs Building Department approval, then DPW. Dumpsters on the street cost $75 per 30 days. See Brookline driveway width and corner rules.
+- [Do I need a permit to cut down a tree in Brookline, MA?](https://home-project-planner-mvp.vercel.app/brookline/brookline-tree-removal-permit.md): Yes, for any tree 6 inches or wider on private land in Brookline. See permit fees, the $500-per-inch payment, exemptions and the 30-foot construction rule.
+
 ## Optional
 
 - [Guide data (JSON)](https://home-project-planner-mvp.vercel.app/guides/guides.json): Questions, answers, facts and official source URLs for every guide.

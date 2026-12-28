@@ -1,0 +1,121 @@
+{
+ "slug": "brookline-stormwater-site-plan",
+ "cluster": "Permits & fees",
+ "eyebrow": "STORMWATER & SITE PLANS",
+ "h1": "When does a Brookline project need stormwater or site plan review?",
+ "title": "Brookline Stormwater & Site Plan Review Rules",
+ "description": "Disturbing over 2,500 sq ft or 25% of your lot, whichever is smaller, triggers Brookline review. So do new homes, big renovations and some tree work.",
+ "short_answer": "When you disturb more than 2,500 square feet or 25% of your lot, whichever is smaller. New construction and renovations over 50% also need Public Works site plan review.",
+ "short_answer_sources": [
+  "siteplan",
+  "storm-law"
+ ],
+ "sections": [
+  {
+   "heading": "What triggers review",
+   "facts": [
+    {
+     "text": "Changing the grade on more than 2,500 sq ft or 25% of the lot, whichever is smaller.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Clearing plants on more than 2,500 sq ft or 25% of the lot, whichever is smaller.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Storing more than 100 cubic yards of soil.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Removing trees 8 inches or wider that add up to 32 inches or more.",
+     "sources": [
+      "storm-law",
+      "storm"
+     ]
+    },
+    {
+     "text": "New construction, renovations over 50%, and projects tied to water, sewer or drain systems.",
+     "sources": [
+      "siteplan"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Small lots hit it sooner",
+   "facts": [
+    {
+     "text": "On a 5,000 sq ft lot, 25% is 1,250 sq ft, so review starts well below 2,500.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "The Town’s stormwater page mentions only the 2,500 sq ft figure. The by-law and the site plan page both include the 25% test.",
+     "sources": [
+      "storm",
+      "storm-law",
+      "siteplan"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What to expect",
+   "facts": [
+    {
+     "text": "You submit an Erosion and Sediment Control Plan. Public Works has 30 calendar days to respond.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "An approved site plan is good for 2 years.",
+     "sources": [
+      "siteplan"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Near water",
+   "facts": [
+    {
+     "text": "Work within 100 feet of a wetland or 200 feet of a year-round stream needs Conservation Commission review. The Town’s by-law also sets a 150-foot buffer around wetlands, so ask first if you’re within 150 feet.",
+     "sources": [
+      "wet"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is this only for new houses?",
+   "a": "No. A large patio, driveway or yard regrade can reach the limit too, especially on a small lot.",
+   "sources": [
+    "storm-law"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-tree-removal-permit",
+  "brookline-street-curb-cut-permits",
+  "brookline-building-permit"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "How the 50% renovation test is measured",
+   "Whether your project is exempt",
+   "The review fee for your project"
+  ],
+  "office": "siteplan"
+ }
+}

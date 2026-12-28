@@ -1,0 +1,116 @@
+{
+ "slug": "brookline-attic-basement-floor-area",
+ "cluster": "Zoning",
+ "eyebrow": "ATTICS & BASEMENTS",
+ "h1": "Can I finish my attic or basement in Brookline, MA if I’m at the floor area limit?",
+ "title": "Brookline Attic & Basement Conversion Rules (§5.22)",
+ "description": "In S and SC districts, a Brookline home at least 10 years old can finish its attic or basement up to 130% of the normal floor area limit. See the conditions.",
+ "short_answer": "Often yes. In S and SC districts, a one- or two-family home can convert its attic or basement and reach up to 130% of the normal floor area limit. The home must have been lawfully occupied for at least 10 years.",
+ "short_answer_sources": [
+  "far-ex"
+ ],
+ "sections": [
+  {
+   "heading": "Finishing an attic or basement",
+   "facts": [
+    {
+     "text": "It applies to existing one- and two-family homes in S and SC districts.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "The new space must be part of the home, not a separate unit.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "Total floor area can’t pass 130% of what Table 5.01 allows.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "Outside changes can’t rise above the roof ridge or stick out past the eaves. They also go through design review and special permit rules.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "A dormer people can use as living space counts as an exterior addition, not a conversion.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "Tearing down 25% or more of the house, a full side or the roof restarts the 10-year clock.",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Going further with a special permit",
+   "facts": [
+    {
+     "text": "Interior conversion: up to 30% above the limit.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "Exterior addition: up to 20% above the limit.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "A mix of both: up to 30%, with no more than 35% of the extra space from outside construction.",
+     "sources": [
+      "far-ex"
+     ]
+    },
+    {
+     "text": "If those percentages give you less than 350 sq ft, the board can allow up to 350 sq ft, with a total cap of 150%.",
+     "sources": [
+      "far-ex"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "How much could I add on a 7,000 sq ft lot in S-7?",
+   "a": "The normal limit is 2,450 sq ft (7,000 × 0.35). 130% of that is 3,185 sq ft in total.",
+   "sources": [
+    "table",
+    "far-ex"
+   ]
+  },
+  {
+   "q": "Does an unfinished basement count now?",
+   "a": "Usually not. Basement and attic space that isn’t habitable is left out of floor area, unless it was “decommissioned” (§2.07).",
+   "sources": [
+    "gfa"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-adu-rules",
+  "brookline-special-permit-variance",
+  "brookline-building-permit"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Your current gross floor area",
+   "Whether past work already used up this allowance",
+   "Ceiling height, exits and other building code rules"
+  ],
+  "office": "building"
+ }
+}

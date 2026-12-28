@@ -1,0 +1,108 @@
+{
+ "slug": "brookline-building-permit-fees",
+ "cluster": "Permits & fees",
+ "eyebrow": "FEES",
+ "h1": "How much is a building permit in Brookline, MA?",
+ "title": "Brookline Building Permit Fees 2026: $21 per $1,000",
+ "description": "Brookline charges $21 per $1,000 of estimated cost as of July 1, 2026. See sample fees, certificate and after-hours costs, and other town fees to plan for.",
+ "short_answer": "Brookline charges $21 per $1,000 of estimated cost, effective July 1, 2026. A $50,000 project is about $1,050. A $200,000 project is about $4,200.",
+ "short_answer_sources": [
+  "fee-notice"
+ ],
+ "sections": [
+  {
+   "heading": "Current fees",
+   "facts": [
+    {
+     "text": "Permit fees: $21 per $1,000 of estimated cost.",
+     "sources": [
+      "fee-notice"
+     ]
+    },
+    {
+     "text": "Certificate of Occupancy and Temporary Certificate of Occupancy: $100 base fee.",
+     "sources": [
+      "fee-notice"
+     ]
+    },
+    {
+     "text": "After-hours inspections: $400.",
+     "sources": [
+      "fee-notice"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Watch out: the Town’s fee page is older",
+   "facts": [
+    {
+     "text": "The Town’s fee schedule page is dated July 18, 2022 and still shows $20 per $1,000. The July 2026 notice says $21.",
+     "sources": [
+      "fees",
+      "fee-notice"
+     ]
+    },
+    {
+     "text": "That older page also lists a $50 minimum fee, $50 per re-inspection and $50 per $1,000 for work started without permits. Ask whether those still stand.",
+     "sources": [
+      "fees"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Other town fees you may meet",
+   "facts": [
+    {
+     "text": "Special permit or variance: $350, plus $1,064 for the newspaper notice, plus $50 per 1,000 net sq ft.",
+     "sources": [
+      "sp-guide"
+     ]
+    },
+    {
+     "text": "Tree permit: $0 to $250, before any replacement cost.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Demolition review: $100, or $850 if the building is found significant.",
+     "sources": [
+      "demo"
+     ]
+    },
+    {
+     "text": "Dumpster or equipment on the street: $75 per 30 days.",
+     "sources": [
+      "street"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "How do I estimate my permit fee?",
+   "a": "Divide your estimated cost by 1,000 and multiply by 21. For $80,000 that is 80 × $21 = $1,680.",
+   "sources": [
+    "fee-notice"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-building-permit",
+  "brookline-special-permit-variance",
+  "brookline-tree-removal-permit",
+  "brookline-demolition-review"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "The minimum fee today",
+   "Whether your project falls under one of the exceptions the Town mentions",
+   "What the Town counts as estimated cost"
+  ],
+  "office": "building"
+ }
+}

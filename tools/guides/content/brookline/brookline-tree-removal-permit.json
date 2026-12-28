@@ -1,0 +1,148 @@
+{
+ "slug": "brookline-tree-removal-permit",
+ "cluster": "Historic & trees",
+ "eyebrow": "TREES",
+ "h1": "Do I need a permit to cut down a tree in Brookline, MA?",
+ "title": "Brookline Tree Removal Permit: The 6-Inch Rule & Cost",
+ "description": "Yes, for any tree 6 inches or wider on private land in Brookline. See permit fees, the $500-per-inch payment, exemptions and the 30-foot construction rule.",
+ "short_answer": "Yes, if the trunk is 6 inches or wider, measured 4.5 feet up. This covers private yards. Unless the tree is exempt, you must replant or pay $500 per inch you don’t replace.",
+ "short_answer_sources": [
+  "tree"
+ ],
+ "sections": [
+  {
+   "heading": "When you need a permit",
+   "facts": [
+    {
+     "text": "Removing any tree 6 inches or wider at 4.5 feet above the ground.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Demolition, work that changes a building’s footprint, or digging for a new structure within 30 feet of a protected tree, even a neighbor’s.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Replacement trees are protected too, even when small.",
+     "sources": [
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What replacing it costs",
+   "facts": [
+    {
+     "text": "Under 25 inches: replace inch for inch.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "25 to under 40 inches: multiply by 1.5. 40 to under 55 inches: by 2. 55 inches or more: by 3.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Anything you don’t replant costs $500 per inch, paid to the Town’s tree fund.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Example: a 12-inch tree with no replanting is 12 × $500 = $6,000. A 30-inch tree is 45 × $500 = $22,500.",
+     "sources": [
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Permit but no replacement",
+   "facts": [
+    {
+     "text": "Dead, hazardous or permanently diseased trees, with a certified arborist’s written confirmation.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "Trees that must go for solar panels, and owners with a qualifying financial hardship.",
+     "sources": [
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fees and timing",
+   "facts": [
+    {
+     "text": "1–3 trees: $50. 4–10: $100. 11–20: $150. 21 or more: $250. Exempt trees: $0.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "The Town says to allow up to 30 business days.",
+     "sources": [
+      "tree"
+     ]
+    },
+    {
+     "text": "You must notify direct abutters and include photos and a drawing.",
+     "sources": [
+      "tree"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Extra review",
+   "facts": [
+    {
+     "text": "Removing trees 8 inches or wider that total 32 inches or more also triggers the stormwater by-law.",
+     "sources": [
+      "storm",
+      "tree"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Is a Norway maple exempt because it’s invasive?",
+   "a": "Not automatically. Invasive trees are protected unless the Town’s reviewer decides otherwise.",
+   "sources": [
+    "tree"
+   ]
+  },
+  {
+   "q": "The tree sits on the property line. What then?",
+   "a": "You need the neighbor’s written permission to remove it.",
+   "sources": [
+    "tree"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-stormwater-site-plan",
+  "brookline-building-permit",
+  "brookline-decks-porches"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Your exact mitigation amount",
+   "Whether your tree qualifies for an exemption",
+   "Whether it’s a public shade tree, which has separate rules"
+  ],
+  "office": "tree"
+ }
+}

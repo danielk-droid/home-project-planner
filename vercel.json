@@ -39,7 +39,7 @@
       ]
     },
     {
-      "source": "/guides/(.*)\\.md",
+      "source": "/(guides|brookline)/(.*)\\.md",
       "headers": [
         {
           "key": "X-Robots-Tag",

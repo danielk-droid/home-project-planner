@@ -1,0 +1,308 @@
+{
+ "fee-notice": {
+  "title": "Brookline Building Dept. fee increase effective July 1, 2026",
+  "url": "https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575",
+  "short": "Fee notice, July 2026",
+  "checked": "Dec 28, 2026"
+ },
+ "fees": {
+  "title": "Brookline Building Dept. Permit & Fee Schedule",
+  "url": "https://www.brooklinema.gov/183/Permit-Fee-Schedule",
+  "short": "Fee schedule",
+  "checked": "Dec 28, 2026"
+ },
+ "online": {
+  "title": "Brookline online building permits",
+  "url": "https://www.brooklinema.gov/187/Online-Permits",
+  "short": "Online permits",
+  "checked": "Dec 28, 2026"
+ },
+ "forms": {
+  "title": "Brookline Building Department applications and forms",
+  "url": "https://www.brooklinema.gov/178/Applications-Forms",
+  "short": "Building forms",
+  "checked": "Dec 28, 2026"
+ },
+ "how-apply": {
+  "title": "Brookline: how to apply for a building permit online",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/13965",
+  "short": "Permit application guide",
+  "checked": "Dec 28, 2026"
+ },
+ "table": {
+  "title": "Brookline Zoning By-Law, Article V and Table 5.01",
+  "url": "https://ecode360.com/36311797",
+  "short": "Zoning Table 5.01",
+  "checked": "Dec 28, 2026"
+ },
+ "height": {
+  "title": "Brookline Zoning By-Law §5.30, Maximum height",
+  "url": "https://ecode360.com/36312229",
+  "short": "Zoning §5.30",
+  "checked": "Dec 28, 2026"
+ },
+ "front-align": {
+  "title": "Brookline Zoning By-Law §5.54, Existing alignment",
+  "url": "https://ecode360.com/36312297",
+  "short": "Zoning §5.54",
+  "checked": "Dec 28, 2026"
+ },
+ "frontage": {
+  "title": "Brookline Zoning By-Law §5.14, Lot frontage",
+  "url": "https://ecode360.com/36312179",
+  "short": "Zoning §5.14",
+  "checked": "Dec 28, 2026"
+ },
+ "gfa": {
+  "title": "Brookline Zoning By-Law §2.07, Gross floor area",
+  "url": "https://ecode360.com/36311288",
+  "short": "Zoning §2.07",
+  "checked": "Dec 28, 2026"
+ },
+ "height-def": {
+  "title": "Brookline Zoning By-Law §2.08, Height of building",
+  "url": "https://ecode360.com/36311291",
+  "short": "Zoning §2.08",
+  "checked": "Dec 28, 2026"
+ },
+ "far-ex": {
+  "title": "Brookline Zoning By-Law §5.22, Extra floor area for homes",
+  "url": "https://ecode360.com/36312205",
+  "short": "Zoning §5.22",
+  "checked": "Dec 28, 2026"
+ },
+ "yard-sp": {
+  "title": "Brookline Zoning By-Law §5.43, Yard and setback exceptions",
+  "url": "https://ecode360.com/36312274",
+  "short": "Zoning §5.43",
+  "checked": "Dec 28, 2026"
+ },
+ "corner": {
+  "title": "Brookline Zoning By-Law §5.45, Visibility at corners",
+  "url": "https://ecode360.com/36312287",
+  "short": "Zoning §5.45",
+  "checked": "Dec 28, 2026"
+ },
+ "front-proj": {
+  "title": "Brookline Zoning By-Law §5.51, Projections into front yards",
+  "url": "https://ecode360.com/36312294",
+  "short": "Zoning §5.51",
+  "checked": "Dec 28, 2026"
+ },
+ "front-fence": {
+  "title": "Brookline Zoning By-Law §5.52, Fences and terraces in front yards",
+  "url": "https://ecode360.com/36312295",
+  "short": "Zoning §5.52",
+  "checked": "Dec 28, 2026"
+ },
+ "front-acc": {
+  "title": "Brookline Zoning By-Law §5.53, Accessory buildings in front yards",
+  "url": "https://ecode360.com/36312296",
+  "short": "Zoning §5.53",
+  "checked": "Dec 28, 2026"
+ },
+ "side-proj": {
+  "title": "Brookline Zoning By-Law §5.61, Projections into side yards",
+  "url": "https://ecode360.com/36312306",
+  "short": "Zoning §5.61",
+  "checked": "Dec 28, 2026"
+ },
+ "side-fence": {
+  "title": "Brookline Zoning By-Law §5.62, Fences and terraces in side yards",
+  "url": "https://ecode360.com/36312307",
+  "short": "Zoning §5.62",
+  "checked": "Dec 28, 2026"
+ },
+ "side-acc": {
+  "title": "Brookline Zoning By-Law §5.63, Accessory buildings in side yards",
+  "url": "https://ecode360.com/36312308",
+  "short": "Zoning §5.63",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-proj": {
+  "title": "Brookline Zoning By-Law §5.71, Projections into rear yards",
+  "url": "https://ecode360.com/36312311",
+  "short": "Zoning §5.71",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-acc": {
+  "title": "Brookline Zoning By-Law §5.72, Accessory buildings in rear yards",
+  "url": "https://ecode360.com/36312312",
+  "short": "Zoning §5.72",
+  "checked": "Dec 28, 2026"
+ },
+ "rear-fence": {
+  "title": "Brookline Zoning By-Law §5.74, Fences and terraces in rear yards",
+  "url": "https://ecode360.com/36312316",
+  "short": "Zoning §5.74",
+  "checked": "Dec 28, 2026"
+ },
+ "elec": {
+  "title": "Brookline Zoning By-Law §5.75, Electrification equipment",
+  "url": "https://ecode360.com/46048596",
+  "short": "Zoning §5.75",
+  "checked": "Dec 28, 2026"
+ },
+ "elec-def": {
+  "title": "Brookline Zoning By-Law §2.05, Electrification equipment defined",
+  "url": "https://ecode360.com/36311283",
+  "short": "Zoning §2.05",
+  "checked": "Dec 28, 2026"
+ },
+ "parking": {
+  "title": "Brookline Zoning By-Law §6.04, Design of off-street parking",
+  "url": "https://ecode360.com/36312386",
+  "short": "Zoning §6.04",
+  "checked": "Dec 28, 2026"
+ },
+ "noncon": {
+  "title": "Brookline Zoning By-Law §8.02, Alteration or extension",
+  "url": "https://ecode360.com/36312590",
+  "short": "Zoning §8.02",
+  "checked": "Dec 28, 2026"
+ },
+ "sp-cond": {
+  "title": "Brookline Zoning By-Law §9.05, Special permit conditions",
+  "url": "https://ecode360.com/36312635",
+  "short": "Zoning §9.05",
+  "checked": "Dec 28, 2026"
+ },
+ "sp-time": {
+  "title": "Brookline Zoning By-Law §9.07, Time limits",
+  "url": "https://ecode360.com/36312651",
+  "short": "Zoning §9.07",
+  "checked": "Dec 28, 2026"
+ },
+ "sp-guide": {
+  "title": "Brookline guide to the special permit and variance process",
+  "url": "https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl",
+  "short": "Special permit guide",
+  "checked": "Dec 28, 2026"
+ },
+ "adu": {
+  "title": "Brookline Accessory Dwelling Units (ADUs)",
+  "url": "https://www.brooklinema.gov/4114/Accessory-Dwelling-Units-ADUs",
+  "short": "Brookline ADU page",
+  "checked": "Dec 28, 2026"
+ },
+ "adu-law": {
+  "title": "Brookline Town Meeting Article 14, May 2026: ADU zoning changes",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/63143",
+  "short": "ADU by-law, Article 14",
+  "checked": "Dec 28, 2026"
+ },
+ "adu-ag": {
+  "title": "Attorney General decision on Brookline Article 14, September 21, 2026",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/63673",
+  "short": "Attorney General decision",
+  "checked": "Dec 28, 2026"
+ },
+ "demo": {
+  "title": "Brookline demolition review and permits",
+  "url": "https://www.brooklinema.gov/911/Demolition",
+  "short": "Demolition page",
+  "checked": "Dec 28, 2026"
+ },
+ "demo-law": {
+  "title": "Brookline Demolition Delay By-law, Article 5.3",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/56387",
+  "short": "Demolition by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "demo-diag": {
+  "title": "Brookline partial demolition diagrams",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/18381",
+  "short": "Partial demolition diagrams",
+  "checked": "Dec 28, 2026"
+ },
+ "demo-app": {
+  "title": "Brookline demolition application",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/20815",
+  "short": "Demolition application",
+  "checked": "Dec 28, 2026"
+ },
+ "demo-health": {
+  "title": "Brookline Public Health demolition requirements",
+  "url": "https://www.brooklinema.gov/3852/Demolition",
+  "short": "Health Dept. demolition",
+  "checked": "Dec 28, 2026"
+ },
+ "lhd": {
+  "title": "Brookline Local Historic Districts",
+  "url": "https://www.brooklinema.gov/907/Local-Historic-Districts",
+  "short": "Local Historic Districts",
+  "checked": "Dec 28, 2026"
+ },
+ "lhd-guide": {
+  "title": "Brookline Local Historic District Design Guidelines",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/63869",
+  "short": "Historic district guidelines",
+  "checked": "Dec 28, 2026"
+ },
+ "bylaws": {
+  "title": "Brookline General By-Laws, Article 5.6 (historic districts) and Article 8.15 (noise)",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/25283",
+  "short": "General By-Laws",
+  "checked": "Dec 28, 2026"
+ },
+ "tree": {
+  "title": "Brookline Tree Preservation By-law and permits",
+  "url": "https://www.brooklinema.gov/3709/Tree-Protection-Removal",
+  "short": "Tree by-law page",
+  "checked": "Dec 28, 2026"
+ },
+ "storm": {
+  "title": "Brookline Stormwater Management By-law page",
+  "url": "https://www.brooklinema.gov/3984/Stormwater-Management-By-law",
+  "short": "Stormwater page",
+  "checked": "Dec 28, 2026"
+ },
+ "storm-law": {
+  "title": "Brookline erosion and sediment control by-law, §8.26.2",
+  "url": "https://www.brooklinema.gov/DocumentCenter/View/18578",
+  "short": "Erosion control by-law",
+  "checked": "Dec 28, 2026"
+ },
+ "siteplan": {
+  "title": "Brookline DPW Site Plan Approval Process",
+  "url": "https://www.brooklinema.gov/819/Site-Plan-Approval-Process",
+  "short": "DPW site plan review",
+  "checked": "Dec 28, 2026"
+ },
+ "street": {
+  "title": "Brookline street opening, occupancy and curb cut permits",
+  "url": "https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit",
+  "short": "Street and curb cut permits",
+  "checked": "Dec 28, 2026"
+ },
+ "wet": {
+  "title": "Brookline Wetlands Protection",
+  "url": "https://www.brooklinema.gov/1183/Wetlands-Protection",
+  "short": "Wetlands Protection",
+  "checked": "Dec 28, 2026"
+ },
+ "building": {
+  "title": "Brookline Building Department",
+  "url": "https://www.brooklinema.gov/172/Building-Department",
+  "short": "Building Department",
+  "checked": "Dec 28, 2026"
+ },
+ "ma-r105-2": {
+  "title": "780 CMR R105.2: Work Exempt from Permit",
+  "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+  "short": "780 CMR R105.2",
+  "checked": "Dec 28, 2026"
+ },
+ "mgl-section6": {
+  "title": "Massachusetts General Laws, Chapter 40A, Section 6",
+  "url": "https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6",
+  "short": "c.40A §6",
+  "checked": "Dec 28, 2026"
+ },
+ "mgl-section10": {
+  "title": "Massachusetts General Laws, Chapter 40A, Section 10, Variances",
+  "url": "https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10",
+  "short": "c.40A §10",
+  "checked": "Dec 28, 2026"
+ }
+}

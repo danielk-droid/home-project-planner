@@ -1,0 +1,164 @@
+{
+ "slug": "brookline-setbacks-height-floor-area",
+ "cluster": "Zoning",
+ "eyebrow": "ZONING LIMITS",
+ "h1": "What are the setbacks, height and size limits in Brookline, MA?",
+ "title": "Brookline Setbacks, Height & Floor Area Limits",
+ "description": "Brookline setbacks, 35-foot height limit and floor area ratios for S, SC, T and F districts, straight from Zoning Table 5.01, with a worked example.",
+ "short_answer": "They depend on your zoning district. For a single-family house, front setbacks run 15 to 30 feet, sides 7.5 to 20 feet and rear 30 to 50 feet. The height limit is 35 feet. Floor area is capped by a ratio to your lot size.",
+ "short_answer_sources": [
+  "table"
+ ],
+ "sections": [
+  {
+   "heading": "Single-family house: front / side / rear setback, floor area ratio, lot size",
+   "facts": [
+    {
+     "text": "S-40: 30 / 20 / 50 ft, ratio 0.15, lot 40,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-25: 30 / 20 / 50 ft, ratio 0.20, lot 25,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-15: 25 / 15 / 40 ft, ratio 0.25, lot 15,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-10: 20 / 10 / 30 ft, ratio 0.30, lot 10,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-7: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "S-4: 15 / 7.5 / 30 ft, ratio 1.0, lot 4,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "SC-7 and SC-10: 20 / 7.5 / 30 ft, ratio 0.35, lot 7,000 or 10,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "T-6: 15 / 7.5 / 30 ft, ratio 0.75, lot 5,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "T-5 and F-1.0: 15 / 7.5 / 30 ft, ratio 1.0, lot 4,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Two-family house",
+   "facts": [
+    {
+     "text": "T-6: 15 / 10 / 30 ft, ratio 0.75, lot 6,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "T-5 and F-1.0: 15 / 10 / 30 ft, ratio 1.0, lot 5,000 sq ft.",
+     "sources": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Rules that change the numbers",
+   "facts": [
+    {
+     "text": "Your front setback can be deeper than the table. If two or more neighbors on your block sit farther back, you use the average within 150 feet, up to twice the table number (§5.54).",
+     "sources": [
+      "front-align"
+     ]
+    },
+    {
+     "text": "Height is usually measured from the street grade at the middle of your frontage, not from the ground by the house. Sloped lots have extra rules (§5.30).",
+     "sources": [
+      "height"
+     ]
+    },
+    {
+     "text": "On a sloped roof, height goes to the top of the ridge (§2.08).",
+     "sources": [
+      "height-def"
+     ]
+    },
+    {
+     "text": "Floor area counts enclosed porches. Unfinished basements and attics usually don’t count (§2.07).",
+     "sources": [
+      "gfa"
+     ]
+    },
+    {
+     "text": "A garage door facing the street must be at least 20 feet from the street line (Table 5.01, note 1).",
+     "sources": [
+      "table"
+     ]
+    },
+    {
+     "text": "Lots need 25 feet of frontage in S and SC districts and 20 feet elsewhere (§5.14).",
+     "sources": [
+      "frontage"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "How big a house can I have on a 7,000 sq ft lot in S-7?",
+   "a": "Multiply lot size by the ratio: 7,000 × 0.35 = 2,450 sq ft of floor area. Some homes can go over it through §5.22.",
+   "sources": [
+    "table",
+    "far-ex"
+   ]
+  },
+  {
+   "q": "Can I get a smaller setback?",
+   "a": "Sometimes. The Board of Appeals can allow a different setback by special permit if something else makes up for it (§5.43).",
+   "sources": [
+    "yard-sp"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-attic-basement-floor-area",
+  "brookline-special-permit-variance",
+  "brookline-decks-porches",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Your zoning district",
+   "Your front setback under the averaging rule",
+   "How your current floor area is counted",
+   "Whether your lot is in an overlay or cluster district"
+  ],
+  "office": "building"
+ }
+}

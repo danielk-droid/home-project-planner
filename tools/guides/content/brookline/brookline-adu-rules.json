@@ -1,0 +1,164 @@
+{
+ "slug": "brookline-adu-rules",
+ "cluster": "Projects",
+ "eyebrow": "ADUs",
+ "h1": "Can I build an ADU in Brookline, MA?",
+ "title": "Brookline ADU Rules 2026: Size, Setbacks & Parking",
+ "description": "Yes, one ADU by right, up to 900 sq ft or half your home’s floor area. Brookline’s new ADU rules were approved September 21, 2026. See what changed.",
+ "short_answer": "Yes. If your district allows single-family homes, you can add one ADU by right. It can be up to 900 square feet or 50% of the main home’s floor area, whichever is smaller. No parking is required and you don’t have to live there.",
+ "short_answer_sources": [
+  "adu",
+  "adu-law"
+ ],
+ "sections": [
+  {
+   "heading": "What you can build",
+   "facts": [
+    {
+     "text": "One ADU per lot, inside the house, attached or detached.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "Maximum size: 900 sq ft or half the main home’s gross floor area, whichever is smaller.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "It needs its own entrance, kitchen and bathroom.",
+     "sources": [
+      "adu"
+     ]
+    },
+    {
+     "text": "Setbacks: the most permissive rule for a main dwelling, a single-family home or an accessory structure in your district.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "Above 22 feet tall, you must show the Building Commissioner why the height is needed. The Attorney General warned the Town not to use this to block ADUs.",
+     "sources": [
+      "adu-law",
+      "adu-ag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "What you don’t need",
+   "facts": [
+    {
+     "text": "No off-street parking.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "No owner living on site. You must own the main home, though.",
+     "sources": [
+      "adu"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Limits",
+   "facts": [
+    {
+     "text": "No short-term rentals. Leases must be 28 days or longer.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "You can’t sell it separately as a condo.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    },
+    {
+     "text": "It uses the main home’s curb cut.",
+     "sources": [
+      "adu-law"
+     ]
+    },
+    {
+     "text": "Public Works site plan review is required: $250 per single-family house.",
+     "sources": [
+      "adu"
+     ]
+    },
+    {
+     "text": "In a local historic district, the Preservation Commission’s decisions come first.",
+     "sources": [
+      "adu",
+      "adu-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Older rules you may still see online",
+   "facts": [
+    {
+     "text": "Town Meeting passed new ADU rules in May 2026 and the Attorney General approved them on September 21, 2026.",
+     "sources": [
+      "adu-ag"
+     ]
+    },
+    {
+     "text": "They removed the old footprint limits for detached ADUs, the five-year building age rule and the garage parking plan.",
+     "sources": [
+      "adu-law"
+     ]
+    },
+    {
+     "text": "The online zoning code may still show the old text until it’s updated.",
+     "sources": [
+      "adu-law"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I turn my garage into an ADU?",
+   "a": "Yes, an existing accessory building can be converted. One that misses the setback rules can’t be used if its footprint is under 200 sq ft.",
+   "sources": [
+    "adu-law"
+   ]
+  },
+  {
+   "q": "Do I need sprinklers?",
+   "a": "It depends on the distance from the road and the number of exits. The Town says to ask the Building and Fire Departments.",
+   "sources": [
+    "adu"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-attic-basement-floor-area",
+  "brookline-setbacks-height-floor-area",
+  "brookline-building-permit",
+  "brookline-local-historic-districts"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Water and sewer capacity for a second unit",
+   "Setbacks for your exact spot on the lot",
+   "Whether new state ADU rules have taken effect. The state proposed changes in September 2026"
+  ],
+  "office": "adu"
+ }
+}

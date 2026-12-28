@@ -16,6 +16,7 @@ assert.deepEqual(validateTrackPayload({ event: 'visit', source: 'search', referr
 });
 assert.equal(validateTrackPayload({ event: 'visit', source: 'unknown' }), null);
 assert.equal(validateTrackPayload({ event: 'visit', referrer: 'https://google.com/search?q=private' }), null);
+assert.equal(validateTrackPayload({ event: 'visit', landingPage: '/brookline/brookline-adu-rules/' }).landingPage, '/brookline/brookline-adu-rules/');
 assert.equal(validateTrackPayload({ event: 'visit', landingPage: '/guides/?q=private' }), null);
 assert.equal(validateTrackPayload({ event: 'project_started', source: 'search' }), null);
 

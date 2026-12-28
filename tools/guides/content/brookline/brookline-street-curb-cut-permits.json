@@ -1,0 +1,106 @@
+{
+ "slug": "brookline-street-curb-cut-permits",
+ "cluster": "Permits & fees",
+ "eyebrow": "STREET & DRIVEWAY",
+ "h1": "Do I need a permit for a dumpster or driveway curb cut in Brookline, MA?",
+ "title": "Brookline Curb Cut, Driveway & Dumpster Permits",
+ "description": "A new curb cut needs Building Department approval, then DPW. Dumpsters on the street cost $75 per 30 days. See Brookline driveway width and corner rules.",
+ "short_answer": "Yes to both. A curb cut needs approval from the Building Department, then Public Works. A dumpster, crane or staging on the street or sidewalk needs an occupancy permit: $75 per 30 days.",
+ "short_answer_sources": [
+  "street"
+ ],
+ "sections": [
+  {
+   "heading": "Curb cuts and driveways",
+   "facts": [
+    {
+     "text": "A curb cut permit is needed to create an access point from private property to the street. It still uses a paper application.",
+     "sources": [
+      "street"
+     ]
+    },
+    {
+     "text": "In residence districts a driveway can be up to 20 feet wide at the street line (§6.04).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "In S, SC, T and F districts, keep it at least 25 feet from a street corner (§6.04).",
+     "sources": [
+      "parking"
+     ]
+    },
+    {
+     "text": "Within 20 feet of the property line, the slope can’t be more than 10% (§6.04).",
+     "sources": [
+      "parking"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Dumpsters and equipment",
+   "facts": [
+    {
+     "text": "Occupancy permit: $75 per 30-day period, with approval in up to three business days.",
+     "sources": [
+      "street"
+     ]
+    },
+    {
+     "text": "No Parking signs are $5 each and cover about 20 feet. Post them after 6 PM the day before.",
+     "sources": [
+      "street"
+     ]
+    },
+    {
+     "text": "The contractor or equipment owner must be bonded with Public Works.",
+     "sources": [
+      "street"
+     ]
+    },
+    {
+     "text": "Winter moratorium: no permits for moving boxes or dumpsters from November 15 to April 15.",
+     "sources": [
+      "street"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Digging",
+   "facts": [
+    {
+     "text": "Digging on public property needs a street opening permit. The same application covers trench permits on private property.",
+     "sources": [
+      "street"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can I put a dumpster on the street in winter?",
+   "a": "Not from November 15 to April 15. The Town doesn’t issue those permits then.",
+   "sources": [
+    "street"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-building-permit",
+  "brookline-stormwater-site-plan",
+  "brookline-building-permit-fees"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Whether your lot can have a second curb cut",
+   "Setbacks for the paved area on your lot",
+   "The current curb cut fee"
+  ],
+  "office": "street"
+ }
+}

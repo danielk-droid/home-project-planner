@@ -1,0 +1,139 @@
+{
+ "slug": "brookline-demolition-review",
+ "cluster": "Historic & trees",
+ "eyebrow": "DEMOLITION REVIEW",
+ "h1": "Does my Brookline project need demolition review?",
+ "title": "Brookline Demolition Review: The 25% Wall Rule",
+ "description": "Brookline reviews full and partial demolition of every building. Removing or covering 25% of the outside walls counts, so additions can trigger a 12–18 month delay.",
+ "short_answer": "Possibly, even for an addition. Brookline reviews all buildings, with no age cutoff listed. Removing or covering 25% or more of the outside walls, or most of one side, or greatly changing the roof counts as demolition. If the building is found significant, the permit can be held 12 months, or 18 for National Register properties.",
+ "short_answer_sources": [
+  "demo",
+  "demo-law"
+ ],
+ "sections": [
+  {
+   "heading": "What counts as demolition",
+   "facts": [
+    {
+     "text": "Removing or covering 25% or more of the exterior walls.",
+     "sources": [
+      "demo-law",
+      "demo-diag"
+     ]
+    },
+    {
+     "text": "Removing or covering most of one side of the house.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Removing the roof or greatly changing it.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Removing 25% of the structure.",
+     "sources": [
+      "demo-law"
+     ]
+    },
+    {
+     "text": "Buildings in a local historic district follow that district’s review instead, where it applies.",
+     "sources": [
+      "demo-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Timeline",
+   "facts": [
+    {
+     "text": "Staff make a first decision within 10 business days of a complete application.",
+     "sources": [
+      "demo-law",
+      "demo-app"
+     ]
+    },
+    {
+     "text": "If the building may be significant, a public hearing follows within 30 business days.",
+     "sources": [
+      "demo-law",
+      "demo-app"
+     ]
+    },
+    {
+     "text": "If it’s found significant, the hold is 12 months, or 18 months if it’s on or eligible for the National Register.",
+     "sources": [
+      "demo",
+      "demo-law"
+     ]
+    },
+    {
+     "text": "You can ask the Commission to lift the hold early with plans that protect the building.",
+     "sources": [
+      "demo"
+     ]
+    },
+    {
+     "text": "For full demolition, you must post a lawn sign for two weeks before the hearing, starting in 2026.",
+     "sources": [
+      "demo"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fees",
+   "facts": [
+    {
+     "text": "$100, or $850 if the building is found significant.",
+     "sources": [
+      "demo",
+      "demo-app"
+     ]
+    },
+    {
+     "text": "Public Health also reviews demolitions: $60.",
+     "sources": [
+      "demo-health"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Will adding a dormer or second floor trigger it?",
+   "a": "It can, because changing the roof a lot counts. The Town’s diagrams show the margins staff use. Ask the preservation planners before you finish plans.",
+   "sources": [
+    "demo-diag",
+    "demo"
+   ]
+  },
+  {
+   "q": "Does a new owner have to start over?",
+   "a": "Usually yes. A sale of a significant building restarts the review, with an exception for some approved designs.",
+   "sources": [
+    "demo",
+    "demo-law"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-local-historic-districts",
+  "brookline-building-permit",
+  "brookline-setbacks-height-floor-area",
+  "brookline-sheds-garages"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Whether your drawings stay under the 25% test",
+   "Whether your home is on or eligible for the National Register"
+  ],
+  "office": "demo"
+ }
+}

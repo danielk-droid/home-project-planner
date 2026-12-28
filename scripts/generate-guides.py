@@ -265,7 +265,8 @@ guide(
 
 BY = {g["slug"]: g for g in GUIDES}
 
-HEADER = """<header class="site-header"><div class="site-header-inner">
+HEADER = """<div class="town-strip"><span>Choose your town</span><nav aria-label="Town"><a href="/" aria-current="page">Newton</a><a href="/brookline/">Brookline</a></nav></div>
+<header class="site-header"><div class="site-header-inner">
 <a class="brand" href="/" aria-label="Home Project Planner home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 52 52"><path d="M8 23 26 8l18 15v18a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3Z"/><path d="M17 44V27h18v17M21 32h10M26 8v8"/></svg></span><span class="brand-copy"><strong>Home Project Planner</strong><span>Newton, Massachusetts</span></span></a>
 <nav class="guide-nav" aria-label="Guide navigation"><a href="/guides/">Guides</a><a class="guide-nav-cta" href="/#plan">Start a project</a></nav>
 <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch appearance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg></button>

@@ -1,0 +1,101 @@
+{
+ "slug": "brookline-fence-rules",
+ "cluster": "Projects",
+ "eyebrow": "FENCES",
+ "h1": "How tall can a fence be in Brookline, MA?",
+ "title": "Brookline Fence Height: 6 Ft Front, 7 Ft Side & Rear",
+ "description": "In Brookline, fences can be up to 6 feet in the front yard and 7 feet at the sides and rear. See the corner-lot, historic district and permit rules.",
+ "short_answer": "Up to 6 feet in the required front yard and up to 7 feet in side and rear yards, measured from natural ground. Taller side or rear fences need a special permit.",
+ "short_answer_sources": [
+  "front-fence",
+  "side-fence",
+  "rear-fence"
+ ],
+ "sections": [
+  {
+   "heading": "Height",
+   "facts": [
+    {
+     "text": "Front yard: up to 6 feet (§5.52).",
+     "sources": [
+      "front-fence"
+     ]
+    },
+    {
+     "text": "Side and rear yards: up to 7 feet (§§5.62 and 5.74).",
+     "sources": [
+      "side-fence",
+      "rear-fence"
+     ]
+    },
+    {
+     "text": "Posts up to 16 inches square can rise 12 inches higher.",
+     "sources": [
+      "front-fence",
+      "side-fence"
+     ]
+    },
+    {
+     "text": "Over 7 feet at the side or rear needs a special permit, for reasons like noise or safety.",
+     "sources": [
+      "side-fence",
+      "rear-fence"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Corner lots",
+   "facts": [
+    {
+     "text": "Within 25 feet of the corner along each street line, nothing may block the view between 2.5 and 7 feet above the curb (§5.45).",
+     "sources": [
+      "corner"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Permits",
+   "facts": [
+    {
+     "text": "The state residential code doesn’t require a building permit for a fence up to 7 feet.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "In a local historic district, a fence you can see from the street needs a certificate from the Preservation Commission first.",
+     "sources": [
+      "bylaws",
+      "lhd"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do I need a permit for a 6-foot fence?",
+   "a": "Not a building permit under the state code. Zoning height limits still apply, and historic districts need approval. We did not find a separate Brookline fence permit, so check with the Building Department.",
+   "sources": [
+    "ma-r105-2",
+    "front-fence"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-local-historic-districts",
+  "brookline-sheds-garages",
+  "brookline-setbacks-height-floor-area"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Whether the Town wants any filing for your fence",
+   "Where your property line is",
+   "Pool fence rules, if the fence surrounds a pool"
+  ],
+  "office": "building"
+ }
+}

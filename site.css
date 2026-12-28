@@ -1846,3 +1846,16 @@ html.theme-dark .home-control-panel .control-graphic{background:var(--warm)!impo
 .guide-nav a:not(.guide-nav-cta){display:flex}
 .guide-nav .guide-nav-cta,.guide-nav .guide-nav-cta:hover{background:var(--olive-dark);color:var(--brass-ink);opacity:1}
 @media(max-width:440px){.guide-nav a:not(.guide-nav-cta){display:none}}
+
+/* ===== Town switcher and Brookline theme. ===== */
+/* The strip sits outside .brand-copy because phones hide the brand text. */
+.town-strip{display:flex;justify-content:center;align-items:center;gap:14px;background:var(--olive);color:var(--brass-ink);font-size:13px;min-height:44px;padding:0 16px}
+.town-strip nav{display:flex}
+.town-strip a{display:flex;align-items:center;min-height:44px;padding:0 14px;color:inherit;text-decoration:none}
+.town-strip a:hover{text-decoration:underline}
+.town-strip a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.town-strip a[aria-current]{font-weight:700;box-shadow:inset 0 -3px currentColor}
+.focus-mode .town-strip{display:none}
+html.town-brookline{--ink:oklch(.27 .035 160);--muted:oklch(.45 .025 160);--olive:oklch(.37 .08 157);--olive-soft:oklch(.92 .03 157)}
+html.town-brookline.theme-dark{--paper:oklch(.205 .025 160);--surface:oklch(.24 .028 160);--ink:oklch(.95 .012 120);--muted:oklch(.79 .015 120);--line:oklch(.47 .028 160);--strong:oklch(.65 .025 160);--olive:oklch(.83 .09 155);--olive-soft:oklch(.31 .035 160);--warm:oklch(.28 .03 160)}
+@media print{.town-strip{display:none}}

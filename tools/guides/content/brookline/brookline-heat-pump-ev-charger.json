@@ -1,0 +1,111 @@
+{
+ "slug": "brookline-heat-pump-ev-charger",
+ "cluster": "Projects",
+ "eyebrow": "HEAT PUMPS & CHARGERS",
+ "h1": "Where can I put a heat pump or EV charger in Brookline, MA?",
+ "title": "Brookline Heat Pump & EV Charger Location Rules",
+ "description": "In Brookline, heat pumps and EV chargers can sit in side and rear setbacks at least 2 feet from the lot line, but not in the front yard. See noise rules.",
+ "short_answer": "In a side or rear yard, at least 2 feet from the lot line, or farther if the manufacturer says so. Not in the front yard or on the front of the house.",
+ "short_answer_sources": [
+  "elec",
+  "elec-def"
+ ],
+ "sections": [
+  {
+   "heading": "Location",
+   "facts": [
+    {
+     "text": "It covers electric equipment that can both heat and cool, or charge vehicles. A cooling-only air conditioner isn’t covered (§2.05).",
+     "sources": [
+      "elec-def"
+     ]
+    },
+    {
+     "text": "Side and rear setbacks: allowed, at least 2 feet from the lot line or the manufacturer’s distance, whichever is greater (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "Front yard and front face of the house: not allowed (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "Ground units must sit as close to the house as the instructions allow (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "Roof units must be screened. Unit, base and screen together can’t pass 10 feet without a special permit (§5.75).",
+     "sources": [
+      "elec"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Different rules",
+   "facts": [
+    {
+     "text": "Backup generators and pool heaters follow the shed setbacks instead: usually at least 6 feet from the line.",
+     "sources": [
+      "elec",
+      "side-acc",
+      "rear-acc"
+     ]
+    },
+    {
+     "text": "Home batteries follow the shed setbacks too.",
+     "sources": [
+      "elec",
+      "side-acc",
+      "rear-acc"
+     ]
+    },
+    {
+     "text": "In a local historic district, historic review and guidelines apply as well.",
+     "sources": [
+      "elec",
+      "lhd"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Noise",
+   "facts": [
+    {
+     "text": "The equipment must meet the Town’s noise by-law. The Town can require fixes if it doesn’t.",
+     "sources": [
+      "elec"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can the board allow a unit closer than 2 feet?",
+   "a": "Yes. The Board of Appeals can reduce that setback by special permit (§5.75).",
+   "sources": [
+    "elec"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-local-historic-districts",
+  "brookline-building-permit"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Which electrical or mechanical permits your installer must pull",
+   "What counts as your front yard on a corner lot"
+  ],
+  "office": "building"
+ }
+}

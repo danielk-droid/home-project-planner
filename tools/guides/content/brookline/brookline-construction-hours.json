@@ -1,0 +1,75 @@
+{
+ "slug": "brookline-construction-hours",
+ "cluster": "Permits & fees",
+ "eyebrow": "WORK HOURS",
+ "h1": "What hours is construction allowed in Brookline, MA?",
+ "title": "Brookline Construction Hours: Weekdays and Weekends",
+ "description": "Construction equipment can run 7 AM–7 PM on weekdays and 8:30 AM–6 PM on weekends and holidays in Brookline. See yard equipment hours and fines.",
+ "short_answer": "Construction and demolition equipment can run 7 AM to 7 PM Monday through Friday, and 8:30 AM to 6 PM on Saturdays, Sundays and holidays.",
+ "short_answer_sources": [
+  "bylaws"
+ ],
+ "sections": [
+  {
+   "heading": "Hours",
+   "facts": [
+    {
+     "text": "Construction and demolition equipment: 7 AM–7 PM on weekdays, 8:30 AM–6 PM on weekends and holidays (Section 8.15.6).",
+     "sources": [
+      "bylaws"
+     ]
+    },
+    {
+     "text": "Motorized yard equipment: 8 AM–8 PM on weekdays, 9 AM–8 PM on weekends and holidays (Section 8.15.6).",
+     "sources": [
+      "bylaws"
+     ]
+    },
+    {
+     "text": "Noise limits still apply during those hours.",
+     "sources": [
+      "bylaws"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Fines and exceptions",
+   "facts": [
+    {
+     "text": "Fines are $50 for a first offense, $100 for a second and $200 after that. Each day counts separately (Section 8.15.9).",
+     "sources": [
+      "bylaws"
+     ]
+    },
+    {
+     "text": "The Select Board or its designee can give a special permit for work outside the rules (Section 8.15.7).",
+     "sources": [
+      "bylaws"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Can my contractor work on Sunday?",
+   "a": "Yes, 8:30 AM to 6 PM, as long as noise limits are met. A condition in your own permit could be stricter.",
+   "sources": [
+    "bylaws"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-building-permit",
+  "brookline-building-permit-fees",
+  "brookline-street-curb-cut-permits"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Whether your permit or zoning decision sets tighter hours"
+  ],
+  "office": "building"
+ }
+}

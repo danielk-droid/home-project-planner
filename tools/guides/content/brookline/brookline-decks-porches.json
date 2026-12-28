@@ -1,0 +1,120 @@
+{
+ "slug": "brookline-decks-porches",
+ "cluster": "Projects",
+ "eyebrow": "DECKS & PORCHES",
+ "h1": "What are the deck and porch rules in Brookline, MA?",
+ "title": "Brookline Deck & Porch Rules: Setbacks and Permits",
+ "description": "An open deck can use up to half of a required yard in Brookline but must stay 6 feet from the property line. See covered porch limits and the permit exemption.",
+ "short_answer": "An open deck can extend into up to half of a required yard, but never closer than 6 feet to the property line. Most decks need a building permit. Covered porches have tighter limits.",
+ "short_answer_sources": [
+  "front-fence",
+  "side-fence",
+  "rear-fence",
+  "ma-r105-2"
+ ],
+ "sections": [
+  {
+   "heading": "Open decks and porches",
+   "facts": [
+    {
+     "text": "They can cover up to 50% of the required setback, and must stay at least 6 feet from the property line.",
+     "sources": [
+      "front-fence",
+      "side-fence",
+      "rear-fence"
+     ]
+    },
+    {
+     "text": "This applies to features no more than 3 feet above the ground-story floor.",
+     "sources": [
+      "side-fence",
+      "rear-fence"
+     ]
+    },
+    {
+     "text": "Example: with a 30-foot rear setback, an open deck can come within 15 feet of the rear line.",
+     "sources": [
+      "rear-fence",
+      "table"
+     ]
+    },
+    {
+     "text": "Example: with a 7.5-foot side setback, the 6-foot minimum controls.",
+     "sources": [
+      "side-fence",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Porches and bays",
+   "facts": [
+    {
+     "text": "Front: they can project 3.5 feet if they’re no more than half the length of the front wall, and must stay 5 feet from the front line (§5.51).",
+     "sources": [
+      "front-proj"
+     ]
+    },
+    {
+     "text": "Side: up to one-third of the side yard and 4 feet at most, on up to one-third of the wall, staying 3 feet from the line (§5.61).",
+     "sources": [
+      "side-proj"
+     ]
+    },
+    {
+     "text": "Rear: the same projection as the side, but never within 10 feet of the rear line (§5.71).",
+     "sources": [
+      "rear-proj"
+     ]
+    },
+    {
+     "text": "Enclosed porches count toward your floor area limit (§2.07).",
+     "sources": [
+      "gfa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Permit",
+   "facts": [
+    {
+     "text": "The state exempts a deck only if it is 200 sq ft or less, no more than 30 inches above the ground, not attached to the house and not serving a required exit door.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Digging footings near a tree 6 inches or wider can also need a tree permit.",
+     "sources": [
+      "tree"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do I need a permit for an attached deck?",
+   "a": "Yes. The state exemption doesn’t cover decks attached to the house.",
+   "sources": [
+    "ma-r105-2"
+   ]
+  }
+ ],
+ "related": [
+  "brookline-setbacks-height-floor-area",
+  "brookline-building-permit",
+  "brookline-tree-removal-permit"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Your exact setbacks",
+   "How the Town treats a roof or screen added later",
+   "Whether the property is in a local historic district"
+  ],
+  "office": "building"
+ }
+}
