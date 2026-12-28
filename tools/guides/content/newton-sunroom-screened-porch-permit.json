@@ -7,7 +7,7 @@
  "description": "Learn why a new porch or sunroom needs building and zoning review and which design details must be confirmed.",
  "short_answer": "A new screened porch or sunroom is a building project that should be reviewed by Newton ISD before construction. The structure must also meet the property's zoning standards for setbacks, height, and lot coverage. The exact foundation, frost-depth, and enclosure requirements depend on the design and applicable code.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
+  "ma-r105-1",
   "isd"
  ],
  "sections": [
@@ -17,7 +17,30 @@
     {
      "text": "The state building code requires a permit before regulated construction of a building or structure.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Zoning",
+   "facts": [
+    {
+     "text": "Enclosed porches count toward floor area ratio.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Enclosing an existing porch on a lawful nonconforming home can count as a minor change (Sec. 7.8.2.B).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -39,7 +62,7 @@
    "q": "Is a screened porch treated the same as an open patio?",
    "a": "Do not assume so. A porch or sunroom is a structure, and the building and zoning requirements depend on its foundation, enclosure, location, and design.",
    "sources": [
-    "ma-bbrs-10th-edition-building-code",
+    "ma-r105-1",
     "isd"
    ]
   }
@@ -49,7 +72,7 @@
   "newton-patio-walkway-permit",
   "newton-second-story-addition"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the porch is open, screened, three-season, or conditioned living space",

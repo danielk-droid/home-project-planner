@@ -7,11 +7,11 @@
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000); [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000)
+Official source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821); [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000)
 
 ## Sanitary sewer
 
-- No one may discharge stormwater, surface water, groundwater, roof runoff or subsurface drainage into a public sewer (Sec. 29-76). (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000))
+- No one may discharge stormwater, surface water, groundwater, roof runoff or subsurface drainage into a public sewer (Sec. 29-76). (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
 
 ## Connecting to the City storm drain
 
@@ -37,7 +37,7 @@ No. Newton’s requirements say sump pumps can’t connect directly to a catch b
 
 ## Sources
 
-- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
 - [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 

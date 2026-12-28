@@ -19,6 +19,12 @@
      "sources": [
       "nwt-home-showdocument"
      ]
+    },
+    {
+     "text": "NewGov’s Swimming Pool Application covers in-ground and above-ground pools.",
+     "sources": [
+      "isd-portal"
+     ]
     }
    ]
   },
@@ -42,10 +48,10 @@
  ],
  "qa": [
   {
-   "q": "Does an above-ground pool avoid Newton's pool permit rule?",
-   "a": "Newton's cited ordinance applies to private swimming pools generally and requires a building permit before construction, installation, or enlargement. Confirm the requirements for the exact pool design with ISD.",
+   "q": "Does an above-ground pool need a permit?",
+   "a": "Yes. NewGov’s Swimming Pool Application covers in-ground and above-ground pools.",
    "sources": [
-    "nwt-home-showdocument"
+    "isd-portal"
    ]
   }
  ],
@@ -54,7 +60,7 @@
   "newton-patio-walkway-permit",
   "newton-stormwater-management-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Required gate, latch, opening, and enclosure details for the specific pool",

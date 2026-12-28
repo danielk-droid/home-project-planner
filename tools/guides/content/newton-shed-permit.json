@@ -4,16 +4,29 @@
  "eyebrow": "SHEDS",
  "h1": "Do I need a permit for a shed in Newton, MA?",
  "title": "Newton Shed Permit: The 200 Sq Ft Rule and Setbacks",
- "description": "Sheds up to 200 sq ft at a house are exempt from the state building permit. Newton’s setback rules still apply. See the limits.",
- "short_answer": "Usually not for a small one. For one- and two-family homes, the state code exempts one-story detached storage sheds up to 200 sq ft from the building permit. Newton zoning still applies: a shed generally must be at least 5 feet from side and rear lot lines and 5 feet from the house.",
+ "description": "Sheds up to 200 sq ft use Newton’s Zoning Permit Application. Bigger sheds need a building permit. See the 5-foot setbacks and size limits.",
+ "short_answer": "Yes, a City one. For a shed up to 200 sq ft, use Newton’s Zoning Permit Application. You don’t need a state building permit at a one- or two-family home. Anything bigger needs a regular building permit. Keep it at least 5 feet from side and rear lot lines and 5 feet from the house.",
  "short_answer_sources": [
+  "isd-portal",
   "ma-r105-2",
-  "nwt-doc-29823"
+  "ord"
  ],
  "sections": [
   {
-   "heading": "The state shed exemption",
+   "heading": "Which permit",
    "facts": [
+    {
+     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Anything bigger than 200 sq ft is a regular building permit.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
     {
      "text": "The residential code exempts one-story detached sheds, playhouses and similar structures up to 200 sq ft (780 CMR R105.2). The 120 sq ft limit is in the separate code for other buildings.",
      "sources": [
@@ -24,18 +37,24 @@
    ]
   },
   {
-   "heading": "Newton accessory-building setbacks",
+   "heading": "Size and setbacks",
    "facts": [
     {
-     "text": "Newton's zoning ordinance generally requires an accessory building to be at least 5 feet from a side or rear lot line and at least 5 feet from the principal building on the same lot.",
+     "text": "Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
      ]
     },
     {
-     "text": "The front-lot-line setback for an accessory building follows the setback prescribed for the principal building.",
+     "text": "Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -49,6 +68,13 @@
     "ma-r105-2",
     "ma-bbrs-10th-edition-building-code"
    ]
+  },
+  {
+   "q": "How close to the fence can my shed be?",
+   "a": "At least 5 feet from side and rear lot lines, and 5 feet from the house (Sec. 3.4.3).",
+   "sources": [
+    "ord"
+   ]
   }
  ],
  "related": [
@@ -60,10 +86,9 @@
  "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the proposed shed meets every condition of the 200-square-foot state exemption",
-   "The property's zoning district and applicable front setback",
-   "Whether a larger shed needs a building permit or zoning relief",
-   "Whether historic, wetlands, stormwater, utility, or easement restrictions apply"
+   "Your front setback, which matches the one for your house",
+   "What the Zoning Permit Application asks for, such as a plot plan",
+   "Whether historic, wetlands or easement limits apply"
   ],
   "office": "isd"
  }

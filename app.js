@@ -1252,7 +1252,7 @@ const sourceById = id => ({
   'newton-zoning':'https://www.newtonma.gov/about/city-maps-available-for-download',
   'newton-planning':'https://www.newtonma.gov/government/planning',
   'newton-zoning-applications':'https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures',
-  'newton-newgov':'https://newtonma.viewpointcloud.com/',
+  'newton-newgov':'https://newtonma.portal.opengov.com/',
   'newton-fire':'https://www.newtonma.gov/government/fire/fire-prevention/plan-reviews',
   'newton-tree':'https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance',
   'newton-conservation':'https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev',

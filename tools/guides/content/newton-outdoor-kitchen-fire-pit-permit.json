@@ -8,7 +8,8 @@
  "short_answer": "Wood-burning fire pits are not allowed. Newton Fire Prevention says fire pits and outdoor fireplaces that burn solid fuel are not allowed in the city. A gas fire feature or outdoor kitchen may need gas or electrical permits through Newton ISD. Confirm your exact appliance with Fire Prevention first.",
  "short_answer_sources": [
   "nwt-fire-fire-prevention",
-  "nwt-inspectional-services-plumbing-gas-and-electrical"
+  "elec",
+  "plumb"
  ],
  "sections": [
   {
@@ -28,7 +29,14 @@
     {
      "text": "Newton ISD administers separate gas and electrical permits for regulated trade work.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "elec",
+      "plumb"
+     ]
+    },
+    {
+     "text": "A gas permit is required when natural gas or propane piping is installed, altered or added, including gas appliances.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -48,7 +56,7 @@
   "newton-gas-line-service-installation",
   "newton-patio-walkway-permit"
  ],
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the proposed gas appliance is allowed at the property",

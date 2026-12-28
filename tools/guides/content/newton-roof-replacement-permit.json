@@ -3,32 +3,56 @@
  "cluster": "Permits by project",
  "eyebrow": "ROOFING",
  "h1": "Do I need a building permit to replace a roof in Newton, MA?",
- "title": "Newton Roof Replacement Permits: Re-Shingling and Structural Work",
- "description": "Understand the difference between ordinary roof repairs and work that changes structural supports, and check historic review before replacing roof materials.",
- "short_answer": "The Massachusetts building code exempts ordinary repairs from a building permit, but work involving substantial removal or alteration of structural supports is not treated as an ordinary repair. Newton has a specific roofing and siding permit application category, so homeowners should confirm the current application requirement for their exact roof scope.",
+ "title": "Newton Roof Replacement Permit: Do You Need One?",
+ "description": "Yes, a new roof in Newton needs a permit. See which application to use, what counts as a minor repair and when historic review applies.",
+ "short_answer": "Yes, for a new roof. NewGov’s Roof & Siding Application covers all roof work, and the state’s permit chart lists new and replacement roofing as needing a building permit. For minor repairs, the building official decides whether it’s an ordinary repair.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "isd"
+  "isd-portal",
+  "ma-hic-contractor-resources"
  ],
  "sections": [
   {
-   "heading": "Ordinary repairs and structural work",
+   "heading": "Permit",
    "facts": [
     {
-     "text": "The state building code says an application or notice is not required for ordinary repairs, but separately identifies substantial cutting of structural members and removal or alteration of load-bearing supports as work requiring a permit.",
+     "text": "NewGov’s Roof & Siding Application is for “all roof and/or siding work.”",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "The state chart, which is general guidance, says a new or replacement roof needs a building permit and a contractor with at least a roofing CSL.",
+     "sources": [
+      "ma-hic-contractor-resources"
+     ]
+    },
+    {
+     "text": "For minor roof repairs, a permit is needed unless the building official considers it an ordinary repair.",
+     "sources": [
+      "ma-hic-contractor-resources"
+     ]
+    },
+    {
+     "text": "Cutting or removing structural supports is never an ordinary repair.",
+     "sources": [
+      "ma-r105-2"
      ]
     }
    ]
   },
   {
-   "heading": "Newton's permit categories",
+   "heading": "Historic review",
    "facts": [
     {
-     "text": "Newton ISD has separated permit applications into specific work categories, including roofing and siding.",
+     "text": "Exterior changes in a local historic district need a Historic District Application.",
      "sources": [
-      "isd"
+      "nwt-historic-preservation-submit-an-application"
+     ]
+    },
+    {
+     "text": "If an addition to a building 50 or more years old removes 50% or more of the roof, it can count as partial demolition, which needs historic review.",
+     "sources": [
+      "nhc"
      ]
     }
    ]
@@ -36,11 +60,18 @@
  ],
  "qa": [
   {
-   "q": "Does every roof replacement require a building permit in Newton?",
-   "a": "The sources reviewed do not establish a universal rule for every roof replacement method. Confirm whether the proposed stripping, overlay, decking, or structural work requires a Newton building permit.",
+   "q": "Do I need a permit to re-shingle in Newton?",
+   "a": "Yes. The City’s Roof & Siding Application covers all roof work, and the state chart lists replacement roofing as needing a permit.",
    "sources": [
-    "ma-bbrs-10th-edition-building-code",
-    "isd"
+    "isd-portal",
+    "ma-hic-contractor-resources"
+   ]
+  },
+  {
+   "q": "Do I need a permit to fix a few shingles?",
+   "a": "Maybe not. The building official can treat minor work as an ordinary repair. Ask first.",
+   "sources": [
+    "ma-hic-contractor-resources"
    ]
   }
  ],
@@ -50,14 +81,12 @@
   "newton-window-replacement-permit",
   "newton-total-demolition-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the project is ordinary repair, full replacement, or structural alteration",
-   "Whether roof decking, rafters, trusses, or other structural members will be changed",
-   "Whether an overlay is allowed for the existing roof condition",
-   "The current Newton roofing application and inspection requirements",
-   "Whether the property is in a Local Historic District or is a Landmark"
+   "Whether your job counts as an ordinary repair",
+   "Whether decking or rafters will change",
+   "Whether historic review applies"
   ],
   "office": "isd"
  }

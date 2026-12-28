@@ -4,15 +4,27 @@
  "eyebrow": "PATIOS AND WALKWAYS",
  "h1": "Do I need a permit for a patio or walkway in Newton, MA?",
  "title": "Newton Patio and Walkway Permits: What Gets Reviewed",
- "description": "Learn why patio and walkway work can involve Engineering, zoning, stormwater, and historic review even when no building is constructed.",
- "short_answer": "A patio or walkway is not automatically covered by the state building-code exemption for sidewalks and driveways. Newton Engineering reviews expansions of impervious surface, including patios, and grade alterations. Properties in a Local Historic District also need historic review for exterior hardscaping changes.",
+ "description": "A patio usually needs no building permit, but Newton can review drainage, paved area and historic districts. See the 401 sq ft trigger.",
+ "short_answer": "Usually no building permit. The state’s permit chart lists patios as not needing one. City rules can still apply: Engineering reviews added paved area, 401 sq ft or more of new hard surface can trigger a stormwater permit, and historic districts review hardscaping.",
  "short_answer_sources": [
+  "ma-hic-contractor-resources",
   "nwt-public-works-engineering",
-  "nwt-historic-preservation-submit-an-application"
+  "nwt-ch29"
  ],
  "sections": [
   {
-   "heading": "Engineering and drainage review",
+   "heading": "Building permit",
+   "facts": [
+    {
+     "text": "The state chart, which is general guidance, lists patios as not needing a building permit.",
+     "sources": [
+      "ma-hic-contractor-resources"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Engineering and drainage",
    "facts": [
     {
      "text": "Newton Engineering reviews site plans for expansions of impervious area, including patios, and for grade alterations.",
@@ -21,9 +33,9 @@
      ]
     },
     {
-     "text": "Newton's stormwater ordinance identifies certain new impervious-area projects and land-disturbance projects as requiring stormwater review.",
+     "text": "Creating 401 to 1,000 sq ft of new impervious area needs a minor stormwater permit. More than that is a major one (§29-148).",
      "sources": [
-      "nwt-doc-104834"
+      "nwt-ch29"
      ]
     }
    ]
@@ -42,10 +54,10 @@
  ],
  "qa": [
   {
-   "q": "Does the state driveway exemption automatically cover a patio?",
-   "a": "No. The cited state exemption names sidewalks and driveways, not patios. Confirm the permit requirements for the proposed patio with Newton.",
+   "q": "Do I need a building permit for a patio?",
+   "a": "The state’s chart says no. If you add walls, a roof, gas or wiring, separate permits can apply.",
    "sources": [
-    "ma-bbrs-10th-edition-building-code"
+    "ma-hic-contractor-resources"
    ]
   }
  ],
@@ -56,7 +68,7 @@
   "newton-open-space-permeable-surface",
   "newton-stormwater-management-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the proposed surface is counted as impervious area under Newton's rules",

@@ -7,15 +7,15 @@
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000)
+Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
 ## Single-residence district frontage
 
-- For lots created on or after December 7, 1953, Newton's table lists minimum frontage of 140 feet in SR1, 100 feet in SR2, and 80 feet in SR3. (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
+- For lots created on or after December 7, 1953, Newton's table lists minimum frontage of 140 feet in SR1, 100 feet in SR2, and 80 feet in SR3. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Older lots
 
-- For lots created before December 7, 1953, minimum frontage is 100 feet in SR1, 80 feet in SR2 and 70 feet in SR3. For detached one- and two-family homes in MR1–MR3 it is 80 feet for newer lots and 70 feet for older ones (Sec. 3.2.3). (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
+- For lots created before December 7, 1953, minimum frontage is 100 feet in SR1, 80 feet in SR2 and 70 feet in SR3. For detached one- and two-family homes in MR1–MR3 it is 80 feet for newer lots and 70 feet for older ones (Sec. 3.2.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## House width limit
 
@@ -27,7 +27,7 @@ Official source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.
 
 ### Can I use the SR3 frontage number for every Newton residential lot?
 
-No. The cited table applies to the listed single-residence districts and distinguishes lots by creation date. Confirm the parcel's district and lot history. (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
+No. The cited table applies to the listed single-residence districts and distinguishes lots by creation date. Confirm the parcel's district and lot history. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
@@ -41,9 +41,9 @@ No. The cited table applies to the listed single-residence districts and disting
 
 ## Sources
 
-- [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000) — checked Nov 13, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
 - [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000) — checked Dec 28, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What are the minimum lot frontage and width requirements in Newton zoning?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-lot-frontage-requirements/

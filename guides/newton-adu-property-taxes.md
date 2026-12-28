@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-adu-property-taxes/
 - Topic: ADUs
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs)
@@ -12,10 +12,12 @@ Official source: [Newton Assessing Department FAQs](https://www.newtonma.gov/gov
 ## How Newton assesses property
 
 - Newton describes an assessment as an estimate of market value and considers property characteristics and comparable sales when determining that value. (Source: [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs))
+- The City says it’s highly likely your assessed value will go up after an addition. (Source: [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs))
 
 ## Timing of improvements
 
 - Newton says assessments reflect property condition and market value as of January 1 of the prior year for the relevant fiscal year. (Source: [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs))
+- For fiscal year 2027, the City uses market value as of January 1, 2026. (Source: [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs))
 
 ## Questions and answers
 
@@ -34,11 +36,11 @@ No fixed amount is established by the sources. The Assessing Department determin
 
 ## Sources
 
-- [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs) — checked Nov 13, 2026
-- [Newton Assessing Department](https://www.newtonma.gov/government/assessing) — checked Nov 13, 2026
+- [Newton Assessing Department FAQs](https://www.newtonma.gov/government/assessing/faqs) — checked Dec 28, 2026
+- [Newton Assessing Department](https://www.newtonma.gov/government/assessing) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “How does building an ADU affect your property tax assessment in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-adu-property-taxes/
+Suggested citation: Home Project Planner. “How does building an ADU affect your property tax assessment in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-adu-property-taxes/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

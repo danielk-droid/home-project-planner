@@ -3,32 +3,40 @@
  "cluster": "Permits by project",
  "eyebrow": "GENERATORS",
  "h1": "What permits are needed to install a whole-house generator in Newton, MA?",
- "title": "Newton Whole-House Generator Permits: Electrical, Gas and Site Review",
- "description": "Understand which City departments may review generator installation and which fuel, electrical, and location details must be confirmed.",
- "short_answer": "A whole-house generator may involve separate electrical and gas work, which Newton regulates through its trade-permit process. The exact permit package depends on the generator's fuel source, connections, location, and site conditions. The available official sources do not establish one universal generator permit checklist or equipment setback.",
+ "title": "Newton Generator Permits: Electrical and Gas",
+ "description": "A whole-house generator in Newton needs an electrical permit, plus a gas permit for natural gas or propane. See who applies.",
+ "short_answer": "You need an electrical permit, plus a gas permit if it runs on natural gas or propane. Licensed professionals apply for both online.",
  "short_answer_sources": [
-  "nwt-inspectional-services-plumbing-gas-and-electrical",
-  "isd"
+  "isd-portal",
+  "elec",
+  "plumb"
  ],
  "sections": [
   {
-   "heading": "Electrical and gas permits",
+   "heading": "Which permits",
    "facts": [
     {
-     "text": "Newton ISD administers separate electrical and gas permit applications and requires copies of the appropriate signed licenses for trade-permit applications.",
+     "text": "NewGov requires an electrical permit when you install wiring, electrical appliances or electrical services.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "isd-portal"
      ]
-    }
-   ]
-  },
-  {
-   "heading": "Other City reviews",
-   "facts": [
+    },
     {
-     "text": "Newton ISD enforces the state building code, the City zoning ordinance, and other applicable ordinances, and issues permits for regulated construction and equipment.",
+     "text": "A gas permit is required when natural gas or propane piping is installed, altered, added or repaired, including for gas appliances.",
      "sources": [
-      "isd"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "A battery system uses its own Building Energy Storage System application, even if it goes in with solar.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Newton requires a final inspection for all permits.",
+     "sources": [
+      "inspect"
      ]
     }
    ]
@@ -36,10 +44,10 @@
  ],
  "qa": [
   {
-   "q": "Does every whole-house generator need both an electrical and a gas permit?",
-   "a": "The requirement depends on the generator's connections and fuel system. Confirm the electrical and gas permit scope with Newton ISD before installation.",
+   "q": "Does every whole-house generator need both permits?",
+   "a": "Any generator wired into the house needs the electrical permit. Add the gas permit if it uses natural gas or propane.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "isd-portal"
    ]
   }
  ],
@@ -48,7 +56,7 @@
   "newton-gas-line-service-installation",
   "newton-heat-pump-mini-split-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the selected generator requires an electrical permit, gas permit, or both",

@@ -4,10 +4,10 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
 - Topic: Permits by project
-- Updated: December 27, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention); [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical)
+Official source: [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention); [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits); [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits)
 
 ## Fire-pit restriction
 
@@ -15,7 +15,8 @@ Official source: [Newton Fire Department, Fire Prevention](https://www.newtonma.
 
 ## Gas and electrical work
 
-- Newton ISD administers separate gas and electrical permits for regulated trade work. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+- Newton ISD administers separate gas and electrical permits for regulated trade work. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits); [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits))
+- A gas permit is required when natural gas or propane piping is installed, altered or added, including gas appliances. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Questions and answers
 
@@ -34,11 +35,13 @@ Newton Fire Prevention says solid-fuel fire pits and outdoor fireplaces are not 
 
 ## Sources
 
-- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Dec 27, 2026
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
+- [Newton Fire Department, Fire Prevention](https://www.newtonma.gov/government/fire/fire-prevention) — checked Dec 28, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
+- [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
+Suggested citation: Home Project Planner. “What permits are needed for an outdoor kitchen or gas fire pit in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-outdoor-kitchen-fire-pit-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

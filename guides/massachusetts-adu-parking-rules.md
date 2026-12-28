@@ -34,8 +34,8 @@ State law says no additional parking space may be required for the protected ADU
 
 ## Sources
 
-- [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Nov 13, 2026
-- [760 CMR 71.00, Protected Use Accessory Dwelling Units](https://www.mass.gov/regulations/760-CMR-7100-protected-use-accessory-dwelling-units) — checked Nov 13, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Dec 28, 2026
+- [760 CMR 71.00, Protected Use Accessory Dwelling Units](https://www.mass.gov/regulations/760-CMR-7100-protected-use-accessory-dwelling-units) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “Does Massachusetts state law require parking for an ADU?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-parking-rules/

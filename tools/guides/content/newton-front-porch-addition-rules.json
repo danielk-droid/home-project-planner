@@ -3,32 +3,61 @@
  "cluster": "Zoning rules",
  "eyebrow": "FRONT PORCHES",
  "h1": "Can I build or enclose a front porch in Newton, MA under zoning setback rules?",
- "title": "Newton Front Porch Rules: Setbacks, Enclosures and Building Permits",
- "description": "Understand why the front setback and the difference between an open and enclosed porch matter when planning an addition.",
- "short_answer": "A new or enclosed front porch is a building project that should be checked against Newton's principal-building setbacks and building-code requirements. Whether the porch may extend into a required front setback depends on the property's zoning district and the exact design. Projects outside by-right zoning standards may need City Council approval.",
+ "title": "Newton Front Porch Rules: Setbacks and Permits",
+ "description": "A Newton front porch needs a building permit and must meet the front setback. See how averaging helps and which small porches count as minor.",
+ "short_answer": "You need a building permit, and the porch has to meet your front setback. Averaging can help: you don’t have to sit farther back than the average of the houses on each side, down to 10 feet from the street. On older nonconforming homes, porches under 200 sq ft can count as minor changes.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-development-review-special-permits-land-use"
+  "ma-r105-1",
+  "ord"
  ],
  "sections": [
   {
    "heading": "Building permit",
    "facts": [
     {
-     "text": "The state building code requires a permit before regulated construction or alteration of a building.",
+     "text": "The state residential code requires a building permit before you construct, enlarge, alter, repair, move or demolish a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
   },
   {
-   "heading": "Zoning approval",
+   "heading": "Front setback",
    "facts": [
     {
-     "text": "Newton describes by-right projects as those that meet the dimensional standards for the zoning district and use rules. Projects that require zoning relief may need a special permit or variance.",
+     "text": "Your house doesn’t have to be set back more than the average of the nearest lot on each side (Sec. 1.5.3.B).",
      "sources": [
-      "nwt-development-review-special-permits-land-use"
+      "ord"
+     ]
+    },
+    {
+     "text": "No part of a residential building may be closer than 10 feet to the street line.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "On a lawful nonconforming home, a porch under 200 sq ft, enclosing an existing porch, or a front addition up to 75 sq ft that goes no closer to the street can count as a minor change (Sec. 7.8.2.B).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Floor area",
+   "facts": [
+    {
+     "text": "Enclosed porches count toward floor area ratio. Unenclosed porches don’t.",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -59,10 +88,10 @@
  ],
  "qa": [
   {
-   "q": "Can an open porch automatically extend into the required front setback?",
-   "a": "The sources reviewed do not establish a universal porch exception. Confirm the porch type, location, and applicable district rule with Newton Planning.",
+   "q": "Can a porch extend into the front setback?",
+   "a": "We found no general porch exception. Averaging or the minor-change rules for nonconforming homes may help. Otherwise you need zoning relief.",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
    ]
   }
  ],
@@ -74,11 +103,9 @@
  "date": "2026-12-28",
  "confirm": {
   "items": [
-   "The required front setback for the property",
-   "Whether the porch is open, screened, or enclosed",
-   "Whether the porch is counted in floor area or lot coverage",
-   "Whether a special permit or variance is required",
-   "Historic review and building-code requirements",
+   "Your exact front setback after averaging",
+   "Whether your home is lawfully nonconforming",
+   "Historic review",
    "Whether the 60% front-width limit applies to your design"
   ],
   "office": "planning"

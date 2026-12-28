@@ -3,32 +3,86 @@
  "cluster": "Zoning rules",
  "eyebrow": "DETACHED GARAGES",
  "h1": "What are the zoning and permit rules for a detached garage in Newton, MA?",
- "title": "Newton Detached Garage Rules: Permits, Setbacks and Zoning",
- "description": "Review Newton's accessory-building location rules and the building permit process before planning a detached garage.",
- "short_answer": "A new detached garage is a building project that should be reviewed by Newton ISD and checked against the property's zoning district. Newton's accessory-building rules generally require at least 5 feet from side and rear lot lines and at least 5 feet from the principal building. Height, footprint, lot coverage, and any required zoning relief must be checked separately.",
+ "title": "Newton Detached Garage Rules: Size, Height and Setbacks",
+ "description": "Newton detached garages: 700 sq ft and 3 cars in total, 22 feet tall, 5 feet from side and rear lines. See the permit and size rules.",
+ "short_answer": "You need a building permit. A detached garage must sit at least 5 feet from side and rear lot lines and 5 feet from the house. It can be up to 22 feet tall with a sloped roof. Garage space at a single-family is limited to 700 sq ft and 3 cars unless you get a special permit.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-doc-29823"
+  "ma-r105-1",
+  "isd-portal",
+  "ord"
  ],
  "sections": [
   {
    "heading": "Building permit",
    "facts": [
     {
-     "text": "The state building code generally requires a permit before constructing a regulated building or structure.",
+     "text": "The state residential code requires a building permit before you construct, enlarge, alter, repair, move or demolish a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
   },
   {
-   "heading": "Accessory-building setbacks",
+   "heading": "Setbacks, height and size",
    "facts": [
     {
-     "text": "Newton's accessory-building ordinance generally requires 5 feet from side and rear lot lines and 5 feet from the principal building on the same lot.",
+     "text": "Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Garage limits (Sec. 3.4.4)",
+   "facts": [
+    {
+     "text": "Garage space totals up to 700 sq ft and 3 cars. You can have one attached and one detached garage.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Two-family homes get up to 500 sq ft and 2 cars per unit.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Street-facing garage doors have a width limit. Garages set back more than 10 feet are exempt.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "A special permit can allow more.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Garage space counts toward your floor area ratio.",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -39,7 +93,14 @@
    "q": "Can I place a detached garage 5 feet from every lot line?",
    "a": "No. The 5-foot rule applies to side and rear lot lines. The front setback follows the principal building's required front setback, and other zoning standards may apply.",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
+   ]
+  },
+  {
+   "q": "How big can a garage be in Newton?",
+   "a": "Up to 700 sq ft and 3 cars in total for a single-family home (Sec. 3.4.4). A special permit can allow more.",
+   "sources": [
+    "ord"
    ]
   }
  ],
@@ -48,7 +109,7 @@
   "newton-carport-permit-rules",
   "newton-attached-garage-addition"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The property's zoning district and whether the lot is conforming",

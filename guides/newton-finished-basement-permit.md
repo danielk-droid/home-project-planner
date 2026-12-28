@@ -1,21 +1,22 @@
 # Do I need a permit to finish a basement in Newton, MA?
 
-> Finishing a basement involves alteration of a building and may change its use as living space, so the project should be reviewed by Newton ISD before construction. The Massachusetts building code regulates construction and life-safety features. The exact ceiling-height, emergency-egress, insulation, and equipment requirements depend on the proposed design and applicable code provisions.
+> Yes. Finishing a basement is a remodel, so you need a building permit, plus electrical, plumbing or gas permits for that work. Ceiling height, emergency escape and insulation depend on your design, so have Newton’s Inspectional Services review the plan.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-finished-basement-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1); [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071)
 
 ## Building permit review
 
-- The state building code requires a permit before regulated building alteration or a change in building use or occupancy. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- The state building code requires a permit before regulated building alteration or a change in building use or occupancy. (Source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1))
+- Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Trade permits
 
-- Electrical, plumbing, and gas work are handled through separate Newton ISD trade-permit applications. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+- Electrical, plumbing, and gas work are handled through separate Newton ISD trade-permit applications. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits); [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits))
 
 ## Questions and answers
 
@@ -35,12 +36,14 @@ No single answer applies to every design. Have Newton ISD review the proposed us
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
+- [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit to finish a basement in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-finished-basement-permit/
+Suggested citation: Home Project Planner. “Do I need a permit to finish a basement in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-finished-basement-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

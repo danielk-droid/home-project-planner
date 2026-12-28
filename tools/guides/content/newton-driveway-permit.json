@@ -5,15 +5,22 @@
  "h1": "Do I need a permit to repave or widen a driveway in Newton, MA?",
  "title": "Newton Driveway Permits: Repaving, Widening and Curb Cuts",
  "description": "Find out which driveway changes may need Engineering review, how curb-cut changes are handled, and when historic or zoning rules may apply.",
- "short_answer": "A driveway project may need City review when it changes a curb cut, site grading, or the amount of impervious surface. Newton Engineering specifically reviews driveway expansions and curb-cut modifications. A simple repaving project should be checked against the property's site conditions and any historic restrictions.",
+ "short_answer": "Usually, yes. NewGov’s Zoning Permit Application covers driveways, and Newton Engineering reviews driveway expansions and curb cuts. You don’t need a state building permit for a driveway at a one- or two-family home.",
  "short_answer_sources": [
+  "isd-portal",
   "nwt-public-works-engineering",
-  "nwt-historic-preservation-submit-an-application"
+  "ma-r105-2"
  ],
  "sections": [
   {
-   "heading": "Engineering review",
+   "heading": "City review",
    "facts": [
+    {
+     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
     {
      "text": "Newton Engineering reviews site plans involving expansions of impervious area, including driveways, and modifications to curb cuts.",
      "sources": [
@@ -24,6 +31,29 @@
      "text": "For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review.",
      "sources": [
       "ma-r105-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Width and parking spots",
+   "facts": [
+    {
+     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -42,10 +72,24 @@
  ],
  "qa": [
   {
-   "q": "Does Newton publish one maximum curb-cut width for every residential driveway?",
-   "a": "The sources reviewed for this guide do not establish one universal residential curb-cut width. Confirm the proposed opening width and location with Newton Engineering.",
+   "q": "How wide can a driveway be?",
+   "a": "12 to 20 feet at the entrance for homes with five or fewer stalls (Sec. 5.1.7).",
    "sources": [
-    "nwt-public-works-engineering"
+    "ord"
+   ]
+  },
+  {
+   "q": "Can I park in my front yard?",
+   "a": "One stall per unit may be in the street setback, but not within 5 feet of the street (Sec. 5.1.7).",
+   "sources": [
+    "ord"
+   ]
+  },
+  {
+   "q": "Do I need a permit just to repave?",
+   "a": "The City pages we checked don’t say. Ask Inspectional Services if the size, slope and curb cut stay the same.",
+   "sources": [
+    "isd-portal"
    ]
   }
  ],

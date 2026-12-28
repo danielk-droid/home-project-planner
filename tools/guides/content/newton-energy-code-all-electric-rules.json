@@ -57,9 +57,9 @@
   },
   {
    "q": "Do I need a permit to install a heat pump?",
-   "a": "Heat pumps involve electrical work, and Newton electrical permits are filed online by a licensed electrician. Confirm any other permits with the City.",
+   "a": "Yes, an electrical permit. NewGov says ductless mini splits don’t need a building permit. Ducted systems use the Sheetmetal Application.",
    "sources": [
-    "elec"
+    "isd-portal"
    ]
   }
  ],
@@ -75,5 +75,5 @@
   "newton-building-inspections",
   "how-to-get-a-building-permit-in-newton-ma"
  ],
- "date": "2026-12-27"
+ "date": "2026-12-28"
 }

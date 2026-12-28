@@ -4,24 +4,25 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-load-bearing-wall-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2); [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071)
 
 ## Structural permit requirement
 
-- The state code identifies substantial cutting of a wall or partition and removal or cutting of structural beams or load-bearing supports as work requiring a permit. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- The state code identifies substantial cutting of a wall or partition and removal or cutting of structural beams or load-bearing supports as work requiring a permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
+- Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
-## Plans and inspections
+## Plans
 
-- Newton ISD enforces the state building code and issues permits for regulated construction and alteration work. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+- The City’s checklist asks for structural stamps when you use steel or engineered lumber. (Source: [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564))
 
 ## Questions and answers
 
 ### Can I remove a wall without checking whether it is load-bearing?
 
-Do not assume a wall is non-structural. Have the existing framing and proposed work evaluated and confirm permit requirements with Newton ISD before starting. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+Do not assume a wall is non-structural. Have the existing framing and proposed work evaluated and confirm permit requirements with Newton ISD before starting. (Source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1))
 
 ## What to confirm with the City
 
@@ -34,11 +35,14 @@ Do not assume a wall is non-structural. Have the existing framing and proposed w
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) — checked Dec 28, 2026
+- [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a building permit to remove an interior wall in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-load-bearing-wall-permit/
+Suggested citation: Home Project Planner. “Do I need a building permit to remove an interior wall in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-load-bearing-wall-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

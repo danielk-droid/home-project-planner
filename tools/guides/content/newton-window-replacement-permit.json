@@ -3,21 +3,28 @@
  "cluster": "Permits by project",
  "eyebrow": "WINDOWS",
  "h1": "Do I need a building permit to replace windows in Newton, MA?",
- "title": "Newton Window Replacement Permits: Same-Size Units and Structural Changes",
- "description": "Check the difference between ordinary window replacement, structural opening changes, and historic district approval.",
- "short_answer": "The state building code exempts ordinary repairs, but a project that cuts or changes structural supports may require a building permit. Newton also requires historic review for window changes at properties in its Local Historic Districts. The exact permit treatment of a same-size replacement outside a historic area should be confirmed with ISD.",
+ "title": "Newton Window Replacement Permit: Do You Need One?",
+ "description": "Yes, window replacement in Newton needs a permit, even for the same size. See the application, historic district rules and lead paint rules.",
+ "short_answer": "Yes. NewGov’s Windows/Doors Application covers all window and door work, and the state’s permit chart says installing or replacing windows needs a building permit. In a local historic district, you also need historic review.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-historic-preservation-submit-an-application"
+  "isd-portal",
+  "ma-hic-contractor-resources",
+  "hdc"
  ],
  "sections": [
   {
-   "heading": "Same-opening replacement and structural changes",
+   "heading": "Permit",
    "facts": [
     {
-     "text": "The state code exempts ordinary repairs but requires a permit for specified structural work, including substantial cutting of structural members or removal of load-bearing support.",
+     "text": "NewGov’s Windows/Doors Application is for “all windows and door work.”",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "The state chart, which is general guidance, says window installation or replacement needs a building permit and a contractor with at least a window/siding CSL.",
+     "sources": [
+      "ma-hic-contractor-resources"
      ]
     }
    ]
@@ -26,9 +33,26 @@
    "heading": "Historic windows",
    "facts": [
     {
-     "text": "Newton's Local Historic District application process covers exterior changes. The city provides a specific window-replacement checklist for historic district applications.",
+     "text": "Exterior changes in a local historic district need a Historic District Application.",
      "sources": [
       "nwt-historic-preservation-submit-an-application"
+     ]
+    },
+    {
+     "text": "The City has a window-replacement checklist for historic district applications.",
+     "sources": [
+      "hdc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Older homes",
+   "facts": [
+    {
+     "text": "In a pre-1978 home, paid window replacement must follow lead-safe renovation rules.",
+     "sources": [
+      "ma-lead-safe-renovation-for-homeowners"
      ]
     }
    ]
@@ -36,10 +60,19 @@
  ],
  "qa": [
   {
-   "q": "Can I change a window opening without checking for a permit?",
-   "a": "No. A change to the opening or its structural support may fall outside the ordinary-repair exemption. Confirm the plans with ISD before work begins.",
+   "q": "Do I need a permit for same-size replacement windows?",
+   "a": "Yes. The City’s application covers all window work, and the state chart lists window replacement as needing a permit.",
    "sources": [
-    "ma-bbrs-10th-edition-building-code"
+    "isd-portal",
+    "ma-hic-contractor-resources"
+   ]
+  },
+  {
+   "q": "What about replacing a door?",
+   "a": "Use the same Windows/Doors Application. The state chart says a replacement door may need a building permit, for example if it’s an exit door.",
+   "sources": [
+    "isd-portal",
+    "ma-hic-contractor-resources"
    ]
   }
  ],
@@ -49,7 +82,7 @@
   "newton-roof-replacement-permit",
   "newton-historic-landmark-regulations"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the replacement keeps the existing opening and structural framing",

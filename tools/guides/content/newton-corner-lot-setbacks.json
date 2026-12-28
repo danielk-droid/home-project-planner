@@ -4,30 +4,54 @@
  "eyebrow": "CORNER LOTS",
  "h1": "How do setbacks work on a corner lot in Newton, MA?",
  "title": "Newton Corner Lot Setbacks: Front Yards and Property Boundaries",
- "description": "Learn why a corner lot needs property-specific zoning review before choosing which side is the front, side, or rear yard.",
- "short_answer": "A corner lot can have different setback consequences from an interior lot because it borders two streets. Newton's zoning ordinance contains a specific definition of a corner lot and separate dimensional standards for lot boundaries. Do not assume one street-facing side is automatically treated as a side yard; confirm the parcel's zoning interpretation with Planning.",
+ "description": "On a Newton corner lot, plan for front setbacks on both streets. The rear line is opposite the street your main entrance faces.",
+ "short_answer": "Plan for a front setback on both streets. Newton’s zoning diagram shows a corner lot with front setbacks along each street. The rear lot line is the one opposite the street your main entrance faces.",
  "short_answer_sources": [
-  "nwt-doc-29823"
+  "ord"
  ],
  "sections": [
   {
-   "heading": "Corner-lot classification",
+   "heading": "How corner lots work",
    "facts": [
     {
-     "text": "Newton's zoning ordinance defines a corner lot separately from an interior lot and uses that definition when applying zoning requirements.",
+     "text": "A corner lot is one where two streets meet at an interior angle of 120 degrees or less (Sec. 1.5.2.F).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "The ordinance’s setback diagram shows a front setback on both street sides.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "The rear lot line is the one opposite the street that the main entrance faces (Sec. 1.5.3.A).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Frontage is measured to the point where the two street lines meet.",
+     "sources": [
+      "ord"
      ]
     }
    ]
   },
   {
-   "heading": "Property-specific setback review",
+   "heading": "Setback distances",
    "facts": [
     {
-     "text": "The applicable front, side, and rear setbacks must be determined from the parcel's zoning district and the ordinance provisions that apply to its lot boundaries.",
+     "text": "Front setbacks for lots created on or after December 7, 1953 are 40 feet in SR1 and 30 feet in SR2 and SR3. For older lots it is 25 feet in all three (Sec. 3.1.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Front setback averaging can reduce the distance, but never below 10 feet from the street line (Sec. 1.5.3.B).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -35,10 +59,17 @@
  ],
  "qa": [
   {
-   "q": "Does every corner lot have two front setbacks?",
-   "a": "The exact classification and setback treatment should be confirmed from the current zoning ordinance and parcel map. The sources reviewed do not support one universal answer for every corner lot.",
+   "q": "Does a corner lot have two front setbacks in Newton?",
+   "a": "The zoning ordinance’s diagram shows a front setback on both streets. Ask Inspectional Services to confirm it for your lot before you design.",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
+   ]
+  },
+  {
+   "q": "Which side is the back yard?",
+   "a": "The rear lot line is the one opposite the street your main entrance faces (Sec. 1.5.3.A).",
+   "sources": [
+    "ord"
    ]
   }
  ],
@@ -47,7 +78,7 @@
   "newton-front-porch-addition-rules",
   "newton-curb-cut-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Which lot lines the City treats as front, side, and rear",

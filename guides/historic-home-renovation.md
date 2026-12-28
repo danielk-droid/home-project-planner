@@ -39,7 +39,7 @@ Historic review can add meeting dates and design changes to your schedule. Confi
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation)
 - [Historic Preservation — Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
 - [Parcels GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

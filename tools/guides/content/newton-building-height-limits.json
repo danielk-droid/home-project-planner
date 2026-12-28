@@ -41,6 +41,12 @@
      "sources": [
       "ord"
      ]
+    },
+    {
+     "text": "The grade plane uses the original or proposed grade, whichever is lower (Sec. 1.5.4).",
+     "sources": [
+      "ord"
+     ]
     }
    ]
   }
@@ -80,5 +86,5 @@
   "newton-special-permits-and-variances",
   "newton-floor-area-ratio-far"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-28"
 }

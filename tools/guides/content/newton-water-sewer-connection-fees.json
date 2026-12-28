@@ -31,6 +31,23 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Sewer and older homes",
+   "facts": [
+    {
+     "text": "Renewing a sewer line takes an Engineering permit pulled by a bonded, insured contractor. Lining the pipe is allowed with camera inspections before and after.",
+     "sources": [
+      "nwt-public-works-updating-and-repairing-water-sewer-services"
+     ]
+    },
+    {
+     "text": "If your house was built before 1970 and you gut more than half of it or add more than 1,000 sq ft, the City’s checklist requires new water and sewer services.",
+     "sources": [
+      "checklist"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -47,7 +64,7 @@
   "newton-adu-utility-connections",
   "newton-gas-line-service-installation"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The current water-service application and estimate",

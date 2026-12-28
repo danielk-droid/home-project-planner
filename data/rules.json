@@ -52,7 +52,7 @@
     "when": "project.mechanicalWork == true",
     "status": "required",
     "title": "Mechanical permit workflow",
-    "action": "Newton has a separate mechanical-permit pathway. The exact permit bundle depends on the HVAC equipment and whether electrical, gas, plumbing, duct/ventilation, or building work is also changing.",
+    "action": "HVAC work uses the Sheetmetal Application in NewGov. NewGov says a building permit is not required for ductless mini splits. Electrical, gas, plumbing and building work each need their own permit.",
     "sourceIds": [
       "newton-mechanical",
       "newton-newgov-portal"
@@ -518,8 +518,9 @@
     "when": "project.windowWork == true",
     "status": "potentially_required",
     "title": "Exterior opening review",
-    "action": "Include new or enlarged exterior windows/doors in the building and site review; project-specific dimensions and location may affect requirements.",
+    "action": "NewGov's Windows/Doors Application covers all window and door work. New, larger or moved openings also need structural and site review.",
     "sourceIds": [
+      "newton-newgov-portal",
       "newton-planning",
       "ma-building-code"
     ],

@@ -1,27 +1,32 @@
 # When does a residential project trigger a Newton Stormwater Management Permit?
 
-> Newton's stormwater ordinance requires a permit before certain land-disturbance projects that could disturb more than 5,000 square feet. It also identifies residential projects creating 401 to 1,000 square feet of new impervious area as a minor stormwater-review category. Other triggers include certain retaining walls and trench excavation requiring dewatering.
+> You need a stormwater permit if you could disturb more than 5,000 sq ft of land or add 401 sq ft or more of roof, paving or other hard surface. Some retaining walls and pumping out trenches also trigger one. Get it before you start work.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-stormwater-management-permit/
 - Topic: Site & environment
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000)
+Official source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821)
 
-## Land disturbance threshold
+## What triggers a permit (§29-148)
 
-- Newton's ordinance lists projects that will or could disturb more than 5,000 square feet of land as requiring a stormwater management and erosion control permit. (Source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000))
+- Disturbing more than 5,000 sq ft of land. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Minor permit: 401 to 1,000 sq ft of new impervious area. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Minor permit: residential development or redevelopment with four or fewer units that disturbs less than half an acre. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Minor permit: a new retaining wall needed because of a grade change, unless a special permit already approved it. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Minor permit: digging a trench that has to be pumped out. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
+- Major permit: anything above those limits. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
 
-## New impervious area
+## Exemptions
 
-- The ordinance lists residential development or redevelopment creating 401 to 1,000 square feet of new impervious area as a minor stormwater management category. (Source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000))
+- The Commissioner of Public Works can set exemptions in the City’s stormwater rules. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
 
 ## Questions and answers
 
-### Can a small residential project trigger stormwater review even when it disturbs less than 5,000 square feet?
+### Does a small project need a stormwater permit?
 
-Yes. The ordinance separately lists certain residential projects creating 401 to 1,000 square feet of new impervious area as a minor stormwater category. (Source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000))
+It can. Adding 401 sq ft of roof or paving is enough, even if you disturb less than 5,000 sq ft. (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
 
 ## What to confirm with the City
 
@@ -35,11 +40,11 @@ Yes. The ordinance separately lists certain residential projects creating 401 to
 
 ## Sources
 
-- [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000) — checked Nov 13, 2026
+- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “When does a residential project trigger a Newton Stormwater Management Permit?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-stormwater-management-permit/
+Suggested citation: Home Project Planner. “When does a residential project trigger a Newton Stormwater Management Permit?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-stormwater-management-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

@@ -34,8 +34,8 @@ No. Newton's current tree-preservation guidance states that the permit threshold
 
 ## Sources
 
-- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Nov 13, 2026
-- [Newton Urban Forestry / Tree Warden](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry) — checked Nov 13, 2026
+- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Dec 28, 2026
+- [Newton Urban Forestry / Tree Warden](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do I apply for a tree removal permit in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-tree-removal-permit-process/

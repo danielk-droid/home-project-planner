@@ -69,6 +69,7 @@ guide(
   "DECKS",
   f"""
 <p class="guide-lede">Usually, yes, for a new deck, a rebuilt deck, or a deck attached to the house. Reviewers care most about structure, height, stairs and guards, and where the deck sits on the lot.</p>
+<p>One exception: at a one- or two-family home, the state exempts a deck of up to 200 sq ft that is no more than 30 inches above the ground, isn’t attached to the house and doesn’t serve a required exit door (<a href="https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2" target="_blank" rel="noopener noreferrer">780 CMR R105.2 ↗</a>). Zoning still applies.</p>
 <h2>What makes a deck a permit project</h2>
 <ul>
 <li><strong>Height above grade.</strong> Raised decks need guards and stairs that meet code, and a structure sized for the load.</li>
@@ -109,7 +110,7 @@ guide(
 <p>Building permits apply the building code: structure, fire safety, egress, energy performance, and the trade work (electrical, plumbing, gas, mechanical). In Massachusetts, the code is the statewide {src('ma-building-code')}. Local building officials enforce it, review the drawings, and inspect the work while it is built.</p>
 <h2>Zoning review</h2>
 <p>Zoning is a local ordinance. It controls use (for example, one-family or two-family) and dimensions: setbacks, lot coverage, floor area ratio (FAR), height and stories. Interior work that stays inside the existing building often raises few zoning questions. Anything that expands the footprint, adds height, or adds floor area usually does.</p>
-<p>If a design does not meet the zoning dimensions, the options are usually to redesign or to seek zoning relief, such as a variance or special permit. That process has its own timeline and public steps.</p>
+<p>If a design does not meet the zoning dimensions, the options are usually to redesign or to seek zoning relief, such as a variance or special permit. That process has its own timeline and public steps. Massachusetts changed its variance test on July 1, 2026. Boards now look for a “practical difficulty” instead of the older hardship test (<a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section10" target="_blank" rel="noopener noreferrer">M.G.L. c.40A §10 ↗</a>).</p>
 <h2>Which comes first?</h2>
 <p>Check zoning first on any project that expands the house. A code-compliant set of drawings does not help if the addition sits inside a setback. Knowing the zoning limits early shapes the design.</p>
 <h2>How this works in Newton, Massachusetts</h2>
@@ -305,7 +306,7 @@ def page(g):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": g["h1"], "description": g["desc"], "url": BASE + path,
          "isPartOf": {"@type": "WebSite", "name": "Home Project Planner", "url": BASE + "/"},
-         "publisher": {"@type": "Organization", "name": "Home Project Planner"}, "dateModified": "2026-09-29"},
+         "publisher": {"@type": "Organization", "name": "Home Project Planner"}, "dateModified": "2026-12-28"},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Planning guides", "item": BASE + "/guides/"},
@@ -315,7 +316,7 @@ def page(g):
     return (head(g["title"], g["desc"], path, "article", ld) +
         f"""<article class="guide"><nav class="guide-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Planning guides</a></nav>
 <div class="eyebrow">{g['eyebrow']}</div><h1>{html.escape(g['h1'])}</h1>{body}{cta}
-<section class="guide-sources"><h2>Sources</h2><ul>{srcs}</ul><p class="small">Newton sources last verified September 19, 2026.</p></section>
+<section class="guide-sources"><h2>Sources</h2><ul>{srcs}</ul><p class="small">Newton sources last verified December 28, 2026.</p></section>
 <section class="guide-related"><h2>Related guides</h2><ul>{rel}</ul></section>{NOTE}</article></main>{FOOTER}</body></html>
 """)
 

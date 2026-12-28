@@ -38,6 +38,12 @@
      "sources": [
       "nwt-demo-checklist"
      ]
+    },
+    {
+     "text": "NewGov’s Demo Application covers full demolition, interior-only demolition and pool demolition.",
+     "sources": [
+      "isd-portal"
+     ]
     }
    ]
   },

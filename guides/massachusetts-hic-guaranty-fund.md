@@ -34,10 +34,10 @@ No. The fund has eligibility requirements, and the $10,000 figure is a maximum r
 
 ## Sources
 
-- [Massachusetts HIC Arbitration and Guaranty Fund Regulation](https://www.mass.gov/doc/home-improvement-contractor-arbitration-and-guaranty-fund/download) — checked Nov 13, 2026
-- [Massachusetts HIC Homeowner Resources](https://www.mass.gov/info-details/hic-homeowner-resources) — checked Nov 13, 2026
-- [Massachusetts Home Improvement Contract Sample Language](https://www.mass.gov/info-details/home-improvement-contract-sample-language) — checked Nov 13, 2026
-- [Massachusetts Office of Consumer Affairs and Business Regulation](https://www.mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) — checked Nov 13, 2026
+- [Massachusetts HIC Arbitration and Guaranty Fund Regulation](https://www.mass.gov/doc/home-improvement-contractor-arbitration-and-guaranty-fund/download) — checked Dec 28, 2026
+- [Massachusetts HIC Homeowner Resources](https://www.mass.gov/info-details/hic-homeowner-resources) — checked Dec 28, 2026
+- [Massachusetts Home Improvement Contract Sample Language](https://www.mass.gov/info-details/home-improvement-contract-sample-language) — checked Dec 28, 2026
+- [Massachusetts Office of Consumer Affairs and Business Regulation](https://www.mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How does the Massachusetts HIC arbitration and Guaranty Fund protect homeowners?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-hic-guaranty-fund/

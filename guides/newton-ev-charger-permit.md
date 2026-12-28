@@ -1,27 +1,26 @@
 # Do I need an electrical permit to install an EV home charger in Newton, MA?
 
-> Installing a home EV charger involves electrical work that should be reviewed through Newton ISD's electrical permit process. Newton provides a separate electrical application and requires the appropriate signed license documentation. Confirm the exact permit and inspection requirements for the charger's voltage, circuit, and installation location.
+> Yes, you need an electrical permit. NewGov requires one for any new wiring, electrical appliance or electrical service. A licensed electrician applies online.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-ev-charger-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits)
 
-## Electrical permit process
+## Electrical permit
 
-- Newton ISD administers electrical permits through its trade-permit process and lists signed license documentation among the required application materials. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
-
-## Inspection
-
+- NewGov says an electrical permit is required when installing any electrical wiring, electrical appliances or electrical services. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- The application needs a signed electrical license and proof of liability insurance. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits))
+- Electrical permits cost $20 per $1,000 of estimated cost, with a $50 residential minimum. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 - Newton requires a final inspection for all permits. (Source: [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376))
 
 ## Questions and answers
 
-### Does Newton publish a separate EV-charger permit threshold?
+### Is there an exemption for a small charger?
 
-The sources reviewed do not establish a separate EV-charger threshold. Confirm the electrical permit application and inspection requirements with Newton ISD. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+We found none on the City’s pages. A plug-in charger on an existing outlet adds no wiring, so ask if that’s your plan. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## What to confirm with the City
 
@@ -34,12 +33,14 @@ The sources reviewed do not establish a separate EV-charger threshold. Confirm t
 
 ## Sources
 
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 28, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need an electrical permit to install an EV home charger in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-ev-charger-permit/
+Suggested citation: Home Project Planner. “Do I need an electrical permit to install an EV home charger in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-ev-charger-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

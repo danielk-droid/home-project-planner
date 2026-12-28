@@ -1,27 +1,35 @@
 # What permits are required to install a heat pump or mini-split in Newton, MA?
 
-> A heat pump or mini-split installation can involve regulated equipment and electrical work. Newton ISD administers electrical permits, while equipment placement may also need zoning or Engineering review. The official sources reviewed do not establish one universal permit package or outdoor-condenser setback for every installation.
+> You need an electrical permit. NewGov says a building permit isn’t required for ductless mini-splits. A ducted system uses the Sheetmetal Application.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-heat-pump-mini-split-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services); [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits)
 
-## Electrical and equipment work
+## Which permits
 
-- Newton ISD issues permits for regulated equipment and administers separate electrical permit applications. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services); [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+- NewGov requires an electrical permit when you install wiring, electrical appliances or electrical services. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- The Sheetmetal Application is for HVAC work. NewGov says a building permit is not required for ductless mini splits. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- A licensed electrician applies online with insurance documents. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits))
+- Newton requires a final inspection for all permits. (Source: [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376))
 
-## Outdoor equipment location
+## Outdoor unit
 
-- Newton Engineering reviews certain site plans and site changes, including grade alterations and site improvements. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- Exterior changes in a local historic district need a Historic District Application. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
+- Newton Engineering reviews site plans that change grades or add impervious area. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
 
 ## Questions and answers
 
-### Is there one citywide setback for every heat-pump condenser?
+### Do I need a building permit for a mini-split in Newton?
 
-The sources reviewed do not establish one universal condenser setback. Confirm the zoning district, equipment location, and applicable noise or site rules with Newton. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+No. NewGov says a building permit is not required for ductless mini splits. You still need the electrical permit. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+
+### Is there one setback for every outdoor unit?
+
+We didn’t find one. Ask Inspectional Services about your location and the noise rules. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## What to confirm with the City
 
@@ -34,12 +42,15 @@ The sources reviewed do not establish one universal condenser setback. Confirm t
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
+- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What permits are required to install a heat pump or mini-split in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-heat-pump-mini-split-permit/
+Suggested citation: Home Project Planner. “What permits are required to install a heat pump or mini-split in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-heat-pump-mini-split-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

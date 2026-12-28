@@ -18,6 +18,12 @@
      "sources": [
       "nwt-assessing-faqs"
      ]
+    },
+    {
+     "text": "The City says it’s highly likely your assessed value will go up after an addition.",
+     "sources": [
+      "nwt-assessing-faqs"
+     ]
     }
    ]
   },
@@ -26,6 +32,12 @@
    "facts": [
     {
      "text": "Newton says assessments reflect property condition and market value as of January 1 of the prior year for the relevant fiscal year.",
+     "sources": [
+      "nwt-assessing-faqs"
+     ]
+    },
+    {
+     "text": "For fiscal year 2027, the City uses market value as of January 1, 2026.",
      "sources": [
       "nwt-assessing-faqs"
      ]
@@ -47,7 +59,7 @@
   "newton-garage-conversion-adu",
   "newton-renovation-property-tax-assessment"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "How the completed ADU changes the property's assessed characteristics",

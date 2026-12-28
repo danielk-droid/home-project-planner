@@ -36,7 +36,7 @@ No. A local street or Engineering permit does not replace applicable Massachuset
 ## Sources
 
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
-- [Massachusetts Trenches Laws and Regulations](https://www.mass.gov/info-details/trenches-laws-and-regulations) — checked Nov 13, 2026
+- [Massachusetts Trenches Laws and Regulations](https://www.mass.gov/info-details/trenches-laws-and-regulations) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “When do you need a street opening or trench permit from Newton Engineering?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-street-opening-permit/

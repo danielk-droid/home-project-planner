@@ -7,8 +7,8 @@
  "description": "Understand building-code review and Newton's zoning definition of a half-story before converting an attic into living space.",
  "short_answer": "Converting an attic into living space is a building alteration that should be reviewed by Newton ISD. Newton zoning also defines a half-story by the amount of floor area with a ceiling height of at least 7 feet under a sloping roof. The project's height, floor area, and building-code compliance must be checked against the actual plans.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-doc-29823-2"
+  "ma-r105-1",
+  "ord"
  ],
  "sections": [
   {
@@ -17,7 +17,13 @@
     {
      "text": "The state building code requires a permit before regulated alterations to a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -28,7 +34,7 @@
     {
      "text": "Newton defines a half-story under a sloping roof as a story where the area with a ceiling height of 7 feet or more is less than two-thirds of the area of the story below.",
      "sources": [
-      "nwt-doc-29823-2"
+      "ord"
      ]
     }
    ]
@@ -39,7 +45,7 @@
    "q": "Does finishing an existing attic automatically count as a new full story?",
    "a": "Not automatically. Newton's half-story definition uses the qualifying ceiling-height area under a sloping roof. The result depends on the actual floor plan and roof section.",
    "sources": [
-    "nwt-doc-29823-2"
+    "ord"
    ]
   }
  ],
@@ -48,7 +54,7 @@
   "newton-half-story-definition",
   "newton-dormer-addition-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the finished space meets the applicable minimum ceiling-height requirements",

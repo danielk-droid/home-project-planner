@@ -1,27 +1,42 @@
 # Where can accessory structures be placed on a Newton lot?
 
-> Newton zoning generally requires an accessory building to be at least 5 feet from a side or rear lot line and at least 5 feet from the principal building on the same lot. Its front setback must be no closer to the front lot line than the setback required for the principal building. Other dimensional limits may apply.
+> Keep sheds, garages and other accessory buildings at least 5 feet from side and rear lot lines and 5 feet from the house. The front setback is the same as your house’s. They can be up to 22 feet tall and 700 sq ft on the ground floor. Structures that aren’t buildings follow the house’s setbacks instead.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-accessory-structure-setbacks/
 - Topic: Zoning rules
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000)
+Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
-## Side, rear, and building separation
+## Limits for accessory buildings
 
-- Newton's accessory-building rule generally sets a 5-foot minimum from side and rear lot lines and a 5-foot separation from the principal building. (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+- Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## Front setback
+## Structures that aren’t buildings
 
-- The front setback for an accessory building follows the setback prescribed for the principal building. (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+- Accessory structures that aren’t buildings must meet the setbacks for the principal building (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## Permits
+
+- NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- A shed over 200 sq ft needs a regular building permit. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+
+## Floor area
+
+- Detached garages count toward floor area ratio. One detached accessory building of 120 sq ft or less doesn’t, and neither do carports. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
-### Does the 5-foot side and rear setback apply to every accessory structure?
+### Does the 5-foot setback apply to every accessory structure?
 
-The cited provision is the general accessory-building rule. Confirm whether the proposed structure qualifies as an accessory building and whether a special district or other ordinance provision changes the result. (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+No. It’s for accessory buildings such as sheds and garages. Structures that aren’t buildings must meet your house’s setbacks (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### How tall can a shed or garage be?
+
+22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
@@ -34,11 +49,12 @@ The cited provision is the general accessory-building rule. Confirm whether the 
 
 ## Sources
 
-- [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Where can accessory structures be placed on a Newton lot?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-accessory-structure-setbacks/
+Suggested citation: Home Project Planner. “Where can accessory structures be placed on a Newton lot?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-accessory-structure-setbacks/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

@@ -3,32 +3,79 @@
  "cluster": "Permits by project",
  "eyebrow": "CARPORTS",
  "h1": "Can I build a carport in Newton, MA, and what permits are required?",
- "title": "Newton Carport Permits: Structure, Setback and Building Rules",
- "description": "Find out why a permanent carport needs a building and zoning review and which design conditions should be checked.",
- "short_answer": "A new permanent carport should be reviewed by Newton ISD as a building or structure project and checked against the property's accessory-building or principal-building zoning rules. Newton's accessory-building setbacks generally include 5 feet from side and rear lot lines and 5 feet from the principal building. The exact treatment depends on the carport's design and location.",
+ "title": "Newton Carport Permit: Setbacks, Height and Floor Area",
+ "description": "Plan for a permit before adding a carport in Newton. See the setbacks, the 22-foot height limit and why carports don’t count toward FAR.",
+ "short_answer": "Check with Inspectional Services first. The building code requires a permit to build a structure, and carports aren’t on the state’s exempt list. If yours counts as an accessory building, keep it 5 feet from side and rear lot lines and 5 feet from the house. Carports don’t count toward floor area ratio.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-doc-29823"
+  "ma-r105-1",
+  "ma-r105-2",
+  "ord"
  ],
  "sections": [
   {
-   "heading": "Building permit review",
+   "heading": "Permits",
    "facts": [
     {
-     "text": "The state building code requires a permit before regulated construction of a building or structure.",
+     "text": "The state residential code requires a building permit before you construct, enlarge, alter, repair, move or demolish a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "The state’s list of exempt work for one- and two-family homes doesn’t mention carports.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
   },
   {
-   "heading": "Accessory-building location",
+   "heading": "If it’s an accessory building",
    "facts": [
     {
-     "text": "Newton's accessory-building ordinance generally requires setbacks from side and rear lot lines and separation from the principal building.",
+     "text": "Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "If it isn’t a building",
+   "facts": [
+    {
+     "text": "Accessory structures that aren’t buildings must meet the house’s own setbacks (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Floor area",
+   "facts": [
+    {
+     "text": "Carports don’t count toward floor area ratio.",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -36,11 +83,11 @@
  ],
  "qa": [
   {
-   "q": "Is an open-sided carport automatically exempt from building and zoning rules?",
-   "a": "The cited sources do not establish a general carport exemption. Confirm how Newton classifies the proposed permanent structure and which permits apply.",
+   "q": "Is an open-sided carport automatically exempt?",
+   "a": "No. We found no carport exemption in the state code or Newton’s zoning.",
    "sources": [
-    "ma-bbrs-10th-edition-building-code",
-    "nwt-doc-29823"
+    "ma-r105-2",
+    "ord"
    ]
   }
  ],
@@ -49,7 +96,7 @@
   "newton-accessory-structure-setbacks",
   "newton-driveway-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the carport is classified as an accessory building or part of the principal building",

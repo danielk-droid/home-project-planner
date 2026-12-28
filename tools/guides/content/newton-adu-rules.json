@@ -75,6 +75,23 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "After it’s built",
+   "facts": [
+    {
+     "text": "If you rent out an accessory apartment, you file a notarized affidavit with the City every year.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "NewGov has a separate Accessory Apartment Application. It needs a building permit, and an inspection before you rent.",
+     "sources": [
+      "isd-portal"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -136,5 +153,5 @@
   "how-big-can-an-adu-be-in-massachusetts",
   "newton-special-permits-and-variances"
  ],
- "date": "2026-12-27"
+ "date": "2026-12-28"
 }

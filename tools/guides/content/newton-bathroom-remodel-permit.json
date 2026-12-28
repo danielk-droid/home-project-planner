@@ -3,27 +3,51 @@
  "cluster": "Permits by project",
  "eyebrow": "BATHROOM REMODELS",
  "h1": "What permits do I need to remodel a bathroom in Newton, MA?",
- "title": "Newton Bathroom Remodel Permits: Plumbing, Electrical and Building Work",
- "description": "Review the permit issues raised by fixture changes, plumbing alterations, electrical work, and structural bathroom renovations.",
- "short_answer": "A bathroom remodel may require a building permit for regulated construction or alteration work, plus separate plumbing, gas, or electrical permits when those systems are changed. Newton ISD handles the trade-permit applications. Replacing a fixture without changing a regulated system should be confirmed with ISD rather than assumed to be permit-free.",
+ "title": "Newton Bathroom Remodel Permits: What You Need",
+ "description": "Most Newton bathroom remodels need a building permit plus plumbing and electrical permits. See what’s exempt, such as tile and paint.",
+ "short_answer": "Yes, for most remodels. Remodeling uses a building permit, and new plumbing or wiring needs its own permit. Even replacing a faucet or valve isn’t a “minor repair” under state plumbing rules. Painting, tile and similar finish work needs no building permit.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-inspectional-services-plumbing-gas-and-electrical"
+  "isd-portal",
+  "ma-plumb",
+  "ma-r105-2"
  ],
  "sections": [
   {
-   "heading": "Building and trade permits",
+   "heading": "Building permit",
    "facts": [
     {
-     "text": "The state building code requires a permit before regulated construction, alteration, repair, or installation of regulated equipment.",
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "isd-portal"
      ]
     },
     {
-     "text": "Newton handles plumbing, gas, and electrical permits through its ISD trade-permit process.",
+     "text": "Painting, tiling, cabinets, countertops and similar finish work are exempt from the state building permit.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "ma-r105-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Plumbing and electrical",
+   "facts": [
+    {
+     "text": "Fixing a leak or clearing a drain needs no plumbing permit. Replacing or moving a faucet, valve or pipe does not count as a minor repair.",
+     "sources": [
+      "ma-plumb"
+     ]
+    },
+    {
+     "text": "Plumbing permits are issued only to licensed plumbers.",
+     "sources": [
+      "ma-plumb"
+     ]
+    },
+    {
+     "text": "New wiring or electrical appliances need an electrical permit.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -42,10 +66,18 @@
  ],
  "qa": [
   {
-   "q": "Does changing a bathroom vanity always require a plumbing permit?",
-   "a": "The sources reviewed do not establish a universal fixture-replacement exemption. Ask Newton ISD whether the exact replacement changes plumbing work that requires a permit.",
+   "q": "Do I need a permit to swap a vanity?",
+   "a": "The cabinet itself is exempt from the building permit. Replacing the faucet or moving pipes is plumbing work that needs a licensed plumber and a permit.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "ma-r105-2",
+    "ma-plumb"
+   ]
+  },
+  {
+   "q": "Do I need a permit to retile?",
+   "a": "Not for the tile. The state code exempts tiling and similar finish work.",
+   "sources": [
+    "ma-r105-2"
    ]
   }
  ],
@@ -54,7 +86,7 @@
   "newton-finished-basement-permit",
   "newton-water-heater-replacement-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether plumbing fixtures or piping will be relocated or altered",

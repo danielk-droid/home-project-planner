@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/solar-panel-permit-newton-ma/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000)
@@ -15,6 +15,7 @@ Official source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublish
 - It separately lists structural-work building permits for solar panels. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 - It lists an electrical permit category for solar panels. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 - Electrical permit applications are filed online and require an appropriately signed electrical license. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits))
+- Home batteries need their own Building Energy Storage System application, separate from solar. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Questions and answers
 
@@ -38,13 +39,14 @@ Exterior changes in local historic districts require HDC review. (Source: [Histo
 
 ## Sources
 
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 28, 2026
 - [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
-- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Dec 28, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit for solar panels in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/solar-panel-permit-newton-ma/
+Suggested citation: Home Project Planner. “Do I need a permit for solar panels in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/solar-panel-permit-newton-ma/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

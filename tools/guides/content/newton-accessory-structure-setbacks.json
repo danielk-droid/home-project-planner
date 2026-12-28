@@ -3,31 +3,71 @@
  "cluster": "Zoning rules",
  "eyebrow": "ACCESSORY STRUCTURES",
  "h1": "Where can accessory structures be placed on a Newton lot?",
- "title": "Newton Accessory Structure Setbacks: Sheds, Garages and Other Buildings",
- "description": "Review the general Newton accessory-building setbacks and check which additional rules apply to the property's zoning district.",
- "short_answer": "Newton zoning generally requires an accessory building to be at least 5 feet from a side or rear lot line and at least 5 feet from the principal building on the same lot. Its front setback must be no closer to the front lot line than the setback required for the principal building. Other dimensional limits may apply.",
+ "title": "Newton Accessory Structure Rules: Setbacks and Height",
+ "description": "Newton sheds and garages: 5 feet from side and rear lines, 22 feet tall, 700 sq ft on the ground floor. See the setbacks and permits.",
+ "short_answer": "Keep sheds, garages and other accessory buildings at least 5 feet from side and rear lot lines and 5 feet from the house. The front setback is the same as your house’s. They can be up to 22 feet tall and 700 sq ft on the ground floor. Structures that aren’t buildings follow the house’s setbacks instead.",
  "short_answer_sources": [
-  "nwt-doc-29823"
+  "ord"
  ],
  "sections": [
   {
-   "heading": "Side, rear, and building separation",
+   "heading": "Limits for accessory buildings",
    "facts": [
     {
-     "text": "Newton's accessory-building rule generally sets a 5-foot minimum from side and rear lot lines and a 5-foot separation from the principal building.",
+     "text": "Side and rear: at least 5 feet from the lot line. House: at least 5 feet away. Front: the same setback your house must meet (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Height: up to 22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories (Sec. 3.4.3).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Footprint: up to 700 sq ft on the ground floor (Sec. 3.4.3).",
+     "sources": [
+      "ord"
      ]
     }
    ]
   },
   {
-   "heading": "Front setback",
+   "heading": "Structures that aren’t buildings",
    "facts": [
     {
-     "text": "The front setback for an accessory building follows the setback prescribed for the principal building.",
+     "text": "Accessory structures that aren’t buildings must meet the setbacks for the principal building (Sec. 3.4.3).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Permits",
+   "facts": [
+    {
+     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "A shed over 200 sq ft needs a regular building permit.",
+     "sources": [
+      "isd-portal"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Floor area",
+   "facts": [
+    {
+     "text": "Detached garages count toward floor area ratio. One detached accessory building of 120 sq ft or less doesn’t, and neither do carports.",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -35,10 +75,17 @@
  ],
  "qa": [
   {
-   "q": "Does the 5-foot side and rear setback apply to every accessory structure?",
-   "a": "The cited provision is the general accessory-building rule. Confirm whether the proposed structure qualifies as an accessory building and whether a special district or other ordinance provision changes the result.",
+   "q": "Does the 5-foot setback apply to every accessory structure?",
+   "a": "No. It’s for accessory buildings such as sheds and garages. Structures that aren’t buildings must meet your house’s setbacks (Sec. 3.4.3).",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
+   ]
+  },
+  {
+   "q": "How tall can a shed or garage be?",
+   "a": "22 feet with a sloped roof or 18 feet with a flat roof, and 1.5 stories.",
+   "sources": [
+    "ord"
    ]
   }
  ],
@@ -48,7 +95,7 @@
   "newton-detached-garage-rules",
   "newton-carport-permit-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The structure's zoning classification and permitted use",

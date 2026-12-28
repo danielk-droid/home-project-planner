@@ -7,23 +7,23 @@
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000)
+Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815)
 
 ## What the ordinance requires
 
-- The permit covers dumpsters placed in connection with construction, plus staging, scaffolding, bricks, timber and other building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
-- The part of the street you block needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
-- You must remove rubbish promptly. If you don’t, the City can remove it at your expense (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- The permit covers dumpsters placed in connection with construction, plus staging, scaffolding, bricks, timber and other building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+- The part of the street you block needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+- You must remove rubbish promptly. If you don’t, the City can remove it at your expense (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## Storage containers and other items
 
-- The ordinance also bars leaving any other material on a street or sidewalk without a Public Works permit (Sec. 26-24). It doesn’t name PODs or moving containers. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- The ordinance also bars leaving any other material on a street or sidewalk without a Public Works permit (Sec. 26-24). It doesn’t name PODs or moving containers. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## Questions and answers
 
 ### Does this rule cover a dumpster in my driveway?
 
-Section 26-17 covers streets and sidewalks. It doesn’t mention private driveways. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+Section 26-17 covers streets and sidewalks. It doesn’t mention private driveways. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## What to confirm with the City
 
@@ -35,7 +35,7 @@ Section 26-17 covers streets and sidewalks. It doesn’t mention private drivewa
 
 ## Sources
 
-- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---

@@ -7,7 +7,7 @@
  "description": "Understand the building and zoning reviews for an attached garage addition, including the effect on the principal building and lot.",
  "short_answer": "An attached garage addition is an alteration or expansion of the principal building and should be reviewed by Newton ISD. The addition must also comply with the property's zoning standards, including setbacks and floor-area and lot-coverage limits. The exact fire-separation and structural details depend on the proposed plans and applicable building code.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
+  "ma-r105-1",
   "nwt-development-review-special-permits-land-use"
  ],
  "sections": [
@@ -17,7 +17,13 @@
     {
      "text": "The state building code requires a permit before regulated construction or alteration of a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -55,6 +61,35 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Garage limits (Sec. 3.4.4)",
+   "facts": [
+    {
+     "text": "Garage space at a single-family totals up to 700 sq ft and 3 cars. Two-family homes get 500 sq ft and 2 cars per unit.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Street-facing garage doors have a width limit unless the garage is set back more than 10 feet.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Attached garages count toward floor area ratio.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "A special permit can allow a bigger garage.",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -62,7 +97,7 @@
    "q": "Does an attached garage use the detached accessory-building setback rule?",
    "a": "Do not apply the detached accessory-building rule automatically. An attached garage is part of the principal building, so confirm the principal-building setbacks for the property's zoning district.",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
    ]
   }
  ],

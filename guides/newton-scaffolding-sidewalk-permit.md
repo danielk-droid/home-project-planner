@@ -7,23 +7,23 @@
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000)
+Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815)
 
 ## What the ordinance requires
 
-- The same permit covers staging, scaffolding, construction dumpsters and building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
-- The blocked part of the street needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
-- You must repair the street to the satisfaction of the Commissioner of Public Works (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- The same permit covers staging, scaffolding, construction dumpsters and building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+- The blocked part of the street needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
+- You must repair the street to the satisfaction of the Commissioner of Public Works (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## Keeping the sidewalk usable
 
-- Newton bars sidewalk obstructions that create a public health or safety hazard. The fine is $50 per day (Sec. 26-14). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- Newton bars sidewalk obstructions that create a public health or safety hazard. The fine is $50 per day (Sec. 26-14). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## Questions and answers
 
 ### Does this rule cover scaffolding inside my own yard?
 
-Section 26-17 covers streets and sidewalks. It doesn’t mention scaffolding that stays on private property. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+Section 26-17 covers streets and sidewalks. It doesn’t mention scaffolding that stays on private property. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 
 ## What to confirm with the City
 
@@ -35,7 +35,7 @@ Section 26-17 covers streets and sidewalks. It doesn’t mention scaffolding tha
 
 ## Sources
 
-- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---

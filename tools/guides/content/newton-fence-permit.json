@@ -8,7 +8,7 @@
  "short_answer": "Yes, a Newton fence permit is required for a perimeter fence greater than 4 feet tall. The state building code separately exempts fences not over 7 feet from its building-permit requirement, but that exemption does not remove Newton's local fence rules.",
  "short_answer_sources": [
   "nwt-home-showdocument",
-  "ma-bbrs-10th-edition-building-code"
+  "ma-r105-2"
  ],
  "sections": [
   {
@@ -25,6 +25,30 @@
      "sources": [
       "nwt-home-showdocument"
      ]
+    },
+    {
+     "text": "Side fences can be up to 6 feet. Rear fences can be up to 6 feet, or 8 feet if the rear line isn’t a neighbor’s side line.",
+     "sources": [
+      "nwt-home-showdocument"
+     ]
+    },
+    {
+     "text": "A front fence over 4 feet needs 1 extra foot of setback for each foot of height, up to 6 feet, and must be open above 4 feet.",
+     "sources": [
+      "nwt-home-showdocument"
+     ]
+    },
+    {
+     "text": "You don’t need a permit to repair less than half of a fence’s length along a lot line with the same kind of fence.",
+     "sources": [
+      "nwt-home-showdocument"
+     ]
+    },
+    {
+     "text": "Apply in NewGov with the Zoning Permit Application, which covers fences.",
+     "sources": [
+      "isd-portal"
+     ]
     }
    ]
   },
@@ -32,9 +56,9 @@
    "heading": "State building-code exemption",
    "facts": [
     {
-     "text": "The tenth-edition Massachusetts building code exempts fences not over 7 feet from the building permit required under that code. This is separate from Newton's local fence permit.",
+     "text": "The state residential code exempts fences up to 7 feet from the state building permit. Newton’s fence permit is separate.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-2"
      ]
     }
    ]
@@ -55,7 +79,7 @@
   "newton-driveway-permit",
   "newton-accessory-structure-setbacks"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the property is in a Local Historic District, is a Local Landmark, or has a Preservation Restriction",

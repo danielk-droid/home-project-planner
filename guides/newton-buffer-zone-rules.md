@@ -34,8 +34,8 @@ No. Newton expressly lists grading and drainage projects among activities that m
 
 ## Sources
 
-- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Nov 13, 2026
-- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Nov 13, 2026
+- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Dec 28, 2026
+- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What work is restricted within the 100-foot wetland buffer zone in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-buffer-zone-rules/

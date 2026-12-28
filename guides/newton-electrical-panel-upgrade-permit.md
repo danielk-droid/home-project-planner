@@ -11,6 +11,7 @@ Official source: [Electrical Permits](https://www.newtonma.gov/government/inspec
 
 ## What to submit to the City
 
+- NewGov requires an electrical permit for any electrical wiring, appliances or services. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 - The application needs the appropriate signed electrical license and a liability insurance certificate. It also needs a workers’ compensation certificate, unless the applicant is a sole proprietor. (Source: [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits))
 - Electrical permits cost $20 per $1,000 of estimated cost, with a $50 residential minimum. (Source: [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000))
 
@@ -38,8 +39,9 @@ They may. Newton says smoke alarm, smoke detector and fire alarm installations m
 
 - [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
 - [Eversource: Construction and Renovation](https://www.eversource.com/residential/services/construction-renovation) — checked Dec 28, 2026
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
-- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 28, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---

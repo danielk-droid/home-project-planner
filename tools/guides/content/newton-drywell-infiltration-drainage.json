@@ -7,7 +7,7 @@
  "description": "Learn when Newton stormwater review may apply and which drywell design and sizing details need confirmation.",
  "short_answer": "Newton's stormwater ordinance regulates certain land-disturbance and new-impervious-area projects, but the sources reviewed do not establish one universal drywell size or a citywide rule requiring every homeowner to install a drywell. Whether an infiltration system is needed depends on the project, site conditions, and Newton's stormwater requirements.",
  "short_answer_sources": [
-  "nwt-doc-104834",
+  "nwt-ch29",
   "nwt-public-works-engineering"
  ],
  "sections": [
@@ -15,9 +15,9 @@
    "heading": "Stormwater permit triggers",
    "facts": [
     {
-     "text": "Newton's stormwater ordinance identifies land disturbance over 5,000 square feet and certain residential projects creating 401 to 1,000 square feet of new impervious area as permit categories.",
+     "text": "Newton requires a stormwater permit for disturbing more than 5,000 sq ft of land or creating 401 sq ft or more of new impervious area (§29-148).",
      "sources": [
-      "nwt-doc-104834"
+      "nwt-ch29"
      ]
     }
    ]
@@ -48,7 +48,7 @@
   "newton-sump-pump-drainage-rules",
   "newton-patio-walkway-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the project triggers Newton's stormwater permit thresholds",

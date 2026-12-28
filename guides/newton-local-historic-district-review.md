@@ -38,8 +38,8 @@ Approval for visible alterations that the commission finds appropriate. (Source:
 
 ## Sources
 
-- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
-- [Auburndale Historic District Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/local-historic-district-commissions/auburndale-hdc) — checked Nov 13, 2026
+- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Dec 28, 2026
+- [Auburndale Historic District Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/local-historic-district-commissions/auburndale-hdc) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What needs approval in a Newton local historic district?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-local-historic-district-review/

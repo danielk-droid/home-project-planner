@@ -7,11 +7,12 @@
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
+Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
 
 ## Building permit
 
-- The state building code requires a permit before regulated construction or alteration of a building. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- The state building code requires a permit before regulated construction or alteration of a building. (Source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1))
+- Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Zoning relief
 
@@ -23,11 +24,18 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 - Lots with 50 feet of frontage or less are exempt. So are buildings, or parts of them, up to 1½ stories and 22 feet tall with a sloping roof, or 18 feet with a flat roof. (Source: [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000))
 - The City Council can allow a wider front by special permit. (Source: [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000))
 
+## Garage limits (Sec. 3.4.4)
+
+- Garage space at a single-family totals up to 700 sq ft and 3 cars. Two-family homes get 500 sq ft and 2 cars per unit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Street-facing garage doors have a width limit unless the garage is set back more than 10 feet. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Attached garages count toward floor area ratio. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- A special permit can allow a bigger garage. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
 ## Questions and answers
 
 ### Does an attached garage use the detached accessory-building setback rule?
 
-Do not apply the detached accessory-building rule automatically. An attached garage is part of the principal building, so confirm the principal-building setbacks for the property's zoning district. (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+Do not apply the detached accessory-building rule automatically. An attached garage is part of the principal building, so confirm the principal-building setbacks for the property's zoning district. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
@@ -41,11 +49,12 @@ Do not apply the detached accessory-building rule automatically. An attached gar
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Nov 13, 2026
+- [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1) — checked Dec 28, 2026
+- [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
 - [Newton Ordinance C-67: Residential Facade Build Out Ratio](https://www.newtonma.gov/home/showpublisheddocument/134077/638995889903500000) — checked Dec 28, 2026
-- [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What rules apply to adding an attached garage in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-attached-garage-addition/

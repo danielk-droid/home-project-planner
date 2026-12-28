@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/massachusetts-homeowner-permit-exemption/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Construction Supervisors](https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors); [Massachusetts HIC Homeowner Resources](https://www.mass.gov/info-details/hic-homeowner-resources)
@@ -21,7 +21,7 @@ Official source: [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Constructi
 
 ### Does the homeowner exemption mean I can do regulated work without a building permit?
 
-No. The exemption concerns construction-supervisor licensing; it does not eliminate the underlying building permit or applicable code requirements. (Source: [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Construction Supervisors](https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors); [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+No. The exemption concerns construction-supervisor licensing; it does not eliminate the underlying building permit or applicable code requirements. (Source: [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Construction Supervisors](https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors); [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## What to confirm with the City
 
@@ -34,13 +34,13 @@ No. The exemption concerns construction-supervisor licensing; it does not elimin
 
 ## Sources
 
-- [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Construction Supervisors](https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors) — checked Nov 13, 2026
-- [Massachusetts HIC Homeowner Resources](https://www.mass.gov/info-details/hic-homeowner-resources) — checked Nov 13, 2026
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [780 CMR Tenth Edition, Chapter 110.R5, Licensing of Construction Supervisors](https://www.mass.gov/regulations/780-CMR-tenth-edition-chapter-110r5-licensing-of-construction-supervisors) — checked Dec 28, 2026
+- [Massachusetts HIC Homeowner Resources](https://www.mass.gov/info-details/hic-homeowner-resources) — checked Dec 28, 2026
+- [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “When can a Newton homeowner pull their own building permit?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-homeowner-permit-exemption/
+Suggested citation: Home Project Planner. “When can a Newton homeowner pull their own building permit?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-homeowner-permit-exemption/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

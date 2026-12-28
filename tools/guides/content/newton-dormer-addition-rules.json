@@ -3,32 +3,90 @@
  "cluster": "Zoning rules",
  "eyebrow": "DORMERS",
  "h1": "What are the zoning and permit limits for roof dormers in Newton, MA?",
- "title": "Newton Dormer Rules: Roof Alterations, Half-Stories and Setbacks",
- "description": "Understand how dormers can affect building permits, roof height, attic use, and Newton's half-story zoning definition.",
- "short_answer": "A dormer that changes a roof or building structure should be reviewed by Newton ISD and checked against the property's zoning rules. Newton defines a half-story using the amount of floor area with a ceiling height of at least 7 feet under a sloping roof. The official sources reviewed do not establish one universal dormer-width limit for all Newton houses.",
+ "title": "Newton Dormer Rules: Width, Setback and Height Limits",
+ "description": "Newton dormers can be up to 50% of the roof plane, 3 feet in from the end wall and no higher than the ridge. See the limits and exceptions.",
+ "short_answer": "Newton limits dormers above the second story of one- and two-family homes. A dormer can be no wider than 50% of the roof plane, must sit at least 3 feet in from the end wall, and can’t rise above the main ridge. A special permit can allow more. You also need a building permit.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-doc-29823-2"
+  "ord",
+  "ma-r105-1"
  ],
  "sections": [
   {
-   "heading": "Building permit",
+   "heading": "Dormer limits (Sec. 1.5.4.G)",
    "facts": [
     {
-     "text": "The state building code requires a permit for regulated construction and alteration of a building.",
+     "text": "These limits apply to dormers above the second story in one- and two-family homes, and to dormers in accessory structures.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ord"
+     ]
+    },
+    {
+     "text": "One dormer can be up to 50% of the widest uninterrupted roof plane, not counting overhangs.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Several dormers on the same side of the roof can’t total more than 50% of the length of the wall below.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "The side wall must be at least 3 feet from the plane of the nearest end wall.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "No dormer can rise above the main ridgeline.",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "The roof overhang must continue between the dormer and the story below.",
+     "sources": [
+      "ord"
      ]
     }
    ]
   },
   {
-   "heading": "Half-story treatment",
+   "heading": "Attics and half stories",
    "facts": [
     {
-     "text": "Newton's half-story definition uses the area with a ceiling height of 7 feet or greater under a sloping roof compared with the floor area of the story below.",
+     "text": "A half story is a story under a sloping roof where the area with a ceiling of 7 feet or more is less than two-thirds of the story below. A dormer can push an attic past that line.",
      "sources": [
-      "nwt-doc-29823-2"
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Older, nonconforming homes",
+   "facts": [
+    {
+     "text": "On a lawful nonconforming home, dormers that stay at or below the existing roof peak and add no more than 400 sq ft can count as minor changes, if the other conditions in Sec. 7.8.2.B are met.",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Permits",
+   "facts": [
+    {
+     "text": "The state residential code requires a building permit before you construct, enlarge, alter, repair, move or demolish a building.",
+     "sources": [
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -36,10 +94,24 @@
  ],
  "qa": [
   {
-   "q": "Does a dormer automatically make an attic a full story?",
-   "a": "Not automatically. The zoning definition depends on the qualifying ceiling-height area and the area of the story below. The design must be measured against the current ordinance.",
+   "q": "How wide can a dormer be in Newton?",
+   "a": "Up to 50% of the widest uninterrupted roof plane. If one side of the roof has several dormers, together they can’t exceed 50% of the wall below (Sec. 1.5.4.G).",
    "sources": [
-    "nwt-doc-29823-2"
+    "ord"
+   ]
+  },
+  {
+   "q": "Can I get approval for a wider dormer?",
+   "a": "A special permit from the City Council can allow more (Sec. 1.5.4.G).",
+   "sources": [
+    "ord"
+   ]
+  },
+  {
+   "q": "Does a dormer make my attic a full story?",
+   "a": "It can. If two-thirds or more of the area below has a 7-foot ceiling in the attic, the attic is no longer a half story.",
+   "sources": [
+    "ord"
    ]
   }
  ],
@@ -48,13 +120,12 @@
   "newton-half-story-definition",
   "newton-second-story-addition"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "The applicable dormer-width and roof-form rules for the zoning district",
-   "Whether the dormer changes the half-story calculation",
-   "Whether the dormer affects building height or a required setback",
-   "Whether the work changes the home's floor-area ratio",
+   "Which roof plane and wall the City will measure",
+   "Whether the dormer turns a half story into a full story",
+   "Whether the new space keeps you under your floor area ratio limit",
    "Whether historic review applies"
   ],
   "office": "planning"

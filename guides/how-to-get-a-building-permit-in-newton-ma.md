@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
 - Topic: Permit process
-- Updated: December 27, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits); [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564)
@@ -19,6 +19,13 @@ Official source: [Building Permits](https://www.newtonma.gov/government/inspecti
 - Check zoning, and include a recorded special permit or variance when one applies. (Source: [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564))
 - Inspectors review applications, then approve and issue permits. (Source: [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits))
 - Arrange the required inspections. All permits require a final inspection. (Source: [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376))
+
+## Which application to pick
+
+- Building Permit: additions, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Roof & Siding: all roof or siding work. Windows/Doors: all window or door work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Zoning Permit: driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Separate applications cover electrical, plumbing, gas, sheet metal (HVAC), solar, pools, insulation and demolition. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Fees
 
@@ -59,16 +66,17 @@ City Hall, 1000 Commonwealth Ave, second floor, Room 202. Phone (617) 796-1060. 
 
 ## Sources
 
-- [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits) — checked Dec 27, 2026
-- [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) — checked Nov 13, 2026
+- [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits) — checked Dec 28, 2026
+- [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
-- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
-- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
+- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Dec 28, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 28, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “How do I get a building permit in Newton, MA?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
+Suggested citation: Home Project Planner. “How do I get a building permit in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-get-a-building-permit-in-newton-ma/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

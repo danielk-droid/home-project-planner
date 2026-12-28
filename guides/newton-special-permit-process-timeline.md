@@ -4,28 +4,32 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-special-permit-process-timeline/
 - Topic: Zoning relief & appeals
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
+Official source: [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
 
 ## State hearing deadline
 
-- Massachusetts General Laws Chapter 40A, Section 9 sets a general 65-day deadline for the special-permit public hearing after filing. (Source: [https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
+- Massachusetts General Laws Chapter 40A, Section 9 sets a general 65-day deadline for the special-permit public hearing after filing. (Source: [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
 
 ## State decision deadline
 
-- The statute sets a general 90-day period for the decision after the public hearing, subject to a written extension agreement. (Source: [https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
+- The statute sets a general 90-day period for the decision after the public hearing, subject to a written extension agreement. (Source: [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
 
 ## Newton's review process
 
 - Newton's special-permit process involves an application to the City Council and a public hearing before the Land Use Committee. (Source: [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use))
 
+## How long the approval lasts
+
+- State law lets a special permit lapse if it isn’t used within a set time, which can be no more than 3 years. (Source: [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
+
 ## Questions and answers
 
 ### Does the 65-day deadline mean a Newton special permit is always finished within 65 days?
 
-No. The 65-day period is the general statutory deadline for holding the public hearing after filing. The decision period follows the hearing, and written extensions may be agreed. (Source: [https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
+No. The 65-day period is the general statutory deadline for holding the public hearing after filing. The decision period follows the hearing, and written extensions may be agreed. (Source: [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9))
 
 ## What to confirm with the City
 
@@ -38,11 +42,11 @@ No. The 65-day period is the general statutory deadline for holding the public h
 
 ## Sources
 
-- [https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9) — checked Nov 13, 2026
-- [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Nov 13, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 9](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9) — checked Dec 28, 2026
+- [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “How long does a City Council or ZBA special permit take in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-special-permit-process-timeline/
+Suggested citation: Home Project Planner. “How long does a City Council or ZBA special permit take in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-special-permit-process-timeline/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

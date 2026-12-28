@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-water-sewer-connection-fees/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Updating and Repairing Water and Sewer Services](https://www.newtonma.gov/government/public-works/updating-and-repairing-water-sewer-services)
@@ -16,6 +16,11 @@ Official source: [Newton Updating and Repairing Water and Sewer Services](https:
 ## Engineering permit and inspection
 
 - Newton states that the private utility contractor must obtain an Engineering permit and have the work inspected by the Engineering Division. (Source: [Newton Updating and Repairing Water and Sewer Services](https://www.newtonma.gov/government/public-works/updating-and-repairing-water-sewer-services))
+
+## Sewer and older homes
+
+- Renewing a sewer line takes an Engineering permit pulled by a bonded, insured contractor. Lining the pipe is allowed with camera inspections before and after. (Source: [Newton Updating and Repairing Water and Sewer Services](https://www.newtonma.gov/government/public-works/updating-and-repairing-water-sewer-services))
+- If your house was built before 1970 and you gut more than half of it or add more than 1,000 sq ft, the City’s checklist requires new water and sewer services. (Source: [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564))
 
 ## Questions and answers
 
@@ -35,11 +40,12 @@ No. Newton says the Utilities Division generates a cost estimate for the propose
 
 ## Sources
 
-- [Newton Updating and Repairing Water and Sewer Services](https://www.newtonma.gov/government/public-works/updating-and-repairing-water-sewer-services) — checked Nov 13, 2026
-- [Newton Public Works, Utilities Division](https://www.newtonma.gov/government/public-works) — checked Nov 13, 2026
+- [Newton Updating and Repairing Water and Sewer Services](https://www.newtonma.gov/government/public-works/updating-and-repairing-water-sewer-services) — checked Dec 28, 2026
+- [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) — checked Dec 28, 2026
+- [Newton Public Works, Utilities Division](https://www.newtonma.gov/government/public-works) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “How do water and sewer connection or upgrade permits work in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-water-sewer-connection-fees/
+Suggested citation: Home Project Planner. “How do water and sewer connection or upgrade permits work in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-water-sewer-connection-fees/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

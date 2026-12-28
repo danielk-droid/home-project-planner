@@ -3,19 +3,37 @@
  "cluster": "Trees &amp; Historic",
  "eyebrow": "TREE REPLACEMENT",
  "h1": "What are the tree replacement and mitigation payment rules in Newton, MA?",
- "title": "Newton Tree Replacement Rules: Replacement Inches and Payments",
- "description": "Understand how Newton calculates replacement planting and when an applicant may make a payment instead of planting replacement trees.",
- "short_answer": "Newton's Tree Preservation Ordinance uses replacement inches based on the diameter of the removed tree. The City allows an applicant to plant replacement trees, make a payment in lieu of planting, or use a combination. The exact payment amount must be confirmed from the current City schedule; it should not be estimated from replacement inches alone.",
+ "title": "Newton Tree Removal Cost: Replacement and Payment Table",
+ "description": "Newton’s 2024 table charges $5,180 for a 14-inch tree and $18,200 for a 40-inch one if you don’t replant. See the replacement rules.",
+ "short_answer": "You replace the trunk inches you remove, or pay the City. The 2024 table charges $5,180 for a 14-inch tree and $18,200 for a 40-inch tree. Bigger trees need more replacement inches. You can also mix planting and payment.",
  "short_answer_sources": [
   "nwt-doc-117200",
   "tree"
  ],
  "sections": [
   {
-   "heading": "Replacement-inch calculation",
+   "heading": "Replacement inches",
    "facts": [
     {
-     "text": "Newton's replacement table bases the required replacement inches on the size of the removed tree. Its examples show that a 14-inch tree requires 14 replacement inches and a 26-inch tree requires 39 replacement inches.",
+     "text": "Trees 6 to 24 inches: 1 replacement inch per inch removed.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "25 to 39 inches: 1.5 per inch.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "40 to 55 inches: 2 per inch.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "56 inches and up: 3 per inch.",
      "sources": [
       "nwt-doc-117200"
      ]
@@ -23,10 +41,28 @@
    ]
   },
   {
-   "heading": "Payment instead of planting",
+   "heading": "Payment instead of planting (2024 table)",
    "facts": [
     {
-     "text": "Newton allows an applicant to make a payment to the City in lieu of planting replacement trees, or to combine planting and payment.",
+     "text": "6-inch tree: $2,220. 14-inch: $5,180. 24-inch: $8,880.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "25-inch tree: $9,875. 26-inch: $10,270. 40-inch: $18,200. 56-inch: $33,600.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "For 57 inches and up, the table says to see the Tree Warden.",
+     "sources": [
+      "nwt-doc-117200"
+     ]
+    },
+    {
+     "text": "You can plant, pay, or do both.",
      "sources": [
       "nwt-doc-117200"
      ]
@@ -36,8 +72,15 @@
  ],
  "qa": [
   {
-   "q": "Is the replacement requirement always one inch planted for each inch removed?",
-   "a": "No. Newton's replacement table increases the required replacement inches for larger trees, so the calculation is not always one-for-one.",
+   "q": "How much does it cost to remove a tree in Newton?",
+   "a": "If you pay instead of replanting, the 2024 table lists $5,180 for a 14-inch tree and $9,875 for a 25-inch tree, on top of the permit fee.",
+   "sources": [
+    "nwt-doc-117200"
+   ]
+  },
+  {
+   "q": "Is it always one inch planted for each inch removed?",
+   "a": "No. That’s only for trees up to 24 inches. Larger trees need 1.5, 2 or 3 inches for each inch removed.",
    "sources": [
     "nwt-doc-117200"
    ]
@@ -48,14 +91,12 @@
   "newton-total-demolition-permit",
   "newton-stormwater-management-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "The current replacement-inch calculation for the specific tree size",
-   "The current payment-per-inch rate and payment destination",
-   "Whether the City requires planting, payment, or a combination",
-   "The permitted tree species, size, and planting location",
-   "Whether a tree warden determination is required for the tree"
+   "Whether the City has a newer payment table than 2024",
+   "Whether your tree qualifies for an exemption permit",
+   "Which species, sizes and planting spots are accepted"
   ],
   "office": "nwt-parks-recreation-culture-urban-forestry"
  }

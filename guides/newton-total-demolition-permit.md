@@ -15,6 +15,7 @@ Official source: [Demolition Requirements (Complete Structure)](https://www.newt
 - Get a written report from a certified pest control company. It must show a clean survey within 14 days of applying, or at least 14 days of baiting if there was rodent activity. (Source: [Demolition Requirements (Complete Structure)](https://www.newtonma.gov/Home/ShowDocument?id=29397))
 - Get official notice that utilities such as electric, gas, telephone and cable are disconnected. (Source: [Demolition Requirements (Complete Structure)](https://www.newtonma.gov/Home/ShowDocument?id=29397))
 - Provide a stamped plot plan showing existing structures and grades. (Source: [Demolition Requirements (Complete Structure)](https://www.newtonma.gov/Home/ShowDocument?id=29397))
+- NewGov’s Demo Application covers full demolition, interior-only demolition and pool demolition. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## City sign-offs
 
@@ -47,9 +48,10 @@ No. Newton's process evaluates historical significance and whether the structure
 ## Sources
 
 - [Demolition Requirements (Complete Structure)](https://www.newtonma.gov/Home/ShowDocument?id=29397) — checked Dec 28, 2026
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
+- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What is the permit process and timeline to tear down a house in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-total-demolition-permit/

@@ -48,6 +48,12 @@
    "heading": "Front setback averaging",
    "facts": [
     {
+     "text": "Your house doesn’t have to sit farther back than the average of the nearest lot on each side (Sec. 1.5.3.B).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
      "text": "Averaging applies only to the front setback, and no part of a residential building may be closer than 10 feet to the street line (Sec. 1.5.3.B).",
      "sources": [
       "ord"
@@ -100,5 +106,5 @@
   "newton-building-height-limits",
   "how-much-can-i-build-on-my-lot"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-28"
 }

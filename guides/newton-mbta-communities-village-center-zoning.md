@@ -34,8 +34,8 @@ No. Newton says the overlay expands development rights and does not require new 
 
 ## Sources
 
-- [Newton Village Center Overlay District](https://www.newtonma.gov/government/planning/zoning/village-center-overlay-district-vcod) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Newton Village Center Overlay District](https://www.newtonma.gov/government/planning/zoning/village-center-overlay-district-vcod) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How does Newton's Village Center Overlay District affect residential properties?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-mbta-communities-village-center-zoning/

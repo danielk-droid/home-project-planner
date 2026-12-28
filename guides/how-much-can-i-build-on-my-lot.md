@@ -27,7 +27,7 @@ Height limits cap building height, and some districts also cap the number of sto
 
 ## How HPP screens these for Newton properties
 
-For supported Newton zoning districts, HPP compares the measurements you enter with the dimensional limits in [Newton Zoning Ordinance Secs. 1.5, 3.1.3 and 3.1.9](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000):
+For supported Newton zoning districts, HPP compares the measurements you enter with the dimensional limits in [Newton Zoning Ordinance Secs. 1.5, 3.1.3 and 3.1.9](https://www.newtonma.gov/home/showpublisheddocument/29823):
 
 - Side and rear setbacks against the minimum principal-building setback.
 
@@ -43,11 +43,11 @@ A result showing no exceedance screens only the numbers you entered. It is not a
 
 ## Sources
 
-- [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000)
+- [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823)
 - [Residential FAR Calculator and Guidance](https://apps2.newtonma.gov/apps/far/)
 - [Parcels GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/47)
 - [Zoning GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/24)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

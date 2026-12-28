@@ -5,7 +5,7 @@
  "h1": "What lead paint containment rules apply when renovating an older Newton home?",
  "title": "Massachusetts Lead-Safe Renovation Rules for Older Newton Homes",
  "description": "Learn when paid renovation work in pre-1978 housing must be performed by a licensed lead-safe renovation contractor.",
- "short_answer": "Massachusetts requires lead-safe renovation work by a licensed lead-safe renovation contractor when paid work in a pre-1978 home disturbs more than 6 square feet of painted surface per room indoors or more than 20 square feet outdoors. A lead-safe renovation project is different from a deleading project. Confirm which rules apply before disturbing painted surfaces.",
+ "short_answer": "In a pre-1978 home, paid work needs a licensed lead-safe renovation contractor if it disturbs more than 6 sq ft of painted surface per room indoors or more than 20 sq ft outdoors. Window replacement and partial demolition of painted surfaces count too. This is different from a deleading project.",
  "short_answer_sources": [
   "ma-lead-safe-renovation-for-homeowners"
  ],
@@ -15,6 +15,18 @@
    "facts": [
     {
      "text": "Massachusetts applies its lead-safe renovation requirements to paid work in pre-1978 housing when more than 6 square feet of painted surface per room is disturbed indoors or more than 20 square feet is disturbed outdoors.",
+     "sources": [
+      "ma-lead-safe-renovation-for-homeowners"
+     ]
+    },
+    {
+     "text": "Window replacement and partial demolition of painted surfaces are covered too, whatever the size.",
+     "sources": [
+      "ma-lead-safe-renovation-for-homeowners"
+     ]
+    },
+    {
+     "text": "The contractor must be licensed, with a certified supervisor on site.",
      "sources": [
       "ma-lead-safe-renovation-for-homeowners"
      ]
@@ -47,7 +59,7 @@
   "newton-siding-replacement-permit",
   "newton-total-demolition-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The home's construction year",

@@ -42,7 +42,7 @@ Work in or near wetland resource areas and their buffer zones is regulated under
 - [Floodplains GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41)
 - [Wetlands GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/27)
 - [Streams GIS Layer](https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/16)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

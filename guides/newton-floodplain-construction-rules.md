@@ -35,9 +35,9 @@ No. The sources reviewed do not establish that one threshold resolves every case
 
 ## Sources
 
-- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Nov 13, 2026
-- [Massachusetts State Building Code, 780 CMR](https://www.mass.gov/massachusetts-state-building-code-780-cmr) — checked Nov 13, 2026
-- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Nov 13, 2026
+- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Dec 28, 2026
+- [Massachusetts State Building Code, 780 CMR](https://www.mass.gov/massachusetts-state-building-code-780-cmr) — checked Dec 28, 2026
+- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What rules apply to building or renovating a home in a FEMA flood zone in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-floodplain-construction-rules/

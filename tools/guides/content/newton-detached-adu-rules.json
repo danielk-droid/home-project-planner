@@ -8,7 +8,7 @@
  "short_answer": "Newton allows a new detached ADU by right up to 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Certain existing accessory structures and owner-occupancy situations may qualify for a detached ADU up to 1,200 square feet, while a detached ADU up to 1,500 square feet requires a special permit. It can be up to 2.5 stories or 36 feet tall. A lower one, up to 1.5 stories and 22 feet, may sit 5 feet from the side and rear lines.",
  "short_answer_sources": [
   "newton-adu",
-  "nwt-doc-29823-4"
+  "ord"
  ],
  "sections": [
   {
@@ -29,7 +29,7 @@
      "text": "Newton identifies qualifying detached ADUs up to 1,200 square feet that may be permitted by right under stated conditions, and detached ADUs up to 1,500 square feet that require a special permit.",
      "sources": [
       "newton-adu",
-      "nwt-doc-29823-4"
+      "ord"
      ]
     }
    ]
@@ -54,6 +54,12 @@
      "sources": [
       "newton-adu"
      ]
+    },
+    {
+     "text": "A detached ADU up to 1.5 stories can get smaller setbacks by special permit (Sec. 6.7.1.E.4).",
+     "sources": [
+      "ord"
+     ]
     }
    ]
   }
@@ -72,7 +78,7 @@
   "newton-garage-conversion-adu",
   "newton-adu-special-permit-exceptions"
  ],
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the detached unit is new construction or uses an existing lawful accessory structure",

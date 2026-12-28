@@ -43,6 +43,17 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "How long the approval lasts",
+   "facts": [
+    {
+     "text": "State law lets a special permit lapse if it isn’t used within a set time, which can be no more than 3 years.",
+     "sources": [
+      "mgl-40a-9"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -58,7 +69,7 @@
   "newton-zoning-variance-hardship-rules",
   "newton-abutter-notification-public-hearing"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the application is complete and accepted for filing",

@@ -34,8 +34,8 @@ Not necessarily. Newton advises property owners to verify that required permits 
 
 ## Sources
 
-- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
-- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
+- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---

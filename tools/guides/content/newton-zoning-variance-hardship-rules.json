@@ -2,19 +2,32 @@
  "slug": "newton-zoning-variance-hardship-rules",
  "cluster": "Zoning relief &amp; appeals",
  "eyebrow": "ZONING VARIANCES",
- "h1": "What legal hardship standard is required to get a zoning variance in Newton, MA?",
- "title": "Newton Zoning Variances: The Legal Hardship Test",
- "description": "Review the three statutory findings a zoning authority must make before granting a variance.",
- "short_answer": "Massachusetts General Laws Chapter 40A, Section 10 sets a strict variance test. The authority must find special circumstances involving the soil conditions, shape, or topography of the land or structure; substantial hardship from literal enforcement; and that relief can be granted without substantial detriment to the public good or substantial derogation from zoning's purpose. A variance is not simply permission to avoid an inconvenient rule.",
+ "h1": "What do you need to prove for a zoning variance in Newton, MA?",
+ "title": "Newton Zoning Variance: The New 2026 Test",
+ "description": "Massachusetts replaced the variance hardship test on July 1, 2026. See the new “practical difficulty” test and how long a variance lasts.",
+ "short_answer": "The test changed on July 1, 2026. State law now asks whether strictly enforcing the zoning rule would cause a “practical difficulty.” The old test required special soil, shape or topography plus substantial hardship. Newton’s ordinance still prints the old test, so ask the Zoning Board of Appeals how it applies the new one.",
  "short_answer_sources": [
-  "mgl-section10"
+  "mgl-section10",
+  "ord"
  ],
  "sections": [
   {
-   "heading": "Special land or structure conditions",
+   "heading": "The state test since July 1, 2026",
    "facts": [
     {
-     "text": "The statute requires circumstances relating to soil conditions, shape, or topography that particularly affect the land or structure and do not generally affect the zoning district.",
+     "text": "The board must find that strictly enforcing the rule would cause a practical difficulty.",
+     "sources": [
+      "mgl-section10"
+     ]
+    },
+    {
+     "text": "It weighs the benefit to you and the public, including housing production, against harm to the neighborhood’s health, safety and welfare.",
+     "sources": [
+      "mgl-section10"
+     ]
+    },
+    {
+     "text": "It may also consider soil, shape or topography, financial hardship, whether another method would work, and whether you caused the difficulty yourself.",
      "sources": [
       "mgl-section10"
      ]
@@ -22,10 +35,33 @@
    ]
   },
   {
-   "heading": "Hardship and public-good findings",
+   "heading": "What Newton’s ordinance still says",
    "facts": [
     {
-     "text": "The authority must find substantial hardship from literal enforcement and determine that relief can be granted without substantial detriment to the public good or substantial derogation from the ordinance's purpose.",
+     "text": "Newton’s ordinance, last amended August 12, 2026, still prints the older test: special soil, shape or topography, substantial hardship, and no substantial harm to the public good (Sec. 7.6.1).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Variances are heard by the Zoning Board of Appeals (Sec. 7.6.1.A).",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How long a variance lasts",
+   "facts": [
+    {
+     "text": "You have 2 years to use a variance. Time spent getting other approvals or waiting on an appeal doesn’t count.",
+     "sources": [
+      "mgl-section10"
+     ]
+    },
+    {
+     "text": "The board can extend it by up to 2 more years if you apply before it runs out.",
      "sources": [
       "mgl-section10"
      ]
@@ -35,10 +71,18 @@
  ],
  "qa": [
   {
-   "q": "Is financial cost alone enough to prove a zoning variance hardship?",
-   "a": "The statute requires the specified land or structure circumstances as well as substantial hardship and the public-good findings. Financial cost alone is not the complete statutory test.",
+   "q": "Is financial cost enough to get a variance?",
+   "a": "Not by itself. The board may now consider financial hardship, but it must find a practical difficulty and weigh the benefits against harm to the neighborhood.",
    "sources": [
     "mgl-section10"
+   ]
+  },
+  {
+   "q": "Do I still have to prove an unusual lot?",
+   "a": "Under the new state law, soil, shape and topography are things the board may consider, not a required finding. Newton’s printed ordinance still lists them, so confirm with the board.",
+   "sources": [
+    "mgl-section10",
+    "ord"
    ]
   }
  ],
@@ -47,14 +91,12 @@
   "newton-special-permit-process-timeline",
   "newton-abutter-notification-public-hearing"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the requested relief is legally eligible for a variance",
-   "Which soil, shape, or topography conditions affect the property",
-   "Whether the hardship is specific to the property rather than the zoning district generally",
-   "Whether a special permit or by-right design is an alternative",
-   "The current Newton application, hearing, and filing requirements"
+   "How the Zoning Board of Appeals applies the July 1, 2026 state law",
+   "Whether a special permit or a by-right design would work instead",
+   "The current application, fee and hearing dates"
   ],
   "office": "planning"
  }

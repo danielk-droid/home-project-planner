@@ -3,33 +3,56 @@
  "cluster": "Permits by project",
  "eyebrow": "SIDING",
  "h1": "Do I need a permit to replace siding in Newton, MA?",
- "title": "Newton Siding Replacement Permits: Repairs and Historic Review",
- "description": "Learn how ordinary siding repairs differ from larger exterior renovation work and when Newton historic review applies.",
- "short_answer": "The state building code exempts ordinary repairs, but the exact permit requirement for full siding replacement depends on the work being performed. Newton has a roofing and siding permit application category. Properties in a Local Historic District must obtain historic review for exterior changes, including siding replacement.",
+ "title": "Newton Siding Permit: What You Need",
+ "description": "Yes, siding work in Newton needs a permit. See which application to use, plus the historic district and lead paint rules.",
+ "short_answer": "Yes. NewGov’s Roof & Siding Application covers all siding work, and the state’s permit chart lists siding as needing a building permit. In a local historic district, you also need historic review.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "isd",
-  "nhc"
+  "isd-portal",
+  "ma-hic-contractor-resources",
+  "nwt-historic-preservation-submit-an-application"
  ],
  "sections": [
   {
-   "heading": "Ordinary siding repairs",
+   "heading": "Permit",
    "facts": [
     {
-     "text": "The state building code exempts ordinary repairs from its permit application requirement. It does not define every possible siding replacement project as an ordinary repair.",
+     "text": "NewGov’s Roof & Siding Application is for “all roof and/or siding work.”",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "The state chart, which is general guidance, says siding needs a building permit and a contractor with at least a window/siding CSL.",
+     "sources": [
+      "ma-hic-contractor-resources"
      ]
     }
    ]
   },
   {
-   "heading": "Historic property review",
+   "heading": "Historic review",
    "facts": [
     {
-     "text": "Newton's historic preservation guidance says even small repairs and replacements such as siding may require review by preservation staff or the district commission.",
+     "text": "Exterior changes in a local historic district need a Historic District Application.",
      "sources": [
-      "nhc"
+      "nwt-historic-preservation-submit-an-application"
+     ]
+    },
+    {
+     "text": "In-kind repairs may qualify for administrative approval.",
+     "sources": [
+      "hdc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Older homes",
+   "facts": [
+    {
+     "text": "In a pre-1978 home, paid work that disturbs more than 20 sq ft of painted surface outdoors must follow lead-safe renovation rules.",
+     "sources": [
+      "ma-lead-safe-renovation-for-homeowners"
      ]
     }
    ]
@@ -37,10 +60,10 @@
  ],
  "qa": [
   {
-   "q": "Can I replace siding without historic review if I use the same material?",
-   "a": "Do not assume so. Newton says small siding repairs and replacements in Local Historic Districts require preservation review; staff can determine whether the work qualifies for an administrative approval.",
+   "q": "Can I replace siding in a historic district with the same material?",
+   "a": "You still need to apply. In-kind work may get administrative approval.",
    "sources": [
-    "nhc"
+    "hdc"
    ]
   }
  ],
@@ -49,7 +72,7 @@
   "newton-window-replacement-permit",
   "newton-historic-landmark-regulations"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the work is a minor repair or full re-siding",

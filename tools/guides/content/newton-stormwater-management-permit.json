@@ -3,31 +3,61 @@
  "cluster": "Environment",
  "eyebrow": "STORMWATER",
  "h1": "When does a residential project trigger a Newton Stormwater Management Permit?",
- "title": "Newton Stormwater Permits: Land Disturbance and Impervious Area",
- "description": "Review the published Newton land-disturbance and new-impervious-area thresholds that can trigger stormwater review.",
- "short_answer": "Newton's stormwater ordinance requires a permit before certain land-disturbance projects that could disturb more than 5,000 square feet. It also identifies residential projects creating 401 to 1,000 square feet of new impervious area as a minor stormwater-review category. Other triggers include certain retaining walls and trench excavation requiring dewatering.",
+ "title": "Newton Stormwater Permit: The 401 Sq Ft Trigger",
+ "description": "Newton requires a stormwater permit for 401 sq ft of new hard surface or more than 5,000 sq ft of disturbed land. See the minor and major limits.",
+ "short_answer": "You need a stormwater permit if you could disturb more than 5,000 sq ft of land or add 401 sq ft or more of roof, paving or other hard surface. Some retaining walls and pumping out trenches also trigger one. Get it before you start work.",
  "short_answer_sources": [
-  "nwt-doc-104834"
+  "nwt-ch29"
  ],
  "sections": [
   {
-   "heading": "Land disturbance threshold",
+   "heading": "What triggers a permit (§29-148)",
    "facts": [
     {
-     "text": "Newton's ordinance lists projects that will or could disturb more than 5,000 square feet of land as requiring a stormwater management and erosion control permit.",
+     "text": "Disturbing more than 5,000 sq ft of land.",
      "sources": [
-      "nwt-doc-104834"
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Minor permit: 401 to 1,000 sq ft of new impervious area.",
+     "sources": [
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Minor permit: residential development or redevelopment with four or fewer units that disturbs less than half an acre.",
+     "sources": [
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Minor permit: a new retaining wall needed because of a grade change, unless a special permit already approved it.",
+     "sources": [
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Minor permit: digging a trench that has to be pumped out.",
+     "sources": [
+      "nwt-ch29"
+     ]
+    },
+    {
+     "text": "Major permit: anything above those limits.",
+     "sources": [
+      "nwt-ch29"
      ]
     }
    ]
   },
   {
-   "heading": "New impervious area",
+   "heading": "Exemptions",
    "facts": [
     {
-     "text": "The ordinance lists residential development or redevelopment creating 401 to 1,000 square feet of new impervious area as a minor stormwater management category.",
+     "text": "The Commissioner of Public Works can set exemptions in the City’s stormwater rules.",
      "sources": [
-      "nwt-doc-104834"
+      "nwt-ch29"
      ]
     }
    ]
@@ -35,10 +65,10 @@
  ],
  "qa": [
   {
-   "q": "Can a small residential project trigger stormwater review even when it disturbs less than 5,000 square feet?",
-   "a": "Yes. The ordinance separately lists certain residential projects creating 401 to 1,000 square feet of new impervious area as a minor stormwater category.",
+   "q": "Does a small project need a stormwater permit?",
+   "a": "It can. Adding 401 sq ft of roof or paving is enough, even if you disturb less than 5,000 sq ft.",
    "sources": [
-    "nwt-doc-104834"
+    "nwt-ch29"
    ]
   }
  ],
@@ -47,7 +77,7 @@
   "newton-patio-walkway-permit",
   "newton-buffer-zone-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The total land-disturbance area",

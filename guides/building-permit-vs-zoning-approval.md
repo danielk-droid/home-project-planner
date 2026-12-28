@@ -17,7 +17,7 @@ Building permits apply the building code: structure, fire safety, egress, energy
 
 Zoning is a local ordinance. It controls use (for example, one-family or two-family) and dimensions: setbacks, lot coverage, floor area ratio (FAR), height and stories. Interior work that stays inside the existing building often raises few zoning questions. Anything that expands the footprint, adds height, or adds floor area usually does.
 
-If a design does not meet the zoning dimensions, the options are usually to redesign or to seek zoning relief, such as a variance or special permit. That process has its own timeline and public steps.
+If a design does not meet the zoning dimensions, the options are usually to redesign or to seek zoning relief, such as a variance or special permit. That process has its own timeline and public steps. Massachusetts changed its variance test on July 1, 2026. Boards now look for a “practical difficulty” instead of the older hardship test ([M.G.L. c.40A §10](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section10)).
 
 ## Which comes first?
 
@@ -25,7 +25,7 @@ Check zoning first on any project that expands the house. A code-compliant set o
 
 ## How this works in Newton, Massachusetts
 
-- Newton's dimensional controls are in the [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000). Its Inspectional Services Department ([ISD](https://www.newtonma.gov/government/inspectional-services)) handles building permits and zoning review for permits.
+- Newton's dimensional controls are in the [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823). Its Inspectional Services Department ([ISD](https://www.newtonma.gov/government/inspectional-services)) handles building permits and zoning review for permits.
 
 - Planning applications and forms, including those for zoning relief, are published by [Newton Planning & Development](https://www.newtonma.gov/government/planning).
 
@@ -34,10 +34,10 @@ Check zoning first on any project that expands the house. A code-compliant set o
 ## Sources
 
 - [Massachusetts State Building Code — 780 CMR](https://www.mass.gov/massachusetts-state-building-code-780-cmr)
-- [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000)
+- [Newton Zoning Ordinance, Chapter 30 (Secs. 1.5, 3.1.3, 3.1.9)](https://www.newtonma.gov/home/showpublisheddocument/29823)
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
 - [Planning & Development](https://www.newtonma.gov/government/planning)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

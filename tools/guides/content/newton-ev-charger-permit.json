@@ -3,28 +3,35 @@
  "cluster": "Permits by project",
  "eyebrow": "EV CHARGERS",
  "h1": "Do I need an electrical permit to install an EV home charger in Newton, MA?",
- "title": "Newton EV Charger Permits: Home Electrical Installation Rules",
- "description": "Check Newton's electrical permit process before adding a home charging circuit or charging equipment.",
- "short_answer": "Installing a home EV charger involves electrical work that should be reviewed through Newton ISD's electrical permit process. Newton provides a separate electrical application and requires the appropriate signed license documentation. Confirm the exact permit and inspection requirements for the charger's voltage, circuit, and installation location.",
+ "title": "Newton EV Charger Permit: What You Need",
+ "description": "A home EV charger in Newton needs an electrical permit. See who applies, what it costs and what your electrician submits.",
+ "short_answer": "Yes, you need an electrical permit. NewGov requires one for any new wiring, electrical appliance or electrical service. A licensed electrician applies online.",
  "short_answer_sources": [
-  "nwt-inspectional-services-plumbing-gas-and-electrical",
-  "isd"
+  "isd-portal",
+  "elec"
  ],
  "sections": [
   {
-   "heading": "Electrical permit process",
+   "heading": "Electrical permit",
    "facts": [
     {
-     "text": "Newton ISD administers electrical permits through its trade-permit process and lists signed license documentation among the required application materials.",
+     "text": "NewGov says an electrical permit is required when installing any electrical wiring, electrical appliances or electrical services.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "isd-portal"
      ]
-    }
-   ]
-  },
-  {
-   "heading": "Inspection",
-   "facts": [
+    },
+    {
+     "text": "The application needs a signed electrical license and proof of liability insurance.",
+     "sources": [
+      "elec"
+     ]
+    },
+    {
+     "text": "Electrical permits cost $20 per $1,000 of estimated cost, with a $50 residential minimum.",
+     "sources": [
+      "fees"
+     ]
+    },
     {
      "text": "Newton requires a final inspection for all permits.",
      "sources": [
@@ -36,10 +43,10 @@
  ],
  "qa": [
   {
-   "q": "Does Newton publish a separate EV-charger permit threshold?",
-   "a": "The sources reviewed do not establish a separate EV-charger threshold. Confirm the electrical permit application and inspection requirements with Newton ISD.",
+   "q": "Is there an exemption for a small charger?",
+   "a": "We found none on the City’s pages. A plug-in charger on an existing outlet adds no wiring, so ask if that’s your plan.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "isd-portal"
    ]
   }
  ],
@@ -48,7 +55,7 @@
   "newton-generator-installation-permit",
   "newton-heat-pump-mini-split-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether a dedicated circuit or panel work is needed",

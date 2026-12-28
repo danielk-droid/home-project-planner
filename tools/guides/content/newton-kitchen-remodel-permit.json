@@ -3,32 +3,63 @@
  "cluster": "Permits by project",
  "eyebrow": "KITCHEN REMODELS",
  "h1": "What permits do I need to remodel a kitchen in Newton, MA?",
- "title": "Newton Kitchen Remodel Permits: Building, Electrical, Plumbing and Gas",
- "description": "Learn why a kitchen remodel may involve more than one permit and which trade work should be confirmed with Newton ISD.",
- "short_answer": "A kitchen remodel that changes the building or regulated equipment may require a building permit. Electrical, plumbing, and gas work are handled through separate Newton trade-permit applications. The exact permit list depends on whether the project changes wiring, plumbing, gas piping, walls, or the room layout.",
+ "title": "Newton Kitchen Remodel Permits: What You Need",
+ "description": "A Newton kitchen remodel needs permits for walls, plumbing, gas or wiring. New cabinets, counters and paint alone don’t need a building permit.",
+ "short_answer": "Yes, if you change walls, plumbing, gas or wiring. Remodeling uses a building permit, and each trade has its own. Swapping only cabinets, countertops, flooring or paint is exempt from the state building permit.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
-  "nwt-inspectional-services-plumbing-gas-and-electrical"
+  "isd-portal",
+  "ma-r105-2"
  ],
  "sections": [
   {
-   "heading": "Building permit review",
+   "heading": "Building permit",
    "facts": [
     {
-     "text": "The state building code requires an application and permit before regulated construction or alteration work begins.",
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Cabinets, countertops, painting, tiling and carpeting are exempt from the state building permit.",
+     "sources": [
+      "ma-r105-2"
      ]
     }
    ]
   },
   {
-   "heading": "Separate trade permits",
+   "heading": "Trade permits",
    "facts": [
     {
-     "text": "Newton ISD provides separate plumbing, gas, and electrical permit applications and requires the appropriate signed license documentation for those applications.",
+     "text": "Electrical, plumbing and gas work each have a separate NewGov application, filed by a licensed professional.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "isd-portal",
+      "elec",
+      "plumb"
+     ]
+    },
+    {
+     "text": "A gas permit is needed for new, moved or repaired gas piping, including for a stove.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Replacing or moving a faucet, valve or pipe is not a “minor repair” under state plumbing rules.",
+     "sources": [
+      "ma-plumb"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "All-electric rules",
+   "facts": [
+    {
+     "text": "Newton says major renovations and additions over 1,000 sq ft can no longer keep natural gas cooking, as of January 1, 2026.",
+     "sources": [
+      "energy"
      ]
     }
    ]
@@ -36,10 +67,11 @@
  ],
  "qa": [
   {
-   "q": "Does replacing kitchen cabinets automatically require every trade permit?",
-   "a": "No universal answer is established by the cited sources. The trade permits depend on whether the work includes regulated electrical, plumbing, or gas installations or alterations.",
+   "q": "Do new kitchen cabinets need a permit?",
+   "a": "Not by themselves. Cabinets and countertops are exempt from the state building permit. Moving plumbing, gas or wiring isn’t.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "ma-r105-2",
+    "isd-portal"
    ]
   }
  ],
@@ -48,7 +80,7 @@
   "newton-load-bearing-wall-permit",
   "newton-electrical-panel-upgrade-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the layout, walls, or structural members will change",

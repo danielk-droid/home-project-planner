@@ -4,10 +4,10 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-partial-demolition-rules/
 - Topic: Historic
-- Updated: December 27, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission); [https://www.newtonma.gov/how-do-i/view/frequently-asked-questions](https://www.newtonma.gov/how-do-i/view/frequently-asked-questions)
+Official source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
 
 ## Roof and exterior wall thresholds
 
@@ -35,12 +35,11 @@ Yes. Newton says an addition may qualify as partial demolition when it involves 
 
 ## Sources
 
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
-- [https://www.newtonma.gov/how-do-i/view/frequently-asked-questions](https://www.newtonma.gov/how-do-i/view/frequently-asked-questions) — checked Nov 13, 2026
-- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
+- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 28, 2026
+- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “When does an addition or remodel trigger Newton's demolition delay ordinance?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-partial-demolition-rules/
+Suggested citation: Home Project Planner. “When does an addition or remodel trigger Newton's demolition delay ordinance?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-partial-demolition-rules/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

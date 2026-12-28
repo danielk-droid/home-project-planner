@@ -1,44 +1,55 @@
-# What legal hardship standard is required to get a zoning variance in Newton, MA?
+# What do you need to prove for a zoning variance in Newton, MA?
 
-> Massachusetts General Laws Chapter 40A, Section 10 sets a strict variance test. The authority must find special circumstances involving the soil conditions, shape, or topography of the land or structure; substantial hardship from literal enforcement; and that relief can be granted without substantial detriment to the public good or substantial derogation from zoning's purpose. A variance is not simply permission to avoid an inconvenient rule.
+> The test changed on July 1, 2026. State law now asks whether strictly enforcing the zoning rule would cause a “practical difficulty.” The old test required special soil, shape or topography plus substantial hardship. Newton’s ordinance still prints the old test, so ask the Zoning Board of Appeals how it applies the new one.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-zoning-variance-hardship-rules/
 - Topic: Zoning relief & appeals
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10)
+Official source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
-## Special land or structure conditions
+## The state test since July 1, 2026
 
-- The statute requires circumstances relating to soil conditions, shape, or topography that particularly affect the land or structure and do not generally affect the zoning district. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- The board must find that strictly enforcing the rule would cause a practical difficulty. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- It weighs the benefit to you and the public, including housing production, against harm to the neighborhood’s health, safety and welfare. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- It may also consider soil, shape or topography, financial hardship, whether another method would work, and whether you caused the difficulty yourself. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
 
-## Hardship and public-good findings
+## What Newton’s ordinance still says
 
-- The authority must find substantial hardship from literal enforcement and determine that relief can be granted without substantial detriment to the public good or substantial derogation from the ordinance's purpose. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- Newton’s ordinance, last amended August 12, 2026, still prints the older test: special soil, shape or topography, substantial hardship, and no substantial harm to the public good (Sec. 7.6.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Variances are heard by the Zoning Board of Appeals (Sec. 7.6.1.A). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## How long a variance lasts
+
+- You have 2 years to use a variance. Time spent getting other approvals or waiting on an appeal doesn’t count. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- The board can extend it by up to 2 more years if you apply before it runs out. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
 
 ## Questions and answers
 
-### Is financial cost alone enough to prove a zoning variance hardship?
+### Is financial cost enough to get a variance?
 
-The statute requires the specified land or structure circumstances as well as substantial hardship and the public-good findings. Financial cost alone is not the complete statutory test. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+Not by itself. The board may now consider financial hardship, but it must find a practical difficulty and weigh the benefits against harm to the neighborhood. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+
+### Do I still have to prove an unusual lot?
+
+Under the new state law, soil, shape and topography are things the board may consider, not a required finding. Newton’s printed ordinance still lists them, so confirm with the board. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
-- Whether the requested relief is legally eligible for a variance
-- Which soil, shape, or topography conditions affect the property
-- Whether the hardship is specific to the property rather than the zoning district generally
-- Whether a special permit or by-right design is an alternative
-- The current Newton application, hearing, and filing requirements
+- How the Zoning Board of Appeals applies the July 1, 2026 state law
+- Whether a special permit or a by-right design would work instead
+- The current application, fee and hearing dates
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources
 
-- [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What legal hardship standard is required to get a zoning variance in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-zoning-variance-hardship-rules/
+Suggested citation: Home Project Planner. “What do you need to prove for a zoning variance in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-zoning-variance-hardship-rules/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

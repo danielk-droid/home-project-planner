@@ -17,7 +17,7 @@ Official source: [M.G.L. c.40A §1A](https://malegislature.gov/Laws/GeneralLaws/
 
 ## Newton's local limits
 
-- Newton's baseline for both internal and detached ADUs is 1,000 sq ft or 50% of the principal dwelling's gross floor area, whichever is less. A special permit can allow up to 1,200 sq ft for internal ADUs and 1,500 sq ft for detached ADUs (Ord. Sec. 6.7.1.D–E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+- Newton's baseline for both internal and detached ADUs is 1,000 sq ft or 50% of the principal dwelling's gross floor area, whichever is less. A special permit can allow up to 1,200 sq ft for internal ADUs and 1,500 sq ft for detached ADUs (Ord. Sec. 6.7.1.D–E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
@@ -31,7 +31,7 @@ State guidance says gross floor area includes basements, lofts and intermediate 
 
 ### Can a Newton ADU be bigger than 900 sq ft?
 
-Newton's ordinance sets a 1,000 sq ft / 50% baseline, with larger sizes by special permit (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+Newton's ordinance sets a 1,000 sq ft / 50% baseline, with larger sizes by special permit (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
@@ -40,11 +40,11 @@ Newton's ordinance sets a 1,000 sq ft / 50% baseline, with larger sizes by speci
 
 ## Sources
 
-- [M.G.L. c.40A §1A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section1A) — checked Nov 13, 2026
-- [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Nov 13, 2026
-- [Accessory Dwelling Unit FAQs (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-unit-adu-faqs) — checked Nov 13, 2026
-- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000) — checked Nov 13, 2026
-- [Accessory Dwelling Units (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-units) — checked Nov 13, 2026
+- [M.G.L. c.40A §1A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section1A) — checked Dec 28, 2026
+- [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Dec 28, 2026
+- [Accessory Dwelling Unit FAQs (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-unit-adu-faqs) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Accessory Dwelling Units (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-units) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How big can an ADU be in Massachusetts?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/how-big-can-an-adu-be-in-massachusetts/

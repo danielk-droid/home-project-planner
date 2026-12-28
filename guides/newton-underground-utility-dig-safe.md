@@ -34,8 +34,8 @@ No. The Massachusetts notice period is counted in business hours and excludes Sa
 
 ## Sources
 
-- [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe) — checked Nov 13, 2026
-- [Massachusetts Dig Safe Law, G.L. c. 82, Sections 40 and 40A](https://www.mass.gov/doc/the-dig-safe-law-mgl-c-82-ss-40-40a-40e/download) — checked Nov 13, 2026
+- [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe) — checked Dec 28, 2026
+- [Massachusetts Dig Safe Law, G.L. c. 82, Sections 40 and 40A](https://www.mass.gov/doc/the-dig-safe-law-mgl-c-82-ss-40-40a-40e/download) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What are the rules for calling Dig Safe before excavating in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-underground-utility-dig-safe/

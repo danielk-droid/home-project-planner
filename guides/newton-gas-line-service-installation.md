@@ -1,17 +1,18 @@
 # What permits and process are required to add or upgrade a gas line in Newton, MA?
 
-> Gas piping work in Newton is handled through the ISD gas-permit process. Newton requires appropriate signed license documentation for gas permit applications. A project that involves excavation or a public right-of-way may also require Engineering review and Dig Safe notification.
+> Yes. A gas permit is required whenever natural gas or propane piping is installed, altered, added or repaired, including for gas appliances. A licensed professional must apply. Digging also means calling Dig Safe first.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-gas-line-service-installation/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits); [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe)
 
 ## Gas permit
 
-- Newton ISD administers gas permits and requires the appropriate signed license documentation for gas-permit applications. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+- A gas permit is required when natural gas or propane piping is installed, altered, added or repaired, including gas appliances. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Newton ISD administers gas permits and requires the appropriate signed license documentation for gas-permit applications. (Source: [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits))
 
 ## Excavation and utility coordination
 
@@ -21,7 +22,7 @@ Official source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.n
 
 ### Does a gas-line installation require only a utility-company approval?
 
-No. Newton has its own gas-permit process through ISD. Other City and state approvals may also apply depending on excavation and project scope. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+No. Newton has its own gas-permit process through ISD. Other City and state approvals may also apply depending on excavation and project scope. (Source: [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits))
 
 ## What to confirm with the City
 
@@ -35,13 +36,14 @@ No. Newton has its own gas-permit process through ISD. Other City and state appr
 
 ## Sources
 
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits) — checked Dec 28, 2026
+- [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
-- [Massachusetts About Dig Safe](https://www.mass.gov/guides/about-dig-safe) — checked Nov 13, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What permits and process are required to add or upgrade a gas line in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-gas-line-service-installation/
+Suggested citation: Home Project Planner. “What permits and process are required to add or upgrade a gas line in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-gas-line-service-installation/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

@@ -34,9 +34,9 @@ No. The CSL and HIC programs address different requirements: construction superv
 
 ## Sources
 
-- [Massachusetts When Is a Construction Supervisor License Required?](https://www.mass.gov/info-details/when-is-a-construction-supervisor-license-required) — checked Nov 13, 2026
-- [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources) — checked Nov 13, 2026
-- [Massachusetts Office of Consumer Affairs and Business Regulation](https://www.mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) — checked Nov 13, 2026
+- [Massachusetts When Is a Construction Supervisor License Required?](https://www.mass.gov/info-details/when-is-a-construction-supervisor-license-required) — checked Dec 28, 2026
+- [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources) — checked Dec 28, 2026
+- [Massachusetts Office of Consumer Affairs and Business Regulation](https://www.mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What is the difference between a Massachusetts CSL and HIC license?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-csl-vs-hic-license/

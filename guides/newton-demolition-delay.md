@@ -48,8 +48,8 @@ A full waiver needs Commission approval and cannot be granted until at least fou
 
 ## Sources
 
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
-- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
+- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 28, 2026
+- [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What is Newton's demolition delay, and does it apply to my house?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-demolition-delay/

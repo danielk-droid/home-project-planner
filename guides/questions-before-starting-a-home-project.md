@@ -49,7 +49,7 @@ The approvals depend on two things: what the work physically changes, and the pr
 
 ## Newton, Massachusetts resources
 
-- Building, trade and zoning permits: [Newton Inspectional Services](https://www.newtonma.gov/government/inspectional-services) and the [Newton NewGov Permitting Portal](https://newtonma.viewpointcloud.com/).
+- Building, trade and zoning permits: [Newton Inspectional Services](https://www.newtonma.gov/government/inspectional-services) and the [Newton NewGov Permitting Portal](https://newtonma.portal.opengov.com/).
 
 - Required application documents: [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564).
 
@@ -64,14 +64,14 @@ HPP asks these questions in order for a specific Newton address and project, the
 ## Sources
 
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
-- [Newton NewGov Permitting Portal](https://newtonma.viewpointcloud.com/)
+- [Newton NewGov Permitting Portal](https://newtonma.portal.opengov.com/)
 - [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564)
 - [Planning & Development](https://www.newtonma.gov/government/planning)
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation)
 - [Wetlands Permitting](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev)
 - [Engineering / Stormwater Management](https://www.newtonma.gov/government/public-works/engineering)
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

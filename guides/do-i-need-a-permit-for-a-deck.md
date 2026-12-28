@@ -9,6 +9,8 @@ DECKS
 Usually, yes, for a new deck, a rebuilt deck, or a deck attached to the house. Reviewers care most about structure, height, stairs and guards, and where the deck sits on the lot.
 [Plan my deck →](https://home-project-planner-mvp.vercel.app/#plan/deck) Free, no account.
 
+One exception: at a one- or two-family home, the state exempts a deck of up to 200 sq ft that is no more than 30 inches above the ground, isn’t attached to the house and doesn’t serve a required exit door ([780 CMR R105.2](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2)). Zoning still applies.
+
 ## What makes a deck a permit project
 
 - Height above grade. Raised decks need guards and stairs that meet code, and a structure sized for the load.
@@ -35,7 +37,7 @@ Repairing a few boards is different from replacing the structure. If you are uns
 
 - Deck height, structure, stairs and guards feed into the building-code review under the [Massachusetts State Building Code — 780 CMR](https://www.mass.gov/massachusetts-state-building-code-780-cmr). Exact guard, stair, structural and foundation requirements depend on the final design. Newton's [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564) lists the application documents.
 
-- Building work goes through Newton's building-permit workflow in the [Newton NewGov Permitting Portal](https://newtonma.viewpointcloud.com/).
+- Building work goes through Newton's building-permit workflow in the [Newton NewGov Permitting Portal](https://newtonma.portal.opengov.com/).
 
 - Exterior construction triggers a [Tree Permit](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) evaluation even if no tree is removed.
 
@@ -47,11 +49,11 @@ Repairing a few boards is different from replacing the structure. If you are uns
 
 - [Massachusetts State Building Code — 780 CMR](https://www.mass.gov/massachusetts-state-building-code-780-cmr)
 - [Building Permit Application Checklist](https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564)
-- [Newton NewGov Permitting Portal](https://newtonma.viewpointcloud.com/)
+- [Newton NewGov Permitting Portal](https://newtonma.portal.opengov.com/)
 - [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance)
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation)
 - [Wetlands Permitting](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev)
-Newton sources last verified September 19, 2026.
+Newton sources last verified December 28, 2026.
 
 ## Related guides
 

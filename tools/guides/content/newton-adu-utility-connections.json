@@ -8,7 +8,7 @@
  "short_answer": "The official sources reviewed do not establish a universal requirement for every Newton ADU to have separate water, sewer, or electric meters. Newton's Utilities Division handles water-service applications and prepares a project-specific cost estimate for new water service. Confirm meter, sewer, and electrical-service requirements for the particular ADU before construction.",
  "short_answer_sources": [
   "nwt-public-works-updating-and-repairing-water-sewer-services",
-  "nwt-inspectional-services-plumbing-gas-and-electrical"
+  "elec"
  ],
  "sections": [
   {
@@ -28,7 +28,8 @@
     {
      "text": "Newton ISD administers separate plumbing, gas, and electrical trade permits where that work requires a permit.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "elec",
+      "plumb"
      ]
     }
    ]
@@ -40,7 +41,7 @@
    "a": "The reviewed official sources do not establish a universal separate-meter rule. Ask Newton Utilities and ISD about the proposed unit and existing service configuration.",
    "sources": [
     "nwt-public-works-updating-and-repairing-water-sewer-services",
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "isd-portal"
    ]
   }
  ],
@@ -49,7 +50,7 @@
   "newton-garage-conversion-adu",
   "newton-water-sewer-connection-fees"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the ADU may share existing water, sewer, and electric services",

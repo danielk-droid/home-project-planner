@@ -7,13 +7,13 @@
 - Updated: November 13, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [City of Newton GIS](https://www.newtonma.gov/government/information-technology/gis); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000)
+Official source: [City of Newton GIS](https://www.newtonma.gov/government/information-technology/gis); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
 ## Official tools
 
 - The City GIS page links to an interactive Zoning map and to the Newton GIS Browser for layers and property information. (Source: [City of Newton GIS](https://www.newtonma.gov/government/information-technology/gis))
-- GIS zoning districts constitute Newton's Official Zoning Map (Sec. 1.3.2.C). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
-- Printed copies of the Official Zoning Map are kept by the City Clerk (Sec. 1.3.2.E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+- GIS zoning districts constitute Newton's Official Zoning Map (Sec. 1.3.2.C). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Printed copies of the Official Zoning Map are kept by the City Clerk (Sec. 1.3.2.E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Questions and answers
 
@@ -23,15 +23,15 @@ The City GIS page links to an interactive Zoning map and the Newton GIS Browser.
 
 ### Is the GIS map the official zoning map?
 
-Yes. Sec. 1.3.2.C of the ordinance says the GIS zoning districts constitute the Official Zoning Map. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+Yes. Sec. 1.3.2.C of the ordinance says the GIS zoning districts constitute the Official Zoning Map. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ### Can I get a printed zoning map?
 
-The ordinance says the City Clerk keeps printed copies (Sec. 1.3.2.E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+The ordinance says the City Clerk keeps printed copies (Sec. 1.3.2.E). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ### What do the district names mean?
 
-SR1–SR3 are Single Residence districts and MR1–MR4 are Multi-Residence districts (Sec. 1.3.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+SR1–SR3 are Single Residence districts and MR1–MR4 are Multi-Residence districts (Sec. 1.3.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## What to confirm with the City
 
@@ -40,9 +40,9 @@ SR1–SR3 are Single Residence districts and MR1–MR4 are Multi-Residence distr
 
 ## Sources
 
-- [City of Newton GIS](https://www.newtonma.gov/government/information-technology/gis) — checked Nov 13, 2026
-- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [City of Newton GIS](https://www.newtonma.gov/government/information-technology/gis) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do I find my zoning district in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/how-to-find-your-newton-zoning-district/

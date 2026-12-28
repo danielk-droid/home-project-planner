@@ -4,14 +4,20 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-sunroom-screened-porch-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
 
 ## Building permit review
 
-- The state building code requires a permit before regulated construction of a building or structure. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- The state building code requires a permit before regulated construction of a building or structure. (Source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1))
+- Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+
+## Zoning
+
+- Enclosed porches count toward floor area ratio. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Enclosing an existing porch on a lawful nonconforming home can count as a minor change (Sec. 7.8.2.B). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Site and zoning review
 
@@ -21,7 +27,7 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 
 ### Is a screened porch treated the same as an open patio?
 
-Do not assume so. A porch or sunroom is a structure, and the building and zoning requirements depend on its foundation, enclosure, location, and design. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+Do not assume so. A porch or sunroom is a structure, and the building and zoning requirements depend on its foundation, enclosure, location, and design. (Source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
 
 ## What to confirm with the City
 
@@ -34,12 +40,14 @@ Do not assume so. A porch or sunroom is a structure, and the building and zoning
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.1) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit for a screened porch or three-season sunroom in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-sunroom-screened-porch-permit/
+Suggested citation: Home Project Planner. “Do I need a permit for a screened porch or three-season sunroom in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-sunroom-screened-porch-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

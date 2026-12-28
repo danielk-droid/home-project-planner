@@ -35,7 +35,7 @@ No more than one additional space, and none within 0.5 miles of the listed trans
 
 ### Can I rent my ADU?
 
-The law protects the ADU and its rental. Local rules may set minimum rental terms. Newton's is 30 days. (Source: [M.G.L. c.40A §3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section3); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000))
+The law protects the ADU and its rental. Local rules may set minimum rental terms. Newton's is 30 days. (Source: [M.G.L. c.40A §3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section3); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ### Can my town still regulate ADUs?
 
@@ -48,11 +48,11 @@ Yes. Reasonable regulations remain allowed, such as setbacks, bulk and height li
 
 ## Sources
 
-- [M.G.L. c.40A §3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section3) — checked Nov 13, 2026
-- [Accessory Dwelling Unit FAQs (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-unit-adu-faqs) — checked Nov 13, 2026
-- [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Nov 13, 2026
-- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000) — checked Nov 13, 2026
-- [Accessory Dwelling Units (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-units) — checked Nov 13, 2026
+- [M.G.L. c.40A §3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section3) — checked Dec 28, 2026
+- [Accessory Dwelling Unit FAQs (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-unit-adu-faqs) — checked Dec 28, 2026
+- [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Accessory Dwelling Units (Mass.gov)](https://www.mass.gov/info-details/accessory-dwelling-units) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “Are ADUs allowed in Massachusetts?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/are-adus-allowed-in-massachusetts/

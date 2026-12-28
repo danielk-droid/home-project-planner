@@ -4,10 +4,11 @@
  "eyebrow": "CURB CUTS",
  "h1": "How do you get approval for a new or widened curb cut in Newton, MA?",
  "title": "Newton Curb Cut Permits: Driveway Openings and Engineering Review",
- "description": "Learn which City office reviews curb-cut changes and which site and street details need confirmation before applying.",
- "short_answer": "Newton Engineering reviews modifications to curb cuts as part of its site-plan and public-way review. A new or widened driveway opening should be discussed with Engineering before construction. The sources reviewed do not establish a single maximum width or intersection-spacing number for every residential property.",
+ "description": "Newton Engineering reviews curb cuts. Zoning sets a 12 to 20 foot driveway width for homes. See the parking and street setback rules.",
+ "short_answer": "Newton Engineering reviews new and changed curb cuts. For homes with five or fewer parking stalls, zoning requires an entrance drive between 12 and 20 feet wide. Ask Engineering about the curb opening itself before you build.",
  "short_answer_sources": [
-  "nwt-public-works-engineering"
+  "nwt-public-works-engineering",
+  "ord"
  ],
  "sections": [
   {
@@ -22,12 +23,24 @@
    ]
   },
   {
-   "heading": "Related zoning rules",
+   "heading": "Driveway width and parking",
    "facts": [
     {
-     "text": "Newton zoning contains rules for parking spaces and driveway arrangements. Those rules should not be treated as a universal curb-cut-width standard.",
+     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
      "sources": [
-      "nwt-doc-29823-3"
+      "ord"
+     ]
+    },
+    {
+     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -35,10 +48,10 @@
  ],
  "qa": [
   {
-   "q": "Is the residential curb-cut maximum always 20 feet?",
-   "a": "The cited zoning rule about a 20-foot maximum applies to entrance and exit drives for certain parking facilities, not necessarily every residential curb opening. Confirm the curb-cut standard directly with Engineering.",
+   "q": "How wide can my driveway be in Newton?",
+   "a": "12 to 20 feet at the entrance for a home with five or fewer stalls (Sec. 5.1.7). Engineering may have its own standard for the curb opening.",
    "sources": [
-    "nwt-doc-29823",
+    "ord",
     "nwt-public-works-engineering"
    ]
   }
@@ -48,7 +61,7 @@
   "newton-residential-parking-requirements",
   "newton-corner-lot-setbacks"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Maximum width for the proposed residential curb opening",

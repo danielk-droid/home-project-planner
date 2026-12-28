@@ -4,14 +4,14 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-drywell-infiltration-drainage/
 - Topic: Site & environment
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
+Official source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Stormwater permit triggers
 
-- Newton's stormwater ordinance identifies land disturbance over 5,000 square feet and certain residential projects creating 401 to 1,000 square feet of new impervious area as permit categories. (Source: [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000))
+- Newton requires a stormwater permit for disturbing more than 5,000 sq ft of land or creating 401 sq ft or more of new impervious area (§29-148). (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821))
 
 ## Engineering review
 
@@ -34,11 +34,11 @@ The official sources reviewed do not establish that universal rule. Ask Engineer
 
 ## Sources
 
-- [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000) — checked Nov 13, 2026
+- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
 - [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “When is an on-site drywell or stormwater infiltration system required in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-drywell-infiltration-drainage/
+Suggested citation: Home Project Planner. “When is an on-site drywell or stormwater infiltration system required in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-drywell-infiltration-drainage/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

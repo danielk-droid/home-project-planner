@@ -1,22 +1,22 @@
 # Do I need a permit for a pergola or freestanding arbor in Newton, MA?
 
-> Ask Newton ISD before you build. The state’s list of work that needs no building permit doesn’t mention pergolas, arbors or trellises. It covers detached storage sheds, playhouses and similar uses up to 200 sq ft. Zoning and historic district rules can still apply either way.
+> Yes, plan on a City application. Newton’s Zoning Permit Application covers accessory structures. A freestanding pergola that isn’t a building must meet the same setbacks as your house, not the 5-foot shed rule. Ask Inspectional Services whether yours also needs a building permit.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit/
 - Topic: Permits by project
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823)
 
-## State permit exemptions
+## Zoning
+
+- NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Accessory structures that aren’t buildings must meet the setbacks for the principal building (Sec. 3.4.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+## State building permit
 
 - One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
-- Window awnings are exempt if they project 54 inches or less and need no extra support. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
-
-## Building and zoning review
-
-- The state building code regulates construction of buildings and structures, while Newton zoning contains rules for accessory buildings and other structures. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
 
 ## Historic review
 
@@ -24,9 +24,13 @@ Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.corne
 
 ## Questions and answers
 
-### Is every open-roof pergola exempt because it has no solid roof?
+### How close to the lot line can a pergola be?
 
-The official sources reviewed do not establish that rule. Ask Newton how the specific design is classified before relying on an exemption. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+If the City treats it as a structure rather than a building, it must meet your house’s setbacks (Sec. 3.4.3). For newer SR2 lots, that’s 15 feet at the side and rear. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### Is an open-roof pergola exempt?
+
+The state list of exempt work doesn’t mention pergolas, so don’t assume it. Ask Inspectional Services. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## What to confirm with the City
 
@@ -39,10 +43,10 @@ The official sources reviewed do not establish that rule. Ask Newton how the spe
 
 ## Sources
 
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
-- [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
-- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---

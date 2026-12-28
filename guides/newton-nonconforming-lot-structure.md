@@ -1,27 +1,43 @@
 # What can you build on a pre-existing nonconforming lot or home in Newton, MA?
 
-> An existing nonconforming lot or structure does not automatically make every future addition or alteration permissible. Massachusetts General Laws Chapter 40A, Section 6 and Newton Zoning Ordinance Section 7.8 govern nonconforming situations. The result depends on the property's legal history and the proposed change, so obtain a parcel-specific determination before designing the project.
+> Often, yes, you can still add on. Newton doesn’t require a special permit if a change to a one- or two-family home doesn’t increase the nonconformity. Some small additions are pre-approved as minor. State law widened these rights on July 1, 2026. Bigger changes need a special permit.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-nonconforming-lot-structure/
 - Topic: Zoning rules
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000)
+Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823); [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6)
 
-## State nonconforming-property law
+## Minor changes Newton already allows (Sec. 7.8.2.B)
 
-- Massachusetts General Laws Chapter 40A, Section 6 addresses nonconforming lots, structures, and uses and the conditions under which zoning changes may apply. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
+- Decks, deck additions or porches under 200 sq ft. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- First-floor additions in the side and rear setbacks totaling up to 200 sq ft. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Second-floor additions totaling up to 400 sq ft. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Dormers no higher than the existing roof peak that add up to 400 sq ft. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Enclosing an existing porch. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Front additions up to 75 sq ft that go no farther into the front setback. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Conditions apply. The work can’t come within 5 feet of the side or rear lot line, and this list generally can’t be used to go over your floor area ratio limit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
-## Newton zoning review
+## What changed in state law on July 1, 2026
 
-- Newton's Zoning Ordinance contains a separate section addressing nonconforming lots, buildings, structures, and uses. (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+- If your house is nonconforming because of lot size or shape, frontage, lot coverage or floor area ratio, you can extend or alter it as of right when the work meets the current height, story and setback rules. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
+- Newton’s printed ordinance, last amended August 12, 2026, still lists its own process. Ask the City how it applies the new state rule. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823); [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
+
+## Everything else
+
+- Other changes that increase the nonconformity need a special permit from the City Council, which must find the result isn’t substantially more detrimental to the neighborhood. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823); [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
+- A nonconforming use or structure can lose its protection if it’s abandoned or not used. Newton’s ordinance says 2 years. State law now lets towns set 4 years or more. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823); [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
 
 ## Questions and answers
 
 ### Can I enlarge a home that already violates a setback?
 
-Do not assume the existing condition allows an addition. Newton must evaluate the proposed change under state law and its local nonconforming-structure rules. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
+Sometimes. Small additions on Newton’s minor-change list can go ahead if they stay at least 5 feet from the side and rear lines and meet the other conditions. Larger ones usually need a special permit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+
+### My lot is too small under today’s rules. Can I still add on?
+
+State law now allows it as of right if the addition meets the current height, story and setback rules. Confirm with Newton first. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
 
 ## What to confirm with the City
 
@@ -34,12 +50,12 @@ Do not assume the existing condition allows an addition. Newton must evaluate th
 
 ## Sources
 
-- [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6) — checked Nov 13, 2026
-- [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What can you build on a pre-existing nonconforming lot or home in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-nonconforming-lot-structure/
+Suggested citation: Home Project Planner. “What can you build on a pre-existing nonconforming lot or home in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-nonconforming-lot-structure/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

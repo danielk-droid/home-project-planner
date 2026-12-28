@@ -250,7 +250,7 @@ Critical rules: 21
 - **Required facts:** `project.zoningSetbackExceeds` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `zoning.district-unknown`, `zoning.district-unsupported`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
-  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
+  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
 - **Representative / boundary tests:** addition-flow.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
@@ -264,7 +264,7 @@ Critical rules: 21
 - **Required facts:** `project.zoningCoverageExceeds` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `zoning.district-unknown`, `zoning.district-unsupported`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
-  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
+  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
 - **Representative / boundary tests:** zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
@@ -278,7 +278,7 @@ Critical rules: 21
 - **Required facts:** `project.zoningHeightExceeds` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `zoning.district-unknown`, `zoning.district-unsupported`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
-  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
+  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
 - **Representative / boundary tests:** addition-flow.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
@@ -292,7 +292,7 @@ Critical rules: 21
 - **Required facts:** `project.zoningFarExceeds` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `zoning.district-unknown`, `zoning.district-unsupported`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
-  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823/638717834291930000 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
+  - `newton-zoning-ordinance` https://www.newtonma.gov/home/showpublisheddocument/29823 — tier 0 (controlling_authority); version: Last Amended 12-01-25; status VERSIONED; effective date: not verified; last verified 2026-09-26
   - `newton-far` https://apps2.newtonma.gov/apps/far/ — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
 - **Representative / boundary tests:** zoning-feasibility.test.mjs

@@ -411,7 +411,7 @@ for x in DATA:
 (ROOT / "llms-full.txt").write_text("".join(full))
 
 # ---------- sitemap + robots ----------
-def lm(x): return x.get("updated", "2026-09-29")
+def lm(x): return x.get("updated", "2026-12-28")
 urls = [("/", "2026-09-29"), ("/guides/", TODAY), ("/guides/quick-answers/", TODAY)] + [(f"/guides/{x['slug']}/", lm(x)) for x in DATA]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")

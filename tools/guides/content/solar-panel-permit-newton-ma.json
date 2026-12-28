@@ -36,6 +36,12 @@
      "sources": [
       "elec"
      ]
+    },
+    {
+     "text": "Home batteries need their own Building Energy Storage System application, separate from solar.",
+     "sources": [
+      "isd-portal"
+     ]
     }
    ]
   }
@@ -75,5 +81,5 @@
   "newton-local-historic-district-review",
   "newton-energy-code-all-electric-rules"
  ],
- "date": "2026-11-13"
+ "date": "2026-12-28"
 }

@@ -1,27 +1,33 @@
 # Do I need a permit to replace siding in Newton, MA?
 
-> The state building code exempts ordinary repairs, but the exact permit requirement for full siding replacement depends on the work being performed. Newton has a roofing and siding permit application category. Properties in a Local Historic District must obtain historic review for exterior changes, including siding replacement.
+> Yes. NewGov’s Roof & Siding Application covers all siding work, and the state’s permit chart lists siding as needing a building permit. In a local historic district, you also need historic review.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-siding-replacement-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services); [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
 
-## Ordinary siding repairs
+## Permit
 
-- The state building code exempts ordinary repairs from its permit application requirement. It does not define every possible siding replacement project as an ordinary repair. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- NewGov’s Roof & Siding Application is for “all roof and/or siding work.” (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- The state chart, which is general guidance, says siding needs a building permit and a contractor with at least a window/siding CSL. (Source: [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources))
 
-## Historic property review
+## Historic review
 
-- Newton's historic preservation guidance says even small repairs and replacements such as siding may require review by preservation staff or the district commission. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
+- Exterior changes in a local historic district need a Historic District Application. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
+- In-kind repairs may qualify for administrative approval. (Source: [Auburndale Historic District Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/local-historic-district-commissions/auburndale-hdc))
+
+## Older homes
+
+- In a pre-1978 home, paid work that disturbs more than 20 sq ft of painted surface outdoors must follow lead-safe renovation rules. (Source: [Massachusetts Lead-Safe Renovation for Homeowners](https://www.mass.gov/info-details/lead-safe-renovation-for-homeowners))
 
 ## Questions and answers
 
-### Can I replace siding without historic review if I use the same material?
+### Can I replace siding in a historic district with the same material?
 
-Do not assume so. Newton says small siding repairs and replacements in Local Historic Districts require preservation review; staff can determine whether the work qualifies for an administrative approval. (Source: [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission))
+You still need to apply. In-kind work may get administrative approval. (Source: [Auburndale Historic District Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/local-historic-district-commissions/auburndale-hdc))
 
 ## What to confirm with the City
 
@@ -33,12 +39,15 @@ Do not assume so. Newton says small siding repairs and replacements in Local His
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources) — checked Dec 28, 2026
+- [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
+- [Auburndale Historic District Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/local-historic-district-commissions/auburndale-hdc) — checked Dec 28, 2026
+- [Massachusetts Lead-Safe Renovation for Homeowners](https://www.mass.gov/info-details/lead-safe-renovation-for-homeowners) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit to replace siding in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-siding-replacement-permit/
+Suggested citation: Home Project Planner. “Do I need a permit to replace siding in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-siding-replacement-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

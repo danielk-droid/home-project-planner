@@ -3,40 +3,38 @@
  "cluster": "Permits by project",
  "eyebrow": "PERGOLAS",
  "h1": "Do I need a permit for a pergola or freestanding arbor in Newton, MA?",
- "title": "Newton Pergola Permit: What the State Exempts",
- "description": "Learn which questions determine whether a pergola or arbor needs building, zoning, or historic review.",
- "short_answer": "Ask Newton ISD before you build. The state’s list of work that needs no building permit doesn’t mention pergolas, arbors or trellises. It covers detached storage sheds, playhouses and similar uses up to 200 sq ft. Zoning and historic district rules can still apply either way.",
+ "title": "Newton Pergola Permit: Zoning and Setback Rules",
+ "description": "Newton’s Zoning Permit Application covers accessory structures such as pergolas. See which setbacks apply and when to ask about a building permit.",
+ "short_answer": "Yes, plan on a City application. Newton’s Zoning Permit Application covers accessory structures. A freestanding pergola that isn’t a building must meet the same setbacks as your house, not the 5-foot shed rule. Ask Inspectional Services whether yours also needs a building permit.",
  "short_answer_sources": [
-  "ma-r105-2",
-  "nwt-doc-29823",
-  "nwt-historic-preservation-submit-an-application"
+  "isd-portal",
+  "ord"
  ],
  "sections": [
   {
-   "heading": "State permit exemptions",
+   "heading": "Zoning",
    "facts": [
     {
-     "text": "One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD.",
+     "text": "NewGov’s Zoning Permit Application is for driveways, fences, sheds up to 200 sq ft and other accessory structures.",
      "sources": [
-      "ma-r105-2"
+      "isd-portal"
      ]
     },
     {
-     "text": "Window awnings are exempt if they project 54 inches or less and need no extra support.",
+     "text": "Accessory structures that aren’t buildings must meet the setbacks for the principal building (Sec. 3.4.3).",
      "sources": [
-      "ma-r105-2"
+      "ord"
      ]
     }
    ]
   },
   {
-   "heading": "Building and zoning review",
+   "heading": "State building permit",
    "facts": [
     {
-     "text": "The state building code regulates construction of buildings and structures, while Newton zoning contains rules for accessory buildings and other structures.",
+     "text": "One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code",
-      "nwt-doc-29823"
+      "ma-r105-2"
      ]
     }
    ]
@@ -55,10 +53,17 @@
  ],
  "qa": [
   {
-   "q": "Is every open-roof pergola exempt because it has no solid roof?",
-   "a": "The official sources reviewed do not establish that rule. Ask Newton how the specific design is classified before relying on an exemption.",
+   "q": "How close to the lot line can a pergola be?",
+   "a": "If the City treats it as a structure rather than a building, it must meet your house’s setbacks (Sec. 3.4.3). For newer SR2 lots, that’s 15 feet at the side and rear.",
    "sources": [
-    "isd"
+    "ord"
+   ]
+  },
+  {
+   "q": "Is an open-roof pergola exempt?",
+   "a": "The state list of exempt work doesn’t mention pergolas, so don’t assume it. Ask Inspectional Services.",
+   "sources": [
+    "ma-r105-2"
    ]
   }
  ],

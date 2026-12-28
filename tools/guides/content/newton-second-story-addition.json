@@ -7,7 +7,7 @@
  "description": "Review the building permit, structural, height, and floor-area checks that apply to a second-story addition.",
  "short_answer": "A second-story addition requires building-code review and a building permit. Newton zoning controls the height, setbacks, and floor-area ratio of the expanded principal building. Whether the design is allowed by right or needs a special permit depends on the property's zoning district and existing conditions.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
+  "ma-r105-1",
   "nwt-development-review-special-permits-land-use"
  ],
  "sections": [
@@ -17,7 +17,13 @@
     {
      "text": "The state building code requires a permit before regulated construction or alteration of a building.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-1"
+     ]
+    },
+    {
+     "text": "Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -32,6 +38,23 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Watch for this",
+   "facts": [
+    {
+     "text": "If your house was built before 1970 and you gut more than half of it or add more than 1,000 sq ft, the City’s checklist requires new water and sewer services.",
+     "sources": [
+      "checklist"
+     ]
+    },
+    {
+     "text": "Newton says additions over 1,000 sq ft must be all-electric, as of January 1, 2026.",
+     "sources": [
+      "energy"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -39,7 +62,7 @@
    "q": "Can every Newton home add a second story within a 36-foot height limit?",
    "a": "No citywide answer is established by that single number. Height, story count, roof form, and floor-area limits depend on the property's district and applicable zoning provisions.",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
    ]
   }
  ],
@@ -48,7 +71,7 @@
   "newton-dormer-addition-rules",
   "newton-grade-plane-height-measurement"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The zoning district and applicable principal-building height limit",

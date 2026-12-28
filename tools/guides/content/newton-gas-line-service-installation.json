@@ -5,10 +5,10 @@
  "h1": "What permits and process are required to add or upgrade a gas line in Newton, MA?",
  "title": "Newton Gas Line Permits: Applications, Licensed Work and Inspections",
  "description": "Understand Newton's gas-permit application process and which utility, trench, and inspection details require confirmation.",
- "short_answer": "Gas piping work in Newton is handled through the ISD gas-permit process. Newton requires appropriate signed license documentation for gas permit applications. A project that involves excavation or a public right-of-way may also require Engineering review and Dig Safe notification.",
+ "short_answer": "Yes. A gas permit is required whenever natural gas or propane piping is installed, altered, added or repaired, including for gas appliances. A licensed professional must apply. Digging also means calling Dig Safe first.",
  "short_answer_sources": [
-  "nwt-inspectional-services-plumbing-gas-and-electrical",
-  "nwt-public-works-engineering",
+  "isd-portal",
+  "plumb",
   "ma-guides-about-dig-safe"
  ],
  "sections": [
@@ -16,9 +16,15 @@
    "heading": "Gas permit",
    "facts": [
     {
+     "text": "A gas permit is required when natural gas or propane piping is installed, altered, added or repaired, including gas appliances.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
      "text": "Newton ISD administers gas permits and requires the appropriate signed license documentation for gas-permit applications.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "plumb"
      ]
     }
    ]
@@ -41,7 +47,7 @@
    "q": "Does a gas-line installation require only a utility-company approval?",
    "a": "No. Newton has its own gas-permit process through ISD. Other City and state approvals may also apply depending on excavation and project scope.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "plumb"
    ]
   }
  ],
@@ -50,7 +56,7 @@
   "newton-underground-utility-dig-safe",
   "newton-generator-installation-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the project is a new service, an extension, or a replacement",

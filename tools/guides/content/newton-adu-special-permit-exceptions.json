@@ -8,7 +8,7 @@
  "short_answer": "Newton's standard by-right ADU limit is 1,000 square feet or 50% of the principal dwelling's total gross floor area, whichever is smaller. Newton lists a special-permit path for a detached ADU up to 1,500 square feet and for certain internal units up to 1,200 square feet. The exact pathway depends on the unit type and the property conditions.",
  "short_answer_sources": [
   "newton-adu",
-  "nwt-doc-29823-4"
+  "ord"
  ],
  "sections": [
   {
@@ -48,7 +48,7 @@
   "massachusetts-adu-owner-occupancy-rules",
   "newton-garage-conversion-adu"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the proposed ADU is internal or detached",

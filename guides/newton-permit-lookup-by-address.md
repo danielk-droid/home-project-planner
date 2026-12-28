@@ -47,11 +47,11 @@ No. Home Project Planner is independent. The City’s portal is at newtonma.port
 
 ## Sources
 
-- [NewGov public record search](https://newtonma.portal.opengov.com/search) — checked Dec 27, 2026
+- [NewGov public record search](https://newtonma.portal.opengov.com/search) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
-- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
-- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
-- [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/) — checked Dec 27, 2026
+- [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 28, 2026
+- [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Dec 28, 2026
+- [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do I look up a Newton building permit by address?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-permit-lookup-by-address/

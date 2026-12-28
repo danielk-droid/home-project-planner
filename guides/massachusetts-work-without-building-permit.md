@@ -23,6 +23,7 @@ Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.corne
 
 - Painting, papering, tiling, carpeting, cabinets, countertops and similar finish work. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 - Ordinary repairs. Cutting a load-bearing support, removing part of a wall or changing a required exit does need a permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
+- The state’s permit chart also lists patios and routine landscaping as not needing a building permit. New roofs, siding and windows do. (Source: [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources))
 
 ## Emergencies
 
@@ -31,7 +32,8 @@ Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.corne
 ## Why your town still matters
 
 - The exemption only covers the state building permit. Other laws can still require a permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
-- Newton is an example: it requires a local permit for a perimeter fence over 4 feet, even though the state exempts fences up to 7 feet. (Source: [Newton Revised Ordinances, Chapter 5, Fence Regulations](https://www.newtonma.gov/Home/ShowDocument?id=29771))
+- Newton is an example: it requires a local permit for a perimeter fence over 4 feet, even though the state exempts fences up to 7 feet. (Source: [Newton Ordinances, Chapter 5: Buildings, Fences and Pools](https://www.newtonma.gov/home/showpublisheddocument/29771))
+- Newton also has its own Zoning Permit Application for driveways, fences, sheds up to 200 sq ft and other accessory structures. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Questions and answers
 
@@ -53,7 +55,9 @@ No. It’s exempt from the state building permit, but local zoning can still lim
 ## Sources
 
 - [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
-- [Newton Revised Ordinances, Chapter 5, Fence Regulations](https://www.newtonma.gov/Home/ShowDocument?id=29771) — checked Nov 13, 2026
+- [Massachusetts HIC Contractor Resources](https://www.mass.gov/info-details/hic-contractor-resources) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 5: Buildings, Fences and Pools](https://www.newtonma.gov/home/showpublisheddocument/29771) — checked Dec 28, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What home projects don’t need a building permit in Massachusetts?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-work-without-building-permit/

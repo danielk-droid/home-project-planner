@@ -5,10 +5,9 @@
  "h1": "How many parking spaces are required for single- and two-family homes in Newton, MA?",
  "title": "Newton Residential Parking Requirements: Single- and Two-Family Homes",
  "description": "Review Newton's published minimum parking requirement and check the separate restrictions on where spaces may be located.",
- "short_answer": "Newton's current parking table lists 2 parking stalls per unit for a single-family or two-family dwelling. Separate zoning rules control where parking stalls may be placed, including limits within required street and side-yard setbacks. Confirm the rules for the property's exact zoning district and site layout.",
+ "short_answer": "Two parking stalls per unit for a single-family or two-family home. One stall per unit may be in the street setback and two in the side setback, but none within 5 feet of the street.",
  "short_answer_sources": [
-  "nwt-doc-29823-3",
-  "nwt-doc-29823"
+  "ord"
  ],
  "sections": [
   {
@@ -17,18 +16,30 @@
     {
      "text": "Newton's parking table lists 2 parking stalls per unit for a single-family or two-family dwelling.",
      "sources": [
-      "nwt-doc-29823-3"
+      "ord"
      ]
     }
    ]
   },
   {
-   "heading": "Parking location",
+   "heading": "Where parking can go",
    "facts": [
     {
-     "text": "Newton's zoning ordinance separately regulates parking stalls within required street and side-lot-line setbacks.",
+     "text": "Zoning sets a driveway width of 12 to 20 feet for homes with five or fewer parking stalls (Sec. 5.1.7).",
      "sources": [
-      "nwt-doc-29823"
+      "ord"
+     ]
+    },
+    {
+     "text": "Parking stalls must be at least 9 by 19 feet, or 21 feet long for parallel parking (Sec. 5.1.7).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "For one- and two-family homes, two stalls per unit may be in the side setback and one in the street setback, but never within 5 feet of the street (Sec. 5.1.7).",
+     "sources": [
+      "ord"
      ]
     }
    ]
@@ -36,10 +47,10 @@
  ],
  "qa": [
   {
-   "q": "Does the 2-per-unit rule mean all spaces can be placed in the front yard?",
-   "a": "No. The required parking count and the rules governing where spaces may be placed are separate zoning questions.",
+   "q": "Can all my parking be in the front yard?",
+   "a": "No. One stall per unit may be in the street setback, and never within 5 feet of the street (Sec. 5.1.7).",
    "sources": [
-    "nwt-doc-29823"
+    "ord"
    ]
   }
  ],
@@ -48,7 +59,7 @@
   "newton-curb-cut-rules",
   "massachusetts-adu-parking-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the property is single-family, two-family, or another residential use under zoning",

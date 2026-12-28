@@ -35,8 +35,8 @@ No. Newton lists different filing materials for the two application types. The C
 
 ## Sources
 
-- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Nov 13, 2026
-- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Nov 13, 2026
+- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Dec 28, 2026
+- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “When do you need to file an RDA or NOI with the Newton Conservation Commission?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-conservation-commission-filing/

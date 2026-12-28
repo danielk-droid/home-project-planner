@@ -34,9 +34,9 @@ The statute protects the single ADU described in its single-family residential z
 
 ## Sources
 
-- [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Nov 13, 2026
-- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 27, 2026
-- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
+- [Massachusetts General Laws, Chapter 40A, Section 3](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section3) — checked Dec 28, 2026
+- [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 28, 2026
+- [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “Can a city require owner occupancy for an ADU in Massachusetts?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/massachusetts-adu-owner-occupancy-rules/

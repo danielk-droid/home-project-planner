@@ -34,9 +34,9 @@ No. Newton identifies review areas extending beyond the resource itself, includi
 
 ## Sources
 
-- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Nov 13, 2026
-- [Massachusetts General Laws, Chapter 131, Section 40, Wetlands Protection Act](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section40) — checked Nov 13, 2026
-- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Nov 13, 2026
+- [Newton Wetlands Permitting Information](https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev) — checked Dec 28, 2026
+- [Massachusetts General Laws, Chapter 131, Section 40, Wetlands Protection Act](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section40) — checked Dec 28, 2026
+- [Newton Conservation Commission](https://www.newtonma.gov/government/planning/divisions/conservation-office) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do wetlands protection laws affect home projects in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-wetlands-protection-by-law/

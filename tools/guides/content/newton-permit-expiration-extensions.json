@@ -5,19 +5,19 @@
  "h1": "How long is a Newton building permit valid, and how do you request an extension?",
  "title": "Newton Building Permit Expiration: 180-Day Rule and Extensions",
  "description": "Learn the Massachusetts building-code time limit for starting permitted work and what to confirm when a project is delayed.",
- "short_answer": "The Massachusetts building-code guidance says a permit may expire if work does not begin within 180 days after issuance. The code also addresses work that is suspended or abandoned after it starts. Confirm the permit's current status and any written extension with Newton's building official before relying on an old permit.",
+ "short_answer": "A building permit expires if work doesn’t start within 180 days, or if work stops for 180 days. The building official can extend it, up to 180 days at a time. Ask in writing before it expires and give a good reason.",
  "short_answer_sources": [
-  "ma-news-10th-edition-of-the-state-building-code-board-of-bui",
-  "ma-bbrs-10th-edition-building-code"
+  "ma-bbrs-10th-edition-building-code",
+  "ma-news-10th-edition-of-the-state-building-code-board-of-bui"
  ],
  "sections": [
   {
    "heading": "The 180-day rule",
    "facts": [
     {
-     "text": "Massachusetts states that a building permit may expire if work does not commence within 180 days of issuance.",
+     "text": "A permit becomes invalid if work doesn’t start within 180 days, or is suspended or abandoned for 180 days (780 CMR 105.5).",
      "sources": [
-      "ma-news-10th-edition-of-the-state-building-code-board-of-bui"
+      "ma-bbrs-10th-edition-building-code"
      ]
     }
    ]
@@ -26,9 +26,38 @@
    "heading": "Extensions",
    "facts": [
     {
-     "text": "The building code provides for written extensions by the building official under the conditions and time limits stated in the code.",
+     "text": "The building official can grant one or more extensions of up to 180 days each.",
      "sources": [
       "ma-bbrs-10th-edition-building-code"
+     ]
+    },
+    {
+     "text": "Ask in writing, before it expires, and show justifiable cause.",
+     "sources": [
+      "ma-bbrs-10th-edition-building-code"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Changes to an open permit",
+   "facts": [
+    {
+     "text": "NewGov’s amendment application only works before any inspections have been done.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "If you switch contractors, use the Change of Contractor application.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Refunds are only for permits where no work has begun.",
+     "sources": [
+      "isd-portal"
      ]
     }
    ]
@@ -36,10 +65,10 @@
  ],
  "qa": [
   {
-   "q": "Does a permit stay valid indefinitely after it is issued?",
-   "a": "No. Massachusetts guidance identifies a 180-day period for starting work and warns that a permit may expire when work does not commence within that period.",
+   "q": "Does a permit last forever once it’s issued?",
+   "a": "No. It expires after 180 days without a start, or 180 days with work stopped.",
    "sources": [
-    "ma-news-10th-edition-of-the-state-building-code-board-of-bui"
+    "ma-bbrs-10th-edition-building-code"
    ]
   }
  ],
@@ -48,7 +77,7 @@
   "newton-certificate-of-occupancy-process",
   "newton-special-permit-process-timeline"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The permit's issuance date and any recorded start of work",

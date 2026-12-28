@@ -46,6 +46,35 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Which application to pick",
+   "facts": [
+    {
+     "text": "Building Permit: additions, garages, new construction, remodels, repairs and structural work.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Roof & Siding: all roof or siding work. Windows/Doors: all window or door work.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Zoning Permit: driveways, fences, sheds up to 200 sq ft and other accessory structures.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Separate applications cover electrical, plumbing, gas, sheet metal (HVAC), solar, pools, insulation and demolition.",
+     "sources": [
+      "isd-portal"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -94,7 +123,7 @@
  ],
  "confirm": {
   "items": [
-   "Which application type matches your project."
+   "Which application fits if your project covers more than one type."
   ],
   "office": "isd-contact"
  },
@@ -105,5 +134,5 @@
   "how-to-close-an-open-permit-in-newton",
   "newton-building-inspections"
  ],
- "date": "2026-12-27"
+ "date": "2026-12-28"
 }

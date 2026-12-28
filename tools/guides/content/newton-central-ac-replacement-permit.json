@@ -3,22 +3,40 @@
  "cluster": "Permits by project",
  "eyebrow": "CENTRAL AIR",
  "h1": "Do I need a permit to replace central air conditioning in Newton, MA?",
- "title": "Newton Central AC Replacement Permits: Electrical and Equipment Work",
- "description": "Learn which Newton permit offices to contact before replacing central air equipment, disconnects, or associated building systems.",
- "short_answer": "Replacing central air equipment can involve regulated equipment and electrical work. Newton ISD administers electrical permits and other permits for regulated equipment. The official sources reviewed do not establish a universal mechanical-permit rule or one outdoor-unit setback for every replacement.",
+ "title": "Newton Central AC Permit: What You Need",
+ "description": "Central AC work in Newton uses the Sheetmetal Application plus an electrical permit. See who applies and what to confirm.",
+ "short_answer": "Yes. NewGov’s Sheetmetal Application covers HVAC work, and the state’s permit chart lists central air as needing a permit from licensed trades. Electrical work needs its own permit.",
  "short_answer_sources": [
-  "isd",
-  "nwt-inspectional-services-plumbing-gas-and-electrical"
+  "isd-portal",
+  "ma-hic-contractor-resources",
+  "elec"
  ],
  "sections": [
   {
-   "heading": "Equipment and electrical permits",
+   "heading": "Which permits",
    "facts": [
     {
-     "text": "Newton ISD issues permits for regulated equipment and administers separate electrical permit applications.",
+     "text": "The Sheetmetal Application is for HVAC work.",
      "sources": [
-      "isd",
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "The state chart, which is general guidance, says central air conditioning needs a permit and licensed trades.",
+     "sources": [
+      "ma-hic-contractor-resources"
+     ]
+    },
+    {
+     "text": "NewGov requires an electrical permit when you install wiring, electrical appliances or electrical services.",
+     "sources": [
+      "isd-portal"
+     ]
+    },
+    {
+     "text": "Newton requires a final inspection for all permits.",
+     "sources": [
+      "inspect"
      ]
     }
    ]
@@ -26,10 +44,10 @@
  ],
  "qa": [
   {
-   "q": "Does a like-for-like central AC replacement always need a mechanical permit?",
-   "a": "The sources reviewed do not establish a universal answer. Confirm the exact equipment replacement, duct changes, electrical work, and inspection requirements with Newton ISD.",
+   "q": "Does swapping the same size unit need a permit?",
+   "a": "Plan on it. NewGov’s HVAC and electrical applications don’t list an exception for like-for-like swaps. Ask if only one part is changing.",
    "sources": [
-    "isd"
+    "isd-portal"
    ]
   }
  ],
@@ -38,7 +56,7 @@
   "newton-electrical-panel-upgrade-permit",
   "newton-generator-installation-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the project needs a mechanical, sheet-metal, electrical, or building permit",

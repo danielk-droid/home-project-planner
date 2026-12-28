@@ -1,18 +1,24 @@
 # What permits do I need to remodel a bathroom in Newton, MA?
 
-> A bathroom remodel may require a building permit for regulated construction or alteration work, plus separate plumbing, gas, or electrical permits when those systems are changed. Newton ISD handles the trade-permit applications. Replacing a fixture without changing a regulated system should be confirmed with ISD rather than assumed to be permit-free.
+> Yes, for most remodels. Remodeling uses a building permit, and new plumbing or wiring needs its own permit. Even replacing a faucet or valve isn’t a “minor repair” under state plumbing rules. Painting, tile and similar finish work needs no building permit.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-bathroom-remodel-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical)
+Official source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071); [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet); [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2)
 
-## Building and trade permits
+## Building permit
 
-- The state building code requires a permit before regulated construction, alteration, repair, or installation of regulated equipment. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
-- Newton handles plumbing, gas, and electrical permits through its ISD trade-permit process. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+- Use the Building Permit Application in NewGov. It covers additions, foundations, garages, new construction, remodels, repairs and structural work. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
+- Painting, tiling, cabinets, countertops and similar finish work are exempt from the state building permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
+
+## Plumbing and electrical
+
+- Fixing a leak or clearing a drain needs no plumbing permit. Replacing or moving a faucet, valve or pipe does not count as a minor repair. (Source: [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet))
+- Plumbing permits are issued only to licensed plumbers. (Source: [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet))
+- New wiring or electrical appliances need an electrical permit. (Source: [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071))
 
 ## Inspections
 
@@ -20,9 +26,13 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 
 ## Questions and answers
 
-### Does changing a bathroom vanity always require a plumbing permit?
+### Do I need a permit to swap a vanity?
 
-The sources reviewed do not establish a universal fixture-replacement exemption. Ask Newton ISD whether the exact replacement changes plumbing work that requires a permit. (Source: [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical))
+The cabinet itself is exempt from the building permit. Replacing the faucet or moving pipes is plumbing work that needs a licensed plumber and a permit. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2); [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet))
+
+### Do I need a permit to retile?
+
+Not for the tile. The state code exempts tiling and similar finish work. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## What to confirm with the City
 
@@ -35,13 +45,14 @@ The sources reviewed do not establish a universal fixture-replacement exemption.
 
 ## Sources
 
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
-- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
+- [NewGov: Inspectional Services applications](https://newtonma.portal.opengov.com/categories/1071) — checked Dec 28, 2026
+- [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet) — checked Dec 28, 2026
+- [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
+- [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Dec 28, 2026
 - [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “What permits do I need to remodel a bathroom in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-bathroom-remodel-permit/
+Suggested citation: Home Project Planner. “What permits do I need to remodel a bathroom in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-bathroom-remodel-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 
