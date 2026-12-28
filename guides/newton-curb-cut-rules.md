@@ -1,6 +1,6 @@
 # How do you get approval for a new or widened curb cut in Newton, MA?
 
-> You need written approval from the Commissioner of Public Works before building or changing the driveway entrance in the public way. In practice that’s two steps with Engineering: a site plan review, then a construction permit your contractor applies for. A driveway on the curve of a street corner needs City Council permission.
+> You need written approval from the Commissioner of Public Works before building or changing the driveway entrance in the public way. Expect two steps with Engineering: a site plan review, then a construction permit your contractor applies for. A driveway on the curve of a street corner needs City Council permission.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-curb-cut-rules/
 - Topic: Permit process
@@ -19,7 +19,7 @@ Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://
 
 ## Step 2: Get the construction permit
 
-- The contractor files for an Engineering Construction Permit with a $20,000 bond and $1 million in liability insurance. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
+- Engineering’s construction permit covers curb, sidewalk and driveway repaving work. Its list doesn’t name curb cuts, so confirm yours falls under it. The contractor files with a $20,000 bond and $1 million in liability insurance. (Source: [Newton Engineering, “How We Can Help You” guide](https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000); [NewGov: Engineering Construction Permit application](https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490))
 - Engineering must get 48 hours’ notice before work starts. It inspects driveway aprons, the sloped part between the street and your property. (Source: [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
 - The entrance must follow grades set by the City Engineer (Sec. 26-65). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815))
 

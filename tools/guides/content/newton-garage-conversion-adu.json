@@ -23,6 +23,23 @@
    ]
   },
   {
+   "heading": "Losing the garage parking",
+   "facts": [
+    {
+     "text": "The ADU itself needs no extra parking. If you add some for it, you must screen it from the neighbors (Sec. 6.7.1).",
+     "sources": [
+      "ord"
+     ]
+    },
+    {
+     "text": "Your house still needs its own stalls, and a required one can’t be removed without a replacement (Sec. 5.1.3). The ADU rules don’t say a converted garage is excused, so ask Planning.",
+     "sources": [
+      "ord"
+     ]
+    }
+   ]
+  },
+  {
    "heading": "Building-code approval",
    "facts": [
     {
@@ -44,14 +61,16 @@
   }
  ],
  "related": [
+  "newton-residential-parking-requirements",
   "newton-detached-adu-rules",
   "newton-basement-adu-requirements",
   "newton-adu-utility-connections"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the garage was lawfully established and meets Newton's four-year condition",
+   "Whether the garage holds a stall your house is required to have",
    "Whether the conversion meets the ADU size and gross-floor-area limits",
    "Whether the existing setbacks and height comply or have nonconforming status",
    "Required foundation, insulation, vapor barrier, and fire-separation work",

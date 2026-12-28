@@ -62,13 +62,13 @@
    "heading": "Where it can go",
    "facts": [
     {
-     "text": "Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house, 22 feet tall and 700 sq ft (Secs. 3.4.3 and 8.3).",
+     "text": "Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house and 700 sq ft. A flat roof can reach 18 feet and a sloped one 22 (Secs. 3.4.3 and 8.3).",
      "sources": [
       "ord"
      ]
     },
     {
-     "text": "If the City doesn’t, your house’s own setbacks apply instead. Ask Planning which one before you order a kit.",
+     "text": "Either way it can’t go closer to the street than your house’s required front setback, so a carport over the front of the driveway often won’t fit.",
      "sources": [
       "ord"
      ]
@@ -105,6 +105,7 @@
  "date": "2026-12-28",
  "confirm": {
   "items": [
+   "Which category Planning puts your carport in, before you order a kit",
    "Whether the carport is classified as an accessory building or part of the principal building",
    "Required height, setbacks, and maximum footprint",
    "Structural design requirements for wind and snow loads",

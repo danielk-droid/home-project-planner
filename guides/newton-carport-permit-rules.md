@@ -23,8 +23,8 @@ Official source: [780 CMR R105.1: Permits Required](https://www.law.cornell.edu/
 
 ## Where it can go
 
-- Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house, 22 feet tall and 700 sq ft (Secs. 3.4.3 and 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
-- If the City doesn’t, your house’s own setbacks apply instead. Ask Planning which one before you order a kit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Zoning defines a building as a structure with a roof that shelters people, animals or property. If the City treats your freestanding carport as one, it gets the accessory building limits: 5 feet from side and rear lines, 5 feet from the house and 700 sq ft. A flat roof can reach 18 feet and a sloped one 22 (Secs. 3.4.3 and 8.3). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Either way it can’t go closer to the street than your house’s required front setback, so a carport over the front of the driveway often won’t fit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Floor area
 
@@ -38,6 +38,7 @@ No. We found no carport exemption in the state code or Newton’s zoning. (Sourc
 
 ## What to confirm with the City
 
+- Which category Planning puts your carport in, before you order a kit
 - Whether the carport is classified as an accessory building or part of the principal building
 - Required height, setbacks, and maximum footprint
 - Structural design requirements for wind and snow loads

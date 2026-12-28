@@ -14,6 +14,7 @@ Official source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/
 - Newton’s parking table requires 2 stalls per unit for single-family and two-family homes (Sec. 5.1.4). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 - Townhouse-style and multi-family homes also start at 2 per unit. The City Council can lower that to 1.25 by special permit. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 - A Newton ADU doesn’t add to the count (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Projects using the Village Center Overlay follow lower numbers: one stall per home in its MRT zone, and often none in the others (Sec. 9.2.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Where a stall can go
 

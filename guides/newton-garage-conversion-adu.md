@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-garage-conversion-adu/
 - Topic: ADUs
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu); [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download)
@@ -12,6 +12,11 @@ Official source: [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.go
 ## Existing garage eligibility
 
 - Newton's ADU guidance identifies an existing structure, including a garage, as a possible location for a detached ADU and describes conditions for the 1,200-square-foot by-right path. (Source: [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu))
+
+## Losing the garage parking
+
+- The ADU itself needs no extra parking. If you add some for it, you must screen it from the neighbors (Sec. 6.7.1). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
+- Your house still needs its own stalls, and a required one can’t be removed without a replacement (Sec. 5.1.3). The ADU rules don’t say a converted garage is excused, so ask Planning. (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
 ## Building-code approval
 
@@ -26,6 +31,7 @@ No. Newton lists conditions involving the existing structure and its approval hi
 ## What to confirm with the City
 
 - Whether the garage was lawfully established and meets Newton's four-year condition
+- Whether the garage holds a stall your house is required to have
 - Whether the conversion meets the ADU size and gross-floor-area limits
 - Whether the existing setbacks and height comply or have nonconforming status
 - Required foundation, insulation, vapor barrier, and fire-separation work
@@ -37,10 +43,11 @@ No. Newton lists conditions involving the existing structure and its approval hi
 
 - [Newton Accessory Dwelling Units (ADU)](https://www.newtonma.gov/government/planning/zoning-and-development/zoning-updates/accessory-dwelling-units-adu) — checked Dec 28, 2026
 - [760 CMR 71.00 — Protected Use ADUs](https://www.mass.gov/doc/760-cmr-71-protected-use-accessory-dwelling-units/download) — checked Dec 28, 2026
+- [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Can you convert an existing garage into an ADU in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-garage-conversion-adu/
+Suggested citation: Home Project Planner. “Can you convert an existing garage into an ADU in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-garage-conversion-adu/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

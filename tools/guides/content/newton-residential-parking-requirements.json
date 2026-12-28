@@ -30,6 +30,12 @@
      "sources": [
       "ord"
      ]
+    },
+    {
+     "text": "Projects using the Village Center Overlay follow lower numbers: one stall per home in its MRT zone, and often none in the others (Sec. 9.2.6).",
+     "sources": [
+      "ord"
+     ]
     }
    ]
   },
@@ -142,7 +148,7 @@
  "related": [
   "newton-driveway-permit",
   "newton-curb-cut-rules",
-  "newton-detached-garage-rules",
+  "newton-garage-conversion-adu",
   "newton-two-family-zoning-conversion",
   "newton-adu-rules",
   "massachusetts-adu-parking-rules"
