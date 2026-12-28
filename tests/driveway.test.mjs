@@ -33,6 +33,11 @@ assert.deepEqual(asked({primaryWorkArea: 'kitchen', siteWork: 'no'}), []);
 assert.deepEqual(asked({primaryWorkArea: 'site', drivewayWork: 'repave'}), ['drivewayWork']);
 assert.deepEqual(asked({primaryWorkArea: 'site', drivewayWork: 'change'}), ['drivewayWork', 'drivewayStreetWork']);
 
+// New paving reaches the stormwater check even when "site work" is no.
+const landAsked = drivewayWork => getQuestions('general_project', {primaryWorkArea: 'site', siteWork: 'no', drivewayWork}).some(q => q.id === 'landDisturbanceKnown');
+assert.deepEqual(['change', 'unsure', 'repave', 'no'].map(landAsked), [true, true, false, false]);
+assert.ok(plan({siteWork: 'no', drivewayWork: 'change', landDisturbanceKnown: 'yes', newImperviousSqFt: 500}).results.some(r => r.id === 'project.stormwater-minor-impervious'));
+
 // Each item links to its own City page, never the Tree page ("street" contains "tree").
 const guide = {[ZONING]: 'newton-zoning-permit', [ENGINEERING]: 'newton-engineering-permit', [OPEN]: 'newton-stormwater'};
 for (const r of [...plan({drivewayWork: 'change', drivewayStreetWork: 'yes'}).results, ...plan({drivewayWork: 'unsure'}).results].filter(x => guide[x.id])) {

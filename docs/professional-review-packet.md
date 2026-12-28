@@ -63,7 +63,7 @@ Critical rules: 21
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `project.stormwater-uncertain` return needs-confirmation
 - **Sources:**
   - `newton-stormwater` https://www.newtonma.gov/government/public-works/engineering — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
-- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, stormwater-integration.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, driveway.test.mjs, stormwater-integration.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.newImperviousSqFtKnown == true && project.newImperviousSqFt > 400 && project.newImperviousSqFt <= 1000" correctly identify when "Minor Stormwater Management Permit" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 

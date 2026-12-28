@@ -1839,6 +1839,14 @@
           [
             "exteriorChange",
             "unsure"
+          ],
+          [
+            "drivewayWork",
+            "change"
+          ],
+          [
+            "drivewayWork",
+            "unsure"
           ]
         ]
       },
