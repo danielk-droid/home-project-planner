@@ -34,7 +34,7 @@ The cited zoning rule about a 20-foot maximum applies to entrance and exit drive
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 5.1](https://www.newtonma.gov/home/showpublisheddocument/29823/639035614023930000) — checked Nov 13, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
 

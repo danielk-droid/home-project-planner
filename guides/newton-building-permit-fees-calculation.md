@@ -41,7 +41,7 @@ The schedule applies the same $20 per $1,000 rate and the same minimums to build
 ## Sources
 
 - [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How does Newton calculate building permit fees for residential renovations?” Updated December 27, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-building-permit-fees-calculation/

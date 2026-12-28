@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-attached-garage-addition/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
@@ -16,6 +16,10 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 ## Zoning relief
 
 - Newton describes a project that meets its district dimensional standards and allowed uses as a by-right project; projects requiring zoning relief may need City Council approval. (Source: [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use))
+
+## House width limit
+
+- In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7). (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
 
 ## Questions and answers
 
@@ -30,6 +34,7 @@ Do not apply the detached accessory-building rule automatically. An attached gar
 - Required fire separation between the garage and dwelling
 - Foundation, structural, and energy-code requirements
 - Whether special-permit approval is needed
+- Whether the 60% front-width limit or one of its exemptions applies
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources
@@ -40,7 +45,7 @@ Do not apply the detached accessory-building rule automatically. An attached gar
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “What rules apply to adding an attached garage in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-attached-garage-addition/
+Suggested citation: Home Project Planner. “What rules apply to adding an attached garage in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-attached-garage-addition/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

@@ -35,7 +35,7 @@ No. A local street or Engineering permit does not replace applicable Massachuset
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Massachusetts Trenches Laws and Regulations](https://www.mass.gov/info-details/trenches-laws-and-regulations) — checked Nov 13, 2026
 
 ---

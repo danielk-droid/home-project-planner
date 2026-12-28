@@ -39,7 +39,7 @@ Exterior changes in local historic districts require HDC review. (Source: [Histo
 ## Sources
 
 - [Permit Fee Schedule](https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000) — checked Dec 27, 2026
-- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Nov 13, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
 - [Historic Preservation](https://www.newtonma.gov/government/planning/historic-preservation) — checked Nov 13, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 

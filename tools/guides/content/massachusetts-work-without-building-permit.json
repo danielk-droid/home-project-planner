@@ -1,0 +1,136 @@
+{
+ "slug": "massachusetts-work-without-building-permit",
+ "cluster": "Permit process",
+ "eyebrow": "PERMIT EXEMPTIONS",
+ "h1": "What home projects don’t need a building permit in Massachusetts?",
+ "title": "What Doesn’t Need a Building Permit in Massachusetts?",
+ "description": "The state building code’s list for houses: sheds up to 200 sq ft, fences up to 7 feet, small low decks, painting, flooring and more, with the limits.",
+ "short_answer": "The state code for one- and two-family homes exempts sheds up to 200 sq ft, fences up to 7 feet, painting, tiling, carpeting, cabinets, and small low decks that aren’t attached to the house. Your city or town can still require its own permits, and electrical, plumbing and gas work may need separate ones.",
+ "short_answer_sources": [
+  "ma-r105-2"
+ ],
+ "sections": [
+  {
+   "heading": "Yard and outdoor projects",
+   "facts": [
+    {
+     "text": "One-story detached sheds, playhouses and similar structures up to 200 sq ft.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Fences up to 7 feet high.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Retaining walls up to 4 feet, measured from the bottom of the footing to the top of the wall, unless they support a surcharge.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Decks up to 200 sq ft that are no more than 30 inches above grade, aren’t attached to the house and don’t serve a required exit door.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Sidewalks and driveways.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Prefabricated pools less than 24 inches deep.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Swings and playground equipment for one- and two-family homes.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Inside the house",
+   "facts": [
+    {
+     "text": "Painting, papering, tiling, carpeting, cabinets, countertops and similar finish work.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Ordinary repairs. Cutting a load-bearing support, removing part of a wall or changing a required exit does need a permit.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Emergencies",
+   "facts": [
+    {
+     "text": "For emergency repairs, the permit application is due within the next working business day.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Why your town still matters",
+   "facts": [
+    {
+     "text": "The exemption only covers the state building permit. Other laws can still require a permit.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Newton is an example: it requires a local permit for a perimeter fence over 4 feet, even though the state exempts fences up to 7 feet.",
+     "sources": [
+      "nwt-home-showdocument"
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do I need a permit to replace kitchen cabinets in Massachusetts?",
+   "a": "Not for the cabinets and countertops themselves. Moving plumbing, wiring or gas lines can need separate permits.",
+   "sources": [
+    "ma-r105-2"
+   ]
+  },
+  {
+   "q": "Is a shed under 200 square feet always allowed?",
+   "a": "No. It’s exempt from the state building permit, but local zoning can still limit its size, height and location.",
+   "sources": [
+    "ma-r105-2"
+   ]
+  }
+ ],
+ "related": [
+  "massachusetts-homeowner-permit-exemption",
+  "newton-shed-permit",
+  "newton-fence-permit"
+ ],
+ "date": "2026-12-28",
+ "confirm": {
+  "items": [
+   "Your town’s own permit rules for fences, sheds and driveways",
+   "Zoning setbacks and lot coverage",
+   "Whether the property is in a historic district or near wetlands",
+   "Whether you need electrical, plumbing or gas permits"
+  ]
+ }
+}

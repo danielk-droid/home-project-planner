@@ -35,7 +35,7 @@ The requirement depends on the generator's connections and fuel system. Confirm 
 ## Sources
 
 - [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “What permits are needed to install a whole-house generator in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-generator-installation-permit/

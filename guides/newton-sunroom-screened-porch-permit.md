@@ -35,8 +35,8 @@ Do not assume so. A porch or sunroom is a structure, and the building and zoning
 ## Sources
 
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “Do I need a permit for a screened porch or three-season sunroom in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-sunroom-screened-porch-permit/

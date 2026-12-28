@@ -36,7 +36,7 @@ No. The applicable percentage depends on the zoning district and the lot's creat
 ## Sources
 
 - [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000) — checked Nov 13, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
 ---

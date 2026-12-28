@@ -63,7 +63,7 @@ for (const g of critical) {
 const out = lines.join('\n');
 const target = path.join(root, 'docs/professional-review-packet.md');
 if (process.argv.includes('--check')) {
-  if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== out) {
+  if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8').replaceAll('\r\n', '\n') !== out) {
     console.error('docs/professional-review-packet.md is stale; run node scripts/build-review-packet.mjs');
     process.exit(1);
   }

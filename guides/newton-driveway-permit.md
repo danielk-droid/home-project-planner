@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-driveway-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
@@ -12,7 +12,7 @@ Official source: [Newton Engineering Division](https://www.newtonma.gov/governme
 ## Engineering review
 
 - Newton Engineering reviews site plans involving expansions of impervious area, including driveways, and modifications to curb cuts. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
-- The state building-code driveway exemption applies only to qualifying driveways that are not more than 30 inches above adjacent grade, are not over a basement or lower story, and are not part of an accessible route. (Source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download))
+- For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## Historic properties
 
@@ -35,12 +35,12 @@ The sources reviewed for this guide do not establish one universal residential c
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
-- [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit to repave or widen a driveway in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-driveway-permit/
+Suggested citation: Home Project Planner. “Do I need a permit to repave or widen a driveway in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-driveway-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

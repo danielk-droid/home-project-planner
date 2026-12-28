@@ -32,6 +32,17 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "House width limit",
+   "facts": [
+    {
+     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "sources": [
+      "nwt-doc-29823"
+     ]
+    }
+   ]
   }
  ],
  "qa": [
@@ -48,14 +59,15 @@
   "newton-corner-lot-setbacks",
   "newton-second-story-addition"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "The required front setback for the property",
    "Whether the porch is open, screened, or enclosed",
    "Whether the porch is counted in floor area or lot coverage",
    "Whether a special permit or variance is required",
-   "Historic review and building-code requirements"
+   "Historic review and building-code requirements",
+   "Whether the 60% front-width limit or one of its exemptions applies"
   ],
   "office": "planning"
  }

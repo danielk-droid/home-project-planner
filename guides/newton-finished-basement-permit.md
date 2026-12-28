@@ -36,7 +36,7 @@ No single answer applies to every design. Have Newton ISD review the proposed us
 ## Sources
 
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
 
 ---

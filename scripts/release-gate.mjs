@@ -6,6 +6,7 @@ import rules from '../data/rules.json' with { type: 'json' };
 import registry from '../data/governance/rule_registry.json' with { type: 'json' };
 import reviewIndex from '../data/governance/review_index.json' with { type: 'json' };
 import fs from 'node:fs';
+import path from 'node:path';
 
 const failures = [];
 for (const p of validateRules()) failures.push(`rule: ${p}`);
@@ -37,7 +38,7 @@ if (reviewIndex.openCriticalIncidents.length) failures.push(`open critical incid
 // Leak test: nothing the app serves may contain private review prose.
 const PRIVATE_MARKERS = /REVIEW REQUIRED|COMPETING INTERPRETATIONS|AI\/ENGINEERING RECOMMENDATION|DECISION OPTIONS|"recommendation"\s*:|"currentBehavior"\s*:/;
 const walk = d => fs.readdirSync(d, {withFileTypes: true}).flatMap(e => e.name.startsWith('.') || ['node_modules', 'tests', 'docs'].includes(e.name) ? [] : e.isDirectory() ? walk(d + '/' + e.name) : [d + '/' + e.name]);
-const root = new URL('..', import.meta.url).pathname.replace(/\/$/, '');
+const root = path.dirname(import.meta.dirname);
 for (const f of walk(root)) if (/\.(js|mjs|json|html|css|md|txt)$/.test(f) && !f.endsWith('release-gate.mjs') && PRIVATE_MARKERS.test(fs.readFileSync(f, 'utf8'))) failures.push(`privacy: private review content found in public file ${f.slice(root.length + 1)}`);
 if (failures.length) { console.error('RELEASE GATE FAILED\n' + failures.join('\n')); process.exit(1); }
 console.log(`engineering release gate passed. PUBLIC LAUNCH BLOCKED until the owner resolves: ${publicReleaseBlockers().join(', ')} (professional review / live validation — never closed by automation)`);

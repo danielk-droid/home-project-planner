@@ -3,7 +3,7 @@
   "title": "Inspectional Services Department",
   "url": "https://www.newtonma.gov/government/inspectional-services",
   "short": "City ISD",
-  "checked": "Dec 27, 2026"
+  "checked": "Dec 28, 2026"
  },
  "isd-contact": {
   "title": "Inspectional Services — Contact Us",
@@ -45,7 +45,7 @@
   "title": "Electrical Permits",
   "url": "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
   "short": "Electrical permits",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 28, 2026"
  },
  "plumb": {
   "title": "Plumbing & Gas Permits",
@@ -177,7 +177,7 @@
   "title": "Newton Engineering Division",
   "url": "https://www.newtonma.gov/government/public-works/engineering",
   "short": "Newton Engineering Division",
-  "checked": "Nov 13, 2026"
+  "checked": "Dec 28, 2026"
  },
  "nwt-historic-preservation-submit-an-application": {
   "title": "Newton Historic Preservation, Submit an Application",
@@ -424,5 +424,41 @@
   "url": "https://newtonma.portal.opengov.com/search",
   "short": "NewGov record search",
   "checked": "Dec 27, 2026"
+ },
+ "nwt-ch26": {
+  "title": "Newton Ordinances, Chapter 26: Streets and Sidewalks",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000",
+  "short": "Ord. Ch. 26",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-ch29": {
+  "title": "Newton Ordinances, Chapter 29: Water, Sewers and Drains",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000",
+  "short": "Ord. Ch. 29",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-overflow": {
+  "title": "Overflow Connection to City Drain Mains: Minimum Requirements",
+  "url": "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000",
+  "short": "Overflow connections",
+  "checked": "Dec 28, 2026"
+ },
+ "nwt-demo-checklist": {
+  "title": "Demolition Requirements (Complete Structure)",
+  "url": "https://www.newtonma.gov/Home/ShowDocument?id=29397",
+  "short": "Demolition checklist",
+  "checked": "Dec 28, 2026"
+ },
+ "ma-r105-2": {
+  "title": "780 CMR R105.2: Work Exempt from Permit",
+  "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+  "short": "780 CMR R105.2",
+  "checked": "Dec 28, 2026"
+ },
+ "eversource-reno": {
+  "title": "Eversource: Construction and Renovation",
+  "url": "https://www.eversource.com/residential/services/construction-renovation",
+  "short": "Eversource",
+  "checked": "Dec 28, 2026"
  }
 }

@@ -3,34 +3,93 @@
  "cluster": "Trees &amp; Historic",
  "eyebrow": "TOTAL DEMOLITION",
  "h1": "What is the permit process and timeline to tear down a house in Newton, MA?",
- "title": "Newton House Demolition Permits: Historic Review and City Sign-Offs",
- "description": "Review Newton's demolition application and historic-review process before planning to remove a house or other older structure.",
- "short_answer": "Demolishing a house requires City permitting, and a structure at least 50 years old must go through Newton's historic-review process. The Newton Historical Commission determines whether an older structure is historically significant and preferably preserved before the demolition process proceeds. The sources reviewed do not establish one guaranteed demolition timeline for every property.",
+ "title": "Tear Down a House in Newton, MA: Permit Checklist",
+ "description": "Newton’s checklist for demolishing a house: historic sign-off, 300-foot neighbor notice, rodent report, utility shutoffs, fencing and dust control.",
+ "short_answer": "You need a demolition permit from Inspectional Services, plus sign-offs from other City departments. The City’s checklist includes utility shutoffs, a rodent report, a 6-foot fence and certified-mail notice to owners within 300 feet. A building 50 or more years old also needs historic review, which can delay the work.",
  "short_answer_sources": [
-  "nwt-historic-preservation-submit-an-application",
+  "nwt-demo-checklist",
   "nhc",
   "isd"
  ],
  "sections": [
   {
-   "heading": "Historic review for older structures",
+   "heading": "Before you apply",
    "facts": [
+    {
+     "text": "Send notice by certified mail to all owners within 300 feet of the property lines. Give ISD a copy of the notice and the receipts.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
+    {
+     "text": "Get a written report from a certified pest control company. It must show a clean survey within 14 days of applying, or at least 14 days of baiting if there was rodent activity.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
+    {
+     "text": "Get official notice that utilities such as electric, gas, telephone and cable are disconnected.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
+    {
+     "text": "Provide a stamped plot plan showing existing structures and grades.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "City sign-offs",
+   "facts": [
+    {
+     "text": "Engineering signs off on cutting and capping water and sewer. Utilities signs off on removing the water meter.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
+    {
+     "text": "Health signs off on hazardous materials and dust, where it applies.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
     {
      "text": "Newton requires historical review for partial or total demolition of a building 50 or more years old.",
      "sources": [
       "nwt-historic-preservation-submit-an-application",
       "nhc"
      ]
+    },
+    {
+     "text": "Conservation Commission sign-off, a tree permit and a Fire Department notice of oil tank removal may also apply.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
     }
    ]
   },
   {
-   "heading": "Building demolition permit",
+   "heading": "On the site",
    "facts": [
     {
-     "text": "Newton ISD issues permits for demolition of buildings and structures and enforces the applicable state and local requirements.",
+     "text": "Erosion control must be in place before the permit is issued, and a 6-foot fence must go around the lot.",
+     "sources": [
+      "nwt-demo-checklist"
+     ]
+    },
+    {
+     "text": "Since July 1, 2026, full demolitions must control dust with a water truck or hydrant meter and hoses at least 1.5 inches wide. Breaking the rule can bring a three-day stop work order.",
      "sources": [
       "isd"
+     ]
+    },
+    {
+     "text": "A district inspector must sign off that the site is safe within 72 hours after demolition, and before a permit is issued for a new building.",
+     "sources": [
+      "nwt-demo-checklist"
      ]
     }
    ]
@@ -50,16 +109,15 @@
   "newton-historic-landmark-regulations",
   "newton-tree-removal-permit-process"
  ],
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "The building's age and whether any part of the structure is at least 50 years old",
-   "Whether the structure is historically significant or preferably preserved",
-   "The current demolition-delay period and any waiver process",
-   "Water, sewer, gas, electric, rodent-abatement, and other department sign-offs",
-   "Tree, wetlands, stormwater, and site-restoration requirements",
-   "The separate ISD demolition permit documents and current fees"
+   "Whether the checklist, revised January 6, 2022, has changed",
+   "Whether your building needs historic review and how long a delay could last",
+   "Which sign-offs apply to your property",
+   "Tree, wetlands and stormwater requirements",
+   "The current permit fee"
   ],
-  "office": "nhc"
+  "office": "isd"
  }
 }

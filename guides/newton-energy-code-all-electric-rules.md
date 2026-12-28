@@ -39,7 +39,7 @@ Heat pumps involve electrical work, and Newton electrical permits are filed onli
 ## Sources
 
 - [Energy Code / Fossil Fuel-Free](https://www.newtonma.gov/government/inspectional-services/energy-code) — checked Dec 27, 2026
-- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Nov 13, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 
 ---

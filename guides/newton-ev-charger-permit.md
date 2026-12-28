@@ -35,7 +35,7 @@ The sources reviewed do not establish a separate EV-charger threshold. Confirm t
 ## Sources
 
 - [Newton ISD Plumbing, Gas and Electrical Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
 
 ---

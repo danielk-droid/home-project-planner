@@ -34,7 +34,7 @@ Do not assume so. Newton says small siding repairs and replacements in Local His
 ## Sources
 
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [Newton Historical Commission](https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission) — checked Dec 27, 2026
 
 ---

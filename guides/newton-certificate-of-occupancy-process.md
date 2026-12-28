@@ -36,7 +36,7 @@ Not necessarily. Newton advises property owners to verify that required permits 
 
 - [Inspection Requests](https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376) — checked Nov 13, 2026
 - [How to Close Open Permits](https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “When is a Certificate of Occupancy or Completion required in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-certificate-of-occupancy-process/

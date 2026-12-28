@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import {spawn} from 'node:child_process';
-const root=path.resolve(new URL('..',import.meta.url).pathname);
+const root=path.resolve(import.meta.dirname,'..');
 const script=path.join(root,'scripts','monitor-sources.mjs');
 function run(env){return new Promise((resolve,reject)=>{const p=spawn(process.execPath,[script,'--write-state'],{cwd:root,env:{...process.env,...env}});let err='';p.stderr.on('data',d=>err+=d);p.on('error',reject);p.on('close',code=>resolve({code,err}))})}
 const tmp=fs.mkdtempSync(path.join(root,'.tmp-monitor-ignore-')),out=path.join(tmp,'out'),sources=path.join(tmp,'sources.json'),state=path.join(tmp,'state.json');

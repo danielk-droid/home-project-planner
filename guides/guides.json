@@ -4,8 +4,8 @@
  "url": "https://home-project-planner-mvp.vercel.app/guides/",
  "publisher": "Home Project Planner",
  "independent": "Not affiliated with, endorsed by, or a service of the City of Newton.",
- "dateModified": "2026-12-27",
- "guideCount": 107,
+ "dateModified": "2026-12-28",
+ "guideCount": 108,
  "howToCite": "Home Project Planner. “<guide question>” Updated <date>. <guide url>",
  "planner": {
   "url": "https://home-project-planner-mvp.vercel.app/#plan",
@@ -74,60 +74,74 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit.md",
    "question": "Do I need a permit for scaffolding or sidewalk obstruction in Newton, MA?",
-   "title": "Newton Scaffolding and Sidewalk Permits: Public-Way Review",
-   "description": "Check with Newton before placing construction equipment or scaffolding on a public sidewalk or right-of-way.",
+   "title": "Newton Scaffolding Permit for Streets and Sidewalks",
+   "description": "Scaffolding or staging on a Newton street or sidewalk needs a street occupancy permit from Public Works. See the fee and nighttime rule.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "Scaffolding that occupies or obstructs a public sidewalk or right-of-way should be reviewed with Newton Engineering before installation. The available official sources reviewed do not establish the complete application, pedestrian-canopy, insurance, or fee requirements for every scaffolding setup. The property owner or contractor should obtain the City's current direction before blocking public access.",
+   "updated": "2026-12-28",
+   "short_answer": "Yes, if it stands on a street or sidewalk. Newton requires a written street occupancy permit from the Commissioner of Public Works before you put up staging or scaffolding there. The fee in the ordinance is $50 (Sec. 26-17).",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/public-works/engineering",
-    "https://www.newtonma.gov/government/inspectional-services"
+    "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
    ],
    "facts": [
     {
-     "section": "Public right-of-way review",
-     "text": "Newton Engineering reviews work involving the public right-of-way and related site conditions.",
+     "section": "What the ordinance requires",
+     "text": "The same permit covers staging, scaffolding, construction dumpsters and building materials in a street or on a sidewalk (Sec. 26-17).",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/engineering"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ],
      "official_wording": []
     },
     {
-     "section": "Separate permit authorities",
-     "text": "Newton ISD states that other City departments have responsibility for certain separate permits and approvals.",
+     "section": "What the ordinance requires",
+     "text": "The blocked part of the street needs a suitable barrier, lit well enough every night (Sec. 26-18).",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What the ordinance requires",
+     "text": "You must repair the street to the satisfaction of the Commissioner of Public Works (Sec. 26-18).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Keeping the sidewalk usable",
+     "text": "Newton bars sidewalk obstructions that create a public health or safety hazard. The fine is $50 per day (Sec. 26-14).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ],
      "official_wording": []
     }
    ],
    "questions": [
     {
-     "question": "Does a building permit automatically authorize scaffolding on a Newton sidewalk?",
-     "answer": "The sources reviewed do not establish that. Confirm separate public-way approval with Newton Engineering before placing scaffolding or obstructing a sidewalk.",
+     "question": "Does this rule cover scaffolding inside my own yard?",
+     "answer": "Section 26-17 covers streets and sidewalks. It doesn’t mention scaffolding that stays on private property.",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/engineering"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ]
     }
    ],
    "confirm_with_city": [
-    "Whether the scaffold is on private property or the public right-of-way",
-    "The current sidewalk or public-way obstruction application",
-    "Whether a pedestrian canopy or alternate walking route is required",
-    "Required barricades, reflective markers, insurance, or bonds",
-    "The approved occupancy period and inspection process"
+    "The current fee and how to apply",
+    "Whether you need a covered walkway or a detour for pedestrians",
+    "Insurance or bond requirements",
+    "How long the permit lasts"
    ],
    "sources": [
     {
-     "title": "Newton Engineering Division",
-     "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "title": "Newton Ordinances, Chapter 26: Streets and Sidewalks",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000",
+     "checked": "Dec 28, 2026"
     },
     {
-     "title": "Inspectional Services Department",
-     "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "title": "Newton Engineering Division",
+     "url": "https://www.newtonma.gov/government/public-works/engineering",
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -141,61 +155,74 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-temporary-dumpster-pod-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-temporary-dumpster-pod-permit.md",
    "question": "Do I need a permit to place a construction dumpster or storage container on the street in Newton, MA?",
-   "title": "Newton Dumpster and POD Permits: Street and Public-Way Placement",
-   "description": "Find out which City office to contact before placing a dumpster or storage container in a street or public right-of-way.",
+   "title": "Newton Dumpster Permit: $50 to Use the Street",
+   "description": "A construction dumpster on a Newton street or sidewalk needs a street occupancy permit from Public Works. See the fee and lighting rule.",
    "topic": "Permit process",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "The official sources reviewed do not establish one complete Newton permit rule for every dumpster or storage container. A container placed in a public street, sidewalk, or other public right-of-way should be reviewed with the City before delivery. Placement on private property should also be checked for zoning, access, and site restrictions.",
+   "updated": "2026-12-28",
+   "short_answer": "Yes. Putting a construction dumpster on a Newton street or sidewalk requires a written street occupancy permit from the Commissioner of Public Works. The fee in the ordinance is $50 (Sec. 26-17).",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/public-works/engineering",
-    "https://www.newtonma.gov/government/inspectional-services"
+    "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
    ],
    "facts": [
     {
-     "section": "Public-way placement",
-     "text": "Newton Engineering reviews work and site conditions involving the public right-of-way.",
+     "section": "What the ordinance requires",
+     "text": "The permit covers dumpsters placed in connection with construction, plus staging, scaffolding, bricks, timber and other building materials in a street or on a sidewalk (Sec. 26-17).",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/engineering"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ],
      "official_wording": []
     },
     {
-     "section": "Construction permits",
-     "text": "Newton ISD and other City departments administer separate permits for work under their respective authority.",
+     "section": "What the ordinance requires",
+     "text": "The part of the street you block needs a suitable barrier, lit well enough every night (Sec. 26-18).",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "What the ordinance requires",
+     "text": "You must remove rubbish promptly. If you don’t, the City can remove it at your expense (Sec. 26-17).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Storage containers and other items",
+     "text": "The ordinance also bars leaving any other material on a street or sidewalk without a Public Works permit (Sec. 26-24). It doesn’t name PODs or moving containers.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ],
      "official_wording": []
     }
    ],
    "questions": [
     {
-     "question": "Can I place a dumpster on the street without contacting the City?",
-     "answer": "Do not assume that public-way placement is allowed without approval. Confirm the current street-occupancy or right-of-way process with Newton before delivery.",
+     "question": "Does this rule cover a dumpster in my driveway?",
+     "answer": "Section 26-17 covers streets and sidewalks. It doesn’t mention private driveways.",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/engineering"
+      "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000"
      ]
     }
    ],
    "confirm_with_city": [
-    "Whether the container will be entirely on private property or in the public way",
-    "Which City department issues the applicable street-occupancy approval",
-    "Required reflective markers, barricades, or traffic controls",
-    "Allowed placement period and renewal process",
-    "Whether a sidewalk or street closure requires additional approval",
-    "Whether the private driveway placement complies with site restrictions"
+    "The current fee and how to apply",
+    "How long the permit lasts and how to renew it",
+    "Which permit a storage container or POD needs",
+    "Whether you need to reserve parking or close a sidewalk"
    ],
    "sources": [
     {
-     "title": "Newton Engineering Division",
-     "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "title": "Newton Ordinances, Chapter 26: Streets and Sidewalks",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000",
+     "checked": "Dec 28, 2026"
     },
     {
-     "title": "Inspectional Services Department",
-     "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "title": "Newton Engineering Division",
+     "url": "https://www.newtonma.gov/government/public-works/engineering",
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -478,7 +505,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "How to Close Open Permits",
@@ -734,7 +761,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Inspectional Services — Contact Us",
@@ -907,7 +934,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "How to Close Open Permits",
@@ -1047,7 +1074,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Inspectional Services — Contact Us",
@@ -1192,7 +1219,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 5.1",
@@ -1306,7 +1333,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -1378,7 +1405,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -1463,6 +1490,158 @@
     "newton-street-opening-permit",
     "newton-gas-line-service-installation",
     "newton-water-sewer-connection-fees"
+   ]
+  },
+  {
+   "slug": "massachusetts-work-without-building-permit",
+   "url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-work-without-building-permit/",
+   "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/massachusetts-work-without-building-permit.md",
+   "question": "What home projects don’t need a building permit in Massachusetts?",
+   "title": "What Doesn’t Need a Building Permit in Massachusetts?",
+   "description": "The state building code’s list for houses: sheds up to 200 sq ft, fences up to 7 feet, small low decks, painting, flooring and more, with the limits.",
+   "topic": "Permit process",
+   "jurisdiction": "Massachusetts",
+   "updated": "2026-12-28",
+   "short_answer": "The state code for one- and two-family homes exempts sheds up to 200 sq ft, fences up to 7 feet, painting, tiling, carpeting, cabinets, and small low decks that aren’t attached to the house. Your city or town can still require its own permits, and electrical, plumbing and gas work may need separate ones.",
+   "short_answer_sources": [
+    "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+   ],
+   "facts": [
+    {
+     "section": "Yard and outdoor projects",
+     "text": "One-story detached sheds, playhouses and similar structures up to 200 sq ft.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Fences up to 7 feet high.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Retaining walls up to 4 feet, measured from the bottom of the footing to the top of the wall, unless they support a surcharge.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Decks up to 200 sq ft that are no more than 30 inches above grade, aren’t attached to the house and don’t serve a required exit door.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Sidewalks and driveways.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Prefabricated pools less than 24 inches deep.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Yard and outdoor projects",
+     "text": "Swings and playground equipment for one- and two-family homes.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Inside the house",
+     "text": "Painting, papering, tiling, carpeting, cabinets, countertops and similar finish work.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Inside the house",
+     "text": "Ordinary repairs. Cutting a load-bearing support, removing part of a wall or changing a required exit does need a permit.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Emergencies",
+     "text": "For emergency repairs, the permit application is due within the next working business day.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Why your town still matters",
+     "text": "The exemption only covers the state building permit. Other laws can still require a permit.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Why your town still matters",
+     "text": "Newton is an example: it requires a local permit for a perimeter fence over 4 feet, even though the state exempts fences up to 7 feet.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29771"
+     ],
+     "official_wording": []
+    }
+   ],
+   "questions": [
+    {
+     "question": "Do I need a permit to replace kitchen cabinets in Massachusetts?",
+     "answer": "Not for the cabinets and countertops themselves. Moving plumbing, wiring or gas lines can need separate permits.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ]
+    },
+    {
+     "question": "Is a shed under 200 square feet always allowed?",
+     "answer": "No. It’s exempt from the state building permit, but local zoning can still limit its size, height and location.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ]
+    }
+   ],
+   "confirm_with_city": [
+    "Your town’s own permit rules for fences, sheds and driveways",
+    "Zoning setbacks and lot coverage",
+    "Whether the property is in a historic district or near wetlands",
+    "Whether you need electrical, plumbing or gas permits"
+   ],
+   "sources": [
+    {
+     "title": "780 CMR R105.2: Work Exempt from Permit",
+     "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Newton Revised Ordinances, Chapter 5, Fence Regulations",
+     "url": "https://www.newtonma.gov/Home/ShowDocument?id=29771",
+     "checked": "Nov 13, 2026"
+    }
+   ],
+   "related": [
+    "massachusetts-homeowner-permit-exemption",
+    "newton-shed-permit",
+    "newton-fence-permit"
    ]
   },
   {
@@ -1599,7 +1778,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Massachusetts About Dig Safe",
@@ -1609,7 +1788,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -1687,13 +1866,13 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
+    "massachusetts-work-without-building-permit",
     "massachusetts-csl-vs-hic-license",
-    "massachusetts-hic-guaranty-fund",
-    "newton-permit-expiration-extensions"
+    "massachusetts-hic-guaranty-fund"
    ]
   },
   {
@@ -1750,7 +1929,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Massachusetts Trenches Laws and Regulations",
@@ -1827,7 +2006,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -1967,7 +2146,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2035,7 +2214,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2107,7 +2286,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2198,7 +2377,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2280,7 +2459,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Historic Preservation, Submit an Application",
@@ -2311,18 +2490,34 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit.md",
    "question": "Do I need a permit for a pergola or freestanding arbor in Newton, MA?",
-   "title": "Newton Pergola and Arbor Permits: Structure and Setback Rules",
+   "title": "Newton Pergola Permit: What the State Exempts",
    "description": "Learn which questions determine whether a pergola or arbor needs building, zoning, or historic review.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "The official sources reviewed do not establish one universal permit exemption or size threshold for every pergola, arbor, or trellis. A permanent structure should be checked with Newton ISD and Planning for its classification, size, height, foundation, and location. Historic district exterior-work rules may also apply.",
+   "updated": "2026-12-28",
+   "short_answer": "Ask Newton ISD before you build. The state’s list of work that needs no building permit doesn’t mention pergolas, arbors or trellises. It covers detached storage sheds, playhouses and similar uses up to 200 sq ft. Zoning and historic district rules can still apply either way.",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/inspectional-services",
+    "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
     "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000",
     "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application"
    ],
    "facts": [
+    {
+     "section": "State permit exemptions",
+     "text": "One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "State permit exemptions",
+     "text": "Window awnings are exempt if they project 54 inches or less and need no extra support.",
+     "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
+     ],
+     "official_wording": []
+    },
     {
      "section": "Building and zoning review",
      "text": "The state building code regulates construction of buildings and structures, while Newton zoning contains rules for accessory buildings and other structures.",
@@ -2359,9 +2554,9 @@
    ],
    "sources": [
     {
-     "title": "Inspectional Services Department",
-     "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "title": "780 CMR R105.2: Work Exempt from Permit",
+     "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 3.4.3",
@@ -2377,6 +2572,11 @@
      "title": "Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2",
      "url": "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
      "checked": "Nov 13, 2026"
+    },
+    {
+     "title": "Inspectional Services Department",
+     "url": "https://www.newtonma.gov/government/inspectional-services",
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2458,7 +2658,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -2532,12 +2732,12 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2551,21 +2751,22 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-shed-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-shed-permit.md",
    "question": "Do I need a permit for a shed in Newton, MA?",
-   "title": "Newton Shed Permits: Size Exemptions and Zoning Setbacks",
-   "description": "Understand the Massachusetts shed permit exemption and the Newton zoning setbacks that can apply to detached accessory structures.",
+   "title": "Newton Shed Permit: The 200 Sq Ft Rule and Setbacks",
+   "description": "Sheds up to 200 sq ft at a house are exempt from the state building permit. Newton’s setback rules still apply. See the limits.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "A one-story detached tool or storage shed may qualify for a Massachusetts building-permit exemption if its floor area is no greater than 120 square feet. Newton zoning still regulates where an accessory building may sit, including its distance from side and rear lot lines and the principal building.",
+   "updated": "2026-12-28",
+   "short_answer": "Usually not for a small one. For one- and two-family homes, the state code exempts one-story detached storage sheds up to 200 sq ft from the building permit. Newton zoning still applies: a shed generally must be at least 5 feet from side and rear lot lines and 5 feet from the house.",
    "short_answer_sources": [
-    "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
+    "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
     "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000"
    ],
    "facts": [
     {
      "section": "The state shed exemption",
-     "text": "The tenth-edition building code exempts qualifying one-story detached tool sheds, storage sheds, playhouses, and similar structures when their floor area is no greater than 120 square feet.",
+     "text": "The residential code exempts one-story detached sheds, playhouses and similar structures up to 200 sq ft (780 CMR R105.2). The 120 sq ft limit is in the separate code for other buildings.",
      "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
       "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download"
      ],
      "official_wording": []
@@ -2589,24 +2790,25 @@
    ],
    "questions": [
     {
-     "question": "Is the Massachusetts shed exemption 200 square feet?",
-     "answer": "No. The current tenth-edition code states a 120-square-foot limit for the qualifying one-story detached accessory structures described in the exemption.",
+     "question": "Is the Massachusetts shed limit 120 or 200 square feet?",
+     "answer": "200 for a shed at a one- or two-family home. The 120 sq ft limit comes from the code for other buildings.",
      "sources": [
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
       "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download"
      ]
     }
    ],
    "confirm_with_city": [
-    "Whether the proposed shed meets every condition of the 120-square-foot state exemption",
+    "Whether the proposed shed meets every condition of the 200-square-foot state exemption",
     "The property's zoning district and applicable front setback",
     "Whether a larger shed needs a building permit or zoning relief",
     "Whether historic, wetlands, stormwater, utility, or easement restrictions apply"
    ],
    "sources": [
     {
-     "title": "Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2",
-     "url": "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
-     "checked": "Nov 13, 2026"
+     "title": "780 CMR R105.2: Work Exempt from Permit",
+     "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Zoning Ordinance, Chapter 30, Section 3.4.3",
@@ -2614,9 +2816,14 @@
      "checked": "Nov 13, 2026"
     },
     {
+     "title": "Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2",
+     "url": "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
+     "checked": "Nov 13, 2026"
+    },
+    {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2710,7 +2917,7 @@
     {
      "title": "Electrical Permits",
      "url": "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Historic Preservation",
@@ -2788,7 +2995,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -2811,7 +3018,7 @@
    "description": "Find out which driveway changes may need Engineering review, how curb-cut changes are handled, and when historic or zoning rules may apply.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-28",
    "short_answer": "A driveway project may need City review when it changes a curb cut, site grading, or the amount of impervious surface. Newton Engineering specifically reviews driveway expansions and curb-cut modifications. A simple repaving project should be checked against the property's site conditions and any historic restrictions.",
    "short_answer_sources": [
     "https://www.newtonma.gov/government/public-works/engineering",
@@ -2828,9 +3035,9 @@
     },
     {
      "section": "Engineering review",
-     "text": "The state building-code driveway exemption applies only to qualifying driveways that are not more than 30 inches above adjacent grade, are not over a basement or lower story, and are not part of an accessible route.",
+     "text": "For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review.",
      "sources": [
-      "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download"
+      "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2"
      ],
      "official_wording": []
     },
@@ -2863,7 +3070,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Historic Preservation, Submit an Application",
@@ -2871,9 +3078,9 @@
      "checked": "Nov 13, 2026"
     },
     {
-     "title": "Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2",
-     "url": "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
-     "checked": "Nov 13, 2026"
+     "title": "780 CMR R105.2: Work Exempt from Permit",
+     "url": "https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2",
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2939,7 +3146,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -2994,7 +3201,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -3066,7 +3273,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Historical Commission",
@@ -3138,7 +3345,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Inspection Requests",
@@ -3215,7 +3422,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3349,7 +3556,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3424,12 +3631,12 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3493,7 +3700,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton ISD Plumbing, Gas and Electrical Permits",
@@ -3503,7 +3710,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3517,27 +3724,51 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-electrical-panel-upgrade-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-electrical-panel-upgrade-permit.md",
    "question": "What permits are required to upgrade an electrical panel in Newton, MA?",
-   "title": "Newton Electrical Panel Upgrade Permits: Applications and Inspections",
-   "description": "Review Newton's electrical permit process and the utility coordination details to confirm before a residential service upgrade.",
+   "title": "Newton Electrical Panel Upgrade: Permit and Documents",
+   "description": "Upgrading an electrical panel in Newton: the online electrical permit, the documents your electrician submits, the fee and the Eversource request.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "An electrical panel upgrade should be handled through Newton ISD's electrical permit process. Newton provides a separate electrical application and requires appropriate signed license documentation. The available sources do not establish one universal utility-coordination sequence for every service upgrade.",
+   "updated": "2026-12-28",
+   "short_answer": "You need an electrical permit from Newton Inspectional Services. Apply online with a signed electrical license, a liability insurance certificate and workers’ compensation proof. If the service itself is being upgraded, Eversource takes a separate request.",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical",
-    "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376"
+    "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
+    "https://www.eversource.com/residential/services/construction-renovation"
    ],
    "facts": [
     {
-     "section": "Electrical permit application",
-     "text": "Newton ISD administers electrical permits and requires the appropriate signed license documentation for trade-permit applications.",
+     "section": "What to submit to the City",
+     "text": "The application needs the appropriate signed electrical license and a liability insurance certificate. It also needs a workers’ compensation certificate, unless the applicant is a sole proprietor.",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical"
+      "https://www.newtonma.gov/government/inspectional-services/electrical-permits"
      ],
      "official_wording": []
     },
     {
-     "section": "Inspections",
+     "section": "What to submit to the City",
+     "text": "Electrical permits cost $20 per $1,000 of estimated cost, with a $50 residential minimum.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Utility and inspection",
+     "text": "Eversource takes online requests for upgrading your service and for covering or relocating service entrance wires.",
+     "sources": [
+      "https://www.eversource.com/residential/services/construction-renovation"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Utility and inspection",
+     "text": "Electrical inspections are scheduled in advance.",
+     "sources": [
+      "https://www.newtonma.gov/government/inspectional-services/electrical-permits"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Utility and inspection",
      "text": "Newton states that a final inspection is required for all permits.",
      "sources": [
       "https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376"
@@ -3547,25 +3778,34 @@
    ],
    "questions": [
     {
-     "question": "Does a 100-amp-to-200-amp upgrade have the same process as every other panel change?",
-     "answer": "The cited sources do not establish one process for every service size. Confirm the service rating, utility requirements, application documents, and inspections with Newton ISD and the electric utility.",
+     "question": "Do smoke alarms need another permit?",
+     "answer": "They may. Newton says smoke alarm, smoke detector and fire alarm installations may also need a separate Fire Prevention permit.",
      "sources": [
-      "https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical"
+      "https://www.newtonma.gov/government/inspectional-services/electrical-permits"
      ]
     }
    ],
    "confirm_with_city": [
-    "Whether the service size is changing",
-    "Whether the utility must disconnect, reconnect, or approve the service",
-    "Whether the meter, service entrance, grounding, or feeder work changes",
-    "Whether other equipment changes require separate permits",
-    "The rough, service, and final inspection sequence"
+    "Whether your service size is changing or only the panel",
+    "Who files the Eversource request",
+    "When power will be shut off and restored",
+    "Which inspections happen before power is restored"
    ],
    "sources": [
     {
-     "title": "Newton ISD Plumbing, Gas and Electrical Permits",
-     "url": "https://www.newtonma.gov/government/inspectional-services/plumbing-gas-and-electrical",
-     "checked": "Nov 13, 2026"
+     "title": "Electrical Permits",
+     "url": "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Eversource: Construction and Renovation",
+     "url": "https://www.eversource.com/residential/services/construction-renovation",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Permit Fee Schedule",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29405/639029478067930000",
+     "checked": "Dec 27, 2026"
     },
     {
      "title": "Inspection Requests",
@@ -3575,7 +3815,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3660,7 +3900,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3732,7 +3972,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -3750,7 +3990,7 @@
    "description": "Understand the building and zoning reviews for an attached garage addition, including the effect on the principal building and lot.",
    "topic": "Permits by project",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-28",
    "short_answer": "An attached garage addition is an alteration or expansion of the principal building and should be reviewed by Newton ISD. The addition must also comply with the property's zoning standards, including setbacks and floor-area and lot-coverage limits. The exact fire-separation and structural details depend on the proposed plans and applicable building code.",
    "short_answer_sources": [
     "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
@@ -3772,6 +4012,14 @@
       "https://www.newtonma.gov/government/planning/development-review/special-permits-land-use"
      ],
      "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000"
+     ],
+     "official_wording": []
     }
    ],
    "questions": [
@@ -3788,7 +4036,8 @@
     "The property's floor-area ratio and lot-coverage limits",
     "Required fire separation between the garage and dwelling",
     "Foundation, structural, and energy-code requirements",
-    "Whether special-permit approval is needed"
+    "Whether special-permit approval is needed",
+    "Whether the 60% front-width limit or one of its exemptions applies"
    ],
    "sources": [
     {
@@ -4056,7 +4305,7 @@
    "description": "Understand why the front setback and the difference between an open and enclosed porch matter when planning an addition.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-28",
    "short_answer": "A new or enclosed front porch is a building project that should be checked against Newton's principal-building setbacks and building-code requirements. Whether the porch may extend into a required front setback depends on the property's zoning district and the exact design. Projects outside by-right zoning standards may need City Council approval.",
    "short_answer_sources": [
     "https://www.mass.gov/doc/bbrs-10th-edition-building-code/download",
@@ -4078,6 +4327,14 @@
       "https://www.newtonma.gov/government/planning/development-review/special-permits-land-use"
      ],
      "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000"
+     ],
+     "official_wording": []
     }
    ],
    "questions": [
@@ -4094,7 +4351,8 @@
     "Whether the porch is open, screened, or enclosed",
     "Whether the porch is counted in floor area or lot coverage",
     "Whether a special permit or variance is required",
-    "Historic review and building-code requirements"
+    "Historic review and building-code requirements",
+    "Whether the 60% front-width limit or one of its exemptions applies"
    ],
    "sources": [
     {
@@ -4189,7 +4447,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -4797,7 +5055,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Planning & Development Department",
@@ -4908,11 +5166,11 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-lot-frontage-requirements/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-lot-frontage-requirements.md",
    "question": "What are the minimum lot frontage and width requirements in Newton zoning?",
-   "title": "Newton Lot Frontage Requirements: SR1, SR2 and SR3 Districts",
+   "title": "Newton Lot Frontage Requirements by District",
    "description": "Compare the published minimum frontage standards for Newton's single-residence districts and check the lot's creation date.",
    "topic": "Zoning rules",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
+   "updated": "2026-12-28",
    "short_answer": "Newton's minimum lot frontage depends on the zoning district and when the lot was created. For lots created on or after December 7, 1953 it is 140 feet in SR1, 100 feet in SR2 and 80 feet in SR3. For older lots it is 100, 80 and 70 feet (Ord. Sec. 3.1.3).",
    "short_answer_sources": [
     "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000"
@@ -4933,6 +5191,14 @@
       "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000"
      ],
      "official_wording": []
+    },
+    {
+     "section": "House width limit",
+     "text": "In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000"
+     ],
+     "official_wording": []
     }
    ],
    "questions": [
@@ -4949,7 +5215,8 @@
     "The legal creation date and frontage measurement of the lot",
     "Whether the lot is a corner lot or has unusual street access",
     "Whether a nonconforming-lot provision or recorded plan affects the property",
-    "Whether a proposed subdivision or lot-line change is involved"
+    "Whether a proposed subdivision or lot-line change is involved",
+    "Whether the 60% front-width limit or one of its exemptions applies"
    ],
    "sources": [
     {
@@ -6857,7 +7124,7 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -7375,20 +7642,68 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-total-demolition-permit/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-total-demolition-permit.md",
    "question": "What is the permit process and timeline to tear down a house in Newton, MA?",
-   "title": "Newton House Demolition Permits: Historic Review and City Sign-Offs",
-   "description": "Review Newton's demolition application and historic-review process before planning to remove a house or other older structure.",
+   "title": "Tear Down a House in Newton, MA: Permit Checklist",
+   "description": "Newton’s checklist for demolishing a house: historic sign-off, 300-foot neighbor notice, rodent report, utility shutoffs, fencing and dust control.",
    "topic": "Historic",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-12-27",
-   "short_answer": "Demolishing a house requires City permitting, and a structure at least 50 years old must go through Newton's historic-review process. The Newton Historical Commission determines whether an older structure is historically significant and preferably preserved before the demolition process proceeds. The sources reviewed do not establish one guaranteed demolition timeline for every property.",
+   "updated": "2026-12-28",
+   "short_answer": "You need a demolition permit from Inspectional Services, plus sign-offs from other City departments. The City’s checklist includes utility shutoffs, a rodent report, a 6-foot fence and certified-mail notice to owners within 300 feet. A building 50 or more years old also needs historic review, which can delay the work.",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
+    "https://www.newtonma.gov/Home/ShowDocument?id=29397",
     "https://www.newtonma.gov/government/planning/divisions/historic-preservation/newton-historical-commission",
     "https://www.newtonma.gov/government/inspectional-services"
    ],
    "facts": [
     {
-     "section": "Historic review for older structures",
+     "section": "Before you apply",
+     "text": "Send notice by certified mail to all owners within 300 feet of the property lines. Give ISD a copy of the notice and the receipts.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Before you apply",
+     "text": "Get a written report from a certified pest control company. It must show a clean survey within 14 days of applying, or at least 14 days of baiting if there was rodent activity.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Before you apply",
+     "text": "Get official notice that utilities such as electric, gas, telephone and cable are disconnected.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Before you apply",
+     "text": "Provide a stamped plot plan showing existing structures and grades.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "City sign-offs",
+     "text": "Engineering signs off on cutting and capping water and sewer. Utilities signs off on removing the water meter.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "City sign-offs",
+     "text": "Health signs off on hazardous materials and dust, where it applies.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "City sign-offs",
      "text": "Newton requires historical review for partial or total demolition of a building 50 or more years old.",
      "sources": [
       "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
@@ -7397,10 +7712,34 @@
      "official_wording": []
     },
     {
-     "section": "Building demolition permit",
-     "text": "Newton ISD issues permits for demolition of buildings and structures and enforces the applicable state and local requirements.",
+     "section": "City sign-offs",
+     "text": "Conservation Commission sign-off, a tree permit and a Fire Department notice of oil tank removal may also apply.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "On the site",
+     "text": "Erosion control must be in place before the permit is issued, and a 6-foot fence must go around the lot.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "On the site",
+     "text": "Since July 1, 2026, full demolitions must control dust with a water truck or hydrant meter and hoses at least 1.5 inches wide. Breaking the rule can bring a three-day stop work order.",
      "sources": [
       "https://www.newtonma.gov/government/inspectional-services"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "On the site",
+     "text": "A district inspector must sign off that the site is safe within 72 hours after demolition, and before a permit is issued for a new building.",
+     "sources": [
+      "https://www.newtonma.gov/Home/ShowDocument?id=29397"
      ],
      "official_wording": []
     }
@@ -7415,18 +7754,17 @@
     }
    ],
    "confirm_with_city": [
-    "The building's age and whether any part of the structure is at least 50 years old",
-    "Whether the structure is historically significant or preferably preserved",
-    "The current demolition-delay period and any waiver process",
-    "Water, sewer, gas, electric, rodent-abatement, and other department sign-offs",
-    "Tree, wetlands, stormwater, and site-restoration requirements",
-    "The separate ISD demolition permit documents and current fees"
+    "Whether the checklist, revised January 6, 2022, has changed",
+    "Whether your building needs historic review and how long a delay could last",
+    "Which sign-offs apply to your property",
+    "Tree, wetlands and stormwater requirements",
+    "The current permit fee"
    ],
    "sources": [
     {
-     "title": "Newton Historic Preservation, Submit an Application",
-     "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
-     "checked": "Nov 13, 2026"
+     "title": "Demolition Requirements (Complete Structure)",
+     "url": "https://www.newtonma.gov/Home/ShowDocument?id=29397",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Historical Commission",
@@ -7436,7 +7774,12 @@
     {
      "title": "Inspectional Services Department",
      "url": "https://www.newtonma.gov/government/inspectional-services",
-     "checked": "Dec 27, 2026"
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Newton Historic Preservation, Submit an Application",
+     "url": "https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application",
+     "checked": "Nov 13, 2026"
     }
    ],
    "related": [
@@ -7625,65 +7968,96 @@
    "url": "https://home-project-planner-mvp.vercel.app/guides/newton-sump-pump-drainage-rules/",
    "markdown_url": "https://home-project-planner-mvp.vercel.app/guides/newton-sump-pump-drainage-rules.md",
    "question": "Can you discharge a sump pump into the street or sewer in Newton, MA?",
-   "title": "Newton Sump Pump Discharge Rules: Sewer and Drainage Review",
-   "description": "Understand why sump-pump discharge should be checked with Newton Utilities and Engineering rather than connected to a system without approval.",
+   "title": "Newton Sump Pump Rules: Sewer and Storm Drain",
+   "description": "Newton bans groundwater in the public sewer, and a sump pump can’t connect directly to a City drain. See what an approved connection needs.",
    "topic": "Site & environment",
    "jurisdiction": "Newton, Massachusetts",
-   "updated": "2026-11-13",
-   "short_answer": "The official sources reviewed do not establish a complete Newton homeowner rule for every sump-pump discharge location. Newton warns that stormwater and groundwater entering the sanitary sewer can overload the system. Confirm the allowed discharge route with Newton Utilities or Engineering before installing or changing a sump-pump connection.",
+   "updated": "2026-12-28",
+   "short_answer": "Not into the sewer. Newton’s ordinance bars groundwater, stormwater and roof runoff from the public sewer (Sec. 29-76). A sump pump also can’t connect directly to a City drain main, catch basin or manhole. An overflow connection to the storm drain needs an engineered plan and City approval.",
    "short_answer_sources": [
-    "https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts",
-    "https://www.newtonma.gov/government/public-works/engineering"
+    "https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000",
+    "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
    ],
    "facts": [
     {
-     "section": "Sanitary sewer capacity",
-     "text": "Newton identifies stormwater and groundwater entering the sanitary sewer system as a possible cause of sewer overload and sanitary sewer overflows.",
+     "section": "Sanitary sewer",
+     "text": "No one may discharge stormwater, surface water, groundwater, roof runoff or subsurface drainage into a public sewer (Sec. 29-76).",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts"
+      "https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000"
      ],
      "official_wording": []
     },
     {
-     "section": "Discharge approval",
-     "text": "Newton Engineering reviews drainage projects and site plans involving new drainage.",
+     "section": "Connecting to the City storm drain",
+     "text": "The typical setup is a pump that sends water to a drain manhole on your own property. A gravity pipe then runs from there to the City drain.",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/engineering"
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Connecting to the City storm drain",
+     "text": "You need a site plan by a professional engineer, capacity calculations and an approved backflow preventer.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Connecting to the City storm drain",
+     "text": "The City drain must be video-inspected before and after the work, with the Engineering Division watching.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Connecting to the City storm drain",
+     "text": "Homes with oil heat also need an oil/water separator.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Connecting to the City storm drain",
+     "text": "Requests go through the NewGov portal.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
      ],
      "official_wording": []
     }
    ],
    "questions": [
     {
-     "question": "Does the cited Newton source establish that every street discharge is allowed or prohibited?",
-     "answer": "No. The source explains the sewer-overflow concern but does not establish a complete homeowner discharge rule. Confirm the proposed route with the City.",
+     "question": "Can I run my sump pump into a catch basin?",
+     "answer": "No. Newton’s requirements say sump pumps can’t connect directly to a catch basin, and no overflow connections are permitted to catch basins.",
      "sources": [
-      "https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts"
+      "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000"
      ]
     }
    ],
    "confirm_with_city": [
-    "Whether discharge to the sanitary sewer is prohibited for the property",
-    "Whether discharge to the storm drain or street is allowed",
-    "Whether on-site infiltration is required or permitted",
-    "Whether the proposed outlet affects neighboring property or public infrastructure",
-    "Any required Engineering permit or drainage plan"
+    "Whether you may discharge onto your own yard or the street surface",
+    "Whether there is a City storm drain in front of your property",
+    "Whether a drywell or other on-site option fits your lot",
+    "Which street, trench and utility permits your contractor needs"
    ],
    "sources": [
     {
-     "title": "Newton Sanitary Sewer Overflow Alerts",
-     "url": "https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts",
-     "checked": "Nov 13, 2026"
+     "title": "Newton Ordinances, Chapter 29: Water, Sewers and Drains",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Overflow Connection to City Drain Mains: Minimum Requirements",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000",
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
-    },
-    {
-     "title": "Newton Public Works, Utilities Division",
-     "url": "https://www.newtonma.gov/government/public-works",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -8235,7 +8609,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -8302,7 +8676,7 @@
     {
      "title": "Newton Engineering Division",
      "url": "https://www.newtonma.gov/government/public-works/engineering",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     }
    ],
    "related": [
@@ -8395,7 +8769,7 @@
     {
      "title": "Electrical Permits",
      "url": "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Inspectional Services — Contact Us",
@@ -8535,7 +8909,7 @@
     {
      "title": "Electrical Permits",
      "url": "https://www.newtonma.gov/government/inspectional-services/electrical-permits",
-     "checked": "Nov 13, 2026"
+     "checked": "Dec 28, 2026"
     },
     {
      "title": "Plumbing & Gas Permits",

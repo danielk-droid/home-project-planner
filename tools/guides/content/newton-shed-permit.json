@@ -3,11 +3,11 @@
  "cluster": "Permits by project",
  "eyebrow": "SHEDS",
  "h1": "Do I need a permit for a shed in Newton, MA?",
- "title": "Newton Shed Permits: Size Exemptions and Zoning Setbacks",
- "description": "Understand the Massachusetts shed permit exemption and the Newton zoning setbacks that can apply to detached accessory structures.",
- "short_answer": "A one-story detached tool or storage shed may qualify for a Massachusetts building-permit exemption if its floor area is no greater than 120 square feet. Newton zoning still regulates where an accessory building may sit, including its distance from side and rear lot lines and the principal building.",
+ "title": "Newton Shed Permit: The 200 Sq Ft Rule and Setbacks",
+ "description": "Sheds up to 200 sq ft at a house are exempt from the state building permit. Newton’s setback rules still apply. See the limits.",
+ "short_answer": "Usually not for a small one. For one- and two-family homes, the state code exempts one-story detached storage sheds up to 200 sq ft from the building permit. Newton zoning still applies: a shed generally must be at least 5 feet from side and rear lot lines and 5 feet from the house.",
  "short_answer_sources": [
-  "ma-bbrs-10th-edition-building-code",
+  "ma-r105-2",
   "nwt-doc-29823"
  ],
  "sections": [
@@ -15,8 +15,9 @@
    "heading": "The state shed exemption",
    "facts": [
     {
-     "text": "The tenth-edition building code exempts qualifying one-story detached tool sheds, storage sheds, playhouses, and similar structures when their floor area is no greater than 120 square feet.",
+     "text": "The residential code exempts one-story detached sheds, playhouses and similar structures up to 200 sq ft (780 CMR R105.2). The 120 sq ft limit is in the separate code for other buildings.",
      "sources": [
+      "ma-r105-2",
       "ma-bbrs-10th-edition-building-code"
      ]
     }
@@ -42,9 +43,10 @@
  ],
  "qa": [
   {
-   "q": "Is the Massachusetts shed exemption 200 square feet?",
-   "a": "No. The current tenth-edition code states a 120-square-foot limit for the qualifying one-story detached accessory structures described in the exemption.",
+   "q": "Is the Massachusetts shed limit 120 or 200 square feet?",
+   "a": "200 for a shed at a one- or two-family home. The 120 sq ft limit comes from the code for other buildings.",
    "sources": [
+    "ma-r105-2",
     "ma-bbrs-10th-edition-building-code"
    ]
   }
@@ -55,10 +57,10 @@
   "newton-accessory-structure-setbacks",
   "newton-detached-garage-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the proposed shed meets every condition of the 120-square-foot state exemption",
+   "Whether the proposed shed meets every condition of the 200-square-foot state exemption",
    "The property's zoning district and applicable front setback",
    "Whether a larger shed needs a building permit or zoning relief",
    "Whether historic, wetlands, stormwater, utility, or easement restrictions apply"

@@ -3,32 +3,56 @@
  "cluster": "Environment",
  "eyebrow": "SUMP PUMPS",
  "h1": "Can you discharge a sump pump into the street or sewer in Newton, MA?",
- "title": "Newton Sump Pump Discharge Rules: Sewer and Drainage Review",
- "description": "Understand why sump-pump discharge should be checked with Newton Utilities and Engineering rather than connected to a system without approval.",
- "short_answer": "The official sources reviewed do not establish a complete Newton homeowner rule for every sump-pump discharge location. Newton warns that stormwater and groundwater entering the sanitary sewer can overload the system. Confirm the allowed discharge route with Newton Utilities or Engineering before installing or changing a sump-pump connection.",
+ "title": "Newton Sump Pump Rules: Sewer and Storm Drain",
+ "description": "Newton bans groundwater in the public sewer, and a sump pump can’t connect directly to a City drain. See what an approved connection needs.",
+ "short_answer": "Not into the sewer. Newton’s ordinance bars groundwater, stormwater and roof runoff from the public sewer (Sec. 29-76). A sump pump also can’t connect directly to a City drain main, catch basin or manhole. An overflow connection to the storm drain needs an engineered plan and City approval.",
  "short_answer_sources": [
-  "nwt-utilities-division-sanitary-sewer-overflow-alerts",
-  "nwt-public-works-engineering"
+  "nwt-ch29",
+  "nwt-overflow"
  ],
  "sections": [
   {
-   "heading": "Sanitary sewer capacity",
+   "heading": "Sanitary sewer",
    "facts": [
     {
-     "text": "Newton identifies stormwater and groundwater entering the sanitary sewer system as a possible cause of sewer overload and sanitary sewer overflows.",
+     "text": "No one may discharge stormwater, surface water, groundwater, roof runoff or subsurface drainage into a public sewer (Sec. 29-76).",
      "sources": [
-      "nwt-utilities-division-sanitary-sewer-overflow-alerts"
+      "nwt-ch29"
      ]
     }
    ]
   },
   {
-   "heading": "Discharge approval",
+   "heading": "Connecting to the City storm drain",
    "facts": [
     {
-     "text": "Newton Engineering reviews drainage projects and site plans involving new drainage.",
+     "text": "The typical setup is a pump that sends water to a drain manhole on your own property. A gravity pipe then runs from there to the City drain.",
      "sources": [
-      "nwt-public-works-engineering"
+      "nwt-overflow"
+     ]
+    },
+    {
+     "text": "You need a site plan by a professional engineer, capacity calculations and an approved backflow preventer.",
+     "sources": [
+      "nwt-overflow"
+     ]
+    },
+    {
+     "text": "The City drain must be video-inspected before and after the work, with the Engineering Division watching.",
+     "sources": [
+      "nwt-overflow"
+     ]
+    },
+    {
+     "text": "Homes with oil heat also need an oil/water separator.",
+     "sources": [
+      "nwt-overflow"
+     ]
+    },
+    {
+     "text": "Requests go through the NewGov portal.",
+     "sources": [
+      "nwt-overflow"
      ]
     }
    ]
@@ -36,10 +60,10 @@
  ],
  "qa": [
   {
-   "q": "Does the cited Newton source establish that every street discharge is allowed or prohibited?",
-   "a": "No. The source explains the sewer-overflow concern but does not establish a complete homeowner discharge rule. Confirm the proposed route with the City.",
+   "q": "Can I run my sump pump into a catch basin?",
+   "a": "No. Newton’s requirements say sump pumps can’t connect directly to a catch basin, and no overflow connections are permitted to catch basins.",
    "sources": [
-    "nwt-utilities-division-sanitary-sewer-overflow-alerts"
+    "nwt-overflow"
    ]
   }
  ],
@@ -48,15 +72,14 @@
   "newton-stormwater-management-permit",
   "newton-water-sewer-connection-fees"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether discharge to the sanitary sewer is prohibited for the property",
-   "Whether discharge to the storm drain or street is allowed",
-   "Whether on-site infiltration is required or permitted",
-   "Whether the proposed outlet affects neighboring property or public infrastructure",
-   "Any required Engineering permit or drainage plan"
+   "Whether you may discharge onto your own yard or the street surface",
+   "Whether there is a City storm drain in front of your property",
+   "Whether a drywell or other on-site option fits your lot",
+   "Which street, trench and utility permits your contractor needs"
   ],
-  "office": "nwt-public-works"
+  "office": "nwt-public-works-engineering"
  }
 }

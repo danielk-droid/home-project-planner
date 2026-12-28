@@ -20,7 +20,7 @@ python3 scripts/generate-guides.py
 python3 tools/guides/build.py
 ```
 
-The first builds the 7 original guides. The second builds the 100 content guides in `tools/guides/content`, the guide index, `guides.json`, quick answers, `llms.txt`, `llms-full.txt`, `sitemap.xml` and `robots.txt`. Never hand-edit the output.
+The first builds the 7 original guides. The second builds the 101 content guides in `tools/guides/content`, the guide index, `guides.json`, quick answers, `llms.txt`, `llms-full.txt`, `sitemap.xml` and `robots.txt`. Never hand-edit the output.
 
 ## Server pieces (Vercel)
 

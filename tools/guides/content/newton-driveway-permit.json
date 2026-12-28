@@ -21,9 +21,9 @@
      ]
     },
     {
-     "text": "The state building-code driveway exemption applies only to qualifying driveways that are not more than 30 inches above adjacent grade, are not over a basement or lower story, and are not part of an accessible route.",
+     "text": "For one- and two-family homes, the state residential code exempts driveways from the building permit (780 CMR R105.2). City rules can still require review.",
      "sources": [
-      "ma-bbrs-10th-edition-building-code"
+      "ma-r105-2"
      ]
     }
    ]
@@ -54,7 +54,7 @@
   "newton-curb-cut-rules",
   "newton-open-space-permeable-surface"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the work changes the curb cut or public right-of-way",

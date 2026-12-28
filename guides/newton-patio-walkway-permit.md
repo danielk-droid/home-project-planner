@@ -35,7 +35,7 @@ No. The cited state exemption names sidewalks and driveways, not patios. Confirm
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
 - [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000) — checked Nov 13, 2026
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026

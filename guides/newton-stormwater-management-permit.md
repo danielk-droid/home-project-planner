@@ -36,7 +36,7 @@ Yes. The ordinance separately lists certain residential projects creating 401 to
 ## Sources
 
 - [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000) — checked Nov 13, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “When does a residential project trigger a Newton Stormwater Management Permit?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-stormwater-management-permit/

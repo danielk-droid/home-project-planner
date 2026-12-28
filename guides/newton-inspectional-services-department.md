@@ -47,7 +47,7 @@ No. Home Project Planner is independent. Use the linked City pages for official 
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
 - [Building Permits](https://www.newtonma.gov/government/inspectional-services/building-permits) — checked Dec 27, 2026
 

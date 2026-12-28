@@ -35,7 +35,7 @@ The official sources reviewed do not establish that universal rule. Ask Engineer
 ## Sources
 
 - [Newton Stormwater Management and Erosion Control Ordinance](https://www.newtonma.gov/home/showpublisheddocument/104834/638260676720970000) — checked Nov 13, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “When is an on-site drywell or stormwater infiltration system required in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-drywell-infiltration-drainage/

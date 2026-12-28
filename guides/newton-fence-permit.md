@@ -36,7 +36,7 @@ No. Newton's separate fence ordinance requires a local fence permit for a perime
 
 - [Newton Revised Ordinances, Chapter 5, Fence Regulations](https://www.newtonma.gov/Home/ShowDocument?id=29771) — checked Nov 13, 2026
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “Do I need a permit for a fence in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-fence-permit/

@@ -1,44 +1,45 @@
 # Do I need a permit for scaffolding or sidewalk obstruction in Newton, MA?
 
-> Scaffolding that occupies or obstructs a public sidewalk or right-of-way should be reviewed with Newton Engineering before installation. The available official sources reviewed do not establish the complete application, pedestrian-canopy, insurance, or fee requirements for every scaffolding setup. The property owner or contractor should obtain the City's current direction before blocking public access.
+> Yes, if it stands on a street or sidewalk. Newton requires a written street occupancy permit from the Commissioner of Public Works before you put up staging or scaffolding there. The fee in the ordinance is $50 (Sec. 26-17).
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000)
 
-## Public right-of-way review
+## What the ordinance requires
 
-- Newton Engineering reviews work involving the public right-of-way and related site conditions. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- The same permit covers staging, scaffolding, construction dumpsters and building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- The blocked part of the street needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- You must repair the street to the satisfaction of the Commissioner of Public Works (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
-## Separate permit authorities
+## Keeping the sidewalk usable
 
-- Newton ISD states that other City departments have responsibility for certain separate permits and approvals. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+- Newton bars sidewalk obstructions that create a public health or safety hazard. The fine is $50 per day (Sec. 26-14). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
 ## Questions and answers
 
-### Does a building permit automatically authorize scaffolding on a Newton sidewalk?
+### Does this rule cover scaffolding inside my own yard?
 
-The sources reviewed do not establish that. Confirm separate public-way approval with Newton Engineering before placing scaffolding or obstructing a sidewalk. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+Section 26-17 covers streets and sidewalks. It doesn’t mention scaffolding that stays on private property. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
 ## What to confirm with the City
 
-- Whether the scaffold is on private property or the public right-of-way
-- The current sidewalk or public-way obstruction application
-- Whether a pedestrian canopy or alternate walking route is required
-- Required barricades, reflective markers, insurance, or bonds
-- The approved occupancy period and inspection process
+- The current fee and how to apply
+- Whether you need a covered walkway or a detour for pedestrians
+- Insurance or bond requirements
+- How long the permit lasts
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000) — checked Dec 28, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit for scaffolding or sidewalk obstruction in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit/
+Suggested citation: Home Project Planner. “Do I need a permit for scaffolding or sidewalk obstruction in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-scaffolding-sidewalk-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

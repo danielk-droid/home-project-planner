@@ -4,7 +4,7 @@
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-front-porch-addition-rules/
 - Topic: Zoning rules
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
 Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download); [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use)
@@ -16,6 +16,10 @@ Official source: [Massachusetts State Building Code, 780 CMR, Tenth Edition, Sec
 ## Zoning approval
 
 - Newton describes by-right projects as those that meet the dimensional standards for the zoning district and use rules. Projects that require zoning relief may need a special permit or variance. (Source: [Newton Special Permits and Land Use](https://www.newtonma.gov/government/planning/development-review/special-permits-land-use))
+
+## House width limit
+
+- In single- and multi-residence districts, Newton’s dimensional tables cap the Residential Facade Build Out Ratio at 60%. It compares the width of the front of the house with the lot’s frontage (Sec. 1.5.7). (Source: [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000))
 
 ## Questions and answers
 
@@ -30,6 +34,7 @@ The sources reviewed do not establish a universal porch exception. Confirm the p
 - Whether the porch is counted in floor area or lot coverage
 - Whether a special permit or variance is required
 - Historic review and building-code requirements
+- Whether the 60% front-width limit or one of its exemptions applies
 - Contact: [Planning & Development Department](https://www.newtonma.gov/government/planning)
 
 ## Sources
@@ -40,7 +45,7 @@ The sources reviewed do not establish a universal porch exception. Confirm the p
 - [Planning & Development Department](https://www.newtonma.gov/government/planning) — checked Nov 13, 2026
 
 ---
-Suggested citation: Home Project Planner. “Can I build or enclose a front porch in Newton, MA under zoning setback rules?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-front-porch-addition-rules/
+Suggested citation: Home Project Planner. “Can I build or enclose a front porch in Newton, MA under zoning setback rules?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-front-porch-addition-rules/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

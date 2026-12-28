@@ -3,15 +3,32 @@
  "cluster": "Permits by project",
  "eyebrow": "PERGOLAS",
  "h1": "Do I need a permit for a pergola or freestanding arbor in Newton, MA?",
- "title": "Newton Pergola and Arbor Permits: Structure and Setback Rules",
+ "title": "Newton Pergola Permit: What the State Exempts",
  "description": "Learn which questions determine whether a pergola or arbor needs building, zoning, or historic review.",
- "short_answer": "The official sources reviewed do not establish one universal permit exemption or size threshold for every pergola, arbor, or trellis. A permanent structure should be checked with Newton ISD and Planning for its classification, size, height, foundation, and location. Historic district exterior-work rules may also apply.",
+ "short_answer": "Ask Newton ISD before you build. The state’s list of work that needs no building permit doesn’t mention pergolas, arbors or trellises. It covers detached storage sheds, playhouses and similar uses up to 200 sq ft. Zoning and historic district rules can still apply either way.",
  "short_answer_sources": [
-  "isd",
+  "ma-r105-2",
   "nwt-doc-29823",
   "nwt-historic-preservation-submit-an-application"
  ],
  "sections": [
+  {
+   "heading": "State permit exemptions",
+   "facts": [
+    {
+     "text": "One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    },
+    {
+     "text": "Window awnings are exempt if they project 54 inches or less and need no extra support.",
+     "sources": [
+      "ma-r105-2"
+     ]
+    }
+   ]
+  },
   {
    "heading": "Building and zoning review",
    "facts": [
@@ -50,7 +67,7 @@
   "newton-patio-walkway-permit",
   "newton-front-porch-addition-rules"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
    "Whether the proposed design is considered a building, accessory structure, or landscape feature",

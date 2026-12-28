@@ -3,28 +3,46 @@
  "cluster": "Permits by project",
  "eyebrow": "ELECTRICAL PANELS",
  "h1": "What permits are required to upgrade an electrical panel in Newton, MA?",
- "title": "Newton Electrical Panel Upgrade Permits: Applications and Inspections",
- "description": "Review Newton's electrical permit process and the utility coordination details to confirm before a residential service upgrade.",
- "short_answer": "An electrical panel upgrade should be handled through Newton ISD's electrical permit process. Newton provides a separate electrical application and requires appropriate signed license documentation. The available sources do not establish one universal utility-coordination sequence for every service upgrade.",
+ "title": "Newton Electrical Panel Upgrade: Permit and Documents",
+ "description": "Upgrading an electrical panel in Newton: the online electrical permit, the documents your electrician submits, the fee and the Eversource request.",
+ "short_answer": "You need an electrical permit from Newton Inspectional Services. Apply online with a signed electrical license, a liability insurance certificate and workers’ compensation proof. If the service itself is being upgraded, Eversource takes a separate request.",
  "short_answer_sources": [
-  "nwt-inspectional-services-plumbing-gas-and-electrical",
-  "inspect"
+  "elec",
+  "eversource-reno"
  ],
  "sections": [
   {
-   "heading": "Electrical permit application",
+   "heading": "What to submit to the City",
    "facts": [
     {
-     "text": "Newton ISD administers electrical permits and requires the appropriate signed license documentation for trade-permit applications.",
+     "text": "The application needs the appropriate signed electrical license and a liability insurance certificate. It also needs a workers’ compensation certificate, unless the applicant is a sole proprietor.",
      "sources": [
-      "nwt-inspectional-services-plumbing-gas-and-electrical"
+      "elec"
+     ]
+    },
+    {
+     "text": "Electrical permits cost $20 per $1,000 of estimated cost, with a $50 residential minimum.",
+     "sources": [
+      "fees"
      ]
     }
    ]
   },
   {
-   "heading": "Inspections",
+   "heading": "Utility and inspection",
    "facts": [
+    {
+     "text": "Eversource takes online requests for upgrading your service and for covering or relocating service entrance wires.",
+     "sources": [
+      "eversource-reno"
+     ]
+    },
+    {
+     "text": "Electrical inspections are scheduled in advance.",
+     "sources": [
+      "elec"
+     ]
+    },
     {
      "text": "Newton states that a final inspection is required for all permits.",
      "sources": [
@@ -36,10 +54,10 @@
  ],
  "qa": [
   {
-   "q": "Does a 100-amp-to-200-amp upgrade have the same process as every other panel change?",
-   "a": "The cited sources do not establish one process for every service size. Confirm the service rating, utility requirements, application documents, and inspections with Newton ISD and the electric utility.",
+   "q": "Do smoke alarms need another permit?",
+   "a": "They may. Newton says smoke alarm, smoke detector and fire alarm installations may also need a separate Fire Prevention permit.",
    "sources": [
-    "nwt-inspectional-services-plumbing-gas-and-electrical"
+    "elec"
    ]
   }
  ],
@@ -48,14 +66,13 @@
   "newton-generator-installation-permit",
   "newton-water-heater-replacement-permit"
  ],
- "date": "2026-11-13",
+ "date": "2026-12-28",
  "confirm": {
   "items": [
-   "Whether the service size is changing",
-   "Whether the utility must disconnect, reconnect, or approve the service",
-   "Whether the meter, service entrance, grounding, or feeder work changes",
-   "Whether other equipment changes require separate permits",
-   "The rough, service, and final inspection sequence"
+   "Whether your service size is changing or only the panel",
+   "Who files the Eversource request",
+   "When power will be shut off and restored",
+   "Which inspections happen before power is restored"
   ],
   "office": "isd"
  }

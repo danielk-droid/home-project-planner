@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import {spawn} from 'node:child_process';
-const root=path.resolve(new URL('..',import.meta.url).pathname);
+const root=path.resolve(import.meta.dirname,'..');
 const script=path.join(root,'scripts','monitor-sources.mjs'),validator=path.join(root,'scripts','validate-monitor-output.mjs'),reviewer=path.join(root,'scripts','review-source-change.mjs');
 assert.ok(fs.existsSync(script)&&fs.existsSync(validator));
 assert.match(fs.readFileSync(script,'utf8'),/changed_high_impact/);

@@ -1,13 +1,18 @@
 # Do I need a permit for a pergola or freestanding arbor in Newton, MA?
 
-> The official sources reviewed do not establish one universal permit exemption or size threshold for every pergola, arbor, or trellis. A permanent structure should be checked with Newton ISD and Planning for its classification, size, height, foundation, and location. Historic district exterior-work rules may also apply.
+> Ask Newton ISD before you build. The state’s list of work that needs no building permit doesn’t mention pergolas, arbors or trellises. It covers detached storage sheds, playhouses and similar uses up to 200 sq ft. Zoning and historic district rules can still apply either way.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit/
 - Topic: Permits by project
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
+Official source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2); [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000); [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application)
+
+## State permit exemptions
+
+- One-story detached accessory structures used as storage sheds, playhouses and similar uses are exempt up to 200 sq ft. Whether an open pergola counts is a question for ISD. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
+- Window awnings are exempt if they project 54 inches or less and need no extra support. (Source: [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2))
 
 ## Building and zoning review
 
@@ -34,13 +39,14 @@ The official sources reviewed do not establish that rule. Ask Newton how the spe
 
 ## Sources
 
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [780 CMR R105.2: Work Exempt from Permit](https://www.law.cornell.edu/regulations/massachusetts/780-CMR-CHAPTER-51-Chapter-1-PART-2-SECTION-105-R105.2) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30, Section 3.4.3](https://www.newtonma.gov/home/showpublisheddocument/29823/638055970231470000) — checked Nov 13, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Nov 13, 2026
 - [Massachusetts State Building Code, 780 CMR, Tenth Edition, Section 105.2](https://www.mass.gov/doc/bbrs-10th-edition-building-code/download) — checked Nov 13, 2026
+- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit for a pergola or freestanding arbor in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit/
+Suggested citation: Home Project Planner. “Do I need a permit for a pergola or freestanding arbor in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-pergola-trellis-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

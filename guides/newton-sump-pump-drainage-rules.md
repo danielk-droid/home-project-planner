@@ -1,45 +1,48 @@
 # Can you discharge a sump pump into the street or sewer in Newton, MA?
 
-> The official sources reviewed do not establish a complete Newton homeowner rule for every sump-pump discharge location. Newton warns that stormwater and groundwater entering the sanitary sewer can overload the system. Confirm the allowed discharge route with Newton Utilities or Engineering before installing or changing a sump-pump connection.
+> Not into the sewer. Newton’s ordinance bars groundwater, stormwater and roof runoff from the public sewer (Sec. 29-76). A sump pump also can’t connect directly to a City drain main, catch basin or manhole. An overflow connection to the storm drain needs an engineered plan and City approval.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-sump-pump-drainage-rules/
 - Topic: Site & environment
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Sanitary Sewer Overflow Alerts](https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts); [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
+Official source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000); [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000)
 
-## Sanitary sewer capacity
+## Sanitary sewer
 
-- Newton identifies stormwater and groundwater entering the sanitary sewer system as a possible cause of sewer overload and sanitary sewer overflows. (Source: [Newton Sanitary Sewer Overflow Alerts](https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts))
+- No one may discharge stormwater, surface water, groundwater, roof runoff or subsurface drainage into a public sewer (Sec. 29-76). (Source: [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000))
 
-## Discharge approval
+## Connecting to the City storm drain
 
-- Newton Engineering reviews drainage projects and site plans involving new drainage. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- The typical setup is a pump that sends water to a drain manhole on your own property. A gravity pipe then runs from there to the City drain. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
+- You need a site plan by a professional engineer, capacity calculations and an approved backflow preventer. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
+- The City drain must be video-inspected before and after the work, with the Engineering Division watching. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
+- Homes with oil heat also need an oil/water separator. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
+- Requests go through the NewGov portal. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
 
 ## Questions and answers
 
-### Does the cited Newton source establish that every street discharge is allowed or prohibited?
+### Can I run my sump pump into a catch basin?
 
-No. The source explains the sewer-overflow concern but does not establish a complete homeowner discharge rule. Confirm the proposed route with the City. (Source: [Newton Sanitary Sewer Overflow Alerts](https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts))
+No. Newton’s requirements say sump pumps can’t connect directly to a catch basin, and no overflow connections are permitted to catch basins. (Source: [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000))
 
 ## What to confirm with the City
 
-- Whether discharge to the sanitary sewer is prohibited for the property
-- Whether discharge to the storm drain or street is allowed
-- Whether on-site infiltration is required or permitted
-- Whether the proposed outlet affects neighboring property or public infrastructure
-- Any required Engineering permit or drainage plan
-- Contact: [Newton Public Works, Utilities Division](https://www.newtonma.gov/government/public-works)
+- Whether you may discharge onto your own yard or the street surface
+- Whether there is a City storm drain in front of your property
+- Whether a drywell or other on-site option fits your lot
+- Which street, trench and utility permits your contractor needs
+- Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
 
-- [Newton Sanitary Sewer Overflow Alerts](https://www.newtonma.gov/government/public-works/utilities-division/sanitary-sewer-overflow-alerts) — checked Nov 13, 2026
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
-- [Newton Public Works, Utilities Division](https://www.newtonma.gov/government/public-works) — checked Nov 13, 2026
+- [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821/638865430293700000) — checked Dec 28, 2026
+- [Overflow Connection to City Drain Mains: Minimum Requirements](https://www.newtonma.gov/home/showpublisheddocument/73619/637655842260670000) — checked Dec 28, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Can you discharge a sump pump into the street or sewer in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-sump-pump-drainage-rules/
+Suggested citation: Home Project Planner. “Can you discharge a sump pump into the street or sewer in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-sump-pump-drainage-rules/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

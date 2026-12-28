@@ -1,45 +1,45 @@
 # Do I need a permit to place a construction dumpster or storage container on the street in Newton, MA?
 
-> The official sources reviewed do not establish one complete Newton permit rule for every dumpster or storage container. A container placed in a public street, sidewalk, or other public right-of-way should be reviewed with the City before delivery. Placement on private property should also be checked for zoning, access, and site restrictions.
+> Yes. Putting a construction dumpster on a Newton street or sidewalk requires a written street occupancy permit from the Commissioner of Public Works. The fee in the ordinance is $50 (Sec. 26-17).
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-temporary-dumpster-pod-permit/
 - Topic: Permit process
-- Updated: November 13, 2026
+- Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the City of Newton)
 
-Official source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering); [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services)
+Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000)
 
-## Public-way placement
+## What the ordinance requires
 
-- Newton Engineering reviews work and site conditions involving the public right-of-way. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+- The permit covers dumpsters placed in connection with construction, plus staging, scaffolding, bricks, timber and other building materials in a street or on a sidewalk (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- The part of the street you block needs a suitable barrier, lit well enough every night (Sec. 26-18). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
+- You must remove rubbish promptly. If you don’t, the City can remove it at your expense (Sec. 26-17). (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
-## Construction permits
+## Storage containers and other items
 
-- Newton ISD and other City departments administer separate permits for work under their respective authority. (Source: [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services))
+- The ordinance also bars leaving any other material on a street or sidewalk without a Public Works permit (Sec. 26-24). It doesn’t name PODs or moving containers. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
 ## Questions and answers
 
-### Can I place a dumpster on the street without contacting the City?
+### Does this rule cover a dumpster in my driveway?
 
-Do not assume that public-way placement is allowed without approval. Confirm the current street-occupancy or right-of-way process with Newton before delivery. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
+Section 26-17 covers streets and sidewalks. It doesn’t mention private driveways. (Source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000))
 
 ## What to confirm with the City
 
-- Whether the container will be entirely on private property or in the public way
-- Which City department issues the applicable street-occupancy approval
-- Required reflective markers, barricades, or traffic controls
-- Allowed placement period and renewal process
-- Whether a sidewalk or street closure requires additional approval
-- Whether the private driveway placement complies with site restrictions
+- The current fee and how to apply
+- How long the permit lasts and how to renew it
+- Which permit a storage container or POD needs
+- Whether you need to reserve parking or close a sidewalk
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
 
-- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Nov 13, 2026
-- [Inspectional Services Department](https://www.newtonma.gov/government/inspectional-services) — checked Dec 27, 2026
+- [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815/637867564630830000) — checked Dec 28, 2026
+- [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering) — checked Dec 28, 2026
 
 ---
-Suggested citation: Home Project Planner. “Do I need a permit to place a construction dumpster or storage container on the street in Newton, MA?” Updated November 13, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-temporary-dumpster-pod-permit/
+Suggested citation: Home Project Planner. “Do I need a permit to place a construction dumpster or storage container on the street in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-temporary-dumpster-pod-permit/
 
 Check a specific Newton, MA property with the free planner: https://home-project-planner-mvp.vercel.app/#plan
 

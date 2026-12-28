@@ -52,7 +52,7 @@ No. The state says a gas-fitter license does not authorize plumbing work. (Sourc
 
 ## Sources
 
-- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Nov 13, 2026
+- [Electrical Permits](https://www.newtonma.gov/government/inspectional-services/electrical-permits) — checked Dec 28, 2026
 - [Plumbing & Gas Permits](https://www.newtonma.gov/government/inspectional-services/plumbing-gas-permits) — checked Nov 13, 2026
 - [Plumbers and Gas Fitters Consumer Fact Sheet (Mass.gov)](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet) — checked Nov 13, 2026
 - [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us) — checked Dec 27, 2026
