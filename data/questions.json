@@ -2135,6 +2135,74 @@
         ]
       },
       {
+        "id": "drivewayWork",
+        "text": "Will the project change a driveway or parking area?",
+        "kind": "choice",
+        "why": "Newton uses different permits for repaving a driveway and for making one bigger.",
+        "options": [
+          [
+            "change",
+            "Yes, add, widen, or move one"
+          ],
+          [
+            "repave",
+            "Only repave the same area"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "I'm not sure"
+          ]
+        ],
+        "showWhenAny": [
+          [
+            "siteWork",
+            "yes"
+          ],
+          [
+            "siteWork",
+            "unsure"
+          ],
+          [
+            "primaryWorkArea",
+            "site"
+          ]
+        ]
+      },
+      {
+        "id": "drivewayStreetWork",
+        "text": "Will any work touch the curb, the sidewalk, or the driveway opening at the street?",
+        "kind": "choice",
+        "why": "Work in the public way needs City approval, separate from work on your own land.",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "I'm not sure"
+          ]
+        ],
+        "showWhenAny": [
+          [
+            "drivewayWork",
+            "change"
+          ],
+          [
+            "drivewayWork",
+            "unsure"
+          ]
+        ]
+      },
+      {
         "id": "condo",
         "text": "Is this property part of a condominium or other shared ownership?",
         "kind": "choice",

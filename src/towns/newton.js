@@ -262,7 +262,10 @@ const links = {
   'newton-inspections':'https://www.newtonma.gov/government/inspectional-services',
   'newton-final-checklist':'https://www.newtonma.gov/government/inspectional-services/inspection-requests-2376',
   'newton-closeout':'https://www.newtonma.gov/government/inspectional-services/how-to-close-open-permits',
-  'newton-isd':'https://www.newtonma.gov/government/inspectional-services'
+  'newton-isd':'https://www.newtonma.gov/government/inspectional-services',
+  'newton-zoning-permit':'https://newtonma.portal.opengov.com/categories/1071',
+  'newton-engineering-permit':'https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490',
+  'newton-stormwater':'https://www.newtonma.gov/government/public-works/engineering'
 };
 
 const ZONING_PREFIXES = [['SR','Single Residence'],['MR','Multi-Residence'],['BU','Business'],['MU','Mixed Use'],['MAN','Manufacturing'],['PUB','Public Use'],['OS','Open Space']];
@@ -279,7 +282,15 @@ function isNonResidentialZoning(code) {
   const c = String(code).trim().toUpperCase();
   return !c.startsWith('SR') && !c.startsWith('MR');
 }
+// Driveway items are matched by id because the word checks below would misread
+// them ("street" contains "tree").
+const DRIVEWAY_GUIDANCE = {
+  'project.driveway-zoning': {sourceId:'newton-zoning-permit', where:'On NewGov, open Inspectional Services and choose the Zoning Permit Application.'},
+  'project.driveway-engineering': {sourceId:'newton-engineering-permit', where:'This is the NewGov application your contractor files. Call Engineering at 617-796-1020 first if you are not sure it applies.'},
+  'project.driveway-uncertain': {sourceId:'newton-stormwater', where:'Call Newton Engineering at 617-796-1020 and describe the driveway work.'}
+};
 function guidanceForRequirement(x) {
+  if (DRIVEWAY_GUIDANCE[x.id]) return DRIVEWAY_GUIDANCE[x.id];
   const t = (x.title + ' ' + x.action + ' ' + (x.explanation || '')).toLowerCase();
   if (t.includes('fire')) return {sourceId:'newton-fire', where:'On the Fire Department Plan Reviews page, use the Residential Plan Review (1–6 dwelling units) section and the NewGov submission link. Residential building permit applications are reviewed by Newton Fire.'};  if (t.includes('zoning') || t.includes('setback') || t.includes('far') || t.includes('lot coverage')) return {sourceId:'newton-zoning-applications', where:'On Planning & Development, use the zoning resources and the Zoning review application. The City’s interactive zoning map is also linked from its map resources.'};
   if (t.includes('tree')) return {sourceId:'newton-tree', where:'On the Tree Preservation Ordinance page, look for Tree Permit Application – Construction and the Tree Save Area requirements. Exterior construction can require a Tree Permit even when no tree is being removed.'};
@@ -316,25 +327,41 @@ function eraReason(screen, limits) {
 }
 
 
+// A driveway project with no answer (such as an older saved plan) stays uncertain.
+function drivewayFacts(a) {
+  const change = a.drivewayWork === 'change', unsure = a.drivewayWork === 'unsure';
+  const unanswered = a.drivewayWork == null && ['site-3', 'site-4'].includes(a.projectCatalogId);
+  return {
+    drivewayChange: change,
+    drivewayRepave: a.drivewayWork === 'repave',
+    drivewayStreetWork: (change || unsure) && a.drivewayStreetWork === 'yes',
+    drivewayUncertain: unsure || unanswered || (change && !['yes', 'no'].includes(a.drivewayStreetWork))
+  };
+}
+
 export default {
   id: 'newton', name: 'Newton', gov: 'City', gis: 'Newton GIS', evidenceNote: 'Newton’s official GIS layers',
   buildingOffice: 'Newton Inspectional Services', storagePrefix: 'nhpp-project:', trackPrefix: '',
   rules, sources, questions, normalizeAddress, resolveProperty, searchAddresses,
-  projectFacts: ({property, answers, zoningApplies}) => ({...historicAgeFacts(property, answers), ...zoningFacts(property, answers, zoningApplies)}),
+  projectFacts: ({property, answers, zoningApplies}) => ({...historicAgeFacts(property, answers), ...zoningFacts(property, answers, zoningApplies), ...drivewayFacts(answers)}),
   stepGuidance, links, zoningLabel, isNonResidentialZoning, guidanceForRequirement, questionContext,
   unsureHelp: {
     zoningLotEra: 'This asks when the legal lot was created, not when the house was built. The Middlesex South Registry of Deeds or Newton Planning staff can confirm it.',
     historicLocalLandmark: 'Newton Historic Preservation staff can tell you whether the property is a designated Local Landmark.',
     historicPreservationRestriction: 'A Preservation Restriction is recorded on the deed. The Registry of Deeds or Newton Historic Preservation staff can confirm.',
     historicAgeKnown: 'Newton’s property record often shows the building year; it can be approximate. Newton Historic Preservation staff can confirm.',
-    treeSaveAreaKnown: 'A Tree Save Area is the protected zone around a protected tree’s roots, including a neighbor’s tree near the property line. An arborist can help.'
+    treeSaveAreaKnown: 'A Tree Save Area is the protected zone around a protected tree’s roots, including a neighbor’s tree near the property line. An arborist can help.',
+    drivewayWork: 'Repaving puts new pavement over the same area. If any part gets wider, longer, or moves, choose the first answer. Your paving contractor can tell you.',
+    drivewayStreetWork: 'The curb, the sidewalk, and the sloped opening between them are usually in the public way, not on your lot.'
   },
   followUps: {
     zoningLotEra: ['What does your deed or recorded lot plan show for when the lot was created?', [['before', 'Before December 7, 1953', 'before_1953'], ['after', 'On or after December 7, 1953', 'on_or_after_1953'], ['unknown', 'I can\u2019t find it', 'unsure']], 'The year the house was built does not answer this. Only the lot\u2019s recorded creation date does.'],
     historicLocalLandmark: ['Has the City, a deed, or a past owner ever said the property is a Newton Local Landmark?', [[Y, 'Yes', Y], [N, 'No, and I have checked', N], ['unknown', 'I have not checked', 'unsure']]],
     historicNationalRegister: ['Has a historic database, the City, or a past owner ever said the property is on the National Register?', [[Y, 'Yes', Y], [N, 'No, and I have checked', N], ['unknown', 'I have not checked', 'unsure']]],
     historicAgeKnown: ['Roughly when was the building built?', [['older', `In ${AGE_CUTOFF_YEAR} or earlier`, Y], ['newer', `After ${AGE_CUTOFF_YEAR}`, N], ['unknown', 'I can\u2019t tell', 'unsure']]],
-    treeSaveAreaKnown: ['Will any digging, building, paving, or equipment be under the branches of a large tree, including a neighbor\u2019s tree?', yn()]
+    treeSaveAreaKnown: ['Will any digging, building, paving, or equipment be under the branches of a large tree, including a neighbor\u2019s tree?', yn()],
+    drivewayWork: ['After the work, will the paved area be the same size and in the same place?', [['same', 'Yes, just new pavement', 'repave'], ['different', 'No, it will be bigger, moved, or new', 'change'], ['none', 'The driveway and parking will not be touched', N], ['unknown', 'I can\u2019t tell yet', 'unsure']]],
+    drivewayStreetWork: ['Will your contractor cut, replace, or pave anything between your property line and the street?', [[Y, 'Yes', Y], [N, 'No', N], ['unknown', 'I can\u2019t tell yet', 'unsure']]]
   },
   feasibility: {
     constraint: {

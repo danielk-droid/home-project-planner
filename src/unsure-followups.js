@@ -34,7 +34,7 @@ export const FOLLOW_UPS = {
   treeImpact: ['Will you dig, build, or park equipment under the branches of any tree, or cut or trim a tree for the work?', yn()],
   stairsOrGuard: ['Will the deck have steps or railings?', yn()],
   windowsOrDoors: ['Will you add a window or exterior door, or make one bigger or move it?', yn()],
-  siteWork: ['Will you dig for a foundation, regrade the yard, or build a retaining wall?', yn()],
+  siteWork: ['Will you dig for a foundation, regrade the yard, pave, or build a retaining wall?', yn()],
   footprintChange: ['Will the house cover more or less ground than it does now?', yn()],
   zoningRoofType: ['After the project, will the highest part of the roof slope down on its sides?', [['sloped', 'Yes, it slopes (gable, hip, or similar)', 'sloped'], ['flat', 'No, it is flat or nearly flat', 'flat']]],
   primaryWorkArea: ['Which best describes the main work?', [['interior', 'Changing or finishing a room, attic, or basement', 'interior'], ['bath', 'A bathroom', 'bath'], ['kitchen', 'A kitchen', 'kitchen'], ['exterior', 'Roof, siding, windows, doors, deck, or porch', 'exterior'], ['addition', 'Making the house bigger', 'addition'], ['systems', 'Heating, cooling, wiring, plumbing, or gas', 'systems'], ['site', 'Yard, driveway, trees, or drainage', 'site']]],

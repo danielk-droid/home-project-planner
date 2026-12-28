@@ -271,5 +271,41 @@
     "authority": "official_law",
     "lastVerified": "2026-09-26",
     "sourceType": "official_ordinance"
+  },
+  {
+    "id": "newton-zoning-permit",
+    "title": "NewGov: Zoning Permit Application",
+    "publisher": "City of Newton",
+    "url": "https://newtonma.portal.opengov.com/categories/1071",
+    "authority": "official_guidance",
+    "lastVerified": "2026-12-28",
+    "sourceType": "official_guidance"
+  },
+  {
+    "id": "newton-engineering-guide",
+    "title": "Newton Engineering, How We Can Help You",
+    "publisher": "City of Newton",
+    "url": "https://www.newtonma.gov/home/showpublisheddocument/131140/639029597826600000",
+    "authority": "official_guidance",
+    "lastVerified": "2026-12-28",
+    "sourceType": "official_guidance"
+  },
+  {
+    "id": "newton-engineering-permit",
+    "title": "NewGov: Engineering Construction Permit Application",
+    "publisher": "City of Newton",
+    "url": "https://newtonma.viewpointcloud.com/categories/1079/record-types/1006490",
+    "authority": "official_guidance",
+    "lastVerified": "2026-12-28",
+    "sourceType": "official_guidance"
+  },
+  {
+    "id": "newton-streets-ordinance",
+    "title": "Newton Ordinances, Chapter 26: Streets and Sidewalks (Sec. 26-65)",
+    "publisher": "City of Newton",
+    "url": "https://www.newtonma.gov/home/showpublisheddocument/29815",
+    "authority": "official_law",
+    "lastVerified": "2026-12-28",
+    "sourceType": "official_ordinance"
   }
 ]

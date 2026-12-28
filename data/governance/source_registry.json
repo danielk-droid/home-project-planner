@@ -358,6 +358,54 @@
       "contentHash": null,
       "retrievedAt": "2026-09-26",
       "note": "Edition label verified from the City-published PDF; the edition effective date was not separately established, so effectiveFrom is null."
+    },
+    {
+      "sourceId": "newton-zoning-permit",
+      "tier": 1,
+      "tierLabel": "official_municipal_operational",
+      "versionLabel": null,
+      "retrievalStatus": "verified_by_date_only",
+      "lastVerified": "2026-12-28",
+      "versionStatus": "DATE_VERIFIED_ONLY",
+      "effectiveFrom": null,
+      "contentHash": null,
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "sourceId": "newton-engineering-guide",
+      "tier": 1,
+      "tierLabel": "official_municipal_operational",
+      "versionLabel": null,
+      "retrievalStatus": "verified_by_date_only",
+      "lastVerified": "2026-12-28",
+      "versionStatus": "DATE_VERIFIED_ONLY",
+      "effectiveFrom": null,
+      "contentHash": null,
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "sourceId": "newton-engineering-permit",
+      "tier": 1,
+      "tierLabel": "official_municipal_operational",
+      "versionLabel": null,
+      "retrievalStatus": "verified_by_date_only",
+      "lastVerified": "2026-12-28",
+      "versionStatus": "DATE_VERIFIED_ONLY",
+      "effectiveFrom": null,
+      "contentHash": null,
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "sourceId": "newton-streets-ordinance",
+      "tier": 0,
+      "tierLabel": "controlling_authority",
+      "versionLabel": null,
+      "retrievalStatus": "verified_by_date_only",
+      "lastVerified": "2026-12-28",
+      "versionStatus": "DATE_VERIFIED_ONLY",
+      "effectiveFrom": null,
+      "contentHash": null,
+      "retrievedAt": "2026-12-28"
     }
   ],
   "versionStatuses": {

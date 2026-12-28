@@ -9,7 +9,7 @@ import {getQuestions} from '../src/core.js';
 const flows = JSON.parse(readFileSync(new URL('../data/questions.json', import.meta.url), 'utf8'));
 const parents = new Map();
 for (const f of flows) for (const q of f.questions) if (q.options?.some(([v]) => v === 'unsure')) parents.set(q.id, q);
-assert.equal(parents.size, 50, 'all 50 "I\'m not sure" questions are covered');
+assert.equal(parents.size, 52, 'all 52 "I\'m not sure" questions are covered');
 
 for (const [id, q] of parents) {
   const fus = followUpsFor(q);
@@ -46,7 +46,7 @@ assert.equal(pick('historicAgeKnown', 'unknown'), 'unsure');
 assert.equal(pick('condoApproval', 'no'), 'no');
 assert.equal(pick('condoApproval', 'unknown'), 'unsure');
 const KEEPS_UNSURE = Object.entries(FOLLOW_UPS).filter(([, [, opts]]) => opts.some(([v]) => v === 'unknown')).map(([id]) => id).sort();
-assert.deepEqual(KEEPS_UNSURE, ['condoApproval', 'historicAgeKnown', 'historicLocalLandmark', 'historicNationalRegister', 'historicPreservationRestriction', 'zoningLotEra'], 'only record and deed questions keep an honest "can\'t tell"');
+assert.deepEqual(KEEPS_UNSURE, ['condoApproval', 'drivewayStreetWork', 'drivewayWork', 'historicAgeKnown', 'historicLocalLandmark', 'historicNationalRegister', 'historicPreservationRestriction', 'zoningLotEra'], 'only record and deed questions keep an honest "can\'t tell"');
 
 // Acceptance flow on real project data.
 const ctx = s => ({answers: s.answers, clarifierState: s.clarifierState, clarificationMeta: s.clarificationMeta, flowQuestions: flows.find(f => f.id === 'bathroom')?.questions || []});

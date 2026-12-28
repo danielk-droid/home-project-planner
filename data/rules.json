@@ -734,6 +734,43 @@
     ]
   },
   {
+    "id": "project.driveway-zoning",
+    "when": "project.drivewayChange == true",
+    "status": "potentially_required",
+    "title": "Zoning Permit for the driveway",
+    "action": "Plan to apply for a Zoning Permit on NewGov. The City's Zoning Permit application covers driveways. Engineering also reviews site plans that add paving. Ask Engineering whether the paving needs its construction permit too.",
+    "sourceIds": [
+      "newton-zoning-permit",
+      "newton-stormwater"
+    ],
+    "reviewRequired": true
+  },
+  {
+    "id": "project.driveway-engineering",
+    "when": "project.drivewayRepave == true || project.drivewayStreetWork == true",
+    "status": "potentially_required",
+    "title": "Engineering Construction Permit",
+    "action": "Newton Engineering lists repaving driveways and installing new curbing or sidewalk as work that needs this permit. A bonded and insured contractor must apply, and work cannot start until it is issued. Building or changing a driveway entrance in the public way also needs written approval from the Commissioner of Public Works. If all the work stays on your own land, ask Engineering whether the permit still applies.",
+    "sourceIds": [
+      "newton-engineering-guide",
+      "newton-engineering-permit",
+      "newton-streets-ordinance"
+    ],
+    "reviewRequired": true
+  },
+  {
+    "id": "project.driveway-uncertain",
+    "when": "project.drivewayUncertain == true",
+    "status": "needs_confirmation",
+    "title": "Driveway permits need confirmation",
+    "action": "Confirm whether the driveway will be repaved, widened, moved, or added, and whether the work reaches the curb, sidewalk, or street opening. Those answers decide whether to ask about a Zoning Permit, an Engineering Construction Permit, or both.",
+    "sourceIds": [
+      "newton-zoning-permit",
+      "newton-engineering-guide"
+    ],
+    "reviewRequired": true
+  },
+  {
     "id": "project.condo-uncertain",
     "when": "project.condoUncertain == true",
     "status": "needs_confirmation",

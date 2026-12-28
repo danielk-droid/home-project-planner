@@ -490,6 +490,31 @@
       "uncertaintyCompanions": []
     },
     {
+      "ruleId": "project.driveway-zoning",
+      "riskClass": "high",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "legacy_unreviewed",
+      "uncertaintyCompanions": [
+        "project.driveway-uncertain"
+      ]
+    },
+    {
+      "ruleId": "project.driveway-engineering",
+      "riskClass": "high",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "legacy_unreviewed",
+      "uncertaintyCompanions": [
+        "project.driveway-uncertain"
+      ]
+    },
+    {
+      "ruleId": "project.driveway-uncertain",
+      "riskClass": "abstention",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "not_required_abstention",
+      "uncertaintyCompanions": []
+    },
+    {
       "ruleId": "project.condo-uncertain",
       "riskClass": "abstention",
       "interpretationStatus": "implemented_pre_governance",
