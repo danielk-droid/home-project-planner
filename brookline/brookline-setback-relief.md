@@ -25,7 +25,8 @@ Official source: [Brookline Zoning By-Law §5.43, Yard and setback exceptions](h
 
 ## Why it beats a variance
 
-- A variance needs proof of a hardship tied to your land under state law. This section asks about balance instead. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10); [Brookline Zoning By-Law §5.43, Yard and setback exceptions](https://ecode360.com/36312274))
+- For a variance, the board must find that strict enforcement causes a practical difficulty. That is the state test since July 2026. This section asks about balance instead. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10); [Brookline Zoning By-Law §5.43, Yard and setback exceptions](https://ecode360.com/36312274))
+- The Town's own guide still describes the older hardship test, so ask staff how they apply the new one. (Source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl); [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
 - You still go through a hearing and the general special permit findings. (Source: [Brookline Zoning By-Law §9.05, Special permit conditions](https://ecode360.com/36312635))
 
 ## Questions and answers
@@ -48,6 +49,7 @@ Their consent is not a condition in the text. They get notice and can speak, so 
 - [Brookline Zoning By-Law §5.43, Yard and setback exceptions](https://ecode360.com/36312274) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §5.22, Extra floor area for homes](https://ecode360.com/36312205) — checked Dec 28, 2026
 - [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10) — checked Dec 28, 2026
+- [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §9.05, Special permit conditions](https://ecode360.com/36312635) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §5.75, Electrification equipment](https://ecode360.com/46048596) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652) — checked Dec 28, 2026

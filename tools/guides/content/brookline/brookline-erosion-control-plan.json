@@ -4,12 +4,41 @@
  "eyebrow": "EROSION CONTROL",
  "h1": "What goes in a Brookline erosion control plan?",
  "title": "Brookline Erosion Control Plan: Contents, Inspections",
- "description": "Small Brookline digs need a plan with trees, drains and silt controls. Bigger ones need contours and phasing. See the 30-day review and inspections.",
+ "description": "Disturbing over 2,500 square feet or 25 percent of a Brookline lot takes an erosion plan. See what it must show, the 30-day review and the inspections.",
  "short_answer": "Property lines, buildings, drains, every tree 8 inches or wider, and how you will keep soil on the site. Public Works has 30 calendar days to answer, and no answer means you can go ahead as filed.",
  "short_answer_sources": [
   "storm-law"
  ],
  "sections": [
+  {
+   "heading": "When you need one",
+   "facts": [
+    {
+     "text": "Changing the grade, or clearing plants, on more than 2,500 square feet or 25 percent of your lot, whichever is smaller (§8.26.2).",
+     "sources": [
+      "storm-law"
+     ],
+     "evidence": [
+      {
+       "source": "storm-law",
+       "quote": "Any change of existing grade of more than 2,500 square feet or 25% of the lot, whichever is smaller."
+      }
+     ]
+    },
+    {
+     "text": "Storing more than 100 cubic yards of soil, or removing trees that add up to 32 inches or more of trunk width.",
+     "sources": [
+      "storm-law"
+     ]
+    },
+    {
+     "text": "Smaller jobs don't need a plan.",
+     "sources": [
+      "storm-law"
+     ]
+    }
+   ]
+  },
   {
    "heading": "Minor or significant?",
    "facts": [

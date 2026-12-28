@@ -4,13 +4,32 @@
  "eyebrow": "NEIGHBOR NOTICE",
  "h1": "Who gets notice of a zoning hearing in Brookline, and when is it?",
  "title": "Brookline Zoning Hearing Notices: Who Is Told and When",
- "description": "Brookline mails zoning notices to abutters, tenants and Town Meeting Members at least seven days ahead. Appeals hearings start at 7 p.m. or later.",
- "short_answer": "The Planning Board mails notice at least seven days ahead to you, your immediate abutters, tenants and Town Meeting Members. Board of Appeals hearings cannot start before 7 p.m.",
+ "description": "Neighbors within 300 feet get mail about two weeks before a Brookline zoning case. Tenants and Town Meeting Members are told too. See who hears and when.",
+ "short_answer": "Neighbors within 300 feet are mailed notice about two weeks before the meetings. The by-law also requires at least seven days' notice to tenants, Town Meeting Members and others. Appeals hearings can't start before 7 p.m.",
  "short_answer_sources": [
+  "sp-guide",
   "sp-notice",
   "evening"
  ],
  "sections": [
+  {
+   "heading": "Neighbors within 300 feet",
+   "facts": [
+    {
+     "text": "The Town's special permit guide says they get mail about two weeks before the meetings.",
+     "sources": [
+      "sp-guide"
+     ]
+    },
+    {
+     "text": "The by-law's notices below are on top of that.",
+     "sources": [
+      "sp-notice",
+      "sp-guide"
+     ]
+    }
+   ]
+  },
   {
    "heading": "Before the Planning Board meets",
    "facts": [
@@ -96,7 +115,7 @@
    "heading": "If it is your project",
    "facts": [
     {
-     "text": "Talk to abutters before the letter arrives. They will know your plans a week before the meeting either way.",
+     "text": "Talk to abutters before the letter arrives. They will hear about your plans before the meeting either way.",
      "sources": [
       "sp-notice"
      ]
@@ -122,7 +141,7 @@
  ],
  "confirm": {
   "items": [
-   "The wider abutter list used for state-required hearing notice."
+   "The certified list of neighbors for your property, and who orders it."
   ],
   "office": "building"
  },

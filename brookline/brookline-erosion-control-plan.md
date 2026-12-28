@@ -9,6 +9,13 @@
 
 Official source: [Brookline General By-Laws, Chapter 8.26: Stormwater Management](https://ecode360.com/41145921)
 
+## When you need one
+
+- Changing the grade, or clearing plants, on more than 2,500 square feet or 25 percent of your lot, whichever is smaller (§8.26.2). (Source: [Brookline General By-Laws, Chapter 8.26: Stormwater Management](https://ecode360.com/41145921))
+  > Official wording: “Any change of existing grade of more than 2,500 square feet or 25% of the lot, whichever is smaller.”
+- Storing more than 100 cubic yards of soil, or removing trees that add up to 32 inches or more of trunk width. (Source: [Brookline General By-Laws, Chapter 8.26: Stormwater Management](https://ecode360.com/41145921))
+- Smaller jobs don't need a plan. (Source: [Brookline General By-Laws, Chapter 8.26: Stormwater Management](https://ecode360.com/41145921))
+
 ## Minor or significant?
 
 - Minor: a site under 20,000 square feet, or 100 to 1,300 cubic yards of stored soil (§8.26.2). (Source: [Brookline General By-Laws, Chapter 8.26: Stormwater Management](https://ecode360.com/41145921))

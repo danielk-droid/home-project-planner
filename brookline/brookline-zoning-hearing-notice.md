@@ -1,13 +1,18 @@
 # Who gets notice of a zoning hearing in Brookline, and when is it?
 
-> The Planning Board mails notice at least seven days ahead to you, your immediate abutters, tenants and Town Meeting Members. Board of Appeals hearings cannot start before 7 p.m.
+> Neighbors within 300 feet are mailed notice about two weeks before the meetings. The by-law also requires at least seven days' notice to tenants, Town Meeting Members and others. Appeals hearings can't start before 7 p.m.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/brookline/brookline-zoning-hearing-notice/
 - Topic: Approvals & enforcement
 - Updated: December 28, 2026
 - Publisher: Home Project Planner (independent; not affiliated with the Town of Brookline)
 
-Official source: [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652); [Brookline Zoning By-Law §9.10, Evening meetings](https://ecode360.com/36312662)
+Official source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl); [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652); [Brookline Zoning By-Law §9.10, Evening meetings](https://ecode360.com/36312662)
+
+## Neighbors within 300 feet
+
+- The Town's special permit guide says they get mail about two weeks before the meetings. (Source: [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl))
+- The by-law's notices below are on top of that. (Source: [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652); [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl))
 
 ## Before the Planning Board meets
 
@@ -31,7 +36,7 @@ Official source: [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode
 
 ## If it is your project
 
-- Talk to abutters before the letter arrives. They will know your plans a week before the meeting either way. (Source: [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652))
+- Talk to abutters before the letter arrives. They will hear about your plans before the meeting either way. (Source: [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652))
 
 ## Questions and answers
 
@@ -45,11 +50,12 @@ The Town Clerk keeps the list. Notices go to the names in the Clerk's records. (
 
 ## What to confirm with the Town
 
-- The wider abutter list used for state-required hearing notice.
+- The certified list of neighbors for your property, and who orders it.
 - Contact: [Brookline Building Department](https://www.brooklinema.gov/172/Building-Department)
 
 ## Sources
 
+- [Brookline guide to the special permit and variance process](https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §9.08, Hearing notices](https://ecode360.com/36312652) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §9.10, Evening meetings](https://ecode360.com/36312662) — checked Dec 28, 2026
 - [Brookline Zoning By-Law, Article IX: Administration and procedure](https://ecode360.com/36312635) — checked Dec 28, 2026

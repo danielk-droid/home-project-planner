@@ -18,7 +18,7 @@ Official source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](ht
 
 - Building, demolishing, moving or altering a building or structure in a way that affects its visible exterior. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
 - That includes windows, doors, lights, siding materials, fences, walls and pools. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
-- Solar panels and roofing colors outside brown, black, gray or slate are also called out for review. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- New roofing and solar panels count too when they can be seen from a public street, park or water body. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
 
 ## What’s exempt
 

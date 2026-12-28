@@ -73,10 +73,17 @@
    "heading": "Why it beats a variance",
    "facts": [
     {
-     "text": "A variance needs proof of a hardship tied to your land under state law. This section asks about balance instead.",
+     "text": "For a variance, the board must find that strict enforcement causes a practical difficulty. That is the state test since July 2026. This section asks about balance instead.",
      "sources": [
       "mgl-section10",
       "yard-sp"
+     ]
+    },
+    {
+     "text": "The Town's own guide still describes the older hardship test, so ask staff how they apply the new one.",
+     "sources": [
+      "sp-guide",
+      "mgl-section10"
      ]
     },
     {

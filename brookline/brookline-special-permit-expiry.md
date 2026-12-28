@@ -26,7 +26,10 @@ Official source: [Brookline Zoning By-Law §9.07, Time limits](https://ecode360.
 
 ## Where state law differs
 
-- State zoning law gives a variance two years, with up to two more on request. The by-law's one-year figure is older. Get the date you must meet in writing. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- Since July 1, 2026, state law gives a variance 2 years, with up to 2 more if you ask before it runs out. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+  > Official wording: “If the rights authorized by a variance are not exercised within 2 years after the variance was granted”
+- Time spent getting other approvals the project needs, or waiting on a court appeal, doesn't count toward those 2 years. (Source: [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
+- The by-law still prints 1 year for a variance. Get the date you must meet in writing. (Source: [Brookline Zoning By-Law §9.07, Time limits](https://ecode360.com/36312651); [Massachusetts General Laws, Chapter 40A, Section 10, Variances](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section10))
 
 ## Buying a house with a permit
 

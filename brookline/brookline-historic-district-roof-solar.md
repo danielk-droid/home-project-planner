@@ -1,6 +1,6 @@
 # Can you put solar panels on a Brookline historic district house?
 
-> You can apply, but visible panels are named in the by-law as something the Preservation Commission reviews. A new roof in a color other than brown, black, gray or slate is reviewed too.
+> You can apply. If the panels or new roofing can be seen from a public street, way, park or water body, you need a certificate from the Preservation Commission before the Town issues a building permit.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/brookline/brookline-historic-district-roof-solar/
 - Topic: Historic & trees
@@ -11,16 +11,18 @@ Official source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](ht
 
 ## Solar panels
 
-- "Roof solar heating panels" are called out for review (§5.6.7). (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
-  > Official wording: “Use of roof solar heating panels are similarly subject to Commission review;(4) Reconstructions utilize the original foundations placed in the same location so as to respect the character of the massing of the original volume(s).”
-- That wording is about heating panels. Ask staff how they treat panels that make electricity. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
-- The review is limited to what can be seen from a public street, way, park or water body, so a rear slope may be simpler. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- Solar panels are not on the list of exempt work (§5.6.7). (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- The review covers changes to outside features that can be seen from a public place, so a rear slope may be simpler. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+  > Official wording: “The authority of the Commission is limited to the exterior architectural features within the district which are visible from one or more designated public streets, public ways, public parks or public water bodies.”
+- If your panels can't be seen from any of those places, ask staff for a certificate of nonapplicability. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429); [Brookline Local Historic Districts](https://www.brooklinema.gov/907/Local-Historic-Districts))
 
 ## Roofing
 
-- New materials should match the original as nearly as possible. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
-  > Official wording: “shall match as nearly as possible the original materials and new materials colored other than in the brown, black, gray or slate ranges shall be subject to review by the Preservation Commission.”
-- Colors in the brown, black, gray or slate range avoid the color review. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- The kind, color and texture of outside building materials are part of what the Commission looks at. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+  > Official wording: “the kind, color and texture of exterior building materials; the color of paint or other materials applied to exterior surface and the type and style of windows, doors, lights, signs and other appurtenant exterior fixtures.HISTORIC DISTRICT or HISTORIC DISTRICTSThe established historic districts in the Town, collectively.STRUCTUREA combination of materials other than a building, including but not limited to a sign, fence, wall, terrace, walk- or driveway, tennis court and swimming pool.”
+- Changing slate to asphalt, or picking a new color, changes those things. Ask before you order. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- After a fire or storm there is a special rule. Rebuilding a similar house can skip review, but solar panels, or roofing outside brown, black, gray or slate, still get reviewed. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+  > Official wording: “Use of roof solar heating panels are similarly subject to Commission review;(4) Reconstructions utilize the original foundations placed in the same location so as to respect the character of the massing of the original volume(s).”
 
 ## Outside a historic district
 
@@ -50,6 +52,7 @@ No. The review covers buildings inside the district's lines. (Source: [Brookline
 ## Sources
 
 - [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429) — checked Dec 28, 2026
+- [Brookline Local Historic Districts](https://www.brooklinema.gov/907/Local-Historic-Districts) — checked Dec 28, 2026
 - [Brookline Zoning By-Law §5.75, Electrification equipment](https://ecode360.com/46048596) — checked Dec 28, 2026
 - [Brookline General By-Laws, Chapter 5.10: Neighborhood Conservation Districts](https://ecode360.com/41145324) — checked Dec 28, 2026
 - [Brookline General By-Laws, Chapter 8.42: Tree Preservation](https://ecode360.com/50175413) — checked Dec 28, 2026

@@ -78,8 +78,27 @@
    "heading": "Where state law differs",
    "facts": [
     {
-     "text": "State zoning law gives a variance two years, with up to two more on request. The by-law's one-year figure is older. Get the date you must meet in writing.",
+     "text": "Since July 1, 2026, state law gives a variance 2 years, with up to 2 more if you ask before it runs out.",
      "sources": [
+      "mgl-section10"
+     ],
+     "evidence": [
+      {
+       "source": "mgl-section10",
+       "quote": "If the rights authorized by a variance are not exercised within 2 years after the variance was granted"
+      }
+     ]
+    },
+    {
+     "text": "Time spent getting other approvals the project needs, or waiting on a court appeal, doesn't count toward those 2 years.",
+     "sources": [
+      "mgl-section10"
+     ]
+    },
+    {
+     "text": "The by-law still prints 1 year for a variance. Get the date you must meet in writing.",
+     "sources": [
+      "sp-time",
       "mgl-section10"
      ]
     }

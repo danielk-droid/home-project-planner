@@ -15,7 +15,7 @@ Official source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](ht
 - You start within one year of the damage and keep at it. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
   > Official wording: “The reconstruction is begun within one year after the damage occurred and is carried on with due diligence;(3) Replacement of deteriorated roofing components shall match as nearly as possible the original materials and new materials colored other than in the brown, black, gray or slate ranges shall be subject to review by the Preservation Commission.”
 - You use the original foundations, in the same place. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
-- Roofing matches as nearly as possible. Colors outside brown, black, gray or slate are reviewed. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
+- Roofing matches as nearly as possible. Colors outside brown, black, gray or slate are reviewed, and so are solar panels. (Source: [Brookline General By-Laws, Chapter 5.6: Historic Districts](https://ecode360.com/41144429))
 
 ## Watch the two clocks
 

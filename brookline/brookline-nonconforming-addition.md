@@ -23,7 +23,7 @@ Official source: [Brookline Zoning By-Law §8.02, Alteration or extension](https
 
 ## Where relief comes from
 
-- State law, G.L. c. 40A §6, has its own test for changes to older one- and two-family homes. The Board of Appeals applies it along with the by-law. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
+- State law, G.L. c. 40A §6, has its own test for changes to older one- and two-family homes. Since July 2026 it also lets some homes that break lot size, frontage, coverage or floor area rules be extended as of right, if the work meets today's height, story and setback rules. (Source: [Massachusetts General Laws, Chapter 40A, Section 6](https://malegislature.gov/laws/generallaws/parti/titlevii/chapter40a/section6))
 - The Board can approve different setbacks if you add something that balances the loss (§5.43). (Source: [Brookline Zoning By-Law §5.43, Yard and setback exceptions](https://ecode360.com/36312274))
 
 ## Questions and answers
