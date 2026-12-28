@@ -39,6 +39,10 @@ The City advises checking that permits are closed before you make the final paym
 
 Inspectional Services at (617) 796-1060, City Hall Room 202. (Source: [Inspectional Services — Contact Us](https://www.newtonma.gov/government/inspectional-services/contact-us))
 
+### Is this the City’s website?
+
+No. Home Project Planner is independent. The City’s portal is at newtonma.portal.opengov.com. (Source: [NewGov, Newton’s online permit portal](https://newtonma.portal.opengov.com/))
+
 ## What to confirm with the City
 
 - Which application type matches your project.

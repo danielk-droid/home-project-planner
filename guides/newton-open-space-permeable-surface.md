@@ -1,6 +1,6 @@
 # What are Newton's minimum open space and permeable surface requirements?
 
-> Newton's required open space and maximum lot coverage vary by zoning district and lot creation date. For single-residence lots created on or after December 7, 1953, the ordinance lists minimum open space of 70% in SR1, 65% in SR2, and 50% in SR3. Older lots have a different table, so a single citywide percentage is not correct.
+> Newton's minimum open space depends on the zoning district and when the lot was created. For lots created on or after December 7, 1953 it is 70% in SR1, 65% in SR2 and 50% in SR3. For older lots it is 65%, 50% and 50% (Ord. Sec. 3.1.3).
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-open-space-permeable-surface/
 - Topic: Zoning rules
@@ -15,7 +15,7 @@ Official source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.
 
 ## Older single-residence lots
 
-- Newton uses a separate dimensional table for lots created before December 7, 1953. (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
+- For lots created before December 7, 1953, the table lists minimum usable open space of 65% in SR1, 50% in SR2 and 50% in SR3. For detached one- and two-family homes in MR1–MR3 it is 50% for newer and older lots (Sec. 3.2.3). (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
 - Newton Engineering reviews expansions of impervious area, including patios, pools, and driveways. (Source: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering))
 
 ## Questions and answers

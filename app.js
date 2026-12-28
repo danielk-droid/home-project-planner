@@ -387,7 +387,7 @@ function resumeSavedProject(key) {
   if (!saved) { renderSavedProjects(); return; }
   hppTrack('project_resumed', saved.type);
   startNewProjectState();
-  trackedOnce.add('project_started');
+  trackedOnce.add('project_started').add('plan_generated');
   const state = restoreProjectState(saved);
   applyProjectState(state);
   if (!activeProjectId) activeProjectId = saved.id || null;
@@ -1302,7 +1302,7 @@ function renderResult(plan, options = {}) {
     ...x,
     status: options.resume && saved?.steps?.[i]?.status === 'complete' ? 'complete' : 'not_started'
   }));
-  if (!options.resume) hppTrack('plan_generated', type);
+  if (!options.resume) trackOnce('plan_generated', type);
   checklistWasComplete = options.resume && plan.steps.length > 0 && plan.steps.every(x => x.status === 'complete');
   const record = saveProject(storage, {
     id: activeProjectId || saved?.id || null,

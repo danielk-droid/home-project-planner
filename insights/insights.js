@@ -42,7 +42,7 @@
     $('kpis').innerHTML=[
       kpi(fmt(t.newVisitors),'New visitors','+'+fmt(w.newVisitors)+' this week'),
       kpi(fmt(t.visits),'Total visits','+'+fmt(w.visits)+' this week'),
-      kpi(fmt(t.projectsStarted),'Projects started',fmt(t.propertiesChecked)+' got past the address step'),
+      kpi(fmt(t.projectsStarted),'Projects started','+'+fmt(w.projectsStarted)+' this week · '+fmt(t.propertiesChecked)+' past the address step'),
       kpi(fmt(t.plansGenerated),'Plans finished',r.completion==null?'':r.completion+'% of started'),
       kpi(r.returning==null?'—':r.returning+'%','Returning visitors',fmt(t.projectsResumed)+' saved projects reopened'),
       kpi(fmt(t.feedback),'Feedback forms','+'+fmt(w.feedback)+' this week')

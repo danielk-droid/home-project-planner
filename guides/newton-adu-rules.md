@@ -1,6 +1,6 @@
 # What are the ADU rules in Newton, MA?
 
-> Newton allows one ADU per lot on a single- or two-family property, in any zoning district. No extra parking is required, the ADU can't be sold separately, and rentals must be at least 30 days. The baseline size is 1,000 sq ft or 50% of the home's floor area, whichever is less, and a special permit can allow more.
+> Newton allows one ADU per lot on a single- or two-family property, in any zoning district. No extra parking is required and the ADU can't be sold separately. ADUs can't be short-term rentals: Newton Planning says they must be rented for more than 30 days. The baseline size is 1,000 sq ft or 50% of the home's floor area, whichever is less. Up to 1,200 sq ft can be by right under listed conditions, and a special permit can allow more.
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-adu-rules/
 - Topic: ADUs

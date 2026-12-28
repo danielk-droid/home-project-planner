@@ -80,6 +80,13 @@
     "newgov-search",
     "close"
    ]
+  },
+  {
+   "q": "Is this the City’s website?",
+   "a": "No. Home Project Planner is independent. The City’s portal is at newtonma.portal.opengov.com.",
+   "sources": [
+    "newgov"
+   ]
   }
  ],
  "confirm": {

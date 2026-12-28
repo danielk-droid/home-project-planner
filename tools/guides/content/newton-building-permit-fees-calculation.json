@@ -5,7 +5,7 @@
  "h1": "How does Newton calculate building permit fees for residential renovations?",
  "title": "Newton Building Permit Fees: $20 per $1,000 of Work",
  "description": "Newton charges $20 per $1,000 of estimated construction cost, with a $50 residential minimum. See the City's example and re-inspection fees.",
- "short_answer": "Newton charges $20 for every $1,000 of estimated construction cost, rounded up to the next thousand. The minimum is $50 for a residential permit. The schedule took effect July 1, 2015 and was still posted on the City’s building permits page on December 27, 2026.",
+ "short_answer": "Newton charges $20 for every $1,000 of estimated construction cost, rounded up to the next thousand. The minimum is $50 for a residential permit. The City’s fee schedule took effect July 1, 2015 and is marked updated January 1, 2026.",
  "short_answer_sources": [
   "fees",
   "isd"
@@ -41,10 +41,16 @@
    ]
   },
   {
-   "heading": "Check current rates",
+   "heading": "Flat fees",
    "facts": [
     {
-     "text": "The online fee document states an original effective date of July 1, 2015, so its rate should be confirmed with ISD before use in a current estimate.",
+     "text": "Solar panels: a residential building permit with no structural work is a flat $50. The electrical permit is $20 per $1,000, counting materials and labor for the whole project.",
+     "sources": [
+      "fees"
+     ]
+    },
+    {
+     "text": "A replacement building permit card costs $25. A temporary or partial certificate of occupancy costs $50 per unit, per month.",
      "sources": [
       "fees"
      ]
@@ -54,11 +60,17 @@
  ],
  "qa": [
   {
-   "q": "Can I use the posted fee schedule as a guaranteed current permit price?",
-   "a": "No. The source carries an older effective date. Ask Newton ISD for the current fee calculation and any additional plan-review or inspection charges.",
+   "q": "How much is a permit for a $30,000 remodel?",
+   "a": "At $20 per $1,000, the building permit fee works out to $600. Ask ISD how to split the cost when you also need electrical, plumbing or gas permits.",
    "sources": [
-    "fees",
-    "isd"
+    "fees"
+   ]
+  },
+  {
+   "q": "Do electrical and plumbing permits cost extra?",
+   "a": "The schedule applies the same $20 per $1,000 rate and the same minimums to building, electrical, plumbing and gas permits.",
+   "sources": [
+    "fees"
    ]
   }
  ],
@@ -70,11 +82,9 @@
  "date": "2026-12-27",
  "confirm": {
   "items": [
-   "The current residential base fee and cost-based fee rate",
-   "Whether plan-review fees apply",
-   "Whether electrical, plumbing, gas, or other trade permits have separate fees",
-   "Reinspection or certificate fees",
-   "Whether fees are calculated on labor, materials, or total project cost"
+   "How to estimate the construction cost for your project.",
+   "Whether other departments charge review fees for your project.",
+   "That the posted schedule is still current when you apply."
   ],
   "office": "isd"
  }

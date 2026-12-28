@@ -3,7 +3,7 @@
  "cluster": "Permit process",
  "eyebrow": "PERMIT PROCESS",
  "h1": "How do I apply for and track a permit on Newton's online portal?",
- "title": "Newton Permit Portal (NewGov): Log In, Apply, Look Up",
+ "title": "Newton Permit Portal (NewGov): Apply and Look Up Permits",
  "description": "Newton's permit portal is NewGov, run on OpenGov. See what needs an account, which departments use it, and how to look up a permit by address.",
  "short_answer": "Newton's permit portal is called NewGov and runs on OpenGov. Open it at newtonma.portal.opengov.com. You need an account to submit or manage an application. You can search public records by address or record number without signing in.",
  "short_answer_sources": [
@@ -82,6 +82,13 @@
    "a": "Inspectional Services at (617) 796-1060, City Hall Room 202.",
    "sources": [
     "isd-contact"
+   ]
+  },
+  {
+   "q": "Is this the City’s website?",
+   "a": "No. Home Project Planner is independent. The City’s portal is at newtonma.portal.opengov.com.",
+   "sources": [
+    "newgov"
    ]
   }
  ],

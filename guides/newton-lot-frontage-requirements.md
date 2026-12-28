@@ -1,6 +1,6 @@
 # What are the minimum lot frontage and width requirements in Newton zoning?
 
-> Newton's minimum lot frontage depends on the zoning district and whether the lot was created before or on or after December 7, 1953. For lots created on or after that date, the ordinance lists minimum frontage of 140 feet in SR1, 100 feet in SR2, and 80 feet in SR3. Other districts and older lots have different standards.
+> Newton's minimum lot frontage depends on the zoning district and when the lot was created. For lots created on or after December 7, 1953 it is 140 feet in SR1, 100 feet in SR2 and 80 feet in SR3. For older lots it is 100, 80 and 70 feet (Ord. Sec. 3.1.3).
 
 - Canonical page: https://home-project-planner-mvp.vercel.app/guides/newton-lot-frontage-requirements/
 - Topic: Zoning rules
@@ -15,7 +15,7 @@ Official source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.
 
 ## Older lots
 
-- Newton uses a different dimensional standards table for lots created before December 7, 1953. (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
+- For lots created before December 7, 1953, minimum frontage is 100 feet in SR1, 80 feet in SR2 and 70 feet in SR3. For detached one- and two-family homes in MR1–MR3 it is 80 feet for newer lots and 70 feet for older ones (Sec. 3.2.3). (Source: [Newton Zoning Ordinance, Chapter 30, Definitions](https://www.newtonma.gov/home/showpublisheddocument/29823/638887019852300000))
 
 ## Questions and answers
 
