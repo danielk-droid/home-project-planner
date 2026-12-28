@@ -1,7 +1,9 @@
+import { TOWN } from './town.js';
 // Project state model shared by the app shell and the regression tests.
 // Pure logic only: no DOM access, no UI, no regulatory rules.
 
-export const STORAGE_PREFIX = 'nhpp-project:';
+// Each town keeps its own saved projects, so a plan never reopens under another town's rules.
+export const STORAGE_PREFIX = TOWN.storagePrefix;
 export const PROJECT_RETENTION_DAYS = 30;
 export const PROJECT_RETENTION_MS = PROJECT_RETENTION_DAYS * 24 * 60 * 60 * 1000;
 

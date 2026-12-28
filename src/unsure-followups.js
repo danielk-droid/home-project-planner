@@ -8,11 +8,9 @@
 // instead of guessing.
 //
 // FOLLOW_UPS[parentId] = [text, [[value, label, parentValue], ...], note?]
+import { TOWN } from './town.js';
 const Y = 'yes', N = 'no';
 const yn = (yesLabel = 'Yes', noLabel = 'No') => [[Y, yesLabel, Y], [N, noLabel, N]];
-// A building built in this year or earlier is at least 50 years old today.
-const AGE_CUTOFF_YEAR = new Date().getFullYear() - 50;
-
 export const FOLLOW_UPS = {
   sleepingRoomAdded: ['What will the new room be used for?', [['sleeping', 'Someone may sleep here', Y], ['other', 'Something else', N]]],
   egressType: ['What will be the way out of this room in an emergency?', [['window', 'An existing window an adult can climb out of', 'window'], ['new', 'A new or bigger window', 'new_window'], ['door', 'A door or bulkhead to the outside', 'bulkhead'], ['other', 'Something else', 'other']]],
@@ -38,7 +36,6 @@ export const FOLLOW_UPS = {
   windowsOrDoors: ['Will you add a window or exterior door, or make one bigger or move it?', yn()],
   siteWork: ['Will you dig for a foundation, regrade the yard, or build a retaining wall?', yn()],
   footprintChange: ['Will the house cover more or less ground than it does now?', yn()],
-  zoningLotEra: ['What does your deed or recorded lot plan show for when the lot was created?', [['before', 'Before December 7, 1953', 'before_1953'], ['after', 'On or after December 7, 1953', 'on_or_after_1953'], ['unknown', 'I can\u2019t find it', 'unsure']], 'The year the house was built does not answer this. Only the lot\u2019s recorded creation date does.'],
   zoningRoofType: ['After the project, will the highest part of the roof slope down on its sides?', [['sloped', 'Yes, it slopes (gable, hip, or similar)', 'sloped'], ['flat', 'No, it is flat or nearly flat', 'flat']]],
   primaryWorkArea: ['Which best describes the main work?', [['interior', 'Changing or finishing a room, attic, or basement', 'interior'], ['bath', 'A bathroom', 'bath'], ['kitchen', 'A kitchen', 'kitchen'], ['exterior', 'Roof, siding, windows, doors, deck, or porch', 'exterior'], ['addition', 'Making the house bigger', 'addition'], ['systems', 'Heating, cooling, wiring, plumbing, or gas', 'systems'], ['site', 'Yard, driveway, trees, or drainage', 'site']]],
   systemType: ['Who is doing most of the work?', [['electrical', 'An electrician', 'electrical'], ['plumbing', 'A plumber', 'plumbing'], ['gas', 'A gas fitter', 'gas'], ['mechanical', 'A heating and cooling (HVAC) installer', 'mechanical'], ['mixed', 'Several trades', 'mixed']]],
@@ -52,18 +49,15 @@ export const FOLLOW_UPS = {
   mechanicalExterior: ['Will an outdoor unit, pad, or new hole through an outside wall or roof be added or moved?', yn()],
   useChange: ['Will any space become a different kind of space, such as a garage or attic becoming living space, a rental, or a business?', yn()],
   unitCountChange: ['Will you add a separate apartment, or combine or remove one?', yn()],
-  historicLocalLandmark: ['Has the City, a deed, or a past owner ever said the property is a Newton Local Landmark?', [[Y, 'Yes', Y], [N, 'No, and I have checked', N], ['unknown', 'I have not checked', 'unsure']]],
   historicPreservationRestriction: ['Does your deed or title report mention a Preservation Restriction?', [[Y, 'Yes', Y], [N, 'No, and I have checked', N], ['unknown', 'I have not checked', 'unsure']]],
-  historicNationalRegister: ['Has a historic database, the City, or a past owner ever said the property is on the National Register?', [[Y, 'Yes', Y], [N, 'No, and I have checked', N], ['unknown', 'I have not checked', 'unsure']]],
-  historicAgeKnown: ['Roughly when was the building built?', [['older', `In ${AGE_CUTOFF_YEAR} or earlier`, Y], ['newer', `After ${AGE_CUTOFF_YEAR}`, N], ['unknown', 'I can\u2019t tell', 'unsure']]],
   fireProtectionWork: ['Will smoke or carbon monoxide alarms, sprinklers, or a fire alarm system be added, moved, or rewired?', yn()],
   hotWork: ['Will anyone use a torch, open flame, welding, or spark-throwing metal cutting?', yn()],
   landDisturbanceKnown: ['Will you dig, grade, pave, or store equipment on lawn or garden areas outside the house walls?', yn()],
   retainingWallNew: ['Will you build a wall to hold back soil where the ground level changes?', yn()],
   trenchDewatering: ['Has your excavation contractor said water will need to be pumped out while digging?', yn()],
   drainageChange: ['Will you add hard surfaces like roof or paving, regrade the yard, or add gutters, drains, or dry wells?', yn()],
-  treeSaveAreaKnown: ['Will any digging, building, paving, or equipment be under the branches of a large tree, including a neighbor\u2019s tree?', yn()],
   exteriorChange: ['What kind of exterior change is closest?', [['opening', 'Windows, doors, or another opening', Y], ['structure', 'Deck, porch, addition, or structure', Y], ['surface', 'Roof, siding, or exterior finish', Y], ['site', 'Only ground, trees, drainage, or other site work', N]]],
+  ...TOWN.followUps
 };
 
 export const FOLLOW_UP_PARENT_IDS = Object.freeze(Object.keys(FOLLOW_UPS));

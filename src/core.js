@@ -1,9 +1,10 @@
-import rules from '../data/rules.json' with { type: 'json' };
-import sources from '../data/sources.json' with { type: 'json' };
 import dependencies from '../data/dependencies.json' with { type: 'json' };
-import questionFlows from '../data/questions.json' with { type: 'json' };
 import projectCatalog from '../data/project_catalog.json' with { type: 'json' };
-import { zoningFacts } from './zoning.js';
+import { TOWN } from './town.js';
+
+export { historicAgeFacts } from './historic-age.js';
+const { rules, sources, questions: questionFlows } = TOWN;
+export const { normalizeAddress, resolveProperty, searchAddresses } = TOWN;
 
 export const PROJECT_CATALOG = projectCatalog;
 
@@ -52,185 +53,6 @@ export function inferClarifiedAnswer(questionId, value) {
     egressKnown: {measurements_available:'yes',measurements_unavailable:'no'}
   };
   return map[questionId]?.[values[0]] || null;
-}
-
-export function normalizeAddress(input) {
-  let s = input.trim().replace(/\s+/g,' ');
-  s = s.replace(/,?\s*\d{5}(?:-\d{4})?\s*$/,'');
-  s = s.replace(/,?\s*(MA|MASSACHUSETTS)\s*$/i,'');
-  s = s.replace(/,\s*$/,'');
-  return s;
-}
-
-function arcgisUrl(layer, params) {
-  const u = new URL(`https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/${layer}/query`);
-  for (const [k,v] of Object.entries(params)) u.searchParams.set(k,String(v));
-  u.searchParams.set('f','json');
-  return u.toString();
-}
-
-async function query(layer, params) {
-  const res = await fetch(arcgisUrl(layer, params));
-  if (!res.ok) throw new Error(`Newton GIS request failed (${res.status})`);
-  const data = await res.json();
-  if (data.error) throw new Error(data.error.message || 'Newton GIS returned an error');
-  return data;
-}
-
-export async function resolveProperty(addressInput) {
-  const address = normalizeAddress(addressInput);
-  if (!address) throw new Error('Enter a Newton street address.');
-
-  const addressData = await query(12, {
-    where: `Address='${address.replace(/'/g,"''")}'`,
-    outFields: '*', returnGeometry: true, resultRecordCount: 10
-  });
-  let addressFeature = addressData.features?.[0];
-
-  if (!addressFeature) {
-    const parsed = parseStreetAddress(address);
-    if (!parsed) throw new Error('Enter a Newton street address, including the house number.');
-    const where = `Number=${parsed.number} AND UPPER(FullStName)=UPPER('${parsed.street.replace(/'/g,"''")}')`;
-    const fallback = await query(12, {where, outFields:'*', returnGeometry:true, resultRecordCount:10});
-    addressFeature = fallback.features?.[0];
-  }
-  if (!addressFeature) throw new Error('Newton GIS could not resolve that address. No property-specific plan was generated.');
-
-  const a = addressFeature.attributes;
-  const point = addressFeature.geometry;
-  if (point?.x == null || point?.y == null) {
-    throw new Error('Newton GIS resolved the address, but did not return a usable map point.');
-  }
-
-  // Do not join the parcel table by street text. Newton's address and parcel
-  // layers are separate datasets and their text fields are not guaranteed to
-  // use identical formatting. Resolve the parcel spatially from the official
-  // address point instead.
-  const pointSpatialReference = point.spatialReference?.wkid || addressFeature.geometry?.spatialReference?.wkid || 2249;
-
-  let parcelData = await query(47, {
-    geometry: JSON.stringify(point),
-    geometryType: 'esriGeometryPoint',
-    inSR: pointSpatialReference,
-    spatialRel: 'esriSpatialRelIntersects',
-    outFields:'*',
-    returnGeometry:true,
-    resultRecordCount:10
-  });
-
-  // Some address points can sit just outside the mapped parcel boundary.
-  // Give the parcel resolver a small official-GIS spatial tolerance before
-  // declaring the property unresolved.
-  if (!parcelData.features?.length) {
-    parcelData = await query(47, {
-      geometry: JSON.stringify(point),
-      geometryType: 'esriGeometryPoint',
-      inSR: pointSpatialReference,
-      distance: 75,
-      units: 'esriSRUnit_Foot',
-      spatialRel: 'esriSpatialRelIntersects',
-      outFields:'*',
-      returnGeometry:true,
-      resultRecordCount:10
-    });
-  }
-
-  // Last fallback: try the parcel's own address fields using the normalized
-  // address number/street. This handles parcels whose GIS point/boundary
-  // relationship is imperfect.
-  if (!parcelData.features?.length) {
-    const parsed = parseStreetAddress(a.Address || address);
-    if (parsed) {
-      const street = parsed.street.replace(/'/g,"''");
-      const number = parsed.number.replace(/'/g,"''");
-      const variants = [
-        `AddressNum='${number}' AND UPPER(Street)=UPPER('${street}')`,
-        `Number=${number} AND UPPER(Street)=UPPER('${street}')`
-      ];
-      for (const where of variants) {
-        const candidate = await query(47, {
-          where, outFields:'*', returnGeometry:true, resultRecordCount:10
-        });
-        if (candidate.features?.length) {
-          parcelData = candidate;
-          break;
-        }
-      }
-    }
-  }
-
-  const parcel = parcelData.features?.[0];
-  if (!parcel) throw new Error('Newton GIS resolved the address but did not resolve a parcel. The plan is not property-specific yet.');
-
-  const p = parcel.attributes;
-
-  const gisPointParams = {
-    geometry: JSON.stringify(point),
-    geometryType: 'esriGeometryPoint',
-    inSR: pointSpatialReference,
-    spatialRel: 'esriSpatialRelIntersects',
-    outFields: '*',
-    returnGeometry: false,
-    resultRecordCount: 10
-  };
-  // Overlay layers decide negative facts (no floodplain, no historic district).
-  // A response without a features array is malformed, not "nothing mapped";
-  // fail the lookup rather than turn it into a false negative.
-  const overlay = async layer => {
-    const data = await query(layer, gisPointParams);
-    if (!Array.isArray(data.features)) throw new Error('Newton GIS returned an incomplete map-layer response. Try again later.');
-    return data;
-  };
-  const [zoning, historic, flood, wetlands, wetlandRestrictions, wetlandBuffers, streams] = await Promise.all([
-    overlay(24), overlay(39), overlay(41), overlay(27), overlay(26), overlay(29), overlay(16)
-  ]);
-
-  const zoningAttrs = zoning.features?.[0]?.attributes || {};
-  const historicAttrs = historic.features?.[0]?.attributes || {};
-  const floodAttrs = flood.features?.[0]?.attributes || {};
-  const wetlandAttrs = wetlands.features?.[0]?.attributes || {};
-  const streamAttrs = streams.features?.[0]?.attributes || {};
-  const conservationSignals = [flood, wetlands, wetlandRestrictions, wetlandBuffers, streams].some(x => x.features?.length);
-
-  return {
-    resolvedAddress: a.Address || address,
-    parcelId: p.MAP_PAR_ID || null,
-    zoningDistrict: zoningAttrs.Zoning || p.Zoning || null,
-    lotSizeSqFt: p.Lot_Size ?? null,
-    yearBuilt: p.Year_Built ?? null,
-    historicDistrict: historicAttrs.Name || null,
-    // Rule contract: property.floodplain is a boolean (mapped / not mapped).
-    // The layer name is kept separately; a name string must never be the fact
-    // the floodplain rule compares against (incident INC-2026-09-27-01, private log).
-    floodplain: Boolean(flood.features?.length),
-    floodplainName: floodAttrs.Name || null,
-    wetland: wetlandAttrs.Name || null,
-    stream: streamAttrs.Name || null,
-    conservationPotential: conservationSignals,
-    historicExteriorReview: Boolean(historic.features?.length),
-    localLandmark: null,
-    preservationRestriction: null,
-    nationalRegister: null,
-    historicStatusUnknown: true,
-    openPermitsUnknown: true,
-    sources: ['newton-addresses','newton-parcels','newton-zoning','newton-historic-districts','newton-floodplain','newton-wetlands','newton-streams'],
-    evidence: [
-      {label:'Address',value:a.Address || address,source:'newton-addresses'},
-      {label:'Parcel',value:p.MAP_PAR_ID || 'Not returned',source:'newton-parcels'},
-      {label:'Zoning',value:zoningAttrs.Zoning || p.Zoning || 'Not resolved',source:'newton-zoning'},
-      {label:'Year built',value:p.Year_Built ?? 'Not returned',source:'newton-parcels'},
-      {label:'Lot size',value:p.Lot_Size == null ? 'Not returned' : Number(p.Lot_Size).toLocaleString() + ' sq ft',source:'newton-parcels'},
-      {label:'Historic district',value:historic.features?.length ? (historicAttrs.Name || 'Mapped (name not returned)') : 'None returned by layer',source:'newton-historic-districts'},
-      {label:'Floodplain',value:flood.features?.length ? (floodAttrs.Name || 'Mapped (name not returned)') : 'None returned by layer',source:'newton-floodplain'},
-      {label:'Wetlands',value:wetlandAttrs.Name || 'None returned by layer',source:'newton-wetlands'},
-      {label:'Stream',value:streamAttrs.Name || 'None returned by layer',source:'newton-streams'},
-      {label:'Conservation signal',value:conservationSignals ? 'Potential conservation review area' : 'No mapped signal returned',source:'newton-conservation'}
-    ]
-  };
-}
-function parseStreetAddress(s) {
-  const m = s.match(/^\s*(\d+)\s+(.+?)\s*$/);
-  return m ? {number:m[1],street:m[2]} : null;
 }
 
 function get(ctx,path) { return path.split('.').reduce((v,k)=>v?.[k],ctx); }
@@ -470,10 +292,10 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     localLandmark: a.historicLocalLandmark === 'yes',
     preservationRestriction: a.historicPreservationRestriction === 'yes',
     nationalRegister: a.historicNationalRegister === 'yes',
-    ...historicAgeFacts(property, a),
-    // Zoning dimensional screen (SR1-SR3, single-family detached). Applies to
-    // work that adds floor area or changes the footprint.
-    ...zoningFacts(property, a, expansionWork || a.exteriorExpansion === 'yes' || a.footprintChange === 'yes'),
+    // Town-specific facts, including the zoning dimensional screen. The screen
+    // applies to work that adds floor area or changes the footprint.
+    ...TOWN.projectFacts({projectType, area, property, answers: a,
+      zoningApplies: expansionWork || a.exteriorExpansion === 'yes' || a.footprintChange === 'yes'}),
     historicStatusUncertain: a.historicLocalLandmark === 'unsure' || a.historicPreservationRestriction === 'unsure' ||
       a.historicNationalRegister === 'unsure' || a.historicAgeKnown === 'unsure' ||
       (projectType !== 'general_project' && (projectType === 'addition' || projectType === 'deck') && property?.historicStatusUnknown === true),
@@ -482,34 +304,6 @@ export function deriveProject(projectType, answers = {}, property = {}) {
     eeroFactsUncertain: projectType === 'basement_finish' &&
       (a.egressMeasurements !== 'yes' || a.egressClearWidth == null || a.egressClearHeight == null || a.egressSillHeight == null),
     generalScopeUncertain: a.primaryWorkArea === 'unsure' || a.primaryWorkAreaDetail === 'unsure' || a.primaryWorkAreaDetail2 === 'unsure',
-  };
-}
-
-// Building-age facts for the historic pathways. Newton's property record gives a
-// year only, so on a given date the building's exact age is either
-// (currentYear - yearBuilt - 1) or (currentYear - yearBuilt). A threshold is
-// treated as met only when both possible ages meet it; when they straddle it
-// the result is a boundary case that needs confirmation.
-//   general exterior Historic Review: age > 50
-//   historic demolition review:        age >= 50
-export function historicAgeFacts(property, answers = {}, asOf = new Date()) {
-  const raw = property?.yearBuilt;
-  const year = typeof raw === 'number' ? raw
-    : (typeof raw === 'string' && /^\s*\d{4}\s*$/.test(raw) ? Number(raw) : NaN);
-  const asOfYear = asOf.getFullYear();
-  const yearKnown = Number.isInteger(year) && year > 0 && year <= asOfYear;
-  const known = answers?.historicAgeKnown;
-  const answered = known === 'yes' || known === 'no';
-  const minAge = yearKnown ? asOfYear - year - 1 : null;
-  const maxAge = yearKnown ? asOfYear - year : null;
-  // The City record wins over a homeowner's guess: an answer can add review
-  // (a "yes" for an old building) but never remove one the record shows.
-  return {
-    ageOver50: yearKnown && minAge > 50,
-    ageOver50Boundary: yearKnown && minAge <= 50 && maxAge > 50,
-    ageAtLeast50: known === 'yes' || (yearKnown && minAge >= 50),
-    ageBoundaryUncertain: yearKnown && known !== 'yes' && minAge < 50 && maxAge >= 50,
-    ageUnknown: !yearKnown && !answered,
   };
 }
 

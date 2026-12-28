@@ -41,7 +41,7 @@ for (const r of plan.results) {
 
 // INC-2026-09-27-01 regression: the floodplain fact is boolean and the rule fires.
 assert.ok(plan.results.some(r => r.id === 'property.floodplain'), 'mapped floodplain must surface the floodplain pathway');
-const core = fs.readFileSync(new URL('../src/core.js', import.meta.url), 'utf8');
+const core = fs.readFileSync(new URL('../src/towns/newton.js', import.meta.url), 'utf8');
 assert.match(core, /floodplain: Boolean\(flood\.features\?\.length\)/, 'GIS floodplain fact must be boolean');
 assert.doesNotMatch(core, /floodplain: floodAttrs\.Name/, 'layer name must not be the rule fact');
 

@@ -15,8 +15,10 @@ const PROPERTY = {resolvedAddress: 'TEST ONLY synthetic parcel', zoningDistrict:
 const app = readFileSync(new URL('../app.js', import.meta.url), 'utf8');
 assert.match(app, /import \{[^}]*getQuestions[^}]*\} from '\.\/src\/core\.js'/);
 const core = readFileSync(new URL('../src/core.js', import.meta.url), 'utf8');
-assert.match(core, /import questionFlows from '\.\.\/data\/questions\.json' with \{ type: 'json' \}/);
-assert.match(core, /import \{ zoningFacts \} from '\.\/zoning\.js'/);
+assert.match(core, /import \{ TOWN \} from '\.\/town\.js'/);
+const pack = readFileSync(new URL('../src/towns/newton.js', import.meta.url), 'utf8');
+assert.match(pack, /import questions from '\.\.\/\.\.\/data\/questions\.json' with \{ type: 'json' \}/);
+assert.match(pack, /import \{ zoningFacts \} from '\.\.\/zoning\.js'/);
 
 // Walk the flow. `pick` supplies an answer for each shown question.
 function walk(pick) {

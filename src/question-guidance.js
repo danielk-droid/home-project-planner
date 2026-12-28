@@ -1,3 +1,4 @@
+import { TOWN } from './town.js';
 // Question-layer guidance shared by the browser UI and regression tests.
 // Only questions with a genuinely diagnostic follow-up belong here. An
 // unresolved factual choice remains "unsure" rather than being converted by a
@@ -76,27 +77,14 @@ export function clarifierForQuestion(question) {
   };
 }
 
-export function questionContext(question, property = {}) {
-  if (question?.id === 'zoningLotEra') {
-    const raw = property?.yearBuilt;
-    const year = typeof raw === 'number' ? raw : (typeof raw === 'string' && /^\s*\d{4}\s*$/.test(raw) ? Number(raw) : null);
-    if (Number.isInteger(year) && year > 0) {
-      return `Newton's property record lists the building year as ${year}. That is not the same as the date the legal lot was created, so HPP cannot answer this question from the building year.`;
-    }
-    return 'The legal lot-creation date is not available from the property facts HPP received. If you are unsure, HPP will compare every still-possible limit and identify what needs City confirmation.';
-  }
-  if (question?.id === 'zoningRoofType') {
-    return 'Choose the roof form at the house’s highest point. If you are unsure, HPP will compare both published height limits and keep any differing outcome uncertain.';
-  }
-  return '';
-}
+export const { questionContext } = TOWN;
 
 export const CLARIFIER_QUESTION_IDS = Object.freeze(Object.keys(CLARIFIERS));
 // Contextual "I'm not sure" guidance. Plain homeowner language: what the
 // question means, how to find out, and what HPP does while it stays unsure.
 // It never asserts a legal outcome; an unresolved answer stays "unsure".
 const PLANS = 'your contractor, designer, or architect';
-const ISD = 'Newton Inspectional Services';
+const ISD = TOWN.buildingOffice;
 const UNSURE_HELP = {
   sleepingRoomAdded: 'A sleeping room is any room someone may regularly sleep in, even if you do not call it a bedroom. Sleeping rooms need emergency escape openings.',
   egressType: 'This is how someone could get out in an emergency — usually a large enough window or an exterior door. ' + PLANS + ' can confirm which one is planned.',
@@ -122,7 +110,6 @@ const UNSURE_HELP = {
   windowsOrDoors: 'This means adding, enlarging, or moving exterior windows or doors.',
   siteWork: 'Site work means grading, digging, retaining walls, or other changes to the ground around the house.',
   footprintChange: 'The footprint is the outline of the house on the ground. Additions, porches, and removals can change it.',
-  zoningLotEra: 'This asks when the legal lot was created, not when the house was built. The Middlesex South Registry of Deeds or Newton Planning staff can confirm it.',
   zoningRoofType: 'Look at the highest part of the roof: a sloped (pitched) roof or a flat roof. ' + PLANS + ' can confirm the planned roof form.',
   primaryWorkArea: 'Pick the part of the home that most of the work affects. HPP will ask a short follow-up if you are unsure.',
   systemType: 'Pick the main system being worked on, such as heating, cooling, electrical, or plumbing. Your installer can confirm.',
@@ -136,18 +123,15 @@ const UNSURE_HELP = {
   mechanicalExterior: 'Outdoor units, wall or roof penetrations, or pads and platforms count here.',
   useChange: 'A change of use means using a room or building for something different, such as turning a garage into living space.',
   unitCountChange: 'This asks whether the number of separate homes on the property will go up or down, for example by adding an apartment.',
-  historicLocalLandmark: 'Newton Historic Preservation staff can tell you whether the property is a designated Local Landmark.',
-  historicPreservationRestriction: 'A Preservation Restriction is recorded on the deed. The Registry of Deeds or Newton Historic Preservation staff can confirm.',
   historicNationalRegister: 'The Massachusetts Historical Commission’s MACRIS database lists National Register properties.',
-  historicAgeKnown: 'Newton’s property record often shows the building year; it can be approximate. Newton Historic Preservation staff can confirm.',
   fireProtectionWork: 'This includes smoke or CO alarms, sprinklers, or fire alarm systems being added or changed.',
   hotWork: 'Hot work means torches, welding, or other open-flame work. Your contractor can tell you if it is planned.',
   landDisturbanceKnown: 'This means digging, grading, or paving outside the existing house outline.',
   retainingWallNew: 'A retaining wall holds back soil where the ground level changes.',
   trenchDewatering: 'Dewatering means pumping groundwater out of a trench while it is dug. Your excavation contractor can tell you.',
   drainageChange: 'This asks whether the project changes where rainwater flows, such as new roofs, paving, or regrading.',
-  treeSaveAreaKnown: 'A Tree Save Area is the protected zone around a protected tree’s roots, including a neighbor’s tree near the property line. An arborist can help.',
-  exteriorChange: 'This covers anything that changes the outside of the building or adds exterior construction.'
+  exteriorChange: 'This covers anything that changes the outside of the building or adds exterior construction.',
+  ...TOWN.unsureHelp
 };
 
 export function unsureGuidance(question) {
