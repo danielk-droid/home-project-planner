@@ -328,14 +328,22 @@ function eraReason(screen, limits) {
 
 
 // A driveway project with no answer (such as an older saved plan) stays uncertain.
-function drivewayFacts(a) {
+function drivewayFacts(a, area, zoningApplies) {
   const change = a.drivewayWork === 'change', unsure = a.drivewayWork === 'unsure';
+  const known = change || a.drivewayWork === 'repave';
+  const siteOrDriveway = a.siteWork === 'yes' || known;
   const unanswered = a.drivewayWork == null && ['site-3', 'site-4'].includes(a.projectCatalogId);
   return {
     drivewayChange: change,
     drivewayRepave: a.drivewayWork === 'repave',
     drivewayStreetWork: (change || unsure) && a.drivewayStreetWork === 'yes',
-    drivewayUncertain: unsure || unanswered || (change && !['yes', 'no'].includes(a.drivewayStreetWork))
+    drivewayUncertain: unsure || unanswered || (change && !['yes', 'no'].includes(a.drivewayStreetWork)),
+    siteOrDriveway,
+    siteTreeUncertain: siteOrDriveway && a.treeSaveAreaKnown !== 'no' && a.treeImpact !== 'no',
+    // Driveway work with no building or wall adds no floor area, so the
+    // addition checks do not apply. The general zoning review still does.
+    drivewayOnly: known && !zoningApplies && (area || a.primaryWorkArea) === 'site' && a.exteriorChange === 'no' &&
+      a.projectCatalogId !== 'site-2' && !['yes', 'unsure'].includes(a.retainingWallNew)
   };
 }
 
@@ -343,7 +351,7 @@ export default {
   id: 'newton', name: 'Newton', gov: 'City', gis: 'Newton GIS', evidenceNote: 'Newton’s official GIS layers',
   buildingOffice: 'Newton Inspectional Services', storagePrefix: 'nhpp-project:', trackPrefix: '',
   rules, sources, questions, normalizeAddress, resolveProperty, searchAddresses,
-  projectFacts: ({property, answers, zoningApplies}) => ({...historicAgeFacts(property, answers), ...zoningFacts(property, answers, zoningApplies), ...drivewayFacts(answers)}),
+  projectFacts: ({area, property, answers, zoningApplies}) => ({...historicAgeFacts(property, answers), ...zoningFacts(property, answers, zoningApplies), ...drivewayFacts(answers, area, zoningApplies)}),
   stepGuidance, links, zoningLabel, isNonResidentialZoning, guidanceForRequirement, questionContext,
   unsureHelp: {
     zoningLotEra: 'This asks when the legal lot was created, not when the house was built. The Middlesex South Registry of Deeds or Newton Planning staff can confirm it.',

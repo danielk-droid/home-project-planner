@@ -30,7 +30,7 @@ export const LIMITATIONS = T.limitations;
 export const NOT_SCREENED = T.notScreened;
 
 const EPS = 1e-9;
-const HISTORIC_IDS = ['property.historic', 'property.local-landmark', 'property.preservation-restriction', 'property.national-register', 'property.historic-age', 'property.historic-age-demolition', 'property.demolition-review'];
+const HISTORIC_IDS = ['property.historic', 'property.historic-site', 'property.local-landmark', 'property.preservation-restriction', 'property.national-register', 'property.historic-age', 'property.historic-age-demolition', 'property.demolition-review'];
 const HISTORIC_UNRESOLVED_IDS = ['property.historic-age-boundary-exterior', 'property.historic-age-unknown', 'project.historic-status-uncertain', 'project.age-boundary-uncertain', 'property.demolition-review-uncertain'];
 const PERMIT_IDS = ['project.building', 'project.electrical', 'project.plumbing', 'project.gas', 'project.mechanical', 'project.tree'];
 const ZONING_EXCEEDS_IDS = ['zoning.setback-exceeds', 'zoning.lot-coverage-exceeds', 'zoning.height-exceeds', 'zoning.far-exceeds'];

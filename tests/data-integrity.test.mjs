@@ -45,7 +45,7 @@ const knownProjectFields = new Set([
   'siteWork','siteWorkUncertain','electricalWork','electricalUncertain','plumbingWork','plumbingUncertain','gasWork','gasUncertain',
   'structuralChanges','structuralUncertain','exteriorConstruction','exteriorUncertain','expansion','sleepingRoomAdded','sleepingRoomUncertain',
   'bathroomAdded','bathroomUncertain','ventilationWork','ventilationUncertain','windowWork','windowUncertain','treeImpact','treeImpactUncertain','treeSaveAreaUncertain','mechanicalWork','mechanicalUncertain','mechanicalExterior','zoningRelevant','zoningUncertain','siteReviewRelevant','landDisturbanceSqFt','landDisturbanceSqFtKnown','newImperviousSqFt','newImperviousSqFtKnown','newRetainingWall','trenchDewatering','drainageChange','stormwaterFactsUncertain','localLandmark','preservationRestriction','nationalRegister','ageAtLeast50','ageBoundaryUncertain','ageOver50','ageOver50Boundary','ageUnknown','historicStatusUncertain','useChange','useChangeUncertain','unitCountChange','unitCountChangeUncertain','fireProtectionWork','hotWork','advanceFireApprovalPotential','basementPresent','eeroFactsUncertain',
-  'zoningSetbackExceeds','zoningCoverageExceeds','zoningHeightExceeds','zoningFarExceeds','zoningScreenIncomplete','zoningDistrictUnsupported','zoningDistrictUnknown','drivewayChange','drivewayRepave','drivewayStreetWork','drivewayUncertain'
+  'zoningSetbackExceeds','zoningCoverageExceeds','zoningHeightExceeds','zoningFarExceeds','zoningScreenIncomplete','zoningDistrictUnsupported','zoningDistrictUnknown','drivewayChange','drivewayRepave','drivewayStreetWork','drivewayUncertain','drivewayOnly','siteOrDriveway','siteTreeUncertain'
 ]);
 for(const r of rules){
   for(const token of r.when.match(/[\\w]+\\.[\\w]+/g)||[]){

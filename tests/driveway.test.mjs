@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { buildPlan, getQuestions } from '../src/core.js';
 import { TOWN } from '../src/town.js';
+import { feasibilitySummary } from '../src/feasibility.js';
 
 const property = {resolvedAddress: 'SYNTHETIC TEST ONLY', zoningDistrict: 'SR2', lotSizeSqFt: 10000, yearBuilt: 1990};
 const ZONING = 'project.driveway-zoning', ENGINEERING = 'project.driveway-engineering', OPEN = 'project.driveway-uncertain';
@@ -37,6 +38,35 @@ assert.deepEqual(asked({primaryWorkArea: 'site', drivewayWork: 'change'}), ['dri
 const landAsked = drivewayWork => getQuestions('general_project', {primaryWorkArea: 'site', siteWork: 'no', drivewayWork}).some(q => q.id === 'landDisturbanceKnown');
 assert.deepEqual(['change', 'unsure', 'repave', 'no'].map(landAsked), [true, true, false, false]);
 assert.ok(plan({siteWork: 'no', drivewayWork: 'change', landDisturbanceKnown: 'yes', newImperviousSqFt: 500}).results.some(r => r.id === 'project.stormwater-minor-impervious'));
+
+// A driveway adds no floor area, so the addition checks stay off; buildings and walls keep them.
+const has = (a, p = {}) => { const ids = new Set(buildPlan('general_project', {...property, ...p}, a).results.map(r => r.id)); return (...want) => want.map(id => ids.has(id)); };
+const yard = {primaryWorkArea: 'site', siteWork: 'yes', exteriorChange: 'no'};
+const ADDITION = ['project.far', 'addition.setback'];
+for (const drivewayWork of ['repave', 'change']) assert.deepEqual(has({...yard, drivewayWork})(...ADDITION, 'property.zoning', 'project.engineering'), [false, false, true, true], drivewayWork);
+for (const extra of [{retainingWallNew: 'yes'}, {projectCatalogId: 'site-2'}, {projectCatalogId: 'garage-0'}, {primaryWorkArea: 'exterior'}, {exteriorChange: 'yes'}, {drivewayWork: 'no'}])
+  assert.deepEqual(has({...yard, drivewayWork: 'repave', ...extra})(...ADDITION), [true, true], JSON.stringify(extra));
+
+// Outdoor work reaches site reviews even when nothing on the building changes.
+const HISTORIC = ['property.historic', 'property.historic-site'];
+const inDistrict = {historicExteriorReview: true}, quiet = {...yard, siteWork: 'no'};
+for (const [a, want] of [
+  [{...quiet, drivewayWork: 'change'}, [true, false]], [{...quiet, drivewayWork: 'repave'}, [false, true]],
+  [{...quiet, drivewayWork: 'unsure'}, [false, true]], [{...yard, drivewayWork: 'no'}, [false, true]],
+  [{...quiet, drivewayWork: 'no'}, [false, false]], [{...yard, exteriorChange: 'yes'}, [true, false]]
+]) {
+  assert.deepEqual(has(a, inDistrict)(...HISTORIC), want, JSON.stringify(a));
+  assert.deepEqual(has(a)(...HISTORIC), [false, false], 'outside a district');
+}
+assert.equal(feasibilitySummary(buildPlan('general_project', {...property, ...inDistrict}, {...quiet, drivewayWork: 'repave'})), TOWN.feasibility.historic);
+const SITE = ['project.conservation', 'property.floodplain', 'project.tree-site', 'project.tree-save-area-uncertain'];
+const wet = {conservationPotential: true, floodplain: true};
+for (const a of [{...quiet, drivewayWork: 'change'}, {...quiet, drivewayWork: 'repave'}, yard]) assert.deepEqual(has(a, wet)(...SITE), [true, true, true, true], JSON.stringify(a));
+assert.deepEqual(has({...quiet, drivewayWork: 'no'}, wet)(...SITE), [false, false, false, false]);
+assert.deepEqual(has({...yard, treeSaveAreaKnown: 'no'}, wet)('project.tree-save-area-uncertain'), [false]);
+assert.deepEqual(has({...yard, exteriorChange: 'yes'})('project.tree', 'project.tree-site'), [true, false]);
+for (const [id, source] of [['property.historic-site', 'newton-historic'], ['project.tree-site', 'newton-tree']])
+  assert.equal(TOWN.guidanceForRequirement(buildPlan('general_project', {...property, ...inDistrict}, {...quiet, drivewayWork: 'repave'}).results.find(r => r.id === id)).sourceId, source);
 
 // Each item links to its own City page, never the Tree page ("street" contains "tree").
 const guide = {[ZONING]: 'newton-zoning-permit', [ENGINEERING]: 'newton-engineering-permit', [OPEN]: 'newton-stormwater'};

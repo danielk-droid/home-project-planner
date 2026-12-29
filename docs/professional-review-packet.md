@@ -23,23 +23,23 @@ Critical rules: 21
 - **Sources:**
   - `newton-zoning-applications` https://www.newtonma.gov/government/planning/resources/applications-forms-and-brochures — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, governance-enforcement.test.mjs, source-monitor.test.mjs, zoning-feasibility.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, driveway.test.mjs, governance-enforcement.test.mjs, source-monitor.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.zoningRelevant == true" correctly identify when "Zoning / land-use review" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## property.floodplain — Floodplain review
 
 - **Purpose / action shown to user:** Verify whether the proposed exterior/site work is within the applicable floodplain jurisdiction and what review it triggers.
-- **Trigger (deterministic):** `project.siteReviewRelevant == true && property.floodplain == true`
+- **Trigger (deterministic):** `project.siteReviewRelevant == true && property.floodplain == true || property.floodplain == true && project.siteOrDriveway == true`
 - **Result status when triggered:** potentially_required (flagged for City review)
-- **Required facts:** `project.siteReviewRelevant` (derived), `property.floodplain` (city_gis)
+- **Required facts:** `project.siteReviewRelevant` (derived), `property.floodplain` (city_gis), `project.siteOrDriveway` (derived)
 - **Uncertainty behavior:** no companion; missing facts leave the trigger false; tracked gap GIS_SIGNAL_ONLY_NO_UNKNOWN_PATHWAY (REV-005)
 - **Sources:**
   - `newton-floodplain` https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/41 — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-conservation` https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** decision-system.test.mjs, governance-enforcement.test.mjs, governance.test.mjs
+- **Representative / boundary tests:** decision-system.test.mjs, driveway.test.mjs, governance-enforcement.test.mjs, governance.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.siteReviewRelevant == true && property.floodplain == true" correctly identify when "Floodplain review" applies, is the potentially_required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.siteReviewRelevant == true && property.floodplain == true || property.floodplain == true && project.siteOrDriveway == true" correctly identify when "Floodplain review" applies, is the potentially_required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## project.stormwater-land-disturbance — Stormwater Management Permit — land disturbance
 
@@ -108,17 +108,17 @@ Critical rules: 21
 
 ## property.historic — Historic District Commission review
 
-- **Purpose / action shown to user:** Exterior changes to a property in a Newton local historic district require the applicable Historic District review track.
-- **Trigger (deterministic):** `property.historicExteriorReview == true && project.exteriorConstruction == true`
+- **Purpose / action shown to user:** Exterior changes to a property in a Newton local historic district, including driveways, walkways, and other hardscaping, require the applicable Historic District review track.
+- **Trigger (deterministic):** `property.historicExteriorReview == true && project.exteriorConstruction == true || property.historicExteriorReview == true && project.drivewayChange == true`
 - **Result status when triggered:** required (flagged for City review)
-- **Required facts:** `property.historicExteriorReview` (city_gis), `project.exteriorConstruction` (derived)
+- **Required facts:** `property.historicExteriorReview` (city_gis), `project.exteriorConstruction` (derived), `project.drivewayChange` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `project.historic-status-uncertain`, `property.historic-age-boundary-exterior`, `property.historic-age-unknown` return needs-confirmation
 - **Sources:**
   - `newton-historic-districts` https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39 — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-historic-applications` https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
-- **Representative / boundary tests:** core.test.mjs, decision-system.test.mjs, historic-age.test.mjs, reliability.test.mjs
+- **Representative / boundary tests:** core.test.mjs, decision-system.test.mjs, driveway.test.mjs, historic-age.test.mjs, reliability.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "property.historicExteriorReview == true && project.exteriorConstruction == true" correctly identify when "Historic District Commission review" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "property.historicExteriorReview == true && project.exteriorConstruction == true || property.historicExteriorReview == true && project.drivewayChange == true" correctly identify when "Historic District Commission review" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## property.local-landmark — Local Landmark review
 
@@ -190,29 +190,29 @@ Critical rules: 21
 ## project.conservation — Conservation review
 
 - **Purpose / action shown to user:** Route the site to Conservation review and verify the applicable wetland, stream, or floodplain jurisdiction.
-- **Trigger (deterministic):** `property.conservationPotential == true && project.exteriorConstruction == true`
+- **Trigger (deterministic):** `property.conservationPotential == true && project.exteriorConstruction == true || property.conservationPotential == true && project.siteOrDriveway == true`
 - **Result status when triggered:** potentially_required (flagged for City review)
-- **Required facts:** `property.conservationPotential` (city_gis), `project.exteriorConstruction` (derived)
+- **Required facts:** `property.conservationPotential` (city_gis), `project.exteriorConstruction` (derived), `project.siteOrDriveway` (derived)
 - **Uncertainty behavior:** no companion; missing facts leave the trigger false; tracked gap UNMAPPED_RESOURCE_AREAS_UNDETECTABLE (REV-005)
 - **Sources:**
   - `newton-conservation` https://www.newtonma.gov/government/planning/divisions/conservation-office/wetlands-permitting-rev — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** core.test.mjs
+- **Representative / boundary tests:** core.test.mjs, driveway.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "property.conservationPotential == true && project.exteriorConstruction == true" correctly identify when "Conservation review" applies, is the potentially_required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "property.conservationPotential == true && project.exteriorConstruction == true || property.conservationPotential == true && project.siteOrDriveway == true" correctly identify when "Conservation review" applies, is the potentially_required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## project.far — FAR / zoning analysis
 
 - **Purpose / action shown to user:** Perform a current Newton zoning/FAR analysis using the actual project geometry; do not infer compliance from a rough description.
-- **Trigger (deterministic):** `project.expansion == true`
+- **Trigger (deterministic):** `project.expansion == true && project.drivewayOnly != true`
 - **Result status when triggered:** required (flagged for City review)
-- **Required facts:** `project.expansion` (derived)
+- **Required facts:** `project.expansion` (derived), `project.drivewayOnly` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `project.exterior-uncertain`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
   - `newton-far` https://apps2.newtonma.gov/apps/far/ — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, reliability.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, driveway.test.mjs, reliability.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true" correctly identify when "FAR / zoning analysis" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true && project.drivewayOnly != true" correctly identify when "FAR / zoning analysis" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## project.demolition — Demolition / removal review
 
@@ -231,16 +231,16 @@ Critical rules: 21
 ## addition.setback — Setback verification
 
 - **Purpose / action shown to user:** Verify the proposed addition location against the applicable Newton setbacks using a current survey/site plan. A user-entered distance is not treated as proof of compliance.
-- **Trigger (deterministic):** `project.expansion == true`
+- **Trigger (deterministic):** `project.expansion == true && project.drivewayOnly != true`
 - **Result status when triggered:** required (flagged for City review)
-- **Required facts:** `project.expansion` (derived)
+- **Required facts:** `project.expansion` (derived), `project.drivewayOnly` (derived)
 - **Uncertainty behavior:** if a required fact is unknown, companion rule(s) `addition.footprint-uncertain`, `zoning.screen-incomplete` return needs-confirmation
 - **Sources:**
   - `newton-building-checklist` https://www.newtonma.gov/home/showpublisheddocument/29379/638630352968235564 — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-planning` https://www.newtonma.gov/government/planning — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
-- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, zoning-feasibility.test.mjs
+- **Representative / boundary tests:** audit-fixes.test.mjs, core.test.mjs, driveway.test.mjs, zoning-feasibility.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
-- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true" correctly identify when "Setback verification" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
+- **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "project.expansion == true && project.drivewayOnly != true" correctly identify when "Setback verification" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 
 ## zoning.setback-exceeds — Proposed side or rear setback appears smaller than the zoning minimum
 

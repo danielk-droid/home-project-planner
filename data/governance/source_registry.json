@@ -406,6 +406,18 @@
       "effectiveFrom": null,
       "contentHash": null,
       "retrievedAt": "2026-12-28"
+    },
+    {
+      "sourceId": "newton-tree-ordinance",
+      "tier": 0,
+      "tierLabel": "controlling_authority",
+      "versionLabel": null,
+      "retrievalStatus": "verified_by_date_only",
+      "lastVerified": "2026-12-28",
+      "versionStatus": "DATE_VERIFIED_ONLY",
+      "effectiveFrom": null,
+      "contentHash": null,
+      "retrievedAt": "2026-12-28"
     }
   ],
   "versionStatuses": {

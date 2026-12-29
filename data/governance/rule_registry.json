@@ -163,6 +163,15 @@
       ]
     },
     {
+      "ruleId": "property.historic-site",
+      "riskClass": "high",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "legacy_unreviewed",
+      "uncertaintyCompanions": [
+        "project.driveway-uncertain"
+      ]
+    },
+    {
       "ruleId": "property.local-landmark",
       "riskClass": "critical",
       "interpretationStatus": "implemented_pre_governance",
@@ -318,6 +327,15 @@
       "uncertaintyCompanions": [
         "project.tree-save-area-uncertain",
         "project.tree-uncertain"
+      ]
+    },
+    {
+      "ruleId": "project.tree-site",
+      "riskClass": "high",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "legacy_unreviewed",
+      "uncertaintyCompanions": [
+        "project.tree-save-area-uncertain"
       ]
     },
     {

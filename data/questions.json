@@ -1989,6 +1989,18 @@
           [
             "siteWork",
             "unsure"
+          ],
+          [
+            "drivewayWork",
+            "change"
+          ],
+          [
+            "drivewayWork",
+            "repave"
+          ],
+          [
+            "drivewayWork",
+            "unsure"
           ]
         ]
       },

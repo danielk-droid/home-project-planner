@@ -25,7 +25,7 @@
   },
   {
     "id": "property.floodplain",
-    "when": "project.siteReviewRelevant == true && property.floodplain == true",
+    "when": "project.siteReviewRelevant == true && property.floodplain == true || property.floodplain == true && project.siteOrDriveway == true",
     "status": "potentially_required",
     "title": "Floodplain review",
     "action": "Verify whether the proposed exterior/site work is within the applicable floodplain jurisdiction and what review it triggers.",
@@ -194,7 +194,7 @@
   },
   {
     "id": "project.tree-save-area-uncertain",
-    "when": "project.exteriorConstruction == true && project.treeSaveAreaUncertain == true",
+    "when": "project.exteriorConstruction == true && project.treeSaveAreaUncertain == true || project.siteTreeUncertain == true",
     "status": "needs_confirmation",
     "title": "Tree Save Area status needs confirmation",
     "action": "Confirm whether construction enters the Tree Save Area of a protected tree, including a protected tree on an adjoining property. Tree protection requirements are separate from the basic exterior-construction Tree Permit evaluation.",
@@ -205,10 +205,22 @@
   },
   {
     "id": "property.historic",
-    "when": "property.historicExteriorReview == true && project.exteriorConstruction == true",
+    "when": "property.historicExteriorReview == true && project.exteriorConstruction == true || property.historicExteriorReview == true && project.drivewayChange == true",
     "status": "required",
     "title": "Historic District Commission review",
-    "action": "Exterior changes to a property in a Newton local historic district require the applicable Historic District review track.",
+    "action": "Exterior changes to a property in a Newton local historic district, including driveways, walkways, and other hardscaping, require the applicable Historic District review track.",
+    "sourceIds": [
+      "newton-historic-districts",
+      "newton-historic-applications"
+    ],
+    "reviewRequired": true
+  },
+  {
+    "id": "property.historic-site",
+    "when": "property.historicExteriorReview == true && project.siteOrDriveway == true && project.exteriorConstruction != true && project.drivewayChange != true || property.historicExteriorReview == true && project.drivewayUncertain == true && project.exteriorConstruction != true && project.drivewayChange != true",
+    "status": "potentially_required",
+    "title": "Historic District review of outdoor work",
+    "action": "This property is in a local historic district, where the City reviews changes to driveways, walkways, and other hardscaping. Plantings are not reviewed. The City's page does not say how it treats new pavement of the same size and material, so ask Historic Preservation before work starts. If the property is also a Local Landmark or has a Preservation Restriction, ask about that review too.",
     "sourceIds": [
       "newton-historic-districts",
       "newton-historic-applications"
@@ -439,6 +451,18 @@
     ]
   },
   {
+    "id": "project.tree-site",
+    "when": "project.siteOrDriveway == true && project.exteriorConstruction != true",
+    "status": "potentially_required",
+    "title": "Tree Permit for site work",
+    "action": "Newton requires a Tree Permit before work starts under a permit for exterior work, even if no tree is removed. The ordinance names curb cut and street opening permits, historic district certificates, and wetland orders as examples. Ask the Tree Warden whether your work counts.",
+    "sourceIds": [
+      "newton-tree-ordinance",
+      "newton-tree"
+    ],
+    "reviewRequired": true
+  },
+  {
     "id": "project.tree-uncertain",
     "when": "project.treeImpactUncertain == true",
     "status": "needs_confirmation",
@@ -451,7 +475,7 @@
   },
   {
     "id": "project.conservation",
-    "when": "property.conservationPotential == true && project.exteriorConstruction == true",
+    "when": "property.conservationPotential == true && project.exteriorConstruction == true || property.conservationPotential == true && project.siteOrDriveway == true",
     "status": "potentially_required",
     "title": "Conservation review",
     "action": "Route the site to Conservation review and verify the applicable wetland, stream, or floodplain jurisdiction.",
@@ -462,7 +486,7 @@
   },
   {
     "id": "project.far",
-    "when": "project.expansion == true",
+    "when": "project.expansion == true && project.drivewayOnly != true",
     "status": "required",
     "title": "FAR / zoning analysis",
     "action": "Perform a current Newton zoning/FAR analysis using the actual project geometry; do not infer compliance from a rough description.",
@@ -975,7 +999,7 @@
   },
   {
     "id": "addition.setback",
-    "when": "project.expansion == true",
+    "when": "project.expansion == true && project.drivewayOnly != true",
     "status": "required",
     "title": "Setback verification",
     "action": "Verify the proposed addition location against the applicable Newton setbacks using a current survey/site plan. A user-entered distance is not treated as proof of compliance.",

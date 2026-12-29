@@ -9,6 +9,7 @@ const ZONING_EXCEEDS = new Set([
 
 const HISTORIC_REVIEW = new Set([
   'property.historic',
+  'property.historic-site',
   'property.local-landmark',
   'property.preservation-restriction',
   'property.national-register',
