@@ -250,6 +250,17 @@
     "reviewRequired": true
   },
   {
+    "id": "property.landmark-site",
+    "when": "project.localLandmark == true && project.siteOrDriveway == true && project.exteriorConstruction != true || project.preservationRestriction == true && project.siteOrDriveway == true && project.exteriorConstruction != true",
+    "status": "potentially_required",
+    "title": "Historic review for a landmark or restricted property",
+    "action": "The City reviews exterior alterations to Local Landmarks and properties with a Preservation Restriction. Its page does not say whether driveway or yard work counts, so ask Historic Preservation before work starts.",
+    "sourceIds": [
+      "newton-historic-applications"
+    ],
+    "reviewRequired": true
+  },
+  {
     "id": "property.national-register",
     "when": "project.nationalRegister == true && project.exteriorConstruction == true || project.nationalRegister == true && project.demolition == true",
     "status": "required",

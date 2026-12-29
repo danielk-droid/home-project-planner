@@ -387,6 +387,16 @@
   "manualEveryDays": 90
  },
  {
+  "id": "brookline-historic-law",
+  "title": "Brookline General By-Laws, Chapter 5.6: Historic Districts",
+  "publisher": "Town of Brookline",
+  "url": "https://ecode360.com/41144429",
+  "authority": "primary",
+  "lastVerified": "2026-12-28",
+  "sourceType": "ordinance",
+  "manualEveryDays": 90
+ },
+ {
   "id": "brookline-conservation-district-law",
   "title": "Brookline General By-Laws, Chapter 5.10: Neighborhood Conservation Districts",
   "publisher": "Town of Brookline",

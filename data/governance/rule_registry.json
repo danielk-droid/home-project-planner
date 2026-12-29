@@ -190,6 +190,15 @@
       ]
     },
     {
+      "ruleId": "property.landmark-site",
+      "riskClass": "high",
+      "interpretationStatus": "implemented_post_governance",
+      "humanReview": "legacy_unreviewed",
+      "uncertaintyCompanions": [
+        "project.historic-status-uncertain"
+      ]
+    },
+    {
       "ruleId": "property.national-register",
       "riskClass": "critical",
       "interpretationStatus": "implemented_pre_governance",

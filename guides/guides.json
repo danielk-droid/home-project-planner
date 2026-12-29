@@ -1400,6 +1400,17 @@
     },
     {
      "section": "What can add cost or another permit",
+     "text": "Get a Tree Permit before work begins, even if no tree is coming down. Newton’s tree rules count a curb cut permit as an exterior work permit (Secs. 21-81, 21-82). The construction application is $150.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29805",
+      "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
+     ],
+     "official_wording": [
+      "without first obtaining a tree permit from the Tree Warden"
+     ]
+    },
+    {
+     "section": "What can add cost or another permit",
      "text": "If a pole, hydrant or sign is in the way, you arrange the move with the utility or agency that owns it. A tree in the way goes through the City’s forestry staff.",
      "sources": [
       "https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000"
@@ -1498,6 +1509,16 @@
     {
      "title": "Newton Zoning Ordinance, Chapter 30",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/29823",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Newton Ordinances, Chapter 21: Tree Preservation",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29805",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Tree Preservation Ordinance",
+     "url": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance",
      "checked": "Dec 28, 2026"
     }
    ],
@@ -3854,6 +3875,34 @@
      "official_wording": []
     },
     {
+     "section": "Tree permit",
+     "text": "Work under a permit for exterior jobs can’t start until you have a Tree Permit, even if every tree stays (Sec. 21-82).",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29805",
+      "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
+     ],
+     "official_wording": [
+      "without first obtaining a tree permit from the Tree Warden"
+     ]
+    },
+    {
+     "section": "Tree permit",
+     "text": "Curb cut and street opening permits are named in that rule. Driveway repaving isn’t, so ask the Tree Warden at urbanforestry@newtonma.gov.",
+     "sources": [
+      "https://www.newtonma.gov/home/showpublisheddocument/29805",
+      "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
+     ],
+     "official_wording": []
+    },
+    {
+     "section": "Tree permit",
+     "text": "The construction version of the application costs $150.",
+     "sources": [
+      "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance"
+     ],
+     "official_wording": []
+    },
+    {
      "section": "Local historic districts",
      "text": "Exterior driveway changes in a Local Historic District need a Historic District Application first.",
      "sources": [
@@ -3886,11 +3935,11 @@
     }
    ],
    "confirm_with_city": [
-    "Whether your repaving job needs the Engineering permit if it stays off the sidewalk and street",
+    "Whether your job needs a Tree Permit, and whether a tree is close to the new paving",
     "How many square feet of new hard surface the plan adds",
     "Whether you need a stamped site plan",
     "Whether the lot is in a historic district, wetlands buffer or floodplain",
-    "Whether a tree is close to the new paving"
+    "Whether your job needs a Tree Permit, and whether a tree is close to the new paving"
    ],
    "sources": [
     {
@@ -3941,6 +3990,16 @@
     {
      "title": "Newton Stormwater Management Rules and Regulations",
      "url": "https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Newton Ordinances, Chapter 21: Tree Preservation",
+     "url": "https://www.newtonma.gov/home/showpublisheddocument/29805",
+     "checked": "Dec 28, 2026"
+    },
+    {
+     "title": "Tree Preservation Ordinance",
+     "url": "https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance",
      "checked": "Dec 28, 2026"
     },
     {

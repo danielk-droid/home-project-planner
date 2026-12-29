@@ -31,6 +31,13 @@ Official source: [Newton Engineering, “How We Can Help You” guide](https://w
   > Official wording: “Overlaying of existing pavement, with no increase in impervious area.”
 - The parking area must be graded and surfaced so cars can use it in all weather (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
+## Tree permit
+
+- Work under a permit for exterior jobs can’t start until you have a Tree Permit, even if every tree stays (Sec. 21-82). (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+  > Official wording: “without first obtaining a tree permit from the Tree Warden”
+- Curb cut and street opening permits are named in that rule. Driveway repaving isn’t, so ask the Tree Warden at urbanforestry@newtonma.gov. (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+- The construction version of the application costs $150. (Source: [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+
 ## Local historic districts
 
 - Exterior driveway changes in a Local Historic District need a Historic District Application first. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
@@ -51,11 +58,11 @@ Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own
 
 ## What to confirm with the City
 
-- Whether your repaving job needs the Engineering permit if it stays off the sidewalk and street
+- Whether your job needs a Tree Permit, and whether a tree is close to the new paving
 - How many square feet of new hard surface the plan adds
 - Whether you need a stamped site plan
 - Whether the lot is in a historic district, wetlands buffer or floodplain
-- Whether a tree is close to the new paving
+- Whether your job needs a Tree Permit, and whether a tree is close to the new paving
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
@@ -70,6 +77,8 @@ Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own
 - [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
 - [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
 - [Newton Stormwater Management Rules and Regulations](https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805) — checked Dec 28, 2026
+- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Dec 28, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 
 ---

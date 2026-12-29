@@ -692,6 +692,8 @@ Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://
 
 ## What can add cost or another permit
 
+- Get a Tree Permit before work begins, even if no tree is coming down. Newton’s tree rules count a curb cut permit as an exterior work permit (Secs. 21-81, 21-82). The construction application is $150. (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+  > Official wording: “without first obtaining a tree permit from the Tree Warden”
 - If a pole, hydrant or sign is in the way, you arrange the move with the utility or agency that owns it. A tree in the way goes through the City’s forestry staff. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
 - The Detail Book says state permits are also needed on Needham Street, Route 9, Quinobequin Road and Hammond Pond Parkway. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
 - Village Center Overlay projects have their own limits, including one curb cut per street frontage (Sec. 9.2.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
@@ -730,6 +732,8 @@ The permit terms say the fee depends on the permit, with no set price. Ask Engin
 - [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000) — checked Dec 28, 2026
 - [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805) — checked Dec 28, 2026
+- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do you get approval for a new or widened curb cut in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-curb-cut-rules/
@@ -2211,6 +2215,13 @@ Official source: [Newton Engineering, “How We Can Help You” guide](https://w
   > Official wording: “Overlaying of existing pavement, with no increase in impervious area.”
 - The parking area must be graded and surfaced so cars can use it in all weather (Sec. 5.1.7). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
 
+## Tree permit
+
+- Work under a permit for exterior jobs can’t start until you have a Tree Permit, even if every tree stays (Sec. 21-82). (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+  > Official wording: “without first obtaining a tree permit from the Tree Warden”
+- Curb cut and street opening permits are named in that rule. Driveway repaving isn’t, so ask the Tree Warden at urbanforestry@newtonma.gov. (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+- The construction version of the application costs $150. (Source: [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+
 ## Local historic districts
 
 - Exterior driveway changes in a Local Historic District need a Historic District Application first. (Source: [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application))
@@ -2231,11 +2242,11 @@ Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own
 
 ## What to confirm with the City
 
-- Whether your repaving job needs the Engineering permit if it stays off the sidewalk and street
+- Whether your job needs a Tree Permit, and whether a tree is close to the new paving
 - How many square feet of new hard surface the plan adds
 - Whether you need a stamped site plan
 - Whether the lot is in a historic district, wetlands buffer or floodplain
-- Whether a tree is close to the new paving
+- Whether your job needs a Tree Permit, and whether a tree is close to the new paving
 - Contact: [Newton Engineering Division](https://www.newtonma.gov/government/public-works/engineering)
 
 ## Sources
@@ -2250,6 +2261,8 @@ Not for a driveway at a one- or two-family home (780 CMR R105.2). Newton’s own
 - [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://www.newtonma.gov/home/showpublisheddocument/29815) — checked Dec 28, 2026
 - [Newton Ordinances, Chapter 29: Water, Sewers and Drains](https://www.newtonma.gov/home/showpublisheddocument/29821) — checked Dec 28, 2026
 - [Newton Stormwater Management Rules and Regulations](https://www.newtonma.gov/home/showpublisheddocument/86082/638768684348470000) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805) — checked Dec 28, 2026
+- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Dec 28, 2026
 - [Newton Historic Preservation, Submit an Application](https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application) — checked Dec 28, 2026
 
 ---

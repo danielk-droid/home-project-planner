@@ -33,6 +33,8 @@ Official source: [Newton Ordinances, Chapter 26: Streets and Sidewalks](https://
 
 ## What can add cost or another permit
 
+- Get a Tree Permit before work begins, even if no tree is coming down. Newton’s tree rules count a curb cut permit as an exterior work permit (Secs. 21-81, 21-82). The construction application is $150. (Source: [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805); [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance))
+  > Official wording: “without first obtaining a tree permit from the Tree Warden”
 - If a pole, hydrant or sign is in the way, you arrange the move with the utility or agency that owns it. A tree in the way goes through the City’s forestry staff. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
 - The Detail Book says state permits are also needed on Needham Street, Route 9, Quinobequin Road and Hammond Pond Parkway. (Source: [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000))
 - Village Center Overlay projects have their own limits, including one curb cut per street frontage (Sec. 9.2.6). (Source: [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823))
@@ -71,6 +73,8 @@ The permit terms say the fee depends on the permit, with no set price. Ask Engin
 - [Newton Engineering permit: Terms and Conditions](https://www.newtonma.gov/home/showpublisheddocument/140480/639192053784730000) — checked Dec 28, 2026
 - [Newton General Construction Detail Book](https://www.newtonma.gov/home/showpublisheddocument/79815/637782075148100000) — checked Dec 28, 2026
 - [Newton Zoning Ordinance, Chapter 30](https://www.newtonma.gov/home/showpublisheddocument/29823) — checked Dec 28, 2026
+- [Newton Ordinances, Chapter 21: Tree Preservation](https://www.newtonma.gov/home/showpublisheddocument/29805) — checked Dec 28, 2026
+- [Tree Preservation Ordinance](https://www.newtonma.gov/government/parks-recreation-culture/urban-forestry/tree-preservation-ordinance) — checked Dec 28, 2026
 
 ---
 Suggested citation: Home Project Planner. “How do you get approval for a new or widened curb cut in Newton, MA?” Updated December 28, 2026. https://home-project-planner-mvp.vercel.app/guides/newton-curb-cut-rules/

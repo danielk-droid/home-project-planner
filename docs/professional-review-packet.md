@@ -116,7 +116,7 @@ Critical rules: 21
 - **Sources:**
   - `newton-historic-districts` https://gisweb.newtonma.gov/server/rest/services/Data/MapServer/39 — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-19
   - `newton-historic-applications` https://www.newtonma.gov/government/planning/divisions/historic-preservation/submit-an-application — tier 1 (official_municipal_operational); version: none claimed; status DATE_VERIFIED_ONLY; effective date: not verified; last verified 2026-09-22
-- **Representative / boundary tests:** core.test.mjs, decision-system.test.mjs, driveway.test.mjs, historic-age.test.mjs, reliability.test.mjs
+- **Representative / boundary tests:** brookline.test.mjs, core.test.mjs, decision-system.test.mjs, driveway.test.mjs, historic-age.test.mjs, reliability.test.mjs
 - **Current review state:** legacy_unreviewed; interpretation implemented_pre_governance
 - **Reviewer question:** Under current Newton ordinance and Massachusetts code, does "property.historicExteriorReview == true && project.exteriorConstruction == true || property.historicExteriorReview == true && project.drivewayChange == true" correctly identify when "Historic District Commission review" applies, is the required status appropriate, and is the action wording accurate without overstating certainty?
 

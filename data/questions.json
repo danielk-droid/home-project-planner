@@ -1653,6 +1653,22 @@
           [
             "demolition",
             "unsure"
+          ],
+          [
+            "siteWork",
+            "yes"
+          ],
+          [
+            "drivewayWork",
+            "change"
+          ],
+          [
+            "drivewayWork",
+            "repave"
+          ],
+          [
+            "drivewayWork",
+            "unsure"
           ]
         ]
       },
@@ -1689,6 +1705,22 @@
           ],
           [
             "demolition",
+            "unsure"
+          ],
+          [
+            "siteWork",
+            "yes"
+          ],
+          [
+            "drivewayWork",
+            "change"
+          ],
+          [
+            "drivewayWork",
+            "repave"
+          ],
+          [
+            "drivewayWork",
             "unsure"
           ]
         ]

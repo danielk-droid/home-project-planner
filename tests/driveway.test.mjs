@@ -59,6 +59,11 @@ for (const [a, want] of [
   assert.deepEqual(has(a)(...HISTORIC), [false, false], 'outside a district');
 }
 assert.equal(feasibilitySummary(buildPlan('general_project', {...property, ...inDistrict}, {...quiet, drivewayWork: 'repave'})), TOWN.feasibility.historic);
+for (const status of ['localLandmark', 'preservationRestriction']) {
+  const key = status === 'localLandmark' ? 'historicLocalLandmark' : 'historicPreservationRestriction';
+  assert.deepEqual([{...quiet, drivewayWork: 'repave'}, yard, {...quiet, drivewayWork: 'no'}, {...yard, exteriorChange: 'yes'}].map(a => has({...a, [key]: 'yes'})('property.landmark-site')[0]), [true, true, false, false], key);
+  assert.ok(getQuestions('general_project', {...quiet, drivewayWork: 'repave'}).some(q => q.id === key), key + ' is asked');
+}
 const SITE = ['project.conservation', 'property.floodplain', 'project.tree-site', 'project.tree-save-area-uncertain'];
 const wet = {conservationPotential: true, floodplain: true};
 for (const a of [{...quiet, drivewayWork: 'change'}, {...quiet, drivewayWork: 'repave'}, {...quiet, drivewayWork: 'unsure'}, {...quiet, projectCatalogId: 'site-3'}, yard]) assert.deepEqual(has(a, wet)(...SITE), [true, true, true, true], JSON.stringify(a));

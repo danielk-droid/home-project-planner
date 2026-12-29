@@ -57,6 +57,11 @@ const all = text.join('') + JSON.stringify([questions, TOWN.sources, TOWN.stepGu
 const leak = all.replaceAll('"askNewton":', '').match(/.{60}(?:Newton|newton|NewGov|\bISD\b|\b[Cc]ity\b|1953|Middlesex).{40}/);
 assert.equal(leak, null, 'Newton wording in Brookline: ' + leak?.[0]);
 
+// Yard work in a historic district gets a check, not a required certificate.
+const yardIds = (a, lhd = true) => core.buildPlan('general_project', {...property, historicExteriorReview: lhd}, {exteriorChange: 'no', ...a}).results.map(r => r.id).filter(id => id.startsWith('property.historic'));
+assert.ok(yardIds({siteWork: 'yes'}).includes('property.historic-yard') && yardIds({siteWork: 'no', projectCatalogId: 'site-3'}).includes('property.historic-yard'));
+assert.ok(!yardIds({siteWork: 'yes'}).includes('property.historic') && !yardIds({siteWork: 'yes'}, false).includes('property.historic-yard') && !yardIds({siteWork: 'yes', exteriorChange: 'yes'}).includes('property.historic-yard'));
+
 // Table 5.01 checks.
 const screen = (d, a, extra = {}) => core.buildPlan('addition', {...property, zoningDistrict: d, ...extra}, a).project;
 const fits = {zoningDwellingType: 'one', zoningSideSetbackFt: 10, zoningRearSetbackFt: 30, zoningHeightFt: 35, zoningTotalFloorAreaSqFt: 3000};
