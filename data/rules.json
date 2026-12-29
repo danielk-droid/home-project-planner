@@ -217,7 +217,7 @@
   },
   {
     "id": "property.historic-site",
-    "when": "property.historicExteriorReview == true && project.siteOrDriveway == true && project.exteriorConstruction != true && project.drivewayChange != true || property.historicExteriorReview == true && project.drivewayUncertain == true && project.exteriorConstruction != true && project.drivewayChange != true",
+    "when": "property.historicExteriorReview == true && project.siteOrDriveway == true && project.exteriorConstruction != true && project.drivewayChange != true",
     "status": "potentially_required",
     "title": "Historic District review of outdoor work",
     "action": "This property is in a local historic district, where the City reviews changes to driveways, walkways, and other hardscaping. Plantings are not reviewed. The City's page does not say how it treats new pavement of the same size and material, so ask Historic Preservation before work starts. If the property is also a Local Landmark or has a Preservation Restriction, ask about that review too.",

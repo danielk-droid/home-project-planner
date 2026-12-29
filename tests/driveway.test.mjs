@@ -61,7 +61,7 @@ for (const [a, want] of [
 assert.equal(feasibilitySummary(buildPlan('general_project', {...property, ...inDistrict}, {...quiet, drivewayWork: 'repave'})), TOWN.feasibility.historic);
 const SITE = ['project.conservation', 'property.floodplain', 'project.tree-site', 'project.tree-save-area-uncertain'];
 const wet = {conservationPotential: true, floodplain: true};
-for (const a of [{...quiet, drivewayWork: 'change'}, {...quiet, drivewayWork: 'repave'}, yard]) assert.deepEqual(has(a, wet)(...SITE), [true, true, true, true], JSON.stringify(a));
+for (const a of [{...quiet, drivewayWork: 'change'}, {...quiet, drivewayWork: 'repave'}, {...quiet, drivewayWork: 'unsure'}, {...quiet, projectCatalogId: 'site-3'}, yard]) assert.deepEqual(has(a, wet)(...SITE), [true, true, true, true], JSON.stringify(a));
 assert.deepEqual(has({...quiet, drivewayWork: 'no'}, wet)(...SITE), [false, false, false, false]);
 assert.deepEqual(has({...yard, treeSaveAreaKnown: 'no'}, wet)('project.tree-save-area-uncertain'), [false]);
 assert.deepEqual(has({...yard, exteriorChange: 'yes'})('project.tree', 'project.tree-site'), [true, false]);

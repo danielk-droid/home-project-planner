@@ -331,8 +331,8 @@ function eraReason(screen, limits) {
 function drivewayFacts(a, area, zoningApplies) {
   const change = a.drivewayWork === 'change', unsure = a.drivewayWork === 'unsure';
   const known = change || a.drivewayWork === 'repave';
-  const siteOrDriveway = a.siteWork === 'yes' || known;
   const unanswered = a.drivewayWork == null && ['site-3', 'site-4'].includes(a.projectCatalogId);
+  const siteOrDriveway = a.siteWork === 'yes' || known || unsure || unanswered;
   return {
     drivewayChange: change,
     drivewayRepave: a.drivewayWork === 'repave',
