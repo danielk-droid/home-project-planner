@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T03:09:36.609Z",
+  "generatedAt": "2026-12-29T03:10:58.534Z",
   "sources": {
     "brookline-gis": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:26.389Z",
+      "checkedAt": "2026-12-29T03:10:53.984Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 42390,
       "normalizedBytes": 0,
@@ -65,6 +65,15 @@
           "bytes": 42390,
           "normalizedBytes": 0,
           "finalUrl": "https://maps.brooklinema.gov/"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:53.984Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 42390,
+          "normalizedBytes": 0,
+          "finalUrl": "https://maps.brooklinema.gov/"
         }
       ]
     },
@@ -72,7 +81,7 @@
       "hash": "483618541c82b16ef33bd6d04a4008421b65bbfc85a435dc6d6e4b22340113a2",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:28.978Z",
+      "checkedAt": "2026-12-29T03:10:54.147Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 13131,
       "normalizedBytes": 10370,
@@ -131,6 +140,15 @@
           "bytes": 13131,
           "normalizedBytes": 10370,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/0?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.147Z",
+          "hash": "483618541c82b16ef33bd6d04a4008421b65bbfc85a435dc6d6e4b22340113a2",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 13131,
+          "normalizedBytes": 10370,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/0?f=pjson"
         }
       ]
     },
@@ -138,7 +156,7 @@
       "hash": "591e730d9119b545f6c7a3dc017081ea5aba127e1499b262f58978864a80b8ff",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.033Z",
+      "checkedAt": "2026-12-29T03:10:54.176Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 10307,
       "normalizedBytes": 8230,
@@ -197,6 +215,15 @@
           "bytes": 10307,
           "normalizedBytes": 8230,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/2?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.176Z",
+          "hash": "591e730d9119b545f6c7a3dc017081ea5aba127e1499b262f58978864a80b8ff",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 10307,
+          "normalizedBytes": 8230,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/AddressBuildingParcel/MapServer/2?f=pjson"
         }
       ]
     },
@@ -204,7 +231,7 @@
       "hash": "cedc8f4ec3e3ce08861dc7ed61767c832373fec22b8b2fe1c4498445a0c9dcdf",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.096Z",
+      "checkedAt": "2026-12-29T03:10:54.198Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 7281,
       "normalizedBytes": 5952,
@@ -263,6 +290,15 @@
           "bytes": 7281,
           "normalizedBytes": 5952,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/9?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.198Z",
+          "hash": "cedc8f4ec3e3ce08861dc7ed61767c832373fec22b8b2fe1c4498445a0c9dcdf",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7281,
+          "normalizedBytes": 5952,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/9?f=pjson"
         }
       ]
     },
@@ -270,7 +306,7 @@
       "hash": "0e8fb19ad116dead4bf9bfe4dac5ace71a2def9acb4614a4c9e11ce7dd1ac459",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.150Z",
+      "checkedAt": "2026-12-29T03:10:54.219Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 7292,
       "normalizedBytes": 5961,
@@ -329,6 +365,15 @@
           "bytes": 7292,
           "normalizedBytes": 5961,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/10?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.219Z",
+          "hash": "0e8fb19ad116dead4bf9bfe4dac5ace71a2def9acb4614a4c9e11ce7dd1ac459",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7292,
+          "normalizedBytes": 5961,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/10?f=pjson"
         }
       ]
     },
@@ -336,7 +381,7 @@
       "hash": "866f7e76c05e4c7a72a449ff8486fb42a102556856b54de803f55f881121839c",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.203Z",
+      "checkedAt": "2026-12-29T03:10:54.240Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 6797,
       "normalizedBytes": 5582,
@@ -395,6 +440,15 @@
           "bytes": 6797,
           "normalizedBytes": 5582,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/5?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.240Z",
+          "hash": "866f7e76c05e4c7a72a449ff8486fb42a102556856b54de803f55f881121839c",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 6797,
+          "normalizedBytes": 5582,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/5?f=pjson"
         }
       ]
     },
@@ -402,7 +456,7 @@
       "hash": "24b07954df0610d937970775517b96b4de505ceb34bcf85c858a68e1ef50f125",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.257Z",
+      "checkedAt": "2026-12-29T03:10:54.263Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 6912,
       "normalizedBytes": 5662,
@@ -461,6 +515,15 @@
           "bytes": 6912,
           "normalizedBytes": 5662,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/4?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.263Z",
+          "hash": "24b07954df0610d937970775517b96b4de505ceb34bcf85c858a68e1ef50f125",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 6912,
+          "normalizedBytes": 5662,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/4?f=pjson"
         }
       ]
     },
@@ -468,7 +531,7 @@
       "hash": "483ce7f4ed80dabfcfc617eed0d3e8e7b50e4d6bc59bc94516f9d5a8863c17d5",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.310Z",
+      "checkedAt": "2026-12-29T03:10:54.286Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 7030,
       "normalizedBytes": 5719,
@@ -527,6 +590,15 @@
           "bytes": 7030,
           "normalizedBytes": 5719,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/0?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.286Z",
+          "hash": "483ce7f4ed80dabfcfc617eed0d3e8e7b50e4d6bc59bc94516f9d5a8863c17d5",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7030,
+          "normalizedBytes": 5719,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/0?f=pjson"
         }
       ]
     },
@@ -534,7 +606,7 @@
       "hash": "3cd8ebd54694b744f163537032cf794c4f0a1fb9609774ea2b457d496979c045",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:29.364Z",
+      "checkedAt": "2026-12-29T03:10:54.335Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 8792,
       "normalizedBytes": 7083,
@@ -593,6 +665,15 @@
           "bytes": 8792,
           "normalizedBytes": 7083,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/7?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.335Z",
+          "hash": "3cd8ebd54694b744f163537032cf794c4f0a1fb9609774ea2b457d496979c045",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 8792,
+          "normalizedBytes": 7083,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Planning/MapServer/7?f=pjson"
         }
       ]
     },
@@ -600,7 +681,7 @@
       "hash": "d64ffae6f75f6c15819b7f45c069c91285bfbaabf2e8006d5bcc96fcf4d74888",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:33.012Z",
+      "checkedAt": "2026-12-29T03:10:54.363Z",
       "contentType": "text/plain; charset=UTF-8",
       "bytes": 7939,
       "normalizedBytes": 6429,
@@ -659,6 +740,15 @@
           "bytes": 7939,
           "normalizedBytes": 6429,
           "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Accela/MapServer/5?f=pjson"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.363Z",
+          "hash": "d64ffae6f75f6c15819b7f45c069c91285bfbaabf2e8006d5bcc96fcf4d74888",
+          "status": "unchanged",
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7939,
+          "normalizedBytes": 6429,
+          "finalUrl": "https://gis.brooklinema.gov/server/rest/services/Accela/MapServer/5?f=pjson"
         }
       ]
     },
@@ -666,7 +756,7 @@
       "hash": "926a151bfdc0b0cea82ae2ce87e4995126b0a7772a46223e22904d5cfc1850ae",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:33.121Z",
+      "checkedAt": "2026-12-29T03:10:54.557Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 14341,
       "normalizedBytes": 9240,
@@ -725,6 +815,15 @@
           "bytes": 14341,
           "normalizedBytes": 9240,
           "finalUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/1_25_000_USGS_MassDEP_Hydrography/FeatureServer/0"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.557Z",
+          "hash": "926a151bfdc0b0cea82ae2ce87e4995126b0a7772a46223e22904d5cfc1850ae",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 14341,
+          "normalizedBytes": 9240,
+          "finalUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/1_25_000_USGS_MassDEP_Hydrography/FeatureServer/0"
         }
       ]
     },
@@ -732,7 +831,7 @@
       "hash": "7e18951508f7c551cecbf140b5b1e35d13b630f74e91621372c38c8751265dc8",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:33.179Z",
+      "checkedAt": "2026-12-29T03:10:54.616Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 1212,
       "normalizedBytes": 112,
@@ -791,6 +890,15 @@
           "bytes": 1212,
           "normalizedBytes": 112,
           "finalUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.616Z",
+          "hash": "7e18951508f7c551cecbf140b5b1e35d13b630f74e91621372c38c8751265dc8",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 1212,
+          "normalizedBytes": 112,
+          "finalUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0"
         }
       ]
     },
@@ -844,6 +952,15 @@
         {
           "checkedAt": "2026-12-29T03:09:33.324Z",
           "hash": "473faf3ca2b919dcb45e4a83b0cdc24a4f4ecc13c9e62275baf17b5c6151f06d",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/187/Online-Permits"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.769Z",
+          "hash": "97f37f9d3050b3510c6a863d9688bba36ccf65089558873d8deae7756223af8e",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -907,6 +1024,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/178/Applications-Forms"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.783Z",
+          "hash": "9eae8c179bbbc05a03a2033eb7883702cec08644e95b6f967039fd9a1ee5d7b8",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/178/Applications-Forms"
         }
       ]
     },
@@ -960,6 +1086,15 @@
         {
           "checkedAt": "2026-12-29T03:09:33.366Z",
           "hash": "05efa0e2a61295575def449f03210591acf1fa73d9c0b38dbbe17d96ddacc1f3",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/172/Building-Department"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.802Z",
+          "hash": "ee19c8b9f123b9e9ae9f6f0f24ac78d853a9692ed195e758fb668e39ef9bb5be",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -1023,6 +1158,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.823Z",
+          "hash": "4ba53136907bf507366eac3f153de19738f5e5b8d25c4bcca9c0fabdeab80b54",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/CivicAlerts.aspx?AID=2575"
         }
       ]
     },
@@ -1076,6 +1220,15 @@
         {
           "checkedAt": "2026-12-29T03:09:33.405Z",
           "hash": "98a596830ceb3f09c8eeeb2a206af3c15dd736c936568a69ff3beacc4af6955d",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/38828"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.842Z",
+          "hash": "029b54f61b5972336d7da3a4024a7ba042c421417be03575fe4cb2d10c352050",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -1139,6 +1292,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/56401"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:54.857Z",
+          "hash": "4fc92cc4a8541ed167f3d4e3509ad6236d431be663a278f938465b7e46ee4059",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/56401"
         }
       ]
     },
@@ -1146,7 +1308,7 @@
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:33.576Z",
+      "checkedAt": "2026-12-29T03:10:55.065Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 2410,
       "normalizedBytes": 0,
@@ -1199,6 +1361,15 @@
         },
         {
           "checkedAt": "2026-12-29T03:09:33.576Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 2410,
+          "normalizedBytes": 0,
+          "finalUrl": "https://aca-prod.accela.com/Brookline/Default.aspx"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:55.065Z",
           "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "unchanged",
           "contentType": "text/html; charset=utf-8",
@@ -1263,6 +1434,15 @@
           "bytes": 5263,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/36311797"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:55.193Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5259,
+          "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/36311797"
         }
       ]
     },
@@ -1270,7 +1450,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:34.021Z",
+      "checkedAt": "2026-12-29T03:10:55.494Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887128,
       "normalizedBytes": 249414,
@@ -1329,6 +1509,15 @@
           "bytes": 887128,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312297"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:55.494Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887128,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312297"
         }
       ]
     },
@@ -1336,7 +1525,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:34.275Z",
+      "checkedAt": "2026-12-29T03:10:55.789Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887125,
       "normalizedBytes": 249414,
@@ -1395,6 +1584,15 @@
           "bytes": 887125,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312229"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:55.789Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887125,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312229"
         }
       ]
     },
@@ -1402,7 +1600,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:34.508Z",
+      "checkedAt": "2026-12-29T03:10:56.006Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887172,
       "normalizedBytes": 249414,
@@ -1461,6 +1659,15 @@
           "bytes": 887172,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312205"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:56.006Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887172,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312205"
         }
       ]
     },
@@ -1468,7 +1675,7 @@
       "hash": "72f957e7ae8da3f589fdde9e6483d36fefc1f814a092f8867e115f2bdebed8cd",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:34.749Z",
+      "checkedAt": "2026-12-29T03:10:56.185Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 189622,
       "normalizedBytes": 42905,
@@ -1527,6 +1734,15 @@
           "bytes": 189622,
           "normalizedBytes": 42905,
           "finalUrl": "https://ecode360.com/36311288"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:56.185Z",
+          "hash": "72f957e7ae8da3f589fdde9e6483d36fefc1f814a092f8867e115f2bdebed8cd",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 189622,
+          "normalizedBytes": 42905,
+          "finalUrl": "https://ecode360.com/36311288"
         }
       ]
     },
@@ -1534,7 +1750,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:35.005Z",
+      "checkedAt": "2026-12-29T03:10:56.384Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887145,
       "normalizedBytes": 249414,
@@ -1593,6 +1809,15 @@
           "bytes": 887145,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312308"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:56.384Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887145,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312308"
         }
       ]
     },
@@ -1600,7 +1825,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:35.225Z",
+      "checkedAt": "2026-12-29T03:10:56.584Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887145,
       "normalizedBytes": 249414,
@@ -1659,6 +1884,15 @@
           "bytes": 887145,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312312"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:56.584Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887145,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312312"
         }
       ]
     },
@@ -1666,7 +1900,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:35.444Z",
+      "checkedAt": "2026-12-29T03:10:56.786Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887124,
       "normalizedBytes": 249414,
@@ -1725,6 +1959,15 @@
           "bytes": 887124,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312294"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:56.786Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887124,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312294"
         }
       ]
     },
@@ -1732,7 +1975,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:35.662Z",
+      "checkedAt": "2026-12-29T03:10:57.007Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887133,
       "normalizedBytes": 249414,
@@ -1791,6 +2034,15 @@
           "bytes": 887133,
           "normalizedBytes": 249414,
           "finalUrl": "https://ecode360.com/36312307"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.007Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887133,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/36312307"
         }
       ]
     },
@@ -1798,7 +2050,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:35.903Z",
+      "checkedAt": "2026-12-29T03:10:57.267Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887171,
       "normalizedBytes": 249414,
@@ -1851,6 +2103,15 @@
         },
         {
           "checkedAt": "2026-12-29T03:09:35.903Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887171,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/46048596"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.267Z",
           "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
           "status": "unchanged",
           "contentType": "text/html;charset=UTF-8",
@@ -1923,6 +2184,15 @@
           "bytes": 5215,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/36312386"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.329Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5213,
+          "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/36312386"
         }
       ]
     },
@@ -1987,6 +2257,15 @@
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5237,
+          "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/36312590"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.394Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5259,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/36312590"
         }
@@ -2055,6 +2334,15 @@
           "bytes": 5217,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/36311516"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.455Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5215,
+          "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/36311516"
         }
       ]
     },
@@ -2062,7 +2350,7 @@
       "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-28T16:05:21.399Z",
+      "checkedAt": "2026-12-29T03:10:57.732Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 887104,
       "normalizedBytes": 249414,
@@ -2121,6 +2409,15 @@
           "bytes": 5218,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/44155447"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.732Z",
+          "hash": "af35abf1a8f3c54581e17ef840aeee0dd819c98473c7f8e1d47b650d799c2d92",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 887104,
+          "normalizedBytes": 249414,
+          "finalUrl": "https://ecode360.com/44155447"
         }
       ]
     },
@@ -2174,6 +2471,15 @@
         {
           "checkedAt": "2026-12-29T03:09:36.141Z",
           "hash": "8b93c10e0cec8a57e64954d97b5a4e5ba4bb9ff778cc75b7523e1f593323ac78",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/3793/Guide-to-the-Special-PermitVariance-Appl"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.755Z",
+          "hash": "eb2cfa7498f7bd7fc9ea2d108378a6b9a0586f4b99c5760996452ab7976a3412",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -2237,6 +2543,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/4114/Accessory-Dwelling-Units-ADUs"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.770Z",
+          "hash": "3d39c9e13d0fffd23e910ec36bd941e7b1aa95c9eaa34737fe3f1aa71e2dbd7c",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/4114/Accessory-Dwelling-Units-ADUs"
         }
       ]
     },
@@ -2295,6 +2610,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/63143"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.781Z",
+          "hash": "b8eee95bd167824747c78664dedc522d7b8985f9b5a0d997bedbb553d4427289",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/63143"
         }
       ]
     },
@@ -2348,6 +2672,15 @@
         {
           "checkedAt": "2026-12-29T03:09:36.203Z",
           "hash": "82963bb4ad0d1e506c558cbe79f7c2cee56ef16da9338ec26f3075715da4a930",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/911/Demolition"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.794Z",
+          "hash": "58563a89eb71d7a469f717e793c261121812907ee11df4ac32eda279ae84723a",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -2419,6 +2752,15 @@
           "bytes": 5218,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/41145550"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.843Z",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5259,
+          "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/41145550"
         }
       ]
     },
@@ -2472,6 +2814,15 @@
         {
           "checkedAt": "2026-12-29T03:09:36.279Z",
           "hash": "9161d8b424f96ffde2e33300854e8ad43fcc6a7386156c6a4604e31682723d93",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/907/Local-Historic-Districts"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.854Z",
+          "hash": "41dccc03c2ce8eedeed6b3a60542d42b34e8fcad2e264964a129efd905a1e54a",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -2535,6 +2886,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/63869"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:57.866Z",
+          "hash": "c9f78cd99fc63d0edce0d5670821abf80e7d6807b416acb01de19e78fe4e9df7",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/DocumentCenter/View/63869"
         }
       ]
     },
@@ -2542,7 +2902,7 @@
       "hash": "383bc0268fd791f2a0c4248cafc2cfbf1afbb578c712ebd58319369fb3063554",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-28T16:05:21.717Z",
+      "checkedAt": "2026-12-29T03:10:58.033Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 148621,
       "normalizedBytes": 49542,
@@ -2591,6 +2951,15 @@
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5217,
           "normalizedBytes": 0,
+          "finalUrl": "https://ecode360.com/41145324"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.033Z",
+          "hash": "383bc0268fd791f2a0c4248cafc2cfbf1afbb578c712ebd58319369fb3063554",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 148621,
+          "normalizedBytes": 49542,
           "finalUrl": "https://ecode360.com/41145324"
         }
       ]
@@ -2645,6 +3014,15 @@
         {
           "checkedAt": "2026-12-29T03:09:36.387Z",
           "hash": "decd1897641337fdca0ec4ec3d4fc5c07232b4e2e5ce8385b9f1965c7c93ab75",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/3709/Tree-Protection-Removal"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.125Z",
+          "hash": "1cbad5986d7195785f456a90ace5b8a613893b2cb475a4ff488ac8e69f581e76",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -2708,6 +3086,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/3984/Stormwater-Management-By-law"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.135Z",
+          "hash": "9c6eb743c354eacbdcd576ce47a2ca22e040ade240f6c589a98ce5be9210c5f2",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/3984/Stormwater-Management-By-law"
         }
       ]
     },
@@ -2715,7 +3102,7 @@
       "hash": "127791dc8a719359d386b2dbfbf007f43ef5e9f6b17db305c55282bc65b5c49a",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-28T20:34:17.960Z",
+      "checkedAt": "2026-12-29T03:10:58.261Z",
       "contentType": "text/html;charset=UTF-8",
       "bytes": 153842,
       "normalizedBytes": 44878,
@@ -2774,6 +3161,15 @@
           "bytes": 5219,
           "normalizedBytes": 0,
           "finalUrl": "https://ecode360.com/41145921"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.261Z",
+          "hash": "127791dc8a719359d386b2dbfbf007f43ef5e9f6b17db305c55282bc65b5c49a",
+          "status": "unchanged",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 153842,
+          "normalizedBytes": 44878,
+          "finalUrl": "https://ecode360.com/41145921"
         }
       ]
     },
@@ -2827,6 +3223,15 @@
         {
           "checkedAt": "2026-12-29T03:09:36.488Z",
           "hash": "f6cefd6e08a0a7c3fac022fb581a824a0d566e61234fb7c83e4f7e85465bf1b2",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/819/Site-Plan-Approval-Process"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.307Z",
+          "hash": "935a4d190b9ec3c0af90895cf5a08446da4af691a4f683c25c1b42a4212b2469",
           "status": "manual_check_current",
           "contentType": "text/html; charset=UTF-8",
           "bytes": 5661,
@@ -2890,6 +3295,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.318Z",
+          "hash": "9d1e001d18d9f536698ffcc28132395bb97190412e53f7d1945c29136e95392e",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/1382/Street-Opening-Occupancy-Curb-Cut-Permit"
         }
       ]
     },
@@ -2948,6 +3362,15 @@
           "bytes": 5661,
           "normalizedBytes": 716,
           "finalUrl": "https://www.brooklinema.gov/1183/Wetlands-Protection"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.331Z",
+          "hash": "360804c7bc5cce24de307aa76d8cfc53e9d2109349108522724f1485673c1596",
+          "status": "manual_check_current",
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 5661,
+          "normalizedBytes": 716,
+          "finalUrl": "https://www.brooklinema.gov/1183/Wetlands-Protection"
         }
       ]
     },
@@ -2955,7 +3378,7 @@
       "hash": "46b96871e5e80136bd44f1999fdeaa4f43dd9deba5d6099c576c3e24121d2b3f",
       "normalizerVersion": 2,
       "ignoreKey": null,
-      "checkedAt": "2026-12-29T03:09:36.608Z",
+      "checkedAt": "2026-12-29T03:10:58.436Z",
       "contentType": "text/html; charset=utf-8",
       "bytes": 192153,
       "normalizedBytes": 1907,
@@ -3008,6 +3431,15 @@
         },
         {
           "checkedAt": "2026-12-29T03:09:36.608Z",
+          "hash": "46b96871e5e80136bd44f1999fdeaa4f43dd9deba5d6099c576c3e24121d2b3f",
+          "status": "unchanged",
+          "contentType": "text/html; charset=utf-8",
+          "bytes": 192153,
+          "normalizedBytes": 1907,
+          "finalUrl": "https://www.mass.gov/massachusetts-state-building-code-780-cmr"
+        },
+        {
+          "checkedAt": "2026-12-29T03:10:58.436Z",
           "hash": "46b96871e5e80136bd44f1999fdeaa4f43dd9deba5d6099c576c3e24121d2b3f",
           "status": "unchanged",
           "contentType": "text/html; charset=utf-8",
